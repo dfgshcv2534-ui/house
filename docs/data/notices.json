@@ -1,5 +1,87 @@
 [
  {
+  "id": "sh:rent:313947",
+  "source": "SH",
+  "sector": "공공",
+  "region": "서울",
+  "cat": "임대",
+  "kind": "매입임대",
+  "name": "[청년형] 특화형 매입임대주택(금천구) 입주자 모집 공고(운영기관 : 한지붕 협동조합)",
+  "address": null,
+  "gu": "금천구",
+  "units": null,
+  "dates": {
+   "notice": "2026-11-30"
+  },
+  "dateBasis": "없음",
+  "moveIn": null,
+  "models": [],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [],
+  "targets": [
+   "청년"
+  ],
+  "builder": null,
+  "supplier": "SH공사 매입주택공급부",
+  "tel": null,
+  "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=313947",
+  "homepage": null,
+  "files": [
+   {
+    "name": "[한지붕협동조합]SH특화형 매입임대주택(청년) 입주자 모집 공고문_20261130.pdf",
+    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=313947&data_tp=A&file_seq=1"
+   }
+  ],
+  "firstSeen": "2026-11-30",
+  "geo": {
+   "lat": 37.4569,
+   "lng": 126.8955,
+   "precision": "구"
+  }
+ },
+ {
+  "id": "sh:rent:313943",
+  "source": "SH",
+  "sector": "공공",
+  "region": "서울",
+  "cat": "임대",
+  "kind": "매입임대",
+  "name": "[청년형] 특화형 매입임대주택(구로구) 입주자 모집 공고(운영기관 : 사단법인 길가온복지회)",
+  "address": null,
+  "gu": "구로구",
+  "units": null,
+  "dates": {
+   "notice": "2026-11-30"
+  },
+  "dateBasis": "없음",
+  "moveIn": null,
+  "models": [],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [],
+  "targets": [
+   "청년"
+  ],
+  "builder": null,
+  "supplier": "SH공사 매입주택공급부",
+  "tel": null,
+  "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=313943",
+  "homepage": null,
+  "files": [
+   {
+    "name": "[사단법인 길가온복지회]SH특화형 매입임대주택(청년) 입주자 모집 공고문_20261130.pdf",
+    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=313943&data_tp=A&file_seq=1"
+   }
+  ],
+  "firstSeen": "2026-11-30",
+  "geo": {
+   "lat": 37.4955,
+   "lng": 126.8875,
+   "precision": "구"
+  }
+ },
+ {
   "id": "gh:buy:855",
   "source": "GH",
   "sector": "공공",
@@ -3367,10 +3449,10 @@
   "dates": {
    "notice": "2026-11-19",
    "end": "2026-12-03",
+   "start": "2026-12-01",
    "winner": "2027-03-11"
   },
   "dateBasis": "api",
-  "statusHint": "공고중",
   "moveIn": null,
   "models": [
    {
@@ -12216,47 +12298,6 @@
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=823",
   "homepage": null,
   "firstSeen": "2026-10-13"
- },
- {
-  "id": "sh:rent:310950",
-  "source": "SH",
-  "sector": "공공",
-  "region": "서울",
-  "cat": "임대",
-  "kind": "매입임대",
-  "name": "[청년형] 특화형 매입임대주택(금천구) 입주자 모집 공고(운영기관 : 한지붕 협동조합)",
-  "address": null,
-  "gu": "금천구",
-  "units": null,
-  "dates": {
-   "notice": "2026-10-02"
-  },
-  "dateBasis": "없음",
-  "moveIn": null,
-  "models": [],
-  "priceMin": null,
-  "priceMax": null,
-  "tags": [],
-  "targets": [
-   "청년"
-  ],
-  "builder": null,
-  "supplier": "SH공사 매입주택공급부",
-  "tel": null,
-  "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=310950",
-  "homepage": null,
-  "files": [
-   {
-    "name": "[한지붕협동조합]SH특화형 매입임대주택(청년) 입주자 모집 공고문_20261002.pdf",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=310950&data_tp=A&file_seq=1"
-   }
-  ],
-  "firstSeen": "2026-10-11",
-  "geo": {
-   "lat": 37.4569,
-   "lng": 126.8955,
-   "precision": "구"
-  }
  },
  {
   "id": "sh:rent:310653",
