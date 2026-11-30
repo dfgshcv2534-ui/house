@@ -202,7 +202,7 @@
   ]
  },
  "https://www.중앙하이츠원종역.com": {
-  "checked": "2026-11-23",
+  "checked": "2026-12-01",
   "plans": [
    {
     "url": "https://www.xn--2e5bqkuw2tw6b5xac3xm4o.com/img/sub/unitplan_69a.png",
@@ -881,7 +881,7 @@
   "plans": []
  },
  "https://www.thehive-first.com": {
-  "checked": "2026-11-23",
+  "checked": "2026-12-01",
   "plans": [
    {
     "url": "https://www.thehive-first.com/sub/plan.jpg",
@@ -898,19 +898,19 @@
   ]
  },
  "http://www.yjd-verthill.com": {
-  "checked": "2026-11-23",
+  "checked": "2026-12-01",
   "plans": []
  },
  "https://www.오남역서희스타힐스여의재.com": {
-  "checked": "2026-11-23",
+  "checked": "2026-12-01",
   "plans": []
  },
  "http://www.geomdan-sclass.com": {
-  "checked": "2026-11-23",
+  "checked": "2026-12-01",
   "plans": []
  },
  "http://jeil-foredu.co.kr": {
-  "checked": "2026-11-23",
+  "checked": "2026-12-01",
   "plans": [
    {
     "url": "http://jeil-foredu.co.kr/sub/unit01.jpg",
@@ -927,7 +927,7 @@
   ]
  },
  "https://feliztower-yangwoo.co.kr": {
-  "checked": "2026-11-23",
+  "checked": "2026-12-01",
   "plans": [
    {
     "url": "https://feliztower-yangwoo.co.kr/sub/unit59.jpg",
@@ -956,7 +956,7 @@
   ]
  },
  "https://www.jh-raon.com": {
-  "checked": "2026-11-23",
+  "checked": "2026-12-01",
   "plans": [
    {
     "url": "https://www.jh-raon.com/assets/images/main/com-unit.png",
@@ -2147,6 +2147,17 @@
     "type": "84E",
     "kind": "평면",
     "alt": "84㎡E 평면도"
+   }
+  ]
+ },
+ "http://개성로니엘.kr": {
+  "checked": "2026-12-01",
+  "plans": [
+   {
+    "url": "https://xn--h49ao0kn4enskhzf.kr/html/images/sub/plan_img.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
    }
   ]
  }

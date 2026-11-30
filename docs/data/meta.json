@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-11-30T11:23+09:00",
- "baseDate": "2026-11-30",
+ "updatedAt": "2026-12-01T06:50+09:00",
+ "baseDate": "2026-12-01",
  "sources": {
   "청약홈": {
    "ok": true,
-   "count": 97,
+   "count": 98,
    "failedParts": []
   },
   "SH": {
    "ok": true,
-   "count": 34,
+   "count": 36,
    "failedParts": []
   },
   "GH": {
@@ -38,6 +38,6 @@
    "failedParts": []
   }
  },
- "total": 161,
- "newToday": 2
+ "total": 163,
+ "newToday": 4
 }
