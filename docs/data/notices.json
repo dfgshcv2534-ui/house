@@ -1,5 +1,50 @@
 [
  {
+  "id": "sh:rent:314244",
+  "source": "SH",
+  "sector": "공공",
+  "region": "서울",
+  "cat": "임대",
+  "kind": "사회주택",
+  "name": "[토지임대부 사회주택] 옥류서원 입주자 모집 공고문",
+  "address": "서울시 종로구 옥인동 47-334",
+  "gu": "종로구",
+  "units": 2,
+  "dates": {
+   "notice": "2026-12-01",
+   "start": "2026-12-02",
+   "end": "2026-12-07"
+  },
+  "dateBasis": "본문",
+  "moveIn": null,
+  "models": [],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [],
+  "targets": [],
+  "builder": null,
+  "supplier": "SH공사 빈집사업부",
+  "tel": null,
+  "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=314244",
+  "homepage": null,
+  "files": [
+   {
+    "name": "옥류서원 입주자모집공고문 .pdf",
+    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314244&data_tp=A&file_seq=1"
+   },
+   {
+    "name": "[별지1~3] 옥류서원 입주신청서양식 (261201).docx",
+    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314244&data_tp=A&file_seq=2"
+   }
+  ],
+  "firstSeen": "2026-12-01",
+  "geo": {
+   "lat": 37.58348,
+   "lng": 126.96385,
+   "precision": "동"
+  }
+ },
+ {
   "id": "sh:rent:314150",
   "source": "SH",
   "sector": "공공",
@@ -184,6 +229,52 @@
   "geo": {
    "lat": 37.4955,
    "lng": 126.8875,
+   "precision": "구"
+  }
+ },
+ {
+  "id": "mh:21629",
+  "source": "안양도시공사",
+  "sector": "공공",
+  "region": "경기",
+  "cat": "임대",
+  "kind": "행복주택",
+  "name": "안양시 청년임대주택(행복주택) 예비입주자(우선공급) 모집공고(삼신6차,비산초교)",
+  "address": "경기도 안양시 동안구 흥안대로58번길 14",
+  "gu": "안양시",
+  "units": 13,
+  "dates": {
+   "notice": "2026-11-30",
+   "start": "2026-11-30",
+   "end": "2027-03-31",
+   "winner": "2027-03-31"
+  },
+  "dateBasis": "api",
+  "statusHint": "일반공고",
+  "moveIn": null,
+  "models": [],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [],
+  "targets": [],
+  "builder": null,
+  "supplier": "안양도시공사",
+  "tel": null,
+  "url": "https://auchome.auc.or.kr",
+  "homepage": null,
+  "via": "마이홈",
+  "rent": {
+   "deposit": 13560,
+   "monthly": 553700
+  },
+  "complexes": [
+   "평촌두산위브더프라임아파트",
+   "평촌엘프라우드 아파트"
+  ],
+  "firstSeen": "2026-12-01",
+  "geo": {
+   "lat": 37.39385,
+   "lng": 126.95706,
    "precision": "구"
   }
  },
@@ -1401,12 +1492,12 @@
   "dates": {
    "notice": "2026-11-25",
    "end": "2026-12-10",
+   "start": "2026-12-08",
    "winner": "2027-03-30",
    "contract_start": "2027-04-13",
    "contract_end": "2027-04-15"
   },
   "dateBasis": "api",
-  "statusHint": "공고중",
   "moveIn": "2027-11",
   "models": [
    {
@@ -1905,12 +1996,12 @@
   "dates": {
    "notice": "2026-11-24",
    "end": "2026-12-04",
+   "start": "2026-12-02",
    "winner": "2026-12-18",
    "contract_start": "2026-12-29",
    "contract_end": "2026-12-30"
   },
   "dateBasis": "api",
-  "statusHint": "공고중",
   "moveIn": null,
   "models": [
    {
@@ -1999,51 +2090,6 @@
    "lat": 37.28165,
    "lng": 127.45799,
    "precision": "주소"
-  }
- },
- {
-  "id": "sh:rent:313647",
-  "source": "SH",
-  "sector": "공공",
-  "region": "서울",
-  "cat": "임대",
-  "kind": "사회주택",
-  "name": "[토지임대부 사회주택] 옥류서원 입주자 모집 공고문",
-  "address": "서울시 종로구 옥인동 47-334",
-  "gu": "종로구",
-  "units": 2,
-  "dates": {
-   "notice": "2026-11-23",
-   "start": "2026-11-23",
-   "end": "2026-11-30"
-  },
-  "dateBasis": "본문",
-  "moveIn": null,
-  "models": [],
-  "priceMin": null,
-  "priceMax": null,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "SH공사 빈집사업부",
-  "tel": null,
-  "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=313647",
-  "homepage": null,
-  "files": [
-   {
-    "name": "옥류서원 입주자모집공고문.pdf",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=313647&data_tp=A&file_seq=3"
-   },
-   {
-    "name": "[별지1~3] 옥류서원 입주신청서양식 (261123).docx",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=313647&data_tp=A&file_seq=4"
-   }
-  ],
-  "firstSeen": "2026-11-23",
-  "geo": {
-   "lat": 37.58348,
-   "lng": 126.96385,
-   "precision": "동"
   }
  },
  {
@@ -2976,7 +3022,7 @@
   "files": [
    {
     "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026950089&pblancNo=2026950089&atchmnflSeqNo=2013062&atchmnflSn=5"
+    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026950089&pblancNo=2026950089&atchmnflSeqNo=2013062&atchmnflSn=6"
    }
   ],
   "firstSeen": "2026-11-21",

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T06:50+09:00",
+ "updatedAt": "2026-12-01T18:46+09:00",
  "baseDate": "2026-12-01",
  "sources": {
   "청약홈": {
@@ -34,10 +34,10 @@
   },
   "마이홈": {
    "ok": true,
-   "count": 0,
+   "count": 1,
    "failedParts": []
   }
  },
- "total": 163,
- "newToday": 4
+ "total": 164,
+ "newToday": 6
 }
