@@ -122,16 +122,6 @@
   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026950078&pblancNo=2026950078&atchmnflSeqNo=1954379&atchmnflSn=10",
   "pages": []
  },
- "ah:apt:2026000307:2026000307": {
-  "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000307&pblancNo=2026000307&atchmnflSeqNo=1876017&atchmnflSn=3",
-  "pages": [
-   {
-    "page": 39,
-    "url": "plans/ah_apt_2026000307_2026000307-p39.jpg",
-    "types": []
-   }
-  ]
- },
  "ah:opt:2026940245:2026940245": {
   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026940245&pblancNo=2026940245&atchmnflSeqNo=2008271&atchmnflSn=2",
   "pages": []

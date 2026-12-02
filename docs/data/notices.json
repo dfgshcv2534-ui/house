@@ -951,12 +951,12 @@
   "dates": {
    "notice": "2026-11-26",
    "end": "2026-12-04",
+   "start": "2026-12-03",
    "winner": "2026-12-22",
    "contract_start": "2026-12-30",
    "contract_end": "2026-12-30"
   },
   "dateBasis": "api",
-  "statusHint": "공고중",
   "moveIn": null,
   "models": [
    {
@@ -7908,101 +7908,6 @@
   }
  },
  {
-  "id": "lh:2015122300021031",
-  "source": "LH",
-  "sector": "공공",
-  "region": "인천",
-  "cat": "임대",
-  "kind": "국민임대",
-  "name": "'26년 11월 인천시 남동구 국민임대주택 예비입주자 모집 공고(2026.11.05.)",
-  "address": "인천광역시 남동구 논현로 45(논현동,논현휴먼시아 하늘마을)",
-  "gu": "남동구",
-  "units": 2148,
-  "dates": {
-   "notice": "2026-11-09",
-   "end": "2026-11-17",
-   "start": "2026-11-16",
-   "winner": "2027-03-11"
-  },
-  "dateBasis": "api",
-  "moveIn": null,
-  "models": [
-   {
-    "type": "39",
-    "area": 58.0635,
-    "excl": 39.72,
-    "units": 552
-   }
-  ],
-  "priceMin": null,
-  "priceMax": null,
-  "tags": [
-   "정정공고",
-   "지역난방"
-  ],
-  "targets": [],
-  "builder": null,
-  "supplier": "LH",
-  "tel": null,
-  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021031&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-  "homepage": null,
-  "area": "39.72~59.88㎡",
-  "files": [
-   {
-    "name": "마이마이서비스고객매뉴얼(v6).hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69334531"
-   },
-   {
-    "name": "마이마이서비스고객매뉴얼(v6).pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69334533"
-   },
-   {
-    "name": "인천시남동구지역국민임대예비입주자모집(26.11.05.).hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69334526"
-   },
-   {
-    "name": "인천시남동구지역국민임대예비입주자모집(26.11.05.).pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69334527"
-   },
-   {
-    "name": "제출서류양식(현장대행).hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69334528"
-   },
-   {
-    "name": "제출서류양식(현장대행).pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69334530"
-   }
-  ],
-  "images": [
-   {
-    "label": "논현3지역조감도",
-    "name": "논현3지역조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=26746555"
-   },
-   {
-    "label": "논현3토지이용계획도",
-    "name": "논현3토지이용계획도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=26746556"
-   },
-   {
-    "label": "논현3단지조감도(2)",
-    "name": "논현3단지조감도(2).jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=26746553"
-   },
-   {
-    "label": "논현3단지배치도",
-    "name": "논현3단지배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=26746554"
-   }
-  ],
-  "firstSeen": "2026-11-10",
-  "geo": {
-   "lat": 37.40613,
-   "lng": 126.73167,
-   "precision": "주소"
-  }
- },
- {
   "id": "gh:rent:843",
   "source": "GH",
   "sector": "공공",
@@ -9109,64 +9014,6 @@
   }
  },
  {
-  "id": "lh:2015122300020996",
-  "source": "LH",
-  "sector": "공공",
-  "region": "경기",
-  "cat": "임대",
-  "kind": "국민임대",
-  "name": "연천전곡1단지 국민임대주택 예비입주자 모집공고(2026.11.05.)",
-  "address": "경기도 연천군 전곡읍 밤골로 8(휴먼시아)",
-  "gu": "연천군",
-  "units": 428,
-  "dates": {
-   "notice": "2026-11-05",
-   "end": "2026-11-17",
-   "start": "2026-11-16",
-   "winner": "2027-03-26",
-   "contract_start": "2027-03-31",
-   "contract_end": "2027-04-30"
-  },
-  "dateBasis": "api",
-  "moveIn": null,
-  "models": [
-   {
-    "type": "46",
-    "area": 67.4455,
-    "excl": 46.6,
-    "units": 164
-   }
-  ],
-  "priceMin": null,
-  "priceMax": null,
-  "tags": [
-   "개별가스난방"
-  ],
-  "targets": [],
-  "builder": null,
-  "supplier": "LH",
-  "tel": null,
-  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020996&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-  "homepage": null,
-  "area": "46.6~51.53㎡",
-  "files": [
-   {
-    "name": "(26.11.05공고)국민임대예비입주자표준모집공고문(연천전곡1).hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69278300"
-   },
-   {
-    "name": "(26.11.05공고)국민임대예비입주자표준모집공고문(연천전곡1).pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69278305"
-   }
-  ],
-  "firstSeen": "2026-11-05",
-  "geo": {
-   "lat": 37.99501,
-   "lng": 127.03744,
-   "precision": "동"
-  }
- },
- {
   "id": "lh:2015122300020973",
   "source": "LH",
   "sector": "공공",
@@ -9576,40 +9423,6 @@
    "lng": 127.19764,
    "precision": "주소"
   }
- },
- {
-  "id": "sh:rent:312351",
-  "source": "SH",
-  "sector": "공공",
-  "region": "서울",
-  "cat": "임대",
-  "kind": "사회주택",
-  "name": "[토지지원 사회주택]유니버설디자인하우스_수락 입주자 모집 공고",
-  "address": null,
-  "gu": null,
-  "units": 1,
-  "dates": {
-   "notice": "2026-11-02"
-  },
-  "dateBasis": "없음",
-  "moveIn": null,
-  "models": [],
-  "priceMin": null,
-  "priceMax": null,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "SH공사 공공개발금융부",
-  "tel": null,
-  "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=312351",
-  "homepage": null,
-  "files": [
-   {
-    "name": "01_ 수락 입주자모집공고_20261102.pdf",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=312351&data_tp=A&file_seq=1"
-   }
-  ],
-  "firstSeen": "2026-11-02"
  },
  {
   "id": "sh:rent:312053",
@@ -11202,12 +11015,6 @@
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000531&pblancNo=2026000531",
   "homepage": "https://apply.lh.or.kr/",
   "firstSeen": "2026-10-24",
-  "links": [
-   {
-    "label": "LH 공고",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061195&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
-   }
-  ],
   "geo": {
    "lat": 37.3553,
    "lng": 126.77519,
@@ -12964,6 +12771,12 @@
   "moveIn": "2029-10",
   "models": [
    {
+    "type": "90A",
+    "excl": 90.9868,
+    "units": 2,
+    "price": 185100
+   },
+   {
     "type": "84A",
     "excl": 84.9809,
     "units": 3,
@@ -12980,12 +12793,6 @@
     "excl": 90.9834,
     "units": 1,
     "price": 179400
-   },
-   {
-    "type": "90A",
-    "excl": 90.9868,
-    "units": 2,
-    "price": 185100
    }
   ],
   "priceMin": 168100,
@@ -14206,97 +14013,5 @@
    "lng": 126.86185,
    "precision": "주소"
   }
- },
- {
-  "id": "ah:apt:2026000307:2026000307",
-  "source": "청약홈",
-  "sector": "공공",
-  "cat": "특수형",
-  "kind": "분양전환 임대",
-  "name": "군포대야미지구 A-1블록 6년 분양전환공공임대주택(본청약)",
-  "address": "경기도 군포시 대야미동, 속달동, 둔대동 일원 군포대야미 공공주택지구내 A1블록",
-  "region": "경기",
-  "gu": "군포시",
-  "units": 377,
-  "dates": {
-   "notice": "2026-06-30",
-   "start": "2026-07-13",
-   "end": "2026-07-24",
-   "rank1_start": "2026-07-13",
-   "rank1_end": "2026-07-23",
-   "rank2_start": "2026-07-24",
-   "rank2_end": "2026-07-24",
-   "winner": "2026-08-07",
-   "contract_start": "2026-11-12",
-   "contract_end": "2026-11-17"
-  },
-  "dateBasis": "api",
-  "moveIn": "2029-12",
-  "models": [
-   {
-    "type": "55A",
-    "area": 77.858,
-    "excl": 55.0,
-    "units": 1,
-    "special": 21,
-    "price": 8561
-   },
-   {
-    "type": "59A",
-    "area": 83.467,
-    "excl": 59.0,
-    "units": 4,
-    "special": 67,
-    "price": 9629
-   },
-   {
-    "type": "59B",
-    "area": 83.2861,
-    "excl": 59.0,
-    "units": 1,
-    "special": 26,
-    "price": 9589
-   },
-   {
-    "type": "59C",
-    "area": 83.4531,
-    "excl": 59.0,
-    "units": 1,
-    "special": 27,
-    "price": 9581
-   }
-  ],
-  "priceMin": 8561,
-  "priceMax": 9629,
-  "tags": [
-   "공공주택지구",
-   "공공주택특별법",
-   "분양전환 가능임대"
-  ],
-  "targets": [],
-  "builder": "(주)까뮤이앤씨",
-  "supplier": "한국토지주택공사 경기남부지역본부",
-  "tel": "0312975229",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000307&pblancNo=2026000307",
-  "homepage": "https://apply.lh.or.kr/",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000307&pblancNo=2026000307&atchmnflSeqNo=1876017&atchmnflSn=3"
-   }
-  ],
-  "firstSeen": "2026-10-13",
-  "geo": {
-   "lat": 37.32851,
-   "lng": 126.91623,
-   "precision": "주소"
-  },
-  "planPages": [
-   {
-    "page": 39,
-    "url": "plans/ah_apt_2026000307_2026000307-p39.jpg",
-    "types": []
-   }
-  ]
  }
 ]
