@@ -413,41 +413,6 @@
   "checked": "2026-11-26",
   "plans": []
  },
- "http://www.고강휴먼빌아파트.shop": {
-  "checked": "2026-11-27",
-  "plans": [
-   {
-    "url": "http://www.xn--939a1o544a42d4yko4u1qa29x.shop/theme/TYPE08/img/main.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "http://www.xn--939a1o544a42d4yko4u1qa29x.shop/theme/TYPE08/img/img1.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "http://www.xn--939a1o544a42d4yko4u1qa29x.shop/theme/TYPE08/img/img2.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "http://www.xn--939a1o544a42d4yko4u1qa29x.shop/theme/TYPE08/img/img3.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "http://www.xn--939a1o544a42d4yko4u1qa29x.shop/theme/TYPE08/img/img5.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   }
-  ]
- },
  "https://www.gtx운정중앙역시티프라디움.com": {
   "checked": "2026-11-27",
   "plans": [
@@ -898,10 +863,6 @@
   ]
  },
  "http://www.yjd-verthill.com": {
-  "checked": "2026-12-01",
-  "plans": []
- },
- "https://www.오남역서희스타힐스여의재.com": {
   "checked": "2026-12-01",
   "plans": []
  },
@@ -1460,7 +1421,7 @@
   ]
  },
  "https://www.리아츠더인천.com": {
-  "checked": "2026-11-25",
+  "checked": "2026-12-03",
   "plans": [
    {
     "url": "https://www.xn--9m1b83joykr9b9zjpoc.com/images/main/slide_type3.png",
@@ -1549,7 +1510,7 @@
   ]
  },
  "https://www.the-h-newbanpoestella.co.kr": {
-  "checked": "2026-11-25",
+  "checked": "2026-12-03",
   "plans": [
    {
     "url": "https://www.the-h-newbanpoestella.co.kr/assets/images/sub/unit.jpg",
@@ -2160,5 +2121,9 @@
     "alt": ""
    }
   ]
+ },
+ "https://의왕역한신더휴.kr": {
+  "checked": "2026-12-03",
+  "plans": []
  }
 }
