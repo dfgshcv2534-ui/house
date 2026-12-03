@@ -114,10 +114,6 @@
   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026950078&pblancNo=2026950078&atchmnflSeqNo=1954379&atchmnflSn=10",
   "pages": []
  },
- "ah:remndr:2026910285:2026910285": {
-  "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910285&pblancNo=2026910285&atchmnflSeqNo=2013052&atchmnflSn=1",
-  "pages": []
- },
  "ah:remndr:2026910282:2026910282": {
   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910282&pblancNo=2026910282&atchmnflSeqNo=2013002&atchmnflSn=4",
   "pages": []
@@ -132,10 +128,6 @@
  },
  "ah:urbty:2026950095:2026950095": {
   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026950095&pblancNo=2026950095&atchmnflSeqNo=2008322&atchmnflSn=5",
-  "pages": []
- },
- "ah:remndr:2026910283:2026910283": {
-  "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910283&pblancNo=2026910283&atchmnflSeqNo=2014053&atchmnflSn=3",
   "pages": []
  },
  "ah:remndr:2026910276:2026910276": {
@@ -383,5 +375,23 @@
  "ah:apt:2026000618:2026000618": {
   "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000618&pblancNo=2026000618&atchmnflSeqNo=2042118&atchmnflSn=4",
   "pages": []
+ },
+ "ah:urbty:2026950101:2026950101": {
+  "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026950101&pblancNo=2026950101&atchmnflSeqNo=2042235&atchmnflSn=3",
+  "pages": []
+ },
+ "ah:apt:2026000619:2026000619": {
+  "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000619&pblancNo=2026000619&atchmnflSeqNo=2037220&atchmnflSn=7",
+  "pages": []
+ },
+ "ah:apt:2026000547:2026000547": {
+  "pdf": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000547&pblancNo=2026000547&atchmnflSeqNo=2043083&atchmnflSn=2",
+  "pages": [
+   {
+    "page": 55,
+    "url": "plans/ah_apt_2026000547_2026000547-p55.jpg",
+    "types": []
+   }
+  ]
  }
 }

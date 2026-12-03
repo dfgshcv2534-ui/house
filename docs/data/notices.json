@@ -49,6 +49,59 @@
   "firstSeen": "2026-12-03"
  },
  {
+  "id": "lh:2015122300021160",
+  "source": "LH",
+  "sector": "공공",
+  "region": "서울",
+  "cat": "임대",
+  "kind": "매입임대",
+  "name": "26년 4차 청년 매입임대주택 예비입주자 모집공고",
+  "address": null,
+  "gu": null,
+  "units": null,
+  "dates": {
+   "notice": "2026-12-03",
+   "end": "2026-12-16",
+   "start": "2026-12-14",
+   "winner": "2027-04-14"
+  },
+  "dateBasis": "api",
+  "moveIn": null,
+  "models": [],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [],
+  "targets": [],
+  "builder": null,
+  "supplier": "LH",
+  "tel": null,
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021160&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+  "homepage": null,
+  "files": [
+   {
+    "name": "(필독)_서울지역본부_청년매입임대_신청시_유의사항.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69762610"
+   },
+   {
+    "name": "26년_4차_청년매입임대_QnA(서울지역본부).hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69762645"
+   },
+   {
+    "name": "26년_4차_청년매입임대_공급주택목록(서울지역본부).xlsx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69762643"
+   },
+   {
+    "name": "26년_4차_청년매입임대_예비입주자_모집공고문(서울지역본부).hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69762606"
+   },
+   {
+    "name": "26년_4차_청년매입임대_예비입주자_모집공고문(서울지역본부).pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69762607"
+   }
+  ],
+  "firstSeen": "2026-12-04"
+ },
+ {
   "id": "lh:2015122300021157",
   "source": "LH",
   "sector": "공공",
@@ -145,6 +198,298 @@
    }
   ],
   "firstSeen": "2026-12-03"
+ },
+ {
+  "id": "ah:urbty:2026950101:2026950101",
+  "source": "청약홈",
+  "sector": "민간",
+  "cat": "분양",
+  "kind": "오피스텔",
+  "name": "에르노 플레이스 위례",
+  "address": "경기도 성남시 수정구 복정1 공공주택지구 업무1-2BL(복정동 195, 196, 197번지 일원)",
+  "region": "경기",
+  "gu": "성남시",
+  "units": 142,
+  "dates": {
+   "notice": "2026-12-03",
+   "start": "2026-12-09",
+   "end": "2026-12-10",
+   "winner": "2026-12-15",
+   "contract_start": "2026-12-16",
+   "contract_end": "2026-12-17"
+  },
+  "dateBasis": "api",
+  "moveIn": "2030-01",
+  "models": [
+   {
+    "type": "84OB",
+    "excl": 84.97,
+    "units": 56,
+    "price": 132500
+   },
+   {
+    "type": "84OPA",
+    "excl": 84.95,
+    "units": 2,
+    "price": 139100
+   },
+   {
+    "type": "84OA1",
+    "excl": 84.73,
+    "units": 26,
+    "price": 132200
+   },
+   {
+    "type": "84OA",
+    "excl": 84.73,
+    "units": 56,
+    "price": 132200
+   },
+   {
+    "type": "84OPB",
+    "excl": 84.93,
+    "units": 2,
+    "price": 139100
+   }
+  ],
+  "priceMin": 132200,
+  "priceMax": 139100,
+  "tags": [],
+  "targets": [],
+  "builder": null,
+  "supplier": "주식회사 리원개발",
+  "tel": "0222223955",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950101&pblancNo=2026950101&houseSecd=02",
+  "homepage": "https://에르노플레이스위례.kr",
+  "files": [
+   {
+    "name": "모집공고문 보기 (PDF)",
+    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026950101&pblancNo=2026950101&atchmnflSeqNo=2042235&atchmnflSn=3"
+   }
+  ],
+  "firstSeen": "2026-12-04",
+  "geo": {
+   "lat": 37.42016,
+   "lng": 127.12621,
+   "precision": "구"
+  },
+  "homePlans": [
+   {
+    "url": "https://xn--o80bm8j2e70ccy0adteznctza280g.kr/images/sub/unit/unit-84oa.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "84OA·84OA1 타입 평면도 - 침실 3개, 거실, 주방/식당, 욕실"
+   },
+   {
+    "url": "https://xn--o80bm8j2e70ccy0adteznctza280g.kr/images/sub/unit/unit-84ob.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "84OA 타입 평면도 - 침실 3개, 거실, 주방/식당, 욕실 2개, 파"
+   },
+   {
+    "url": "https://xn--o80bm8j2e70ccy0adteznctza280g.kr/images/sub/unit/unit-84opa.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "84OPA 타입 평면도 - 침실 3개, 거실, 주방/식당, 욕실 2개, "
+   },
+   {
+    "url": "https://xn--o80bm8j2e70ccy0adteznctza280g.kr/images/sub/unit/unit-84opb.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "84OPB 타입 평면도 - 침실 3개, 거실, 주방/식당, 욕실 2개, "
+   }
+  ]
+ },
+ {
+  "id": "ah:apt:2026000619:2026000619",
+  "source": "청약홈",
+  "sector": "민간",
+  "cat": "분양",
+  "kind": "아파트",
+  "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
+  "address": "경기도 용인시 처인구 양지읍 양지리 산105-8번지 일원",
+  "region": "경기",
+  "gu": "용인시",
+  "units": 5,
+  "dates": {
+   "notice": "2026-12-03",
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "rank1_start": "2026-12-14",
+   "rank1_end": "2026-12-14",
+   "rank2_start": "2026-12-15",
+   "rank2_end": "2026-12-15",
+   "winner": "2026-12-21",
+   "contract_start": "2027-01-04",
+   "contract_end": "2027-01-06"
+  },
+  "dateBasis": "api",
+  "moveIn": "2030-09",
+  "models": [
+   {
+    "type": "59A",
+    "area": 82.4639,
+    "excl": 59.0,
+    "units": 2,
+    "special": 0,
+    "price": 43100
+   },
+   {
+    "type": "59B",
+    "area": 83.0805,
+    "excl": 59.0,
+    "units": 1,
+    "special": 0,
+    "price": 41900
+   },
+   {
+    "type": "69A",
+    "area": 95.6338,
+    "excl": 69.0,
+    "units": 1,
+    "special": 0,
+    "price": 47000
+   },
+   {
+    "type": "84A",
+    "area": 115.7877,
+    "excl": 84.0,
+    "units": 1,
+    "special": 0,
+    "price": 56200
+   }
+  ],
+  "priceMin": 41900,
+  "priceMax": 56200,
+  "tags": [],
+  "targets": [],
+  "builder": "(주)서희건설",
+  "supplier": "양지지구 2블럭 지역주택조합",
+  "tel": "15447885",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619",
+  "homepage": "https://www.starhills-yg.co.kr",
+  "files": [
+   {
+    "name": "모집공고문 보기 (PDF)",
+    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000619&pblancNo=2026000619&atchmnflSeqNo=2037220&atchmnflSn=7"
+   }
+  ],
+  "firstSeen": "2026-12-04",
+  "geo": {
+   "lat": 37.23549,
+   "lng": 127.27986,
+   "precision": "동"
+  }
+ },
+ {
+  "id": "ah:apt:2026000547:2026000547",
+  "source": "청약홈",
+  "sector": "민간",
+  "cat": "분양",
+  "kind": "아파트",
+  "name": "서초 롯데캐슬 아트팰리스",
+  "address": "서울특별시 서초구 서초동 1448번지",
+  "region": "서울",
+  "gu": "서초구",
+  "units": 146,
+  "dates": {
+   "notice": "2026-12-03",
+   "start": "2026-12-14",
+   "end": "2026-12-17",
+   "special_start": "2026-12-14",
+   "special_end": "2026-12-14",
+   "rank1_start": "2026-12-15",
+   "rank1_end": "2026-12-15",
+   "rank2_start": "2026-12-17",
+   "rank2_end": "2026-12-17",
+   "winner": "2026-12-23",
+   "contract_start": "2027-01-04",
+   "contract_end": "2027-01-06"
+  },
+  "dateBasis": "api",
+  "moveIn": "2027-02",
+  "models": [
+   {
+    "type": "35",
+    "area": 61.1484,
+    "excl": 35.0,
+    "units": 16,
+    "special": 8,
+    "price": 88350
+   },
+   {
+    "type": "37A",
+    "area": 66.2614,
+    "excl": 37.0,
+    "units": 16,
+    "special": 8,
+    "price": 101820
+   },
+   {
+    "type": "37B",
+    "area": 65.7102,
+    "excl": 37.0,
+    "units": 19,
+    "special": 12,
+    "price": 101970
+   },
+   {
+    "type": "37C",
+    "area": 65.0711,
+    "excl": 37.0,
+    "units": 14,
+    "special": 8,
+    "price": 100480
+   },
+   {
+    "type": "39B",
+    "area": 68.4173,
+    "excl": 39.0,
+    "units": 18,
+    "special": 13,
+    "price": 109260
+   },
+   {
+    "type": "46",
+    "area": 80.2139,
+    "excl": 46.0,
+    "units": 9,
+    "special": 5,
+    "price": 117340
+   }
+  ],
+  "priceMin": 88350,
+  "priceMax": 117340,
+  "tags": [
+   "분양가상한제",
+   "투기과열지구",
+   "조정대상지역"
+  ],
+  "targets": [],
+  "builder": "롯데건설(주)",
+  "supplier": "주식회사 하나자산신탁",
+  "tel": "15518567",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+  "homepage": "https://www.lottecastle.co.kr",
+  "files": [
+   {
+    "name": "모집공고문 보기 (PDF)",
+    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000547&pblancNo=2026000547&atchmnflSeqNo=2043083&atchmnflSn=2"
+   }
+  ],
+  "firstSeen": "2026-12-04",
+  "geo": {
+   "lat": 37.48845,
+   "lng": 127.01644,
+   "precision": "동"
+  },
+  "planPages": [
+   {
+    "page": 55,
+    "url": "plans/ah_apt_2026000547_2026000547-p55.jpg",
+    "types": []
+   }
+  ]
  },
  {
   "id": "ah:remndr:2026930049:2026930049",
@@ -1001,8 +1346,7 @@
   "tel": null,
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=855",
   "homepage": null,
-  "firstSeen": "2026-11-28",
-  "stale": true
+  "firstSeen": "2026-11-28"
  },
  {
   "id": "ah:apt:2026000612:2026000612",
@@ -2411,8 +2755,7 @@
    "lat": 37.39385,
    "lng": 126.95706,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "lh:2015122300021134",
@@ -4146,7 +4489,7 @@
    "contract_end": "2027-01-28"
   },
   "dateBasis": "api",
-  "statusHint": "공고중",
+  "statusHint": "접수마감",
   "moveIn": "2027-02",
   "models": [
    {
@@ -6507,8 +6850,7 @@
    "lat": 37.63594,
    "lng": 127.21651,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "gh:buy:852",
@@ -6539,8 +6881,7 @@
   "tel": null,
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=852",
   "homepage": null,
-  "firstSeen": "2026-11-14",
-  "stale": true
+  "firstSeen": "2026-11-14"
  },
  {
   "id": "ah:remndr:2026910299:2026910299",
@@ -8427,8 +8768,7 @@
    "lat": 37.00777,
    "lng": 127.27997,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:remndr:2026910290:2026910290",
@@ -8643,22 +8983,10 @@
   "moveIn": "2028-05",
   "models": [
    {
-    "type": "19A",
-    "excl": 19.891,
+    "type": "59A",
+    "excl": 59.945,
     "units": 2,
-    "price": 30510
-   },
-   {
-    "type": "19B",
-    "excl": 19.891,
-    "units": 1,
-    "price": 29300
-   },
-   {
-    "type": "24A",
-    "excl": 24.771,
-    "units": 2,
-    "price": 38130
+    "price": 86700
    },
    {
     "type": "59B",
@@ -8667,10 +8995,10 @@
     "price": 95460
    },
    {
-    "type": "29",
-    "excl": 29.036,
-    "units": 1,
-    "price": 45590
+    "type": "19A",
+    "excl": 19.891,
+    "units": 2,
+    "price": 30510
    },
    {
     "type": "34",
@@ -8679,16 +9007,28 @@
     "price": 49420
    },
    {
-    "type": "59A",
-    "excl": 59.945,
+    "type": "24A",
+    "excl": 24.771,
     "units": 2,
-    "price": 86700
+    "price": 38130
    },
    {
     "type": "24B",
     "excl": 24.771,
     "units": 1,
     "price": 37360
+   },
+   {
+    "type": "29",
+    "excl": 29.036,
+    "units": 1,
+    "price": 45590
+   },
+   {
+    "type": "19B",
+    "excl": 19.891,
+    "units": 1,
+    "price": 29300
    }
   ],
   "priceMin": 29300,
@@ -8726,58 +9066,6 @@
     "alt": ""
    }
   ]
- },
- {
-  "id": "ah:remndr:2026910283:2026910283",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "무순위·잔여세대",
-  "name": "인천 영종하늘도시 A25블록 대성베르힐(5차)",
-  "address": "인천광역시 영종구 운남동 1709-1번지(영종 A25블록)",
-  "region": "인천",
-  "gu": "영종구",
-  "units": 1,
-  "dates": {
-   "notice": "2026-11-06",
-   "start": "2026-11-11",
-   "end": "2026-11-11",
-   "winner": "2026-11-16",
-   "contract_start": "2026-11-19",
-   "contract_end": "2026-11-19"
-  },
-  "dateBasis": "api",
-  "moveIn": "2026-12",
-  "models": [
-   {
-    "type": "84D",
-    "excl": 84.0,
-    "units": 1,
-    "special": 0,
-    "price": 40040
-   }
-  ],
-  "priceMin": 40040,
-  "priceMax": 40040,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "주식회사 인천영종피에프브이",
-  "tel": "0623652106",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910283&pblancNo=2026910283",
-  "homepage": "http://www.yjd-verthill.com",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910283&pblancNo=2026910283&atchmnflSeqNo=2014053&atchmnflSn=3"
-   }
-  ],
-  "firstSeen": "2026-11-07",
-  "geo": {
-   "lat": 37.48822,
-   "lng": 126.5335,
-   "precision": "동"
-  }
  },
  {
   "id": "ah:remndr:2026910276:2026910276",
@@ -9653,58 +9941,6 @@
   "geo": {
    "lat": 37.73548,
    "lng": 127.04345,
-   "precision": "주소"
-  }
- },
- {
-  "id": "ah:remndr:2026910285:2026910285",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "무순위·잔여세대",
-  "name": "더샵 송도그란테르 G5-6블록",
-  "address": "인천광역시 연수구 송도동 32-3,-6 (G5-6BL)",
-  "region": "인천",
-  "gu": "연수구",
-  "units": 1,
-  "dates": {
-   "notice": "2026-11-04",
-   "start": "2026-11-09",
-   "end": "2026-11-09",
-   "winner": "2026-11-12",
-   "contract_start": "2026-11-19",
-   "contract_end": "2026-11-19"
-  },
-  "dateBasis": "api",
-  "moveIn": "2030-01",
-  "models": [
-   {
-    "type": "118K",
-    "excl": 118.0,
-    "units": 1,
-    "special": 0,
-    "price": 176400
-   }
-  ],
-  "priceMin": 176400,
-  "priceMax": 176400,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "케이비부동산신탁(주)",
-  "tel": "16000255",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910285&pblancNo=2026910285",
-  "homepage": "https://더샵송도그란테르.kr",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910285&pblancNo=2026910285&atchmnflSeqNo=2013052&atchmnflSn=1"
-   }
-  ],
-  "firstSeen": "2026-11-05",
-  "geo": {
-   "lat": 37.38515,
-   "lng": 126.64574,
    "precision": "주소"
   }
  },
@@ -10870,7 +11106,69 @@
    "lat": 37.00615,
    "lng": 127.08347,
    "precision": "동"
-  }
+  },
+  "homePlans": [
+   {
+    "url": "https://jije.forena.co.kr/img/main/type_thumb_5.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://jije.forena.co.kr/img/main/type_thumb_1.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://jije.forena.co.kr/img/main/type_thumb_2.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://jije.forena.co.kr/img/main/type_thumb_3.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://jije.forena.co.kr/img/main/type_thumb_4.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://jije.forena.co.kr/img/sub/unit01.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://jije.forena.co.kr/img/sub/unit02.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://jije.forena.co.kr/img/sub/unit03.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://jije.forena.co.kr/img/sub/unit04.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://jije.forena.co.kr/img/sub/unit05.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   }
+  ]
  },
  {
   "id": "sh:rent:312339",
@@ -12245,8 +12543,7 @@
   "tel": null,
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=823",
   "homepage": null,
-  "firstSeen": "2026-10-13",
-  "stale": true
+  "firstSeen": "2026-10-13"
  },
  {
   "id": "sh:rent:310653",
@@ -13724,110 +14021,6 @@
    }
   ],
   "firstSeen": "2026-10-11"
- },
- {
-  "id": "ah:apt:2026000320:2026000320",
-  "source": "청약홈",
-  "sector": "공공",
-  "cat": "분양",
-  "kind": "아파트",
-  "name": "고양창릉 S-4블록 공공분양주택(본청약)",
-  "address": "경기도 고양시 덕양구 도내동 외 8개동 일원 고양창릉 공공주택지구 내 S-4블록",
-  "region": "경기",
-  "gu": "고양시",
-  "units": 1024,
-  "dates": {
-   "notice": "2026-06-30",
-   "start": "2026-07-20",
-   "end": "2026-07-29",
-   "rank1_start": "2026-07-20",
-   "rank1_end": "2026-07-21",
-   "rank2_start": "2026-07-27",
-   "rank2_end": "2026-07-29",
-   "winner": "2026-08-19",
-   "contract_start": "2026-11-16",
-   "contract_end": "2026-11-19"
-  },
-  "dateBasis": "api",
-  "moveIn": "2030-03",
-  "models": [
-   {
-    "type": "59A",
-    "area": 82.9797,
-    "excl": 59.0,
-    "units": 31,
-    "special": 103,
-    "price": 62771
-   },
-   {
-    "type": "59B",
-    "area": 82.4456,
-    "excl": 59.0,
-    "units": 4,
-    "special": 14,
-    "price": 62384
-   },
-   {
-    "type": "59C",
-    "area": 82.5839,
-    "excl": 59.0,
-    "units": 9,
-    "special": 29,
-    "price": 62468
-   },
-   {
-    "type": "74A",
-    "area": 103.6656,
-    "excl": 74.0,
-    "units": 6,
-    "special": 19,
-    "price": 76566
-   },
-   {
-    "type": "74B",
-    "area": 103.2645,
-    "excl": 74.0,
-    "units": 2,
-    "special": 4,
-    "price": 76249
-   },
-   {
-    "type": "84A",
-    "area": 117.4435,
-    "excl": 84.0,
-    "units": 0,
-    "special": 12,
-    "price": 86719
-   },
-   {
-    "type": "84B",
-    "area": 117.0146,
-    "excl": 84.0,
-    "units": 3,
-    "special": 9,
-    "price": 86402
-   }
-  ],
-  "priceMin": 62384,
-  "priceMax": 86719,
-  "tags": [
-   "분양가상한제",
-   "공공주택지구",
-   "대규모택지",
-   "공공주택특별법"
-  ],
-  "targets": [],
-  "builder": "요진건설산업(주)",
-  "supplier": "한국토지주택공사 경기북부지역본부",
-  "tel": "0319410730",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000320&pblancNo=2026000320",
-  "homepage": "https://apply.lh.or.kr",
-  "firstSeen": "2026-10-13",
-  "geo": {
-   "lat": 37.62669,
-   "lng": 126.86185,
-   "precision": "주소"
-  }
  },
  {
   "id": "ah:apt:2026000313:2026000313",
