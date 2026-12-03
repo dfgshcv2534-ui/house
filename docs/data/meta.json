@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T01:35+09:00",
+ "updatedAt": "2026-12-03T19:51+09:00",
  "baseDate": "2026-12-03",
  "sources": {
   "청약홈": {
@@ -13,9 +13,9 @@
    "failedParts": []
   },
   "GH": {
-   "ok": true,
-   "count": 11,
-   "failedParts": []
+   "ok": false,
+   "count": 0,
+   "message": "GH 게시판을 하나도 읽지 못했습니다"
   },
   "iH": {
    "ok": false,
@@ -24,7 +24,7 @@
   },
   "LH": {
    "ok": true,
-   "count": 24,
+   "count": 27,
    "failedParts": []
   },
   "LH 사전청약": {
@@ -38,6 +38,6 @@
    "failedParts": []
   }
  },
- "total": 159,
- "newToday": 5
+ "total": 162,
+ "newToday": 8
 }
