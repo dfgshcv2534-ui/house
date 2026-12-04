@@ -52,155 +52,6 @@
    }
   ]
  },
- "https://www.i-park.com/uijeongbucentral": {
-  "checked": "2026-11-30",
-  "plans": [
-   {
-    "url": "https://cdn.i-park.com/ipark/uijeongbucentral2_grand/img/main/unit_01_v2.png",
-    "type": null,
-    "kind": "평면",
-    "alt": "74A Type"
-   },
-   {
-    "url": "https://cdn.i-park.com/ipark/uijeongbucentral2_grand/img/main/unit_02_v2.png",
-    "type": null,
-    "kind": "평면",
-    "alt": "84 A Type"
-   },
-   {
-    "url": "https://cdn.i-park.com/ipark/uijeongbucentral2_grand/img/main/unit_03_v2.png",
-    "type": null,
-    "kind": "평면",
-    "alt": "84 B Type"
-   },
-   {
-    "url": "https://cdn.i-park.com/ipark/uijeongbucentral2_grand/img/main/unit_04_v2.png",
-    "type": null,
-    "kind": "평면",
-    "alt": "89 OA Type"
-   },
-   {
-    "url": "https://cdn.i-park.com/ipark/uijeongbucentral2_grand/img/main/unit_05_v2.png",
-    "type": null,
-    "kind": "평면",
-    "alt": "89 OB Type"
-   },
-   {
-    "url": "https://cdn.i-park.com/ipark/uijeongbucentral2_grand/img/main/unit_06_v2.png",
-    "type": null,
-    "kind": "평면",
-    "alt": "89 OC Type"
-   },
-   {
-    "url": "https://cdn.i-park.com/ipark/uijeongbucentral2_grand/img/sub/05/plane_74a_01.jpg",
-    "type": "74A",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://cdn.i-park.com/ipark/uijeongbucentral2_grand/img/sub/05/plane_74a_02.jpg",
-    "type": "74A",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://cdn.i-park.com/ipark/uijeongbucentral2_grand/img/sub/05/plane_74a_03.jpg",
-    "type": "74A",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://cdn.i-park.com/ipark/uijeongbucentral2_grand/img/sub/05/plane_84a_01.jpg",
-    "type": "84A",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://cdn.i-park.com/ipark/uijeongbucentral2_grand/img/sub/05/plane_84a_02.jpg",
-    "type": "84A",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://cdn.i-park.com/ipark/uijeongbucentral2_grand/img/sub/05/plane_84a_03_v2.jpg",
-    "type": "84A",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://cdn.i-park.com/ipark/uijeongbucentral2_grand/img/sub/05/plane_84b_01.jpg",
-    "type": "84B",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://cdn.i-park.com/ipark/uijeongbucentral2_grand/img/sub/05/plane_84b_02_v2.jpg",
-    "type": "84B",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://cdn.i-park.com/ipark/uijeongbucentral2_grand/img/sub/05/plane_84b_03.jpg",
-    "type": "84B",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://cdn.i-park.com/ipark/uijeongbucentral2_grand/img/sub/05/plane_89oa_01.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://cdn.i-park.com/ipark/uijeongbucentral2_grand/img/sub/05/plane_89oa_02.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://cdn.i-park.com/ipark/uijeongbucentral2_grand/img/sub/05/plane_89oa_03.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://cdn.i-park.com/ipark/uijeongbucentral2_grand/img/sub/05/plane_89ob_01.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://cdn.i-park.com/ipark/uijeongbucentral2_grand/img/sub/05/plane_89ob_02.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://cdn.i-park.com/ipark/uijeongbucentral2_grand/img/sub/05/plane_89ob_03.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://cdn.i-park.com/ipark/uijeongbucentral2_grand/img/sub/05/plane_89oc_01.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://cdn.i-park.com/ipark/uijeongbucentral2_grand/img/sub/05/plane_89oc_02_v2.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://cdn.i-park.com/ipark/uijeongbucentral2_grand/img/sub/05/plane_89oc_03.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   }
-  ]
- },
  "https://www.중앙하이츠원종역.com": {
   "checked": "2026-12-01",
   "plans": [
@@ -510,7 +361,7 @@
   ]
  },
  "https://www.arkone-prugio.com": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-05",
   "plans": [
    {
     "url": "https://www.arkone-prugio.com/resources/img/pages/masterplan/01.v100.jpg",
@@ -581,11 +432,11 @@
   ]
  },
  "https://www.hwaseong-lottecastlesignature.com": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-05",
   "plans": []
  },
  "https://아크메르동탄.kr": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-05",
   "plans": []
  },
  "https://www.i-sh.co.kr/main/index.do": {
@@ -670,11 +521,11 @@
   ]
  },
  "https://www.xi.co.kr/sangokxi": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-05",
   "plans": []
  },
  "https://www.starhills-yg.co.kr": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-05",
   "plans": []
  },
  "https://www.apply.lh.or.kr": {
@@ -682,7 +533,7 @@
   "plans": []
  },
  "https://광명시티프라디움.com": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-05",
   "plans": [
    {
     "url": "https://xn--hc0bz5m11b1ue95n2zf6zxvzd.com/resources/img/main/unit_bg.jpg",
@@ -894,10 +745,6 @@
    }
   ]
  },
- "https://www.idsd.co.kr": {
-  "checked": "2026-11-30",
-  "plans": []
- },
  "https://hillstate.co.kr/SALE/1030/main/index": {
   "checked": "2026-11-30",
   "plans": []
@@ -1083,118 +930,11 @@
   ]
  },
  "http://중동역다채로움더원.com": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-05",
   "plans": []
  },
- "https://www.harrington495.kr/": {
-  "checked": "2026-11-27",
-  "plans": [
-   {
-    "url": "https://www.harrington495.kr/images/sub/complex/unit/22-a-type.jpg",
-    "type": "22",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.harrington495.kr/images/sub/complex/unit/22-b-type.jpg",
-    "type": "22",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.harrington495.kr/images/sub/complex/unit/23-a-type.jpg",
-    "type": "23",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.harrington495.kr/images/sub/complex/unit/23-b-type.jpg",
-    "type": "23",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.harrington495.kr/images/sub/complex/unit/26-type.jpg",
-    "type": "26",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.harrington495.kr/images/sub/complex/unit/46-type.jpg",
-    "type": "46",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.harrington495.kr/images/sub/complex/unit/48-a-type.jpg",
-    "type": "48",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.harrington495.kr/images/sub/complex/unit/48-b-type.jpg",
-    "type": "48",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.harrington495.kr/images/sub/complex/unit/48-c-type.jpg",
-    "type": "48",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.harrington495.kr/images/sub/complex/unit/48-d-type.jpg",
-    "type": "48",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.harrington495.kr/images/sub/complex/unit/49-a-type.jpg",
-    "type": "49",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.harrington495.kr/images/sub/complex/unit/49-b-type.jpg",
-    "type": "49",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.harrington495.kr/images/sub/complex/unit/51-type.jpg",
-    "type": "51",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.harrington495.kr/images/sub/complex/unit/59-a-type.jpg",
-    "type": "59",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.harrington495.kr/images/sub/complex/unit/59-b-type.jpg",
-    "type": "59",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.harrington495.kr/images/sub/complex/unit/59-c-type.jpg",
-    "type": "59",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.harrington495.kr/images/sub/complex/unit/59-d-type.jpg",
-    "type": "59",
-    "kind": "평면",
-    "alt": ""
-   }
-  ]
- },
  "http://detre-sw.co.kr": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-05",
   "plans": []
  },
  "http://평택고덕대광로제비앙모아엘가.com": {
@@ -1788,7 +1528,7 @@
   ]
  },
  "https://www.s-class.co.kr/": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-05",
   "plans": []
  },
  "https://www.gd3-hoban.co.kr/": {
@@ -2005,15 +1745,160 @@
   "plans": []
  },
  "https://ot.더샵퍼스트월드.kr": {
-  "checked": "2026-11-27",
-  "plans": []
+  "checked": "2026-12-05",
+  "plans": [
+   {
+    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/upload/popup/20261204095622_7667.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": "전타입 마감"
+   },
+   {
+    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/main/unit_card_01.png",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/main/unit_plan_01.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "84OA 타입 평면"
+   },
+   {
+    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/main/unit_card_02.png",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/main/unit_plan_02.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "84OB 타입 평면"
+   },
+   {
+    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/main/unit_card_03.png",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/main/unit_plan_03.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "84OC 타입 평면"
+   },
+   {
+    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/main/unit_card_04.png",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/main/unit_plan_04.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "84OD 타입 평면"
+   },
+   {
+    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/main/unit_card_05.png",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/main/unit_plan_05.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "84OE 타입 평면"
+   },
+   {
+    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/data/cyber/unit_head.png",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/data/cyber/84OA/plan.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "84OA 기본형 평면도"
+   },
+   {
+    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/data/cyber/84OA/legend.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "84OA 평면 범례"
+   },
+   {
+    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/sub/unit_material_facility_01.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "양변기"
+   },
+   {
+    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/sub/unit_material_facility_02.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "세면기"
+   },
+   {
+    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/sub/unit_material_facility_03.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "싱글레버"
+   },
+   {
+    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/sub/unit_material_facility_04.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "욕조"
+   },
+   {
+    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/sub/unit_material_facility_05.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "벽붙이 수전"
+   },
+   {
+    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/sub/unit_material_facility_06.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "슬라이드바"
+   },
+   {
+    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/sub/unit_material_facility_07.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "수건걸이"
+   },
+   {
+    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/sub/unit_material_facility_08.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "휴지걸이"
+   },
+   {
+    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/sub/unit_material_facility_09.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "코너선반"
+   },
+   {
+    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/sub/unit_material_facility_10.png",
+    "type": "10",
+    "kind": "평면",
+    "alt": "양변기"
+   }
+  ]
  },
  "https://www.lottecastle.co.kr/APT/AT00395/main/index.do": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-05",
   "plans": []
  },
  "https://향남역스위첸.com": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-05",
   "plans": [
    {
     "url": "https://xn--q20b245acmc65au2puno.com/sub/unit01.jpg",
@@ -2211,5 +2096,218 @@
  "https://www.lottecastle.co.kr": {
   "checked": "2026-12-04",
   "plans": []
+ },
+ "https://www.왕십리역어반홈스.kr": {
+  "checked": "2026-12-05",
+  "plans": [
+   {
+    "url": "https://static.wixstatic.com/media/9fe6d7_70b43396898e4313af1ae852ea129979~mv2.jpg/v1/fill/w_1143,h_1318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/unit01.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": "unit01.jpg"
+   },
+   {
+    "url": "https://static.wixstatic.com/media/9fe6d7_4e8e6233b0a1445b9b064db2b5973d83~mv2.jpg/v1/fill/w_1142,h_1318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/unit02.jpg",
+    "type": null,
+    "kind": "입체",
+    "alt": "unit02.jpg"
+   },
+   {
+    "url": "https://static.wixstatic.com/media/9fe6d7_d731df3d28144b9ebc0fa0bcf01727a1~mv2.jpg/v1/fill/w_1142,h_1318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/unit03.jpg",
+    "type": null,
+    "kind": "입체",
+    "alt": "unit03.jpg"
+   },
+   {
+    "url": "https://static.wixstatic.com/media/9fe6d7_cf4fb7259af147d78f8e11eb896b1c0c~mv2.jpg/v1/fill/w_1142,h_1318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/unit04.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": "unit04.jpg"
+   },
+   {
+    "url": "https://static.wixstatic.com/media/9fe6d7_6cd53e4b1b9f48c2adb16504ced95ff7~mv2.jpg/v1/fill/w_1142,h_1318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/unit05.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": "unit05.jpg"
+   },
+   {
+    "url": "https://static.wixstatic.com/media/9fe6d7_6a58ae345e9b431ca32d8c89b3fb6bd7~mv2.jpg/v1/fill/w_1142,h_1318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/unit06.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": "unit06.jpg"
+   },
+   {
+    "url": "https://static.wixstatic.com/media/9fe6d7_ac51431374254d92a2f6de58726afb05~mv2.jpg/v1/fill/w_1142,h_1318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/B_unit01.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": "B_unit01.jpg"
+   },
+   {
+    "url": "https://static.wixstatic.com/media/9fe6d7_ddbd20b52c8142fdb245e6553f8acb92~mv2.jpg/v1/fill/w_1142,h_1318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/B_unit02.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": "B_unit02.jpg"
+   },
+   {
+    "url": "https://static.wixstatic.com/media/9fe6d7_9030d00ee66742f7a2f11d453efbf9be~mv2.jpg/v1/fill/w_1142,h_1318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/B_unit03.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": "B_unit03.jpg"
+   },
+   {
+    "url": "https://static.wixstatic.com/media/9fe6d7_d49982661d824c86b856aae15378902a~mv2.jpg/v1/fill/w_1142,h_1318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/B_unit04.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": "B_unit04.jpg"
+   },
+   {
+    "url": "https://static.wixstatic.com/media/9fe6d7_1df07a7f74924526840cab9ef83759cb~mv2.jpg/v1/fill/w_1142,h_1318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/B_unit05.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": "B_unit05.jpg"
+   },
+   {
+    "url": "https://static.wixstatic.com/media/9fe6d7_d9036e9ae00c4ba1b90808b960a38702~mv2.jpg/v1/fill/w_1142,h_1318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/B_unit06.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": "B_unit06.jpg"
+   },
+   {
+    "url": "https://urbanhomes.co.kr/images/page/unit/unit02.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://urbanhomes.co.kr/images/page/unit/unit03.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   }
+  ]
+ },
+ "http://yongin-raon.com": {
+  "checked": "2026-12-05",
+  "plans": [
+   {
+    "url": "http://yongin-raon.com/assets/images/main/com-plan.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "커뮤니티 평면도 (실내 골프연습장, 라운지 & 주민카페, 피트니스, 키즈"
+   },
+   {
+    "url": "http://yongin-raon.com/assets/images/main/unit-bg.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "http://yongin-raon.com/assets/images/main/unit-frame.png",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "http://yongin-raon.com/assets/images/main/unit-obj.png",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "http://yongin-raon.com/assets/images/main/unit-plan-01.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "59㎡A 평면도"
+   },
+   {
+    "url": "http://yongin-raon.com/assets/images/main/unit-plan-02.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "59㎡B 평면도"
+   },
+   {
+    "url": "http://yongin-raon.com/assets/images/main/unit-plan-03.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "84㎡ 평면도"
+   },
+   {
+    "url": "http://yongin-raon.com/assets/images/sub/unit_59a.jpg",
+    "type": "59A",
+    "kind": "평면",
+    "alt": "59㎡A 평면도"
+   },
+   {
+    "url": "http://yongin-raon.com/m/assets/images/sub/m_unit_59a.jpg",
+    "type": "59A",
+    "kind": "평면",
+    "alt": "59㎡A 평면도"
+   },
+   {
+    "url": "http://yongin-raon.com/assets/images/sub/unit_59b.jpg",
+    "type": "59B",
+    "kind": "평면",
+    "alt": "59㎡B 평면도"
+   },
+   {
+    "url": "http://yongin-raon.com/m/assets/images/sub/m_unit_59b.jpg",
+    "type": "59B",
+    "kind": "평면",
+    "alt": "59㎡B 평면도"
+   },
+   {
+    "url": "http://yongin-raon.com/assets/images/sub/unit_84.jpg",
+    "type": "84",
+    "kind": "평면",
+    "alt": "84㎡ 평면도"
+   },
+   {
+    "url": "http://yongin-raon.com/m/assets/images/sub/m_unit_84.jpg",
+    "type": "84",
+    "kind": "평면",
+    "alt": "84㎡ 평면도"
+   }
+  ]
+ },
+ "https://호반써밋에디션-위례.com/": {
+  "checked": "2026-12-05",
+  "plans": [
+   {
+    "url": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_121a_plan.png?v=261203zg",
+    "type": "121A",
+    "kind": "평면",
+    "alt": "121㎡A 평면도"
+   },
+   {
+    "url": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_121a_key.png?v=261203zg",
+    "type": "121A",
+    "kind": "평면",
+    "alt": "121㎡A 동·호수 위치"
+   },
+   {
+    "url": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_121b_plan.png?v=261203zg",
+    "type": "121B",
+    "kind": "평면",
+    "alt": "121㎡B 평면도"
+   },
+   {
+    "url": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_121b_key.png?v=261203zg",
+    "type": "121B",
+    "kind": "평면",
+    "alt": "121㎡B 동·호수 위치"
+   },
+   {
+    "url": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_186_plan.png?v=261203zg",
+    "type": "186",
+    "kind": "평면",
+    "alt": "186㎡ 평면도"
+   },
+   {
+    "url": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_186_key.png?v=261203zg",
+    "type": "186",
+    "kind": "평면",
+    "alt": "186㎡ 동·호수 위치"
+   }
+  ]
  }
 }
