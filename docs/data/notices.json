@@ -1,5 +1,458 @@
 [
  {
+  "id": "sh:rent:314336",
+  "source": "SH",
+  "sector": "공공",
+  "region": "서울",
+  "cat": "임대",
+  "kind": "매입임대",
+  "name": "[청년형] 특화형 매입임대주택(금천구) 입주자 모집 공고(운영기관 : 사단법인 가치있는누림)",
+  "address": null,
+  "gu": "금천구",
+  "units": null,
+  "dates": {
+   "notice": "2026-12-04"
+  },
+  "dateBasis": "없음",
+  "moveIn": null,
+  "models": [],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [],
+  "targets": [
+   "청년"
+  ],
+  "builder": null,
+  "supplier": "SH공사 매입주택공급부",
+  "tel": null,
+  "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=314336",
+  "homepage": null,
+  "files": [
+   {
+    "name": "[사단법인 가치있는누림]SH특화형 매입임대주택(청년) 입주자 모집 공고문_20261204.pdf",
+    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314336&data_tp=A&file_seq=1"
+   },
+   {
+    "name": "[개인정보 수집 이용 및 제공 동의서].pdf",
+    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314336&data_tp=A&file_seq=2"
+   },
+   {
+    "name": "[금융정보 등 제공 동의서].pdf",
+    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314336&data_tp=A&file_seq=3"
+   }
+  ],
+  "firstSeen": "2026-12-04",
+  "geo": {
+   "lat": 37.4569,
+   "lng": 126.8955,
+   "precision": "구"
+  }
+ },
+ {
+  "id": "lh:2015122300021166",
+  "source": "LH",
+  "sector": "공공",
+  "region": "경기",
+  "cat": "임대",
+  "kind": "집주인임대",
+  "name": "[경기남부] 집주인 임대주택 예비입주자 모집공고",
+  "address": null,
+  "gu": null,
+  "units": null,
+  "dates": {
+   "notice": "2026-12-04",
+   "end": "2026-12-22",
+   "start": "2026-12-21",
+   "winner": "2027-01-26",
+   "contract_start": "2027-01-26",
+   "contract_end": "2030-12-31"
+  },
+  "dateBasis": "api",
+  "moveIn": null,
+  "models": [],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [],
+  "targets": [],
+  "builder": null,
+  "supplier": "LH",
+  "tel": null,
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021166&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=36&mi=1026",
+  "homepage": null,
+  "files": [
+   {
+    "name": "경기남부집주인임대주택입주자모집공고문(2026.12.04).hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69761237"
+   },
+   {
+    "name": "경기남부집주인임대주택입주자모집공고문(2026.12.04).pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69761239"
+   }
+  ],
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "id": "lh:2015122300021161",
+  "source": "LH",
+  "sector": "공공",
+  "region": "경기",
+  "cat": "임대",
+  "kind": "국민임대",
+  "name": "하남풍산3단지 국민임대 예비입주자 모집",
+  "address": "경기도 하남시 덕풍동로 90(덕풍동,휴먼시아 새뜰마을)",
+  "gu": "하남시",
+  "units": 401,
+  "dates": {
+   "notice": "2026-12-04",
+   "end": "2026-12-16",
+   "start": "2026-12-15",
+   "winner": "2027-05-07",
+   "contract_start": "2027-05-08",
+   "contract_end": "2028-05-07"
+  },
+  "dateBasis": "api",
+  "moveIn": null,
+  "models": [
+   {
+    "type": "39",
+    "area": 57.6383,
+    "excl": 39.48,
+    "units": 86
+   }
+  ],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [
+   "개별난방"
+  ],
+  "targets": [],
+  "builder": null,
+  "supplier": "LH",
+  "tel": null,
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021161&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
+  "homepage": null,
+  "area": "39.48~51.93㎡",
+  "files": [
+   {
+    "name": "첨부1.국민임대예비입주자모집공고문하남풍산3.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69763954"
+   },
+   {
+    "name": "첨부2.국민임대예비입주자모집공고문하남풍산3.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69763955"
+   }
+  ],
+  "images": [
+   {
+    "label": "지역조감도",
+    "name": "지역조감도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=24546611"
+   },
+   {
+    "label": "72_지구조감도",
+    "name": "72_지구조감도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=24546612"
+   },
+   {
+    "label": "72_A3블럭단지조감도(2)",
+    "name": "72_A3블럭단지조감도(2).jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=24546485"
+   },
+   {
+    "label": "72_교통망도",
+    "name": "72_교통망도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=24546613"
+   }
+  ],
+  "firstSeen": "2026-12-04",
+  "geo": {
+   "lat": 37.54399,
+   "lng": 127.20643,
+   "precision": "주소"
+  }
+ },
+ {
+  "id": "lh:0000061222",
+  "source": "LH",
+  "sector": "공공",
+  "region": "경기",
+  "cat": "분양",
+  "kind": "분양주택",
+  "name": "의정부법조타운 S1블록 공공분양주택 입주자모집공고",
+  "address": "경기도 의정부시 고산동 698번지 일원 의정부법조타운 공공주택지구 내 S1블록",
+  "gu": "의정부시",
+  "units": 354,
+  "dates": {
+   "notice": "2026-12-04",
+   "end": "2026-12-18",
+   "start": "2026-12-15",
+   "winner": "2027-01-06",
+   "contract_start": "2027-03-25",
+   "contract_end": "2027-03-31"
+  },
+  "dateBasis": "api",
+  "moveIn": "2030-08",
+  "models": [
+   {
+    "type": "59A",
+    "area": 83.3736,
+    "excl": 59.97,
+    "units": 193,
+    "price": 44278
+   },
+   {
+    "type": "59B",
+    "area": 83.3041,
+    "excl": 59.92,
+    "units": 73,
+    "price": 44363
+   },
+   {
+    "type": "74A",
+    "area": 104.1301,
+    "excl": 74.9,
+    "units": 38,
+    "price": 53703
+   },
+   {
+    "type": "84A",
+    "area": 118.13,
+    "excl": 84.97,
+    "units": 50,
+    "price": 60923
+   }
+  ],
+  "priceMin": 44278,
+  "priceMax": 60923,
+  "tags": [
+   "개별난방"
+  ],
+  "targets": [],
+  "builder": null,
+  "supplier": "LH",
+  "tel": null,
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061222&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+  "homepage": null,
+  "area": "59.81~84.97㎡",
+  "files": [
+   {
+    "name": "(261204)의정부법조타운S1블록공고문.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69779178"
+   },
+   {
+    "name": "(261204)의정부법조타운S1블록공고문.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69779174"
+   },
+   {
+    "name": "(261204)의정부법조타운S1블록팸플릿.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69779181"
+   },
+   {
+    "name": "1.위임장.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69779185"
+   },
+   {
+    "name": "2.개인정보수집이용및제3자제공동의서.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69779189"
+   },
+   {
+    "name": "3.주택취득자금조달및입주계획서.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69779190"
+   }
+  ],
+  "images": [
+   {
+    "label": "토지이용계획도",
+    "name": "의정부법조타운S1_토지이용계획도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69714723"
+   },
+   {
+    "label": "단지배치도",
+    "name": "의정부법조타운S1_단지배치도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69714731"
+   },
+   {
+    "label": "단지조감도",
+    "name": "의정부법조타운S1_단지조감도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69714753"
+   },
+   {
+    "label": "동호배치도",
+    "name": "의정부법조타운S1_동호배치도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69714759"
+   },
+   {
+    "label": "지역위치도",
+    "name": "의정부법조타운S1_교통망도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69714790"
+   }
+  ],
+  "firstSeen": "2026-12-04",
+  "geo": {
+   "lat": 37.73143,
+   "lng": 127.10433,
+   "precision": "동"
+  }
+ },
+ {
+  "id": "lh:0000061221",
+  "source": "LH",
+  "sector": "공공",
+  "region": "경기",
+  "cat": "분양",
+  "kind": "분양주택",
+  "name": "의정부법조타운 S3블록 공공분양주택 입주자모집공고",
+  "address": "경기도 의정부시 고산동 sle.hsl.lcc::shsl_lcc_0070.xfdl",
+  "gu": "의정부시",
+  "units": 544,
+  "dates": {
+   "notice": "2026-12-04",
+   "end": "2026-12-18",
+   "start": "2026-12-15",
+   "winner": "2027-01-05",
+   "contract_start": "2027-03-25",
+   "contract_end": "2027-03-31"
+  },
+  "dateBasis": "api",
+  "moveIn": "2030-01",
+  "models": [
+   {
+    "type": "59A",
+    "area": 81.4736,
+    "excl": 59.97,
+    "units": 269,
+    "price": 44389
+   },
+   {
+    "type": "59B",
+    "area": 81.4057,
+    "excl": 59.92,
+    "units": 143,
+    "price": 44292
+   },
+   {
+    "type": "81A",
+    "area": 111.1992,
+    "excl": 81.85,
+    "units": 86,
+    "price": 58614
+   },
+   {
+    "type": "81B",
+    "area": 111.2399,
+    "excl": 81.88,
+    "units": 46,
+    "price": 58684
+   }
+  ],
+  "priceMin": 44292,
+  "priceMax": 58684,
+  "tags": [
+   "개별난방"
+  ],
+  "targets": [],
+  "builder": null,
+  "supplier": "LH",
+  "tel": null,
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061221&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
+  "homepage": null,
+  "area": "59.92~81.88㎡",
+  "files": [
+   {
+    "name": "(261204)의정부법조타운S3블록입주자모집공고문.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69778272"
+   },
+   {
+    "name": "(261204)의정부법조타운S3블록입주자모집공고문.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69778277"
+   },
+   {
+    "name": "(261204)의정부법조타운S3블록팜플렛.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69778281"
+   },
+   {
+    "name": "1.위임장.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69778300"
+   },
+   {
+    "name": "2.개인정보수집이용및제3자제공동의서.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69778302"
+   },
+   {
+    "name": "3.주택취득자금조달및입주계획서.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69778876"
+   }
+  ],
+  "images": [
+   {
+    "label": "지역위치도",
+    "name": "의정부법조타운S3블록_교통망도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69768083"
+   },
+   {
+    "label": "단지배치도",
+    "name": "의정부법조타운S3블록_단지배치도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69768087"
+   },
+   {
+    "label": "단지조감도",
+    "name": "의정부법조타운S3블록_단지조감도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69768093"
+   },
+   {
+    "label": "동호배치도",
+    "name": "의정부법조타운S3블록_동호배치도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69768101"
+   },
+   {
+    "label": "토지이용계획도",
+    "name": "의정부법조타운S3블록_토지이용계획도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69768108"
+   }
+  ],
+  "firstSeen": "2026-12-04",
+  "geo": {
+   "lat": 37.73143,
+   "lng": 127.10433,
+   "precision": "동"
+  }
+ },
+ {
+  "id": "gh:rent:864",
+  "source": "GH",
+  "sector": "공공",
+  "region": "경기",
+  "cat": "임대",
+  "kind": "장기전세",
+  "name": "(남양주)남광신우부영7(59형) 장기전세주택 입주자 및 예비입주자 모집",
+  "address": null,
+  "gu": "남양주시",
+  "units": null,
+  "dates": {
+   "notice": "2026-12-04",
+   "end": "2026-12-17"
+  },
+  "dateBasis": "api",
+  "statusHint": "공고중",
+  "moveIn": null,
+  "models": [],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [],
+  "targets": [],
+  "builder": null,
+  "supplier": "GH",
+  "tel": null,
+  "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancDetailView.do?pbancNo=864",
+  "homepage": null,
+  "firstSeen": "2026-12-04",
+  "geo": {
+   "lat": 37.63594,
+   "lng": 127.21651,
+   "precision": "구"
+  }
+ },
+ {
   "id": "lh:2015122300021163",
   "source": "LH",
   "sector": "공공",
@@ -817,7 +1270,7 @@
   "files": [
    {
     "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000618&pblancNo=2026000618&atchmnflSeqNo=2042118&atchmnflSn=4"
+    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000618&pblancNo=2026000618&atchmnflSeqNo=2042118&atchmnflSn=5"
    }
   ],
   "firstSeen": "2026-12-03",
@@ -5470,79 +5923,6 @@
   ]
  },
  {
-  "id": "sh:rent:313424",
-  "source": "SH",
-  "sector": "공공",
-  "region": "서울",
-  "cat": "임대",
-  "kind": "공공임대",
-  "name": "2026년 마포구 신혼부부,청년(수요자맞춤형)주택 잔여세대 입주자 모집 공고",
-  "address": null,
-  "gu": "마포구",
-  "units": 8,
-  "dates": {
-   "notice": "2026-11-18",
-   "start": "2026-11-25",
-   "end": "2026-12-04",
-   "winner": "2027-02-16"
-  },
-  "dateBasis": "본문",
-  "moveIn": null,
-  "models": [],
-  "priceMin": null,
-  "priceMax": null,
-  "tags": [],
-  "targets": [
-   "청년",
-   "신혼·신생아"
-  ],
-  "builder": null,
-  "supplier": "SH공사 매입주택공급부",
-  "tel": null,
-  "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=313424",
-  "homepage": null,
-  "files": [
-   {
-    "name": "[공고문]신혼부부_청년 맞춤형 공공임대주택(공동체주택) 입주자 추가모집 공고문(2026).pdf",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=313424&data_tp=A&file_seq=1"
-   },
-   {
-    "name": "[붙임1-1]신혼부부 공공임대주택 입주신청서.hwpx",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=313424&data_tp=A&file_seq=2"
-   },
-   {
-    "name": "[붙임1-2]청년 공공임대주택 입주신청서.hwpx",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=313424&data_tp=A&file_seq=3"
-   },
-   {
-    "name": "[붙임2]개인정보수집이용및제3자제공동의서.hwpx",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=313424&data_tp=A&file_seq=4"
-   },
-   {
-    "name": "[붙임3]금융정보등(금융신용보험정보)제공동의서.hwpx",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=313424&data_tp=A&file_seq=5"
-   },
-   {
-    "name": "[붙임4]근로활동 및 소득신고서.hwpx",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=313424&data_tp=A&file_seq=6"
-   },
-   {
-    "name": "[붙임5]자산보유사실확인서.hwpx",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=313424&data_tp=A&file_seq=7"
-   },
-   {
-    "name": "[붙임6]예비신혼부부 세대구성확인서.hwpx",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=313424&data_tp=A&file_seq=8"
-   }
-  ],
-  "firstSeen": "2026-11-19",
-  "geo": {
-   "lat": 37.5663,
-   "lng": 126.9019,
-   "precision": "구"
-  }
- },
- {
   "id": "ah:remndr:2026930046:2026930046",
   "source": "청약홈",
   "sector": "민간",
@@ -6229,74 +6609,6 @@
     "alt": ""
    }
   ]
- },
- {
-  "id": "sh:rent:313268",
-  "source": "SH",
-  "sector": "공공",
-  "region": "서울",
-  "cat": "임대",
-  "kind": "공공임대",
-  "name": "동작구 홀몸어르신(수요자맞춤형)주택 잔여세대 입주자 모집 공고",
-  "address": null,
-  "gu": "동작구",
-  "units": 7,
-  "dates": {
-   "notice": "2026-11-16",
-   "start": "2026-11-23",
-   "end": "2026-12-04",
-   "winner": "2027-01-18"
-  },
-  "dateBasis": "본문",
-  "moveIn": null,
-  "models": [],
-  "priceMin": null,
-  "priceMax": null,
-  "tags": [],
-  "targets": [
-   "고령자"
-  ],
-  "builder": null,
-  "supplier": "SH공사 매입주택공급부",
-  "tel": null,
-  "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=313268",
-  "homepage": null,
-  "files": [
-   {
-    "name": "동작구 홀몸어르신 맞춤형 공공주택 입주자 모집공고문.pdf",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=313268&data_tp=A&file_seq=1"
-   },
-   {
-    "name": "0_ 신청방법 및 제출서류.hwp",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=313268&data_tp=A&file_seq=2"
-   },
-   {
-    "name": "1_(신청자 작성)홀몸어르신 공급신청서.hwp",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=313268&data_tp=A&file_seq=3"
-   },
-   {
-    "name": "2_(신청자 작성)개인정보수집이용 및 제3자제공동의서.hwp",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=313268&data_tp=A&file_seq=4"
-   },
-   {
-    "name": "3_(신청자 작성)금융정보 등(금융ㆍ신용ㆍ보험 정보) 제공 동의서.hwp",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=313268&data_tp=A&file_seq=5"
-   },
-   {
-    "name": "4_(신청자 작성)무주택서약서.hwp",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=313268&data_tp=A&file_seq=6"
-   },
-   {
-    "name": "평면도.hwp",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=313268&data_tp=A&file_seq=7"
-   }
-  ],
-  "firstSeen": "2026-11-17",
-  "geo": {
-   "lat": 37.5124,
-   "lng": 126.9393,
-   "precision": "구"
-  }
  },
  {
   "id": "lh:2015122300021068",
