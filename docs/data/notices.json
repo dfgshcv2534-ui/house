@@ -229,16 +229,22 @@
   "moveIn": "2026-12",
   "models": [
    {
+    "type": "38D",
+    "excl": 38.04,
+    "units": 4,
+    "price": 58999
+   },
+   {
     "type": "35A",
     "excl": 35.83,
     "units": 3,
     "price": 59520
    },
    {
-    "type": "38D",
-    "excl": 38.04,
-    "units": 4,
-    "price": 58999
+    "type": "32E",
+    "excl": 32.84,
+    "units": 1,
+    "price": 57018
    },
    {
     "type": "37F",
@@ -257,12 +263,6 @@
     "excl": 36.25,
     "units": 5,
     "price": 59312
-   },
-   {
-    "type": "32E",
-    "excl": 32.84,
-    "units": 1,
-    "price": 57018
    }
   ],
   "priceMin": 57018,
@@ -1044,22 +1044,16 @@
   "moveIn": "2030-01",
   "models": [
    {
+    "type": "84OA",
+    "excl": 84.73,
+    "units": 56,
+    "price": 132200
+   },
+   {
     "type": "84OPB",
     "excl": 84.93,
     "units": 2,
     "price": 139100
-   },
-   {
-    "type": "84OPA",
-    "excl": 84.95,
-    "units": 2,
-    "price": 139100
-   },
-   {
-    "type": "84OB",
-    "excl": 84.97,
-    "units": 56,
-    "price": 132500
    },
    {
     "type": "84OA1",
@@ -1068,10 +1062,16 @@
     "price": 132200
    },
    {
-    "type": "84OA",
-    "excl": 84.73,
+    "type": "84OB",
+    "excl": 84.97,
     "units": 56,
-    "price": 132200
+    "price": 132500
+   },
+   {
+    "type": "84OPA",
+    "excl": 84.95,
+    "units": 2,
+    "price": 139100
    }
   ],
   "priceMin": 132200,
@@ -1152,18 +1152,18 @@
     "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_186_plan.png?v=261203zg"
    },
    {
-    "type": "121A",
-    "excl": 121.9062,
-    "units": 284,
-    "price": 175170,
-    "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_121a_plan.png?v=261203zg"
-   },
-   {
     "type": "121B",
     "excl": 121.7587,
     "units": 284,
     "price": 183740,
     "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_121b_plan.png?v=261203zg"
+   },
+   {
+    "type": "121A",
+    "excl": 121.9062,
+    "units": 284,
+    "price": 175170,
+    "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_121a_plan.png?v=261203zg"
    }
   ],
   "priceMin": 175170,
@@ -2542,7 +2542,7 @@
     "alt": "84㎡E 타입 위치도"
    },
    {
-    "url": "https://www.xn--o39a6tm6lnwac2o2wd1qixohu5i7fw5cz4o.com/final/assets/images/final/unit_84e.webp?v=20261127a",
+    "url": "https://www.xn--o39a6tm6lnwac2o2wd1qixohu5i7fw5cz4o.com/final/assets/images/final/unit_84e.webp?v=20261130a",
     "type": "84E",
     "kind": "평면",
     "alt": "84㎡E 평면도"
@@ -2855,6 +2855,24 @@
   "moveIn": "2029-08",
   "models": [
    {
+    "type": "84OA",
+    "excl": 84.9758,
+    "units": 44,
+    "price": 98040
+   },
+   {
+    "type": "84OC",
+    "excl": 84.993,
+    "units": 88,
+    "price": 111130
+   },
+   {
+    "type": "84OE",
+    "excl": 84.9937,
+    "units": 44,
+    "price": 104210
+   },
+   {
     "type": "84OB",
     "excl": 84.9657,
     "units": 88,
@@ -2865,24 +2883,6 @@
     "excl": 84.994,
     "units": 44,
     "price": 107430
-   },
-   {
-    "type": "84OA",
-    "excl": 84.9758,
-    "units": 44,
-    "price": 98040
-   },
-   {
-    "type": "84OE",
-    "excl": 84.9937,
-    "units": 44,
-    "price": 104210
-   },
-   {
-    "type": "84OC",
-    "excl": 84.993,
-    "units": 88,
-    "price": 111130
    }
   ],
   "priceMin": 98040,
@@ -4862,40 +4862,10 @@
   "moveIn": "2031-08",
   "models": [
    {
-    "type": "136OB",
-    "excl": 136.9776,
+    "type": "105OA",
+    "excl": 105.8507,
     "units": 141,
-    "price": 139220
-   },
-   {
-    "type": "136OA",
-    "excl": 136.8426,
-    "units": 141,
-    "price": 140500
-   },
-   {
-    "type": "121OB",
-    "excl": 121.9796,
-    "units": 141,
-    "price": 120690
-   },
-   {
-    "type": "121OA",
-    "excl": 121.9951,
-    "units": 141,
-    "price": 123690
-   },
-   {
-    "type": "105OD",
-    "excl": 105.9949,
-    "units": 47,
-    "price": 104350
-   },
-   {
-    "type": "105OC",
-    "excl": 105.9992,
-    "units": 94,
-    "price": 99230
+    "price": 98890
    },
    {
     "type": "105OB",
@@ -4904,10 +4874,40 @@
     "price": 104060
    },
    {
-    "type": "105OA",
-    "excl": 105.8507,
+    "type": "105OC",
+    "excl": 105.9992,
+    "units": 94,
+    "price": 99230
+   },
+   {
+    "type": "136OB",
+    "excl": 136.9776,
     "units": 141,
-    "price": 98890
+    "price": 139220
+   },
+   {
+    "type": "121OA",
+    "excl": 121.9951,
+    "units": 141,
+    "price": 123690
+   },
+   {
+    "type": "121OB",
+    "excl": 121.9796,
+    "units": 141,
+    "price": 120690
+   },
+   {
+    "type": "136OA",
+    "excl": 136.8426,
+    "units": 141,
+    "price": 140500
+   },
+   {
+    "type": "105OD",
+    "excl": 105.9949,
+    "units": 47,
+    "price": 104350
    }
   ],
   "priceMin": 98890,
@@ -5958,10 +5958,10 @@
   "moveIn": "2031-03",
   "models": [
    {
-    "type": "NEO84B",
-    "excl": 84.9212,
-    "units": 74,
-    "price": 73500
+    "type": "NEO84A",
+    "excl": 84.9808,
+    "units": 148,
+    "price": 75800
    },
    {
     "type": "NEO84C",
@@ -5970,10 +5970,10 @@
     "price": 75000
    },
    {
-    "type": "NEO84A",
-    "excl": 84.9808,
-    "units": 148,
-    "price": 75800
+    "type": "NEO84B",
+    "excl": 84.9212,
+    "units": 74,
+    "price": 73500
    }
   ],
   "priceMin": 73500,
@@ -6704,6 +6704,78 @@
    {
     "url": "https://www.prugio.com/hb/2026/pravenue/assets/images/main/unit-img.jpg",
     "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://www.prugio.com/hb/2026/pravenue/assets/images/sub/unit_60a.jpg",
+    "type": "60A",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://www.prugio.com/hb/2026/pravenue/m/assets/images/sub/m_unit_60a.jpg",
+    "type": "60A",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://www.prugio.com/hb/2026/pravenue/assets/images/sub/unit_60b.jpg",
+    "type": "60B",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://www.prugio.com/hb/2026/pravenue/m/assets/images/sub/m_unit_60b.jpg",
+    "type": "60B",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://www.prugio.com/hb/2026/pravenue/assets/images/sub/unit_60c.jpg",
+    "type": "60C",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://www.prugio.com/hb/2026/pravenue/m/assets/images/sub/m_unit_60c.jpg",
+    "type": "60C",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://www.prugio.com/hb/2026/pravenue/assets/images/sub/unit_84a.jpg",
+    "type": "84A",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://www.prugio.com/hb/2026/pravenue/m/assets/images/sub/m_unit_84a.jpg",
+    "type": "84A",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://www.prugio.com/hb/2026/pravenue/assets/images/sub/unit_84b.jpg",
+    "type": "84B",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://www.prugio.com/hb/2026/pravenue/m/assets/images/sub/m_unit_84b.jpg",
+    "type": "84B",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://www.prugio.com/hb/2026/pravenue/assets/images/sub/unit_84c.jpg",
+    "type": "84C",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://www.prugio.com/hb/2026/pravenue/m/assets/images/sub/m_unit_84c.jpg",
+    "type": "84C",
     "kind": "평면",
     "alt": ""
    }
@@ -8260,23 +8332,23 @@
   "moveIn": "2029-02",
   "models": [
    {
-    "type": "59OB",
-    "excl": 59.914,
-    "units": 2,
-    "price": 54800,
-    "plan": "https://jh-raon.com/assets/images/sub/261113_unit_59.jpg"
-   },
-   {
-    "type": "41OB",
-    "excl": 41.513,
-    "units": 2,
-    "price": 37200
+    "type": "20OA",
+    "excl": 20.158,
+    "units": 12,
+    "price": 17800
    },
    {
     "type": "41OA",
     "excl": 41.513,
     "units": 26,
     "price": 36800
+   },
+   {
+    "type": "59OB",
+    "excl": 59.914,
+    "units": 2,
+    "price": 54800,
+    "plan": "https://jh-raon.com/assets/images/sub/261113_unit_59.jpg"
    },
    {
     "type": "59OA",
@@ -8286,10 +8358,10 @@
     "plan": "https://jh-raon.com/assets/images/sub/261113_unit_59.jpg"
    },
    {
-    "type": "20OA",
-    "excl": 20.158,
-    "units": 12,
-    "price": 17800
+    "type": "41OB",
+    "excl": 41.513,
+    "units": 2,
+    "price": 37200
    }
   ],
   "priceMin": 17800,
@@ -9112,69 +9184,6 @@
   }
  },
  {
-  "id": "ah:opt:2026940250:2026940250",
-  "source": "청약홈",
-  "sector": "공공",
-  "cat": "분양",
-  "kind": "임의공급",
-  "name": "고덕신도시 아테라 A-63블록 공공분양주택(3차)",
-  "address": "경기도 평택시 고덕동, 고덕면 일원(평택고덕국제화계획지구 내 A-63BL)",
-  "region": "경기",
-  "gu": "평택시",
-  "units": 31,
-  "dates": {
-   "notice": "2026-11-11",
-   "start": "2026-11-13",
-   "end": "2026-11-17",
-   "winner": "2026-11-20",
-   "contract_start": "2026-11-21",
-   "contract_end": "2026-11-21"
-  },
-  "dateBasis": "api",
-  "moveIn": "2028-10",
-  "models": [
-   {
-    "type": "74A",
-    "excl": 74.0,
-    "units": 11,
-    "price": 47552
-   },
-   {
-    "type": "74B",
-    "excl": 74.0,
-    "units": 10,
-    "price": 47635
-   },
-   {
-    "type": "84A",
-    "excl": 84.0,
-    "units": 10,
-    "price": 53908
-   }
-  ],
-  "priceMin": 47552,
-  "priceMax": 53908,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "한국토지주택공사 경기남부지역본부",
-  "tel": "18336301",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940250&pblancNo=2026940250",
-  "homepage": "https://www.arteragd.co.kr",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026940250&pblancNo=2026940250&atchmnflSeqNo=2008576&atchmnflSn=2"
-   }
-  ],
-  "firstSeen": "2026-11-12",
-  "geo": {
-   "lat": 37.04809,
-   "lng": 127.03636,
-   "precision": "주소"
-  }
- },
- {
   "id": "ah:remndr:2026910284:2026910284",
   "source": "청약홈",
   "sector": "민간",
@@ -9251,57 +9260,6 @@
   "geo": {
    "lat": 37.48292,
    "lng": 126.763,
-   "precision": "동"
-  }
- },
- {
-  "id": "ah:opt:2026940247:2026940247",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "임의공급",
-  "name": "수원이목지구 대방 디에트르 더 리체Ⅰ(A4BL)",
-  "address": "경기도 수원시 장안구 이목동 종전부동산 이목지구 도시개발사업 A4블록 공동주택용지",
-  "region": "경기",
-  "gu": "수원시",
-  "units": 2,
-  "dates": {
-   "notice": "2026-11-10",
-   "start": "2026-11-12",
-   "end": "2026-11-13",
-   "winner": "2026-11-18",
-   "contract_start": "2026-11-21",
-   "contract_end": "2026-11-21"
-  },
-  "dateBasis": "api",
-  "moveIn": "2027-09",
-  "models": [
-   {
-    "type": "84C",
-    "excl": 84.0,
-    "units": 2,
-    "price": 102866
-   }
-  ],
-  "priceMin": 102866,
-  "priceMax": 102866,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "디비이엔씨주식회사",
-  "tel": "16884007",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940247&pblancNo=2026940247",
-  "homepage": "http://detre-sw.co.kr",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026940247&pblancNo=2026940247&atchmnflSeqNo=2015033&atchmnflSn=2"
-   }
-  ],
-  "firstSeen": "2026-11-11",
-  "geo": {
-   "lat": 37.31626,
-   "lng": 126.98487,
    "precision": "동"
   }
  },
@@ -9553,16 +9511,16 @@
   "moveIn": "2028-05",
   "models": [
    {
-    "type": "59A",
-    "excl": 59.945,
+    "type": "19A",
+    "excl": 19.891,
     "units": 2,
-    "price": 86700
+    "price": 30510
    },
    {
-    "type": "59B",
-    "excl": 59.989,
+    "type": "19B",
+    "excl": 19.891,
     "units": 1,
-    "price": 95460
+    "price": 29300
    },
    {
     "type": "24A",
@@ -9571,16 +9529,10 @@
     "price": 38130
    },
    {
-    "type": "19A",
-    "excl": 19.891,
-    "units": 2,
-    "price": 30510
-   },
-   {
-    "type": "34",
-    "excl": 34.194,
-    "units": 2,
-    "price": 49420
+    "type": "59B",
+    "excl": 59.989,
+    "units": 1,
+    "price": 95460
    },
    {
     "type": "29",
@@ -9589,16 +9541,22 @@
     "price": 45590
    },
    {
+    "type": "34",
+    "excl": 34.194,
+    "units": 2,
+    "price": 49420
+   },
+   {
+    "type": "59A",
+    "excl": 59.945,
+    "units": 2,
+    "price": 86700
+   },
+   {
     "type": "24B",
     "excl": 24.771,
     "units": 1,
     "price": 37360
-   },
-   {
-    "type": "19B",
-    "excl": 19.891,
-    "units": 1,
-    "price": 29300
    }
   ],
   "priceMin": 29300,
