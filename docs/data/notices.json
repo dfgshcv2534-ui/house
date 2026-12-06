@@ -229,22 +229,16 @@
   "moveIn": "2026-12",
   "models": [
    {
-    "type": "38D",
-    "excl": 38.04,
-    "units": 4,
-    "price": 58999
-   },
-   {
     "type": "35A",
     "excl": 35.83,
     "units": 3,
     "price": 59520
    },
    {
-    "type": "32E",
-    "excl": 32.84,
-    "units": 1,
-    "price": 57018
+    "type": "38D",
+    "excl": 38.04,
+    "units": 4,
+    "price": 58999
    },
    {
     "type": "37F",
@@ -263,6 +257,12 @@
     "excl": 36.25,
     "units": 5,
     "price": 59312
+   },
+   {
+    "type": "32E",
+    "excl": 32.84,
+    "units": 1,
+    "price": 57018
    }
   ],
   "priceMin": 57018,
@@ -1044,22 +1044,16 @@
   "moveIn": "2030-01",
   "models": [
    {
-    "type": "84OA",
-    "excl": 84.73,
-    "units": 56,
-    "price": 132200
-   },
-   {
     "type": "84OPB",
     "excl": 84.93,
     "units": 2,
     "price": 139100
    },
    {
-    "type": "84OA1",
-    "excl": 84.73,
-    "units": 26,
-    "price": 132200
+    "type": "84OPA",
+    "excl": 84.95,
+    "units": 2,
+    "price": 139100
    },
    {
     "type": "84OB",
@@ -1068,10 +1062,16 @@
     "price": 132500
    },
    {
-    "type": "84OPA",
-    "excl": 84.95,
-    "units": 2,
-    "price": 139100
+    "type": "84OA1",
+    "excl": 84.73,
+    "units": 26,
+    "price": 132200
+   },
+   {
+    "type": "84OA",
+    "excl": 84.73,
+    "units": 56,
+    "price": 132200
    }
   ],
   "priceMin": 132200,
@@ -1152,18 +1152,18 @@
     "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_186_plan.png?v=261203zg"
    },
    {
-    "type": "121B",
-    "excl": 121.7587,
-    "units": 284,
-    "price": 183740,
-    "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_121b_plan.png?v=261203zg"
-   },
-   {
     "type": "121A",
     "excl": 121.9062,
     "units": 284,
     "price": 175170,
     "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_121a_plan.png?v=261203zg"
+   },
+   {
+    "type": "121B",
+    "excl": 121.7587,
+    "units": 284,
+    "price": 183740,
+    "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_121b_plan.png?v=261203zg"
    }
   ],
   "priceMin": 175170,
@@ -2855,6 +2855,18 @@
   "moveIn": "2029-08",
   "models": [
    {
+    "type": "84OB",
+    "excl": 84.9657,
+    "units": 88,
+    "price": 105650
+   },
+   {
+    "type": "84OE",
+    "excl": 84.9937,
+    "units": 44,
+    "price": 104210
+   },
+   {
     "type": "84OA",
     "excl": 84.9758,
     "units": 44,
@@ -2865,18 +2877,6 @@
     "excl": 84.993,
     "units": 88,
     "price": 111130
-   },
-   {
-    "type": "84OE",
-    "excl": 84.9937,
-    "units": 44,
-    "price": 104210
-   },
-   {
-    "type": "84OB",
-    "excl": 84.9657,
-    "units": 88,
-    "price": 105650
    },
    {
     "type": "84OD",
@@ -4868,16 +4868,16 @@
     "price": 98890
    },
    {
-    "type": "105OB",
-    "excl": 105.9997,
-    "units": 141,
-    "price": 104060
-   },
-   {
     "type": "105OC",
     "excl": 105.9992,
     "units": 94,
     "price": 99230
+   },
+   {
+    "type": "105OB",
+    "excl": 105.9997,
+    "units": 141,
+    "price": 104060
    },
    {
     "type": "136OB",
@@ -4886,10 +4886,10 @@
     "price": 139220
    },
    {
-    "type": "121OA",
-    "excl": 121.9951,
+    "type": "136OA",
+    "excl": 136.8426,
     "units": 141,
-    "price": 123690
+    "price": 140500
    },
    {
     "type": "121OB",
@@ -4898,10 +4898,10 @@
     "price": 120690
    },
    {
-    "type": "136OA",
-    "excl": 136.8426,
+    "type": "121OA",
+    "excl": 121.9951,
     "units": 141,
-    "price": 140500
+    "price": 123690
    },
    {
     "type": "105OD",
@@ -5175,7 +5175,7 @@
     "units": 4,
     "special": 5,
     "price": 55932,
-    "plan": "https://www.xn--s22bi8ec7buzab60f.com/common/img/59a.png?v=1795886389832"
+    "plan": "https://www.xn--s22bi8ec7buzab60f.com/common/img/59a.png?v=1796578566255"
    },
    {
     "type": "59B",
@@ -5249,7 +5249,7 @@
   },
   "homePlans": [
    {
-    "url": "https://www.xn--s22bi8ec7buzab60f.com/common/img/59a.png?v=1795886389832",
+    "url": "https://www.xn--s22bi8ec7buzab60f.com/common/img/59a.png?v=1796578566255",
     "type": "59A",
     "kind": "평면",
     "alt": "59A 타입 평면도"
@@ -5958,10 +5958,10 @@
   "moveIn": "2031-03",
   "models": [
    {
-    "type": "NEO84A",
-    "excl": 84.9808,
-    "units": 148,
-    "price": 75800
+    "type": "NEO84B",
+    "excl": 84.9212,
+    "units": 74,
+    "price": 73500
    },
    {
     "type": "NEO84C",
@@ -5970,10 +5970,10 @@
     "price": 75000
    },
    {
-    "type": "NEO84B",
-    "excl": 84.9212,
-    "units": 74,
-    "price": 73500
+    "type": "NEO84A",
+    "excl": 84.9808,
+    "units": 148,
+    "price": 75800
    }
   ],
   "priceMin": 73500,
@@ -8332,6 +8332,13 @@
   "moveIn": "2029-02",
   "models": [
    {
+    "type": "59OB",
+    "excl": 59.914,
+    "units": 2,
+    "price": 54800,
+    "plan": "https://jh-raon.com/assets/images/sub/261113_unit_59.jpg"
+   },
+   {
     "type": "20OA",
     "excl": 20.158,
     "units": 12,
@@ -8344,11 +8351,10 @@
     "price": 36800
    },
    {
-    "type": "59OB",
-    "excl": 59.914,
+    "type": "41OB",
+    "excl": 41.513,
     "units": 2,
-    "price": 54800,
-    "plan": "https://jh-raon.com/assets/images/sub/261113_unit_59.jpg"
+    "price": 37200
    },
    {
     "type": "59OA",
@@ -8356,12 +8362,6 @@
     "units": 32,
     "price": 52000,
     "plan": "https://jh-raon.com/assets/images/sub/261113_unit_59.jpg"
-   },
-   {
-    "type": "41OB",
-    "excl": 41.513,
-    "units": 2,
-    "price": 37200
    }
   ],
   "priceMin": 17800,
@@ -9426,69 +9426,6 @@
   ]
  },
  {
-  "id": "ah:opt:2026940252:2026940252",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "임의공급",
-  "name": "신월동 한양립스(3차)",
-  "address": "서울특별시 양천구 신월동 118-14외 2필지 일대",
-  "region": "서울",
-  "gu": "양천구",
-  "units": 5,
-  "dates": {
-   "notice": "2026-11-09",
-   "start": "2026-11-11",
-   "end": "2026-11-12",
-   "winner": "2026-11-17",
-   "contract_start": "2026-11-20",
-   "contract_end": "2026-11-22"
-  },
-  "dateBasis": "api",
-  "moveIn": "2026-12",
-  "models": [
-   {
-    "type": "45",
-    "excl": 45.0,
-    "units": 2,
-    "price": 45480
-   },
-   {
-    "type": "53A",
-    "excl": 53.0,
-    "units": 1,
-    "price": 52500
-   },
-   {
-    "type": "53B",
-    "excl": 53.0,
-    "units": 2,
-    "price": 51800
-   }
-  ],
-  "priceMin": 45480,
-  "priceMax": 52500,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "덕화주택가로주택정비사업조합",
-  "tel": "0226960990",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940252&pblancNo=2026940252",
-  "homepage": null,
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026940252&pblancNo=2026940252&atchmnflSeqNo=2016036&atchmnflSn=3"
-   }
-  ],
-  "firstSeen": "2026-11-10",
-  "geo": {
-   "lat": 37.52782,
-   "lng": 126.83692,
-   "precision": "주소"
-  }
- },
- {
   "id": "ah:urbty:2026950095:2026950095",
   "source": "청약홈",
   "sector": "민간",
@@ -9511,22 +9448,10 @@
   "moveIn": "2028-05",
   "models": [
    {
-    "type": "19A",
-    "excl": 19.891,
+    "type": "59A",
+    "excl": 59.945,
     "units": 2,
-    "price": 30510
-   },
-   {
-    "type": "19B",
-    "excl": 19.891,
-    "units": 1,
-    "price": 29300
-   },
-   {
-    "type": "24A",
-    "excl": 24.771,
-    "units": 2,
-    "price": 38130
+    "price": 86700
    },
    {
     "type": "59B",
@@ -9535,10 +9460,16 @@
     "price": 95460
    },
    {
-    "type": "29",
-    "excl": 29.036,
+    "type": "19A",
+    "excl": 19.891,
+    "units": 2,
+    "price": 30510
+   },
+   {
+    "type": "24B",
+    "excl": 24.771,
     "units": 1,
-    "price": 45590
+    "price": 37360
    },
    {
     "type": "34",
@@ -9547,16 +9478,22 @@
     "price": 49420
    },
    {
-    "type": "59A",
-    "excl": 59.945,
-    "units": 2,
-    "price": 86700
+    "type": "29",
+    "excl": 29.036,
+    "units": 1,
+    "price": 45590
    },
    {
-    "type": "24B",
+    "type": "24A",
     "excl": 24.771,
+    "units": 2,
+    "price": 38130
+   },
+   {
+    "type": "19B",
+    "excl": 19.891,
     "units": 1,
-    "price": 37360
+    "price": 29300
    }
   ],
   "priceMin": 29300,
@@ -13380,18 +13317,6 @@
   "moveIn": "2029-10",
   "models": [
    {
-    "type": "76A",
-    "excl": 76.9986,
-    "units": 14,
-    "price": 168100
-   },
-   {
-    "type": "90C",
-    "excl": 90.9834,
-    "units": 1,
-    "price": 179400
-   },
-   {
     "type": "90A",
     "excl": 90.9868,
     "units": 2,
@@ -13402,6 +13327,18 @@
     "excl": 84.9809,
     "units": 3,
     "price": 170900
+   },
+   {
+    "type": "76A",
+    "excl": 76.9986,
+    "units": 14,
+    "price": 168100
+   },
+   {
+    "type": "90C",
+    "excl": 90.9834,
+    "units": 1,
+    "price": 179400
    }
   ],
   "priceMin": 168100,
