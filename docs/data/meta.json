@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T07:17+09:00",
+ "updatedAt": "2026-12-08T16:15+09:00",
  "baseDate": "2026-12-08",
  "sources": {
   "청약홈": {
@@ -28,14 +28,14 @@
    "failedParts": []
   },
   "LH 사전청약": {
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "failedParts": []
+   "message": "RuntimeError: https://apis.data.go.kr/B552555/lhLeaseNoticeBfhInfo1/lhLeaseNoticeBfhInfo1 요청 실패: HTTP 500"
   },
   "마이홈": {
-   "ok": true,
-   "count": 1,
-   "failedParts": []
+   "ok": false,
+   "count": 0,
+   "message": "마이홈 API를 하나도 읽지 못했습니다"
   }
  },
  "total": 161,
