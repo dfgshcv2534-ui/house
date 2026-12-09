@@ -443,83 +443,6 @@
   "checked": "2026-12-05",
   "plans": []
  },
- "https://청계노르웨이숲.com": {
-  "checked": "2026-12-05",
-  "plans": [
-   {
-    "url": "https://xn--989a62gh9h1mjj1f9xaj1y.com/assets/images/main/unit_59d.png",
-    "type": "59D",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://xn--989a62gh9h1mjj1f9xaj1y.com/assets/images/main/unit-slide-obj.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://xn--989a62gh9h1mjj1f9xaj1y.com/assets/images/main/unit_39.png",
-    "type": "39",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://xn--989a62gh9h1mjj1f9xaj1y.com/assets/images/main/unit_59a.png",
-    "type": "59A",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://xn--989a62gh9h1mjj1f9xaj1y.com/assets/images/main/unit_59b.png",
-    "type": "59B",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://xn--989a62gh9h1mjj1f9xaj1y.com/assets/images/main/unit_59c.png",
-    "type": "59C",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://xn--989a62gh9h1mjj1f9xaj1y.com/assets/images/main/unit-obj.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://xn--989a62gh9h1mjj1f9xaj1y.com/assets/images/sub/unit_39.jpg",
-    "type": "39",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://xn--989a62gh9h1mjj1f9xaj1y.com/assets/images/sub/unit_59a.jpg",
-    "type": "59A",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://xn--989a62gh9h1mjj1f9xaj1y.com/assets/images/sub/unit_59b.jpg",
-    "type": "59B",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://xn--989a62gh9h1mjj1f9xaj1y.com/assets/images/sub/unit_59c.jpg",
-    "type": "59C",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://xn--989a62gh9h1mjj1f9xaj1y.com/assets/images/sub/unit_59d.jpg",
-    "type": "59D",
-    "kind": "평면",
-    "alt": ""
-   }
-  ]
- },
  "https://www.xi.co.kr/sangokxi": {
   "checked": "2026-12-05",
   "plans": []
@@ -816,10 +739,6 @@
     "alt": ""
    }
   ]
- },
- "https://hillstate.co.kr/SALE/1030/main/index": {
-  "checked": "2026-12-08",
-  "plans": []
  },
  "https://www.thehive-first.com": {
   "checked": "2026-12-09",
@@ -1744,11 +1663,11 @@
   ]
  },
  "https://blog.naver.com/kkvista": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-10",
   "plans": []
  },
  "https://더샵분당하이스트.kr": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-10",
   "plans": [
    {
     "url": "https://xn--ok1btgm3zxqdwrcgyl3jvsze.kr/img/unit_iso01.png",
@@ -1789,11 +1708,11 @@
   ]
  },
  "http://www.이천서희스타힐스스카이.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-10",
   "plans": []
  },
  "https://백운밸리리젠시빌란트.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-10",
   "plans": []
  },
  "https://ot.더샵퍼스트월드.kr": {
@@ -2359,6 +2278,23 @@
     "type": "186",
     "kind": "평면",
     "alt": "186㎡ 동·호수 위치"
+   }
+  ]
+ },
+ "https://www.sujain-pm2.co.kr": {
+  "checked": "2026-12-10",
+  "plans": [
+   {
+    "url": "https://www.sujain-pm2.co.kr/sub/unit01.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://www.sujain-pm2.co.kr/sub/unit02.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
    }
   ]
  }
