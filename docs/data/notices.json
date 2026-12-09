@@ -1,5 +1,50 @@
 [
  {
+  "id": "sh:rent:314619",
+  "source": "SH",
+  "sector": "공공",
+  "region": "서울",
+  "cat": "임대",
+  "kind": "사회주택",
+  "name": "[토지임대부 사회주택] 옥류서원 입주자 모집 공고문",
+  "address": "서울시 종로구 옥인동 47-334",
+  "gu": "종로구",
+  "units": 2,
+  "dates": {
+   "notice": "2026-12-09",
+   "start": "2026-12-09",
+   "end": "2026-12-15"
+  },
+  "dateBasis": "본문",
+  "moveIn": "2027-01",
+  "models": [],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [],
+  "targets": [],
+  "builder": null,
+  "supplier": "SH공사 빈집사업부",
+  "tel": null,
+  "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=314619",
+  "homepage": null,
+  "files": [
+   {
+    "name": "옥류서원 입주자모집공고문.pdf",
+    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314619&data_tp=A&file_seq=3"
+   },
+   {
+    "name": "[별지1~3] 옥류서원 입주신청서양식 (261209).docx",
+    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314619&data_tp=A&file_seq=4"
+   }
+  ],
+  "firstSeen": "2026-12-09",
+  "geo": {
+   "lat": 37.58348,
+   "lng": 126.96385,
+   "precision": "동"
+  }
+ },
+ {
   "id": "ah:remndr:2026910321:2026910321",
   "source": "청약홈",
   "sector": "민간",
@@ -2227,51 +2272,6 @@
   }
  },
  {
-  "id": "sh:rent:314244",
-  "source": "SH",
-  "sector": "공공",
-  "region": "서울",
-  "cat": "임대",
-  "kind": "사회주택",
-  "name": "[토지임대부 사회주택] 옥류서원 입주자 모집 공고문",
-  "address": "서울시 종로구 옥인동 47-334",
-  "gu": "종로구",
-  "units": 2,
-  "dates": {
-   "notice": "2026-12-01",
-   "start": "2026-12-02",
-   "end": "2026-12-07"
-  },
-  "dateBasis": "본문",
-  "moveIn": null,
-  "models": [],
-  "priceMin": null,
-  "priceMax": null,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "SH공사 빈집사업부",
-  "tel": null,
-  "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=314244",
-  "homepage": null,
-  "files": [
-   {
-    "name": "옥류서원 입주자모집공고문 .pdf",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314244&data_tp=A&file_seq=1"
-   },
-   {
-    "name": "[별지1~3] 옥류서원 입주신청서양식 (261201).docx",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314244&data_tp=A&file_seq=2"
-   }
-  ],
-  "firstSeen": "2026-12-01",
-  "geo": {
-   "lat": 37.58348,
-   "lng": 126.96385,
-   "precision": "동"
-  }
- },
- {
   "id": "sh:rent:314150",
   "source": "SH",
   "sector": "공공",
@@ -2731,7 +2731,7 @@
    "end": "2026-12-11"
   },
   "dateBasis": "api",
-  "statusHint": "공고중",
+  "statusHint": "접수중",
   "moveIn": null,
   "models": [],
   "priceMin": null,
