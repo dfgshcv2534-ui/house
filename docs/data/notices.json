@@ -1,5 +1,439 @@
 [
  {
+  "id": "lh:2015122300021192",
+  "source": "LH",
+  "sector": "공공",
+  "region": "경기",
+  "cat": "임대",
+  "kind": "장기전세",
+  "name": "2026 하남시 장기전세 예비입주자 모집공고",
+  "address": "경기도 하남시 신우실로 15(감일동,감일 금강펜테리움 센트럴파크)",
+  "gu": "하남시",
+  "units": 895,
+  "dates": {
+   "notice": "2026-12-10",
+   "end": "2026-12-23",
+   "start": "2026-12-21",
+   "winner": "2027-04-08"
+  },
+  "dateBasis": "api",
+  "moveIn": null,
+  "models": [
+   {
+    "type": "74형",
+    "area": 103.2264,
+    "excl": 74.93,
+    "units": 251
+   },
+   {
+    "type": "84형",
+    "area": 117.0304,
+    "excl": 84.95,
+    "units": 56
+   },
+   {
+    "type": "51형",
+    "area": 72.9269,
+    "excl": 51.37,
+    "units": 284
+   }
+  ],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [
+   "정정공고",
+   "지역난방"
+  ],
+  "targets": [],
+  "builder": null,
+  "supplier": "LH",
+  "tel": null,
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021192&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=11&mi=1026",
+  "homepage": null,
+  "area": "74.93~84.95㎡",
+  "files": [
+   {
+    "name": "제출서류양식.zip",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69867332"
+   },
+   {
+    "name": "하남권장기전세공고문(26.12.10.공고).hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69867280"
+   },
+   {
+    "name": "하남권장기전세공고문(26.12.10.공고).pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69867281"
+   }
+  ],
+  "images": [
+   {
+    "label": "교통망도",
+    "name": "교통망도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=40357674"
+   },
+   {
+    "label": "토지이용계획도",
+    "name": "토지이용계획도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=40357673"
+   },
+   {
+    "label": "단지조감도",
+    "name": "단지조감도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=40357670"
+   },
+   {
+    "label": "단지배치도",
+    "name": "단지배치도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=40357671"
+   },
+   {
+    "label": "동호배치도",
+    "name": "동호배치도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=40357672"
+   },
+   {
+    "label": "단지조감도-기본이미지",
+    "name": "단지조감도-기본이미지.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=24548434"
+   },
+   {
+    "label": "단지배치도-확대이미지",
+    "name": "단지배치도-확대이미지.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=24548435"
+   }
+  ],
+  "firstSeen": "2026-12-10",
+  "geo": {
+   "lat": 37.50958,
+   "lng": 127.16167,
+   "precision": "주소"
+  }
+ },
+ {
+  "id": "lh:2015122300021191",
+  "source": "LH",
+  "sector": "공공",
+  "region": "경기",
+  "cat": "임대",
+  "kind": "행복주택",
+  "name": "20261207_부천시 행복주택 예비입주자 모집공고",
+  "address": "경기도 부천시 원미구 부일로 232(상동)",
+  "gu": "부천시",
+  "units": 1090,
+  "dates": {
+   "notice": "2026-12-10",
+   "end": "2026-12-23",
+   "start": "2026-12-21",
+   "winner": "2027-05-14"
+  },
+  "dateBasis": "api",
+  "moveIn": null,
+  "models": [
+   {
+    "type": "16 대학생/청년",
+    "area": 28.3535,
+    "excl": 16.98,
+    "units": 174,
+    "plan": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881466"
+   },
+   {
+    "type": "26A 대학생/청년",
+    "area": 43.9575,
+    "excl": 26.77,
+    "units": 76,
+    "plan": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881467"
+   },
+   {
+    "type": "36A 신혼부부·한부모가족",
+    "area": 60.4308,
+    "excl": 36.96,
+    "units": 92
+   },
+   {
+    "type": "36A 청년",
+    "area": 60.4308,
+    "excl": 36.96,
+    "units": 92
+   },
+   {
+    "type": "44 신혼부부·한부모가족",
+    "area": 73.015,
+    "excl": 44.98,
+    "units": 224,
+    "plan": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881469"
+   },
+   {
+    "type": "16형 대학생 사회초년생",
+    "area": 25.7101,
+    "excl": 16.75,
+    "units": 96,
+    "plan": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881466"
+   },
+   {
+    "type": "36형 신혼부부",
+    "area": 55.4724,
+    "excl": 36.14,
+    "units": 116
+   },
+   {
+    "type": "44(신혼부부·한부모가족)",
+    "area": 68.7,
+    "excl": 44.41,
+    "units": 16,
+    "plan": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881469"
+   },
+   {
+    "type": "16A 청년",
+    "area": 27.699,
+    "excl": 16.34,
+    "units": 36
+   },
+   {
+    "type": "36A 신혼부부",
+    "area": 62.3651,
+    "excl": 36.79,
+    "units": 56
+   },
+   {
+    "type": "26A(대학생,청년)",
+    "area": 40.8102,
+    "excl": 26.95,
+    "units": 21,
+    "plan": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881467"
+   }
+  ],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [
+   "정정공고",
+   "지역난방"
+  ],
+  "targets": [],
+  "builder": null,
+  "supplier": "LH",
+  "tel": null,
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+  "homepage": null,
+  "area": "16.98~44.98㎡",
+  "files": [
+   {
+    "name": "[양식1]공통제출서류(예비자중복선정,개인정보수집,자산보유,금융정보)_전원필수제출.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69866336"
+   },
+   {
+    "name": "[양식2]추가제출서류(예비신혼부부_신청시).hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69866355"
+   },
+   {
+    "name": "[양식3]위임장(현장대리인_신청시).hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69866358"
+   },
+   {
+    "name": "[양식4]추가제출서류(대학생복학예정자신청시)_해당자만제출.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69866584"
+   },
+   {
+    "name": "[정정공고]부천시행복주택예비자모집공고(20261207).hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69866325"
+   },
+   {
+    "name": "[정정공고]부천시행복주택예비자모집공고(20261207).pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69866330"
+   }
+  ],
+  "images": [
+   {
+    "label": "단지조감도",
+    "name": "단지조감도.JPG",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=44645239"
+   },
+   {
+    "label": "단지배치도",
+    "name": "단지배치도.JPG",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=44645240"
+   },
+   {
+    "label": "동호배치도",
+    "name": "동호배치도.JPG",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=44645241"
+   },
+   {
+    "label": "지역조감도",
+    "name": "지역조감도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=29287017"
+   },
+   {
+    "label": "교통망도",
+    "name": "교통망도.PNG",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=29306900"
+   },
+   {
+    "label": "2.조감도",
+    "name": "2.조감도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=29287018"
+   },
+   {
+    "label": "1.단지배치도",
+    "name": "1.단지배치도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=29287019"
+   },
+   {
+    "label": "동호배치도",
+    "name": "동호배치도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=29287021"
+   },
+   {
+    "label": "부천도당조감도",
+    "name": "부천도당조감도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881465"
+   },
+   {
+    "label": "부천도당교통망도",
+    "name": "부천도당교통망도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881470"
+   },
+   {
+    "label": "부천도당단지배치도",
+    "name": "부천도당단지배치도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881464"
+   },
+   {
+    "label": "부천도당동호배차도",
+    "name": "부천도당동호배차도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881463"
+   },
+   {
+    "label": "44평면",
+    "name": "44평면.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881469"
+   },
+   {
+    "label": "26B평면",
+    "name": "26B평면.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881468"
+   },
+   {
+    "label": "26A평면",
+    "name": "26A평면.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881467"
+   },
+   {
+    "label": "16평면",
+    "name": "16평면.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881466"
+   }
+  ],
+  "firstSeen": "2026-12-10",
+  "geo": {
+   "lat": 37.48882,
+   "lng": 126.74882,
+   "precision": "동"
+  }
+ },
+ {
+  "id": "lh:2015122300021154",
+  "source": "LH",
+  "sector": "공공",
+  "region": "경기",
+  "cat": "임대",
+  "kind": "매입임대",
+  "name": "[경기북부] 2026년 3차 청년 매입임대주택 예비입주자 모집공고",
+  "address": null,
+  "gu": null,
+  "units": null,
+  "dates": {
+   "notice": "2026-12-10",
+   "end": "2026-12-23",
+   "start": "2026-12-21",
+   "winner": "2027-03-19"
+  },
+  "dateBasis": "api",
+  "moveIn": null,
+  "models": [],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [],
+  "targets": [],
+  "builder": null,
+  "supplier": "LH",
+  "tel": null,
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021154&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+  "homepage": null,
+  "files": [
+   {
+    "name": "(261210)경기북부청년매입임대주택공급대상주택목록.xlsx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69849217"
+   },
+   {
+    "name": "(261210)경기북부청년매입임대주택예비입주자모집공고문.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69849204"
+   },
+   {
+    "name": "(261210)경기북부청년매입임대주택예비입주자모집공고문.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69849211"
+   },
+   {
+    "name": "청년매입임대_QnA.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69849276"
+   }
+  ],
+  "firstSeen": "2026-12-10"
+ },
+ {
+  "id": "lh:2015122300021150",
+  "source": "LH",
+  "sector": "공공",
+  "region": "경기",
+  "cat": "임대",
+  "kind": "매입임대",
+  "name": "[경기북부] 2026년 기숙사형 청년주택 예비입주자 모집공고 (구리시, 남성전용)",
+  "address": null,
+  "gu": "구리시",
+  "units": null,
+  "dates": {
+   "notice": "2026-12-10",
+   "end": "2026-12-23",
+   "start": "2026-12-21",
+   "winner": "2027-03-19"
+  },
+  "dateBasis": "api",
+  "moveIn": null,
+  "models": [],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [],
+  "targets": [],
+  "builder": null,
+  "supplier": "LH",
+  "tel": null,
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021150&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+  "homepage": null,
+  "files": [
+   {
+    "name": "(261210)경기북부기숙사형매입임대주택공급대상주택목록.xlsx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69851507"
+   },
+   {
+    "name": "(261210)경기북부기숙사형청년주택예비입주자모집공고문.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69851493"
+   },
+   {
+    "name": "(261210)경기북부기숙사형청년주택예비입주자모집공고문.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69851501"
+   },
+   {
+    "name": "기숙사형청년주택_QnA.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69851511"
+   }
+  ],
+  "firstSeen": "2026-12-10",
+  "geo": {
+   "lat": 37.59359,
+   "lng": 127.12979,
+   "precision": "구"
+  }
+ },
+ {
   "id": "sh:rent:314619",
   "source": "SH",
   "sector": "공공",
@@ -514,222 +948,6 @@
   "firstSeen": "2026-12-07"
  },
  {
-  "id": "lh:2015122300021172",
-  "source": "LH",
-  "sector": "공공",
-  "region": "경기",
-  "cat": "임대",
-  "kind": "행복주택",
-  "name": "20261207_부천시 행복주택 예비입주자 모집공고",
-  "address": "경기도 부천시 원미구 부일로 232(상동)",
-  "gu": "부천시",
-  "units": 1090,
-  "dates": {
-   "notice": "2026-12-07",
-   "end": "2026-12-23",
-   "start": "2026-12-21",
-   "winner": "2027-05-14"
-  },
-  "dateBasis": "api",
-  "moveIn": null,
-  "models": [
-   {
-    "type": "16 대학생/청년",
-    "area": 28.3535,
-    "excl": 16.98,
-    "units": 174,
-    "plan": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881466"
-   },
-   {
-    "type": "26A 대학생/청년",
-    "area": 43.9575,
-    "excl": 26.77,
-    "units": 76,
-    "plan": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881467"
-   },
-   {
-    "type": "36A 신혼부부·한부모가족",
-    "area": 60.4308,
-    "excl": 36.96,
-    "units": 92
-   },
-   {
-    "type": "36A 청년",
-    "area": 60.4308,
-    "excl": 36.96,
-    "units": 92
-   },
-   {
-    "type": "44 신혼부부·한부모가족",
-    "area": 73.015,
-    "excl": 44.98,
-    "units": 224,
-    "plan": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881469"
-   },
-   {
-    "type": "16형 대학생 사회초년생",
-    "area": 25.7101,
-    "excl": 16.75,
-    "units": 96,
-    "plan": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881466"
-   },
-   {
-    "type": "36형 신혼부부",
-    "area": 55.4724,
-    "excl": 36.14,
-    "units": 116
-   },
-   {
-    "type": "44(신혼부부·한부모가족)",
-    "area": 68.7,
-    "excl": 44.41,
-    "units": 16,
-    "plan": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881469"
-   },
-   {
-    "type": "16A 청년",
-    "area": 27.699,
-    "excl": 16.34,
-    "units": 36
-   },
-   {
-    "type": "36A 신혼부부",
-    "area": 62.3651,
-    "excl": 36.79,
-    "units": 56
-   },
-   {
-    "type": "26A(대학생,청년)",
-    "area": 40.8102,
-    "excl": 26.95,
-    "units": 21,
-    "plan": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881467"
-   }
-  ],
-  "priceMin": null,
-  "priceMax": null,
-  "tags": [
-   "지역난방"
-  ],
-  "targets": [],
-  "builder": null,
-  "supplier": "LH",
-  "tel": null,
-  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-  "homepage": null,
-  "area": "16.98~44.98㎡",
-  "files": [
-   {
-    "name": "[양식1]공통제출서류(예비자중복선정,개인정보수집,자산보유,금융정보)_전원필수제출.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69791439"
-   },
-   {
-    "name": "[양식2]추가제출서류(예비신혼부부_신청시).hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69791445"
-   },
-   {
-    "name": "[양식3]위임장(현장대리인_신청시).hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69791448"
-   },
-   {
-    "name": "붙임_부천시행복주택예비자모집공고(20261207).hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69791410"
-   },
-   {
-    "name": "붙임_부천시행복주택예비자모집공고(20261207).pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69791421"
-   }
-  ],
-  "images": [
-   {
-    "label": "단지조감도",
-    "name": "단지조감도.JPG",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=44645239"
-   },
-   {
-    "label": "단지배치도",
-    "name": "단지배치도.JPG",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=44645240"
-   },
-   {
-    "label": "동호배치도",
-    "name": "동호배치도.JPG",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=44645241"
-   },
-   {
-    "label": "지역조감도",
-    "name": "지역조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=29287017"
-   },
-   {
-    "label": "교통망도",
-    "name": "교통망도.PNG",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=29306900"
-   },
-   {
-    "label": "2.조감도",
-    "name": "2.조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=29287018"
-   },
-   {
-    "label": "1.단지배치도",
-    "name": "1.단지배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=29287019"
-   },
-   {
-    "label": "동호배치도",
-    "name": "동호배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=29287021"
-   },
-   {
-    "label": "부천도당조감도",
-    "name": "부천도당조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881465"
-   },
-   {
-    "label": "부천도당교통망도",
-    "name": "부천도당교통망도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881470"
-   },
-   {
-    "label": "부천도당단지배치도",
-    "name": "부천도당단지배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881464"
-   },
-   {
-    "label": "부천도당동호배차도",
-    "name": "부천도당동호배차도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881463"
-   },
-   {
-    "label": "44평면",
-    "name": "44평면.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881469"
-   },
-   {
-    "label": "26B평면",
-    "name": "26B평면.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881468"
-   },
-   {
-    "label": "26A평면",
-    "name": "26A평면.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881467"
-   },
-   {
-    "label": "16평면",
-    "name": "16평면.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881466"
-   }
-  ],
-  "firstSeen": "2026-12-07",
-  "geo": {
-   "lat": 37.48882,
-   "lng": 126.74882,
-   "precision": "동"
-  }
- },
- {
   "id": "sh:rent:314336",
   "source": "SH",
   "sector": "공공",
@@ -934,8 +1152,7 @@
    "lat": 37.63594,
    "lng": 127.21651,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:urbty:2026950102:2026950102",
@@ -2958,8 +3175,7 @@
   "tel": null,
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=855",
   "homepage": null,
-  "firstSeen": "2026-11-28",
-  "stale": true
+  "firstSeen": "2026-11-28"
  },
  {
   "id": "ah:apt:2026000612:2026000612",
@@ -4497,7 +4713,7 @@
    "end": "2026-12-09"
   },
   "dateBasis": "api",
-  "statusHint": "접수중",
+  "statusHint": "접수마감",
   "moveIn": null,
   "models": [],
   "priceMin": null,
@@ -4514,8 +4730,7 @@
    "lat": 37.39385,
    "lng": 126.95706,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "lh:2015122300021134",
@@ -8378,8 +8593,7 @@
   "tel": null,
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=852",
   "homepage": null,
-  "firstSeen": "2026-11-14",
-  "stale": true
+  "firstSeen": "2026-11-14"
  },
  {
   "id": "ah:remndr:2026910299:2026910299",
@@ -12197,8 +12411,7 @@
   "tel": null,
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=823",
   "homepage": null,
-  "firstSeen": "2026-10-13",
-  "stale": true
+  "firstSeen": "2026-10-13"
  },
  {
   "id": "sh:rent:310653",
