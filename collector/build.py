@@ -101,14 +101,24 @@ def keep(item: dict, today: date) -> bool:
     return bool(notice) and notice >= (today - timedelta(days=KEEP_UNDATED_DAYS)).isoformat()
 
 
-def run_sources(session, key) -> tuple[dict[str, list[dict]], dict[str, dict]]:
+def _ih(session, key, data_dir: Path, status_extra: dict):
+    relay = ih.from_relay(data_dir, kst_now())
+    if relay is None:
+        return ih.collect(session, key)
+    notices, failed, fetched = relay
+    status_extra["via"] = f"서울 서버 ({fetched})"
+    return notices, failed
+
+
+def run_sources(session, key, data_dir: Path = DATA_DIR) -> tuple[dict[str, list[dict]], dict[str, dict]]:
     results: dict[str, list[dict]] = {}
     status: dict[str, dict] = {}
+    extra: dict[str, dict] = {}
     jobs = {
         "청약홈": lambda: applyhome.collect(session, key),
         "SH": lambda: sh.collect(session),
         "GH": lambda: gh.collect(session),
-        "iH": lambda: ih.collect(session, key),
+        "iH": lambda: _ih(session, key, data_dir, extra.setdefault("iH", {})),
         "LH": lambda: lh.collect(session, key),
         "LH 사전청약": lambda: lh.collect_pre(session, key),
         "마이홈": lambda: myhome.collect(session, key),
@@ -117,7 +127,7 @@ def run_sources(session, key) -> tuple[dict[str, list[dict]], dict[str, dict]]:
         try:
             items, failed_parts = job()
             results[name] = items
-            status[name] = {"ok": not failed_parts, "count": len(items), "failedParts": failed_parts}
+            status[name] = {"ok": not failed_parts, "count": len(items), "failedParts": failed_parts, **extra.get(name, {})}
         except SourceError as e:
             log.error("%s 건너뜀: %s", name, e)
             status[name] = {"ok": False, "count": 0, "message": str(e)}
@@ -168,7 +178,7 @@ def main(argv=None) -> int:
     notices_path = args.out / "notices.json"
     previous = load_json(notices_path, [])
     session = make_session()
-    results, status = run_sources(session, api_key())
+    results, status = run_sources(session, api_key(), args.out)
 
     if not results:
         log.error("모든 출처 수집 실패 — 기존 데이터를 그대로 둡니다")

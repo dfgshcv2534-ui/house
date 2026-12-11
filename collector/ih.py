@@ -227,3 +227,26 @@ def collect(session, key: str | None = None) -> tuple[list[dict], list[str]]:
     if len(failed) == len(BOARDS):
         raise SourceError("iH 게시판을 하나도 읽지 못했습니다")
     return drop_reposts(out), failed
+
+
+# ── 서울 서버 중계 ──────────────────────────────────────────────────────────
+# iH 홈페이지와 iH API 는 해외(GitHub Actions) 접속을 막는다. 한국에 있는 서버(오라클 클라우드 서울)가
+# 게시판을 읽어 docs/data/ih_relay.json 으로 올려 두면, 수집기는 그 파일을 iH 결과로 쓴다.
+RELAY_FILE = "ih_relay.json"
+RELAY_MAX_AGE = timedelta(days=3)
+
+
+def from_relay(data_dir, now) -> tuple[list[dict], list[str], str] | None:
+    """중계 파일이 있고 3일 안에 받은 것이면 (공고, 실패한 게시판, 받은 시각). 없거나 오래됐으면 None."""
+    import json
+    from datetime import datetime
+    try:
+        data = json.loads((data_dir / RELAY_FILE).read_text(encoding="utf-8"))
+        fetched = datetime.fromisoformat(data["fetchedAt"])
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+    if now - fetched > RELAY_MAX_AGE:
+        log.warning("iH 중계 파일이 오래됐습니다 (%s) — 직접 접속을 시도합니다", data["fetchedAt"])
+        return None
+    log.info("iH: 서울 서버가 %s 에 받은 공고 %d건을 씁니다", data["fetchedAt"], len(data.get("notices") or []))
+    return data.get("notices") or [], data.get("failed") or [], data["fetchedAt"]

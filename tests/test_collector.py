@@ -660,3 +660,33 @@ def test_ih_api_empty_response_is_failure():
 
     with pytest.raises(SourceError, match="받지 못했습니다"):
         ih._collect_api(Session(), "key", "2026-07-01")
+
+
+def test_ih_relay_fresh_stale_missing(tmp_path):
+    import json
+    from datetime import datetime, timedelta
+    from collector import ih
+    from collector.common import KST
+    now = datetime(2026, 12, 11, 12, 0, tzinfo=KST)
+    assert ih.from_relay(tmp_path, now) is None  # 파일 없음
+    item = {"id": "ih:rent:1", "name": "영구임대 예비입주자 모집"}
+    path = tmp_path / ih.RELAY_FILE
+    path.write_text(json.dumps({"fetchedAt": (now - timedelta(hours=5)).isoformat(), "notices": [item], "failed": []}))
+    notices, failed, fetched = ih.from_relay(tmp_path, now)
+    assert notices == [item] and failed == []
+    path.write_text(json.dumps({"fetchedAt": (now - timedelta(days=4)).isoformat(), "notices": [item]}))
+    assert ih.from_relay(tmp_path, now) is None  # 오래됨 → 직접 접속 시도
+    path.write_text("{broken")
+    assert ih.from_relay(tmp_path, now) is None
+
+
+def test_build_uses_ih_relay(tmp_path, monkeypatch):
+    import json
+    from collector import ih
+    from collector.common import kst_now
+    item = {"id": "ih:rent:7", "name": "x"}
+    (tmp_path / ih.RELAY_FILE).write_text(json.dumps({"fetchedAt": kst_now().isoformat(), "notices": [item], "failed": ["sale"]}))
+    monkeypatch.setattr(ih, "collect", lambda *a, **k: (_ for _ in ()).throw(AssertionError("직접 접속하면 안 됨")))
+    extra = {}
+    assert build._ih(None, None, tmp_path, extra) == ([item], ["sale"])
+    assert extra["via"].startswith("서울 서버")

@@ -28,7 +28,7 @@
 | 청약홈 (한국부동산원) | 공공데이터포털 API | 수도권 APT·무순위·임의공급·오피스텔/도시형·공공지원민간임대, 주택형별 분양가 |
 | SH 서울주택도시공사 | 공개 게시판(i-sh.co.kr) 읽기 | 주택분양·주택임대·주택매입 게시판의 모집공고. 일정은 본문에서 자동 추출 |
 | GH 경기주택도시공사 | 공개 목록(apply.gh.or.kr) 읽기 | 임대주택·매입임대 공고. 목록의 유형·시군·공고일·마감일·상태 사용 |
-| iH 인천도시공사 | 공개 게시판(ih.co.kr) 읽기, 막히면 공공데이터포털 iH API | 주택분양·임대 입주자모집공고. 일정·주소는 본문에서 자동 추출 |
+| iH 인천도시공사 | 서울 서버가 게시판(ih.co.kr)을 읽어 올린 `ih_relay.json`, 없으면 직접 접속·공공데이터포털 iH API | 주택분양·임대 입주자모집공고. 일정·주소는 본문에서 자동 추출 |
 | 마이홈포털 (국토교통부) | 공공데이터포털 API | GH·iH·지방 도시공사의 공공임대·공공분양 공고 (접수 일정·주소·최소 보증금·월 임대료). LH·SH는 각자 수집기로 받으므로 제외 |
 | LH | 공공데이터포털 API (선택) | 수도권(서울·경기·인천) 분양·임대 공고. 상세정보 서비스로 주소·일정·입주 예정·단지 이미지, 공급정보 서비스로 주택형별 세대수 |
 | LH 사전청약 | 공공데이터포털 API (선택) | `collector/lh.py`의 `PRE_LIST_URL`·`PRE_DTL_URL`에 요청주소를 넣으면 켜져요 |
@@ -60,6 +60,14 @@
 
 이후에는 매일 06:00·18:00(KST)에 자동으로 실행돼요. GitHub 사정으로 조금 늦어질 수 있어요.
 
+## iH 서울 서버 (오라클 클라우드 무료)
+
+iH 홈페이지와 iH API는 해외 접속을 막아서 GitHub Actions에서는 열리지 않아요. 그래서 한국에 있는 작은 서버가 3시간마다 iH 게시판을 읽어 `docs/data/ih_relay.json`으로 올리고, 매일 수집할 때 이 파일을 iH 결과로 써요. 파일이 3일 넘게 갱신되지 않으면 예전처럼 직접 접속을 시도하고, 실패하면 지난 데이터를 유지해요.
+
+1. 오라클 클라우드 가입 시 홈 리전을 **South Korea Central (Seoul)**로 고르고, Ubuntu VM(Always Free 표시가 있는 shape)을 만든다
+2. VM에 접속해 한 줄 실행: `curl -fsSL https://raw.githubusercontent.com/dfgshcv2534-ui/house/main/deploy/oracle/setup.sh | bash`
+3. 화면에 나온 공개키를 레포 **Settings → Deploy keys**에 *Allow write access*로 등록하고 Enter. 이 키는 이 레포에만 쓸 수 있어요.
+
 ## 로컬에서 돌려보기
 
 ```bash
@@ -79,10 +87,12 @@ collector/
   applyhome.py   청약홈 API (수도권만, 주택형별 분양가 포함)
   sh.py          SH 게시판 목록·본문 읽기, 유형·대상 분류, 일정 추출
   gh.py          GH 임대 공고 목록 읽기
-  ih.py          iH 분양·임대 게시판 목록·본문 읽기
+  ih.py          iH 분양·임대 게시판 목록·본문 읽기, 서울 서버 중계 파일 읽기
+  ih_relay.py    (서울 서버에서) iH 게시판 → docs/data/ih_relay.json
   lh.py          LH API (수도권, 선택)
   myhome.py      마이홈포털 공공주택 모집공고 API (GH·iH·지방 도시공사)
   build.py       합치기, 신규 표시, 중복 제거, 실패한 출처는 전날 데이터 유지
+deploy/oracle/   서울 서버 설치(setup.sh)·3시간마다 실행(run.sh) 스크립트
 docs/            GitHub Pages로 배포되는 사이트 (index.html, app.js, style.css, data/)
 .github/workflows/update.yml   매일 06:00·18:00 KST 수집 후 커밋
 ```
