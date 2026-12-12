@@ -113,7 +113,8 @@
    "lat": 37.32172,
    "lng": 126.83086,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "gh:rent:930",
@@ -148,7 +149,8 @@
    "lat": 37.59359,
    "lng": 127.12979,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "gh:rent:929",
@@ -183,7 +185,8 @@
    "lat": 37.73807,
    "lng": 127.03397,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "gh:rent:928",
@@ -218,7 +221,8 @@
    "lat": 37.65819,
    "lng": 126.83195,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000644:2026000644",
@@ -2003,7 +2007,8 @@
    "lat": 37.63594,
    "lng": 127.21651,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:urbty:2026950102:2026950102",
@@ -4026,7 +4031,8 @@
   "tel": null,
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=855",
   "homepage": null,
-  "firstSeen": "2026-11-28"
+  "firstSeen": "2026-11-28",
+  "stale": true
  },
  {
   "id": "ah:apt:2026000612:2026000612",
@@ -5581,7 +5587,8 @@
    "lat": 37.39385,
    "lng": 126.95706,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "lh:2015122300021134",
@@ -9033,7 +9040,8 @@
   "tel": null,
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=852",
   "homepage": null,
-  "firstSeen": "2026-11-14"
+  "firstSeen": "2026-11-14",
+  "stale": true
  },
  {
   "id": "ah:apt:2026000560:2026000560",
@@ -12383,7 +12391,8 @@
   "tel": null,
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=823",
   "homepage": null,
-  "firstSeen": "2026-10-13"
+  "firstSeen": "2026-10-13",
+  "stale": true
  },
  {
   "id": "sh:rent:310653",
