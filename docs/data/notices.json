@@ -2033,10 +2033,10 @@
   "moveIn": "2026-12",
   "models": [
    {
-    "type": "36C",
-    "excl": 36.25,
-    "units": 5,
-    "price": 59312
+    "type": "35A",
+    "excl": 35.83,
+    "units": 3,
+    "price": 59520
    },
    {
     "type": "38D",
@@ -2057,10 +2057,10 @@
     "price": 59520
    },
    {
-    "type": "35A",
-    "excl": 35.83,
-    "units": 3,
-    "price": 59520
+    "type": "36C",
+    "excl": 36.25,
+    "units": 5,
+    "price": 59312
    },
    {
     "type": "32E",
@@ -2848,18 +2848,6 @@
   "moveIn": "2030-01",
   "models": [
    {
-    "type": "84OA1",
-    "excl": 84.73,
-    "units": 26,
-    "price": 132200
-   },
-   {
-    "type": "84OA",
-    "excl": 84.73,
-    "units": 56,
-    "price": 132200
-   },
-   {
     "type": "84OPB",
     "excl": 84.93,
     "units": 2,
@@ -2876,6 +2864,18 @@
     "excl": 84.97,
     "units": 56,
     "price": 132500
+   },
+   {
+    "type": "84OA1",
+    "excl": 84.73,
+    "units": 26,
+    "price": 132200
+   },
+   {
+    "type": "84OA",
+    "excl": 84.73,
+    "units": 56,
+    "price": 132200
    }
   ],
   "priceMin": 132200,
@@ -2949,13 +2949,6 @@
   "moveIn": "2031-02",
   "models": [
    {
-    "type": "121B",
-    "excl": 121.7587,
-    "units": 284,
-    "price": 183740,
-    "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_121b_plan.png?v=261203zg"
-   },
-   {
     "type": "186",
     "excl": 186.9725,
     "units": 8,
@@ -2968,6 +2961,13 @@
     "units": 284,
     "price": 175170,
     "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_121a_plan.png?v=261203zg"
+   },
+   {
+    "type": "121B",
+    "excl": 121.7587,
+    "units": 284,
+    "price": 183740,
+    "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_121b_plan.png?v=261203zg"
    }
   ],
   "priceMin": 175170,
@@ -4627,10 +4627,10 @@
     "price": 111130
    },
    {
-    "type": "84OE",
-    "excl": 84.9937,
+    "type": "84OD",
+    "excl": 84.994,
     "units": 44,
-    "price": 104210
+    "price": 107430
    },
    {
     "type": "84OB",
@@ -4639,10 +4639,10 @@
     "price": 105650
    },
    {
-    "type": "84OD",
-    "excl": 84.994,
+    "type": "84OE",
+    "excl": 84.9937,
     "units": 44,
-    "price": 107430
+    "price": 104210
    }
   ],
   "priceMin": 98040,
@@ -4667,12 +4667,6 @@
    "precision": "동"
   },
   "homePlans": [
-   {
-    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/upload/popup/20261204095622_7667.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": "전타입 마감"
-   },
    {
     "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/main/unit_card_01.png",
     "type": null,
@@ -4810,6 +4804,12 @@
     "type": "10",
     "kind": "평면",
     "alt": "양변기"
+   },
+   {
+    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/sub/unit_material_facility_11.png",
+    "type": "11",
+    "kind": "평면",
+    "alt": "비데"
    }
   ]
  },
@@ -6629,6 +6629,36 @@
     "price": 98890
    },
    {
+    "type": "136OA",
+    "excl": 136.8426,
+    "units": 141,
+    "price": 140500
+   },
+   {
+    "type": "136OB",
+    "excl": 136.9776,
+    "units": 141,
+    "price": 139220
+   },
+   {
+    "type": "121OB",
+    "excl": 121.9796,
+    "units": 141,
+    "price": 120690
+   },
+   {
+    "type": "121OA",
+    "excl": 121.9951,
+    "units": 141,
+    "price": 123690
+   },
+   {
+    "type": "105OD",
+    "excl": 105.9949,
+    "units": 47,
+    "price": 104350
+   },
+   {
     "type": "105OB",
     "excl": 105.9997,
     "units": 141,
@@ -6639,36 +6669,6 @@
     "excl": 105.9992,
     "units": 94,
     "price": 99230
-   },
-   {
-    "type": "136OB",
-    "excl": 136.9776,
-    "units": 141,
-    "price": 139220
-   },
-   {
-    "type": "121OA",
-    "excl": 121.9951,
-    "units": 141,
-    "price": 123690
-   },
-   {
-    "type": "121OB",
-    "excl": 121.9796,
-    "units": 141,
-    "price": 120690
-   },
-   {
-    "type": "136OA",
-    "excl": 136.8426,
-    "units": 141,
-    "price": 140500
-   },
-   {
-    "type": "105OD",
-    "excl": 105.9949,
-    "units": 47,
-    "price": 104350
    }
   ],
   "priceMin": 98890,
@@ -7629,16 +7629,16 @@
     "price": 75800
    },
    {
-    "type": "NEO84C",
-    "excl": 84.9584,
-    "units": 148,
-    "price": 75000
-   },
-   {
     "type": "NEO84B",
     "excl": 84.9212,
     "units": 74,
     "price": 73500
+   },
+   {
+    "type": "NEO84C",
+    "excl": 84.9584,
+    "units": 148,
+    "price": 75000
    }
   ],
   "priceMin": 73500,
@@ -8447,83 +8447,6 @@
   ]
  },
  {
-  "id": "ah:opt:2026940255:2026940255",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "임의공급",
-  "name": "광명 시티프라디움 에듀하임",
-  "address": "경기도 광명시 소하동 광명 구름산지구 도시개발사업지구 A6BL",
-  "region": "경기",
-  "gu": "광명시",
-  "units": 30,
-  "dates": {
-   "notice": "2026-11-18",
-   "start": "2026-11-23",
-   "end": "2026-11-23",
-   "winner": "2026-11-26",
-   "contract_start": "2026-11-28",
-   "contract_end": "2026-11-28"
-  },
-  "dateBasis": "api",
-  "moveIn": "2029-03",
-  "models": [
-   {
-    "type": "84A",
-    "excl": 84.0,
-    "units": 6,
-    "price": 117500
-   },
-   {
-    "type": "84C",
-    "excl": 84.0,
-    "units": 13,
-    "price": 118000
-   },
-   {
-    "type": "84E",
-    "excl": 84.0,
-    "units": 11,
-    "price": 118000
-   }
-  ],
-  "priceMin": 117500,
-  "priceMax": 118000,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "(주)시티글로벌",
-  "tel": "18996851",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940255&pblancNo=2026940255",
-  "homepage": "https://광명시티프라디움.com",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026940255&pblancNo=2026940255&atchmnflSeqNo=2008728&atchmnflSn=6"
-   }
-  ],
-  "firstSeen": "2026-11-19",
-  "geo": {
-   "lat": 37.44328,
-   "lng": 126.88234,
-   "precision": "동"
-  },
-  "homePlans": [
-   {
-    "url": "https://xn--hc0bz5m11b1ue95n2zf6zxvzd.com/resources/img/main/unit_bg.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://xn--hc0bz5m11b1ue95n2zf6zxvzd.com/resources/data/cyber/59A/unit_iso.jpg",
-    "type": null,
-    "kind": "입체",
-    "alt": "59A 타입 평면도"
-   }
-  ]
- },
- {
   "id": "ah:remndr:2026930045:2026930045",
   "source": "청약홈",
   "sector": "민간",
@@ -8692,222 +8615,6 @@
    {
     "url": "https://www.raemian.co.kr/upload/editor/image/images/000301/03_01_unit_plan_104d_2.jpg",
     "type": "104D",
-    "kind": "평면",
-    "alt": ""
-   }
-  ]
- },
- {
-  "id": "ah:opt:2026940260:2026940260",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "임의공급",
-  "name": "더샵 분당센트로(7차)",
-  "address": "경기도 성남시 분당구 미금로 66",
-  "region": "경기",
-  "gu": "성남시",
-  "units": 6,
-  "dates": {
-   "notice": "2026-11-17",
-   "start": "2026-11-20",
-   "end": "2026-11-24",
-   "winner": "2026-11-27",
-   "contract_start": "2026-11-28",
-   "contract_end": "2026-11-28"
-  },
-  "dateBasis": "api",
-  "moveIn": "2027-04",
-  "models": [
-   {
-    "type": "78N",
-    "excl": 78.0,
-    "units": 5,
-    "price": 196300
-   },
-   {
-    "type": "84N",
-    "excl": 84.0,
-    "units": 1,
-    "price": 205900
-   }
-  ],
-  "priceMin": 196300,
-  "priceMax": 205900,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "무지개마을4단지리모델링주택조합",
-  "tel": "18335255",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940260&pblancNo=2026940260",
-  "homepage": "https://더샵분당센트로.kr",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026940260&pblancNo=2026940260&atchmnflSeqNo=2022286&atchmnflSn=2"
-   }
-  ],
-  "firstSeen": "2026-11-18",
-  "geo": {
-   "lat": 37.35341,
-   "lng": 127.11012,
-   "precision": "동"
-  }
- },
- {
-  "id": "ah:opt:2026940262:2026940262",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "임의공급",
-  "name": "리아츠 더 인천(24차)",
-  "address": "인천광역시 제물포구 송림동 31-3번지 일원",
-  "region": "인천",
-  "gu": "제물포구",
-  "units": 7,
-  "dates": {
-   "notice": "2026-11-16",
-   "start": "2026-11-18",
-   "end": "2026-11-20",
-   "winner": "2026-11-25",
-   "contract_start": "2026-11-28",
-   "contract_end": "2026-11-28"
-  },
-  "dateBasis": "api",
-  "moveIn": "2027-10",
-  "models": [
-   {
-    "type": "59B",
-    "excl": 59.0,
-    "units": 2,
-    "price": 36800,
-    "plan": "https://www.xn--9m1b83joykr9b9zjpoc.com/images/space/unit_59B_nooption.jpg"
-   },
-   {
-    "type": "59C",
-    "excl": 59.0,
-    "units": 1,
-    "price": 38500,
-    "plan": "https://www.xn--9m1b83joykr9b9zjpoc.com/images/space/unit_59C_nooption.jpg"
-   },
-   {
-    "type": "74",
-    "excl": 74.0,
-    "units": 2,
-    "price": 48400,
-    "plan": "https://www.xn--9m1b83joykr9b9zjpoc.com/images/space/unit_74_nooption.jpg"
-   },
-   {
-    "type": "84B",
-    "excl": 84.0,
-    "units": 2,
-    "price": 54500,
-    "plan": "https://www.xn--9m1b83joykr9b9zjpoc.com/images/space/unit_84B_240607_nooption.jpg"
-   }
-  ],
-  "priceMin": 36800,
-  "priceMax": 54500,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "송림6구역재개발정비사업조합",
-  "tel": "15515758",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940262&pblancNo=2026940262",
-  "homepage": "https://www.리아츠더인천.com",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026940262&pblancNo=2026940262&atchmnflSeqNo=2024029&atchmnflSn=3"
-   }
-  ],
-  "firstSeen": "2026-11-17",
-  "geo": {
-   "lat": 37.47736,
-   "lng": 126.64876,
-   "precision": "동"
-  },
-  "homePlans": [
-   {
-    "url": "https://www.xn--9m1b83joykr9b9zjpoc.com/images/main/slide_type3.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.xn--9m1b83joykr9b9zjpoc.com/images/main/slide_type4.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.xn--9m1b83joykr9b9zjpoc.com/images/main/slide_type5.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.xn--9m1b83joykr9b9zjpoc.com/images/main/slide_type6.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.xn--9m1b83joykr9b9zjpoc.com/images/main/slide_type1.png?v=1",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.xn--9m1b83joykr9b9zjpoc.com/images/main/slide_type2.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.xn--9m1b83joykr9b9zjpoc.com/images/space/unit_59A_nooption.jpg",
-    "type": "59A",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.xn--9m1b83joykr9b9zjpoc.com/images/space/unit_59B_nooption.jpg",
-    "type": "59B",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.xn--9m1b83joykr9b9zjpoc.com/images/space/unit_59C_nooption.jpg",
-    "type": "59C",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.xn--9m1b83joykr9b9zjpoc.com/images/space/unit_74_nooption.jpg",
-    "type": "74",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.xn--9m1b83joykr9b9zjpoc.com/images/space/unit_84A_240607_nooption.jpg",
-    "type": "84A",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.xn--9m1b83joykr9b9zjpoc.com/images/space/unit_84B_240607_nooption.jpg",
-    "type": "84B",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.xn--9m1b83joykr9b9zjpoc.com/images/space/unit_42A.jpg",
-    "type": "42A",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.xn--9m1b83joykr9b9zjpoc.com/images/space/unit_42B.jpg",
-    "type": "42B",
     "kind": "평면",
     "alt": ""
    }
@@ -9330,23 +9037,10 @@
   "moveIn": "2029-02",
   "models": [
    {
-    "type": "20OA",
-    "excl": 20.158,
-    "units": 12,
-    "price": 17800
-   },
-   {
     "type": "41OA",
     "excl": 41.513,
     "units": 26,
     "price": 36800
-   },
-   {
-    "type": "59OB",
-    "excl": 59.914,
-    "units": 2,
-    "price": 54800,
-    "plan": "https://jh-raon.com/assets/images/sub/261113_unit_59.jpg"
    },
    {
     "type": "59OA",
@@ -9360,6 +9054,19 @@
     "excl": 41.513,
     "units": 2,
     "price": 37200
+   },
+   {
+    "type": "59OB",
+    "excl": 59.914,
+    "units": 2,
+    "price": 54800,
+    "plan": "https://jh-raon.com/assets/images/sub/261113_unit_59.jpg"
+   },
+   {
+    "type": "20OA",
+    "excl": 20.158,
+    "units": 12,
+    "price": 17800
    }
   ],
   "priceMin": 17800,
@@ -9768,6 +9475,24 @@
   "moveIn": "2028-05",
   "models": [
    {
+    "type": "34",
+    "excl": 34.194,
+    "units": 2,
+    "price": 49420
+   },
+   {
+    "type": "59A",
+    "excl": 59.945,
+    "units": 2,
+    "price": 86700
+   },
+   {
+    "type": "59B",
+    "excl": 59.989,
+    "units": 1,
+    "price": 95460
+   },
+   {
     "type": "19A",
     "excl": 19.891,
     "units": 2,
@@ -9786,34 +9511,16 @@
     "price": 38130
    },
    {
-    "type": "59B",
-    "excl": 59.989,
+    "type": "24B",
+    "excl": 24.771,
     "units": 1,
-    "price": 95460
+    "price": 37360
    },
    {
     "type": "29",
     "excl": 29.036,
     "units": 1,
     "price": 45590
-   },
-   {
-    "type": "34",
-    "excl": 34.194,
-    "units": 2,
-    "price": 49420
-   },
-   {
-    "type": "59A",
-    "excl": 59.945,
-    "units": 2,
-    "price": 86700
-   },
-   {
-    "type": "24B",
-    "excl": 24.771,
-    "units": 1,
-    "price": 37360
    }
   ],
   "priceMin": 29300,
@@ -11775,7 +11482,7 @@
     "units": 33,
     "special": 59,
     "price": 60100,
-    "plan": "https://www.xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-60-20261028.webp"
+    "plan": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-60-20261028.webp"
    },
    {
     "type": "84",
@@ -11784,7 +11491,7 @@
     "units": 95,
     "special": 171,
     "price": 81400,
-    "plan": "https://www.xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-84a-20261028.webp"
+    "plan": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-84a-20261028.webp"
    }
   ],
   "priceMin": 60100,
@@ -11813,31 +11520,31 @@
   },
   "homePlans": [
    {
-    "url": "https://www.xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-60-20261028.webp",
+    "url": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-60-20261028.webp",
     "type": "60",
     "kind": "평면",
     "alt": "60㎡ 확장기본형 평면 및 3·4단지 면적"
    },
    {
-    "url": "https://www.xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-84a-20261028.webp",
+    "url": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-84a-20261028.webp",
     "type": "84A",
     "kind": "평면",
     "alt": "84A 확장기본형 평면 및 3·4단지 면적"
    },
    {
-    "url": "https://www.xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-84b-20261028.webp",
+    "url": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-84b-20261028.webp",
     "type": "84B",
     "kind": "평면",
     "alt": "84B 확장기본형 평면 및 면적"
    },
    {
-    "url": "https://www.xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-88-20261028.webp",
+    "url": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-88-20261028.webp",
     "type": "88",
     "kind": "평면",
     "alt": "88㎡ 확장기본형 평면 및 면적"
    },
    {
-    "url": "https://www.xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-115-20261028.webp",
+    "url": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-115-20261028.webp",
     "type": "115",
     "kind": "평면",
     "alt": "115㎡ 확장기본형 평면 및 면적"
@@ -11879,7 +11586,7 @@
     "units": 12,
     "special": 21,
     "price": 58900,
-    "plan": "https://www.xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-60-20261028.webp"
+    "plan": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-60-20261028.webp"
    },
    {
     "type": "84",
@@ -11888,7 +11595,7 @@
     "units": 29,
     "special": 48,
     "price": 79800,
-    "plan": "https://www.xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-84a-20261028.webp"
+    "plan": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-84a-20261028.webp"
    },
    {
     "type": "84",
@@ -11897,7 +11604,7 @@
     "units": 31,
     "special": 55,
     "price": 79400,
-    "plan": "https://www.xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-84a-20261028.webp"
+    "plan": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-84a-20261028.webp"
    },
    {
     "type": "88",
@@ -11906,7 +11613,7 @@
     "units": 55,
     "special": 7,
     "price": 84100,
-    "plan": "https://www.xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-88-20261028.webp"
+    "plan": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-88-20261028.webp"
    },
    {
     "type": "115",
@@ -11915,7 +11622,7 @@
     "units": 69,
     "special": 10,
     "price": 99400,
-    "plan": "https://www.xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-115-20261028.webp"
+    "plan": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-115-20261028.webp"
    }
   ],
   "priceMin": 58900,
@@ -11944,31 +11651,31 @@
   },
   "homePlans": [
    {
-    "url": "https://www.xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-60-20261028.webp",
+    "url": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-60-20261028.webp",
     "type": "60",
     "kind": "평면",
     "alt": "60㎡ 확장기본형 평면 및 3·4단지 면적"
    },
    {
-    "url": "https://www.xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-84a-20261028.webp",
+    "url": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-84a-20261028.webp",
     "type": "84A",
     "kind": "평면",
     "alt": "84A 확장기본형 평면 및 3·4단지 면적"
    },
    {
-    "url": "https://www.xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-84b-20261028.webp",
+    "url": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-84b-20261028.webp",
     "type": "84B",
     "kind": "평면",
     "alt": "84B 확장기본형 평면 및 면적"
    },
    {
-    "url": "https://www.xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-88-20261028.webp",
+    "url": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-88-20261028.webp",
     "type": "88",
     "kind": "평면",
     "alt": "88㎡ 확장기본형 평면 및 면적"
    },
    {
-    "url": "https://www.xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-115-20261028.webp",
+    "url": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-115-20261028.webp",
     "type": "115",
     "kind": "평면",
     "alt": "115㎡ 확장기본형 평면 및 면적"
@@ -13579,54 +13286,6 @@
    }
   ],
   "firstSeen": "2026-10-11"
- },
- {
-  "id": "sh:rent:308644",
-  "source": "SH",
-  "sector": "공공",
-  "region": "서울",
-  "cat": "임대",
-  "kind": "장기전세(미리내집)",
-  "name": "2026년 1차 일반주택형 미리내집(신혼신생아매입임대주택Ⅱ) 입주자 모집공고",
-  "address": null,
-  "gu": "도봉구",
-  "units": null,
-  "dates": {
-   "notice": "2026-08-14",
-   "start": "2026-08-31",
-   "end": "2026-09-02",
-   "winner": "2027-01-07"
-  },
-  "dateBasis": "본문",
-  "moveIn": null,
-  "models": [],
-  "priceMin": null,
-  "priceMax": null,
-  "tags": [],
-  "targets": [
-   "신혼·신생아"
-  ],
-  "builder": null,
-  "supplier": "SH공사 매입주택공급부",
-  "tel": null,
-  "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=308644",
-  "homepage": null,
-  "files": [
-   {
-    "name": "2026년 1차 일반주택형 미리내집 입주자 모집공고문_20260814.pdf",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=308644&data_tp=A&file_seq=1"
-   },
-   {
-    "name": "구경하는집 배너(빌드아르떼아파트).jpg",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=308644&data_tp=A&file_seq=2"
-   }
-  ],
-  "firstSeen": "2026-10-11",
-  "geo": {
-   "lat": 37.6688,
-   "lng": 127.0471,
-   "precision": "구"
-  }
  },
  {
   "id": "ah:apt:2026820008:2026820008",
