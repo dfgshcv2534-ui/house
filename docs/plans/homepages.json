@@ -229,41 +229,6 @@
   "checked": "2026-12-12",
   "plans": []
  },
- "https://www.gtx운정중앙역시티프라디움.com": {
-  "checked": "2026-12-13",
-  "plans": [
-   {
-    "url": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-60-20261028.webp",
-    "type": "60",
-    "kind": "평면",
-    "alt": "60㎡ 확장기본형 평면 및 3·4단지 면적"
-   },
-   {
-    "url": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-84a-20261028.webp",
-    "type": "84A",
-    "kind": "평면",
-    "alt": "84A 확장기본형 평면 및 3·4단지 면적"
-   },
-   {
-    "url": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-84b-20261028.webp",
-    "type": "84B",
-    "kind": "평면",
-    "alt": "84B 확장기본형 평면 및 면적"
-   },
-   {
-    "url": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-88-20261028.webp",
-    "type": "88",
-    "kind": "평면",
-    "alt": "88㎡ 확장기본형 평면 및 면적"
-   },
-   {
-    "url": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-115-20261028.webp",
-    "type": "115",
-    "kind": "평면",
-    "alt": "115㎡ 확장기본형 평면 및 면적"
-   }
-  ]
- },
  "https://www.arkone-prugio.com": {
   "checked": "2026-12-13",
   "plans": [
@@ -509,7 +474,7 @@
   ]
  },
  "https://www.prugio.com/hb/2026/pravenue": {
-  "checked": "2026-12-06",
+  "checked": "2026-12-14",
   "plans": [
    {
     "url": "https://www.prugio.com/hb/2026/pravenue/assets/images/main/unit-84c.png",
@@ -550,78 +515,6 @@
    {
     "url": "https://www.prugio.com/hb/2026/pravenue/assets/images/main/unit-img.jpg",
     "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.prugio.com/hb/2026/pravenue/assets/images/sub/unit_60a.jpg",
-    "type": "60A",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.prugio.com/hb/2026/pravenue/m/assets/images/sub/m_unit_60a.jpg",
-    "type": "60A",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.prugio.com/hb/2026/pravenue/assets/images/sub/unit_60b.jpg",
-    "type": "60B",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.prugio.com/hb/2026/pravenue/m/assets/images/sub/m_unit_60b.jpg",
-    "type": "60B",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.prugio.com/hb/2026/pravenue/assets/images/sub/unit_60c.jpg",
-    "type": "60C",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.prugio.com/hb/2026/pravenue/m/assets/images/sub/m_unit_60c.jpg",
-    "type": "60C",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.prugio.com/hb/2026/pravenue/assets/images/sub/unit_84a.jpg",
-    "type": "84A",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.prugio.com/hb/2026/pravenue/m/assets/images/sub/m_unit_84a.jpg",
-    "type": "84A",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.prugio.com/hb/2026/pravenue/assets/images/sub/unit_84b.jpg",
-    "type": "84B",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.prugio.com/hb/2026/pravenue/m/assets/images/sub/m_unit_84b.jpg",
-    "type": "84B",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.prugio.com/hb/2026/pravenue/assets/images/sub/unit_84c.jpg",
-    "type": "84C",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.prugio.com/hb/2026/pravenue/m/assets/images/sub/m_unit_84c.jpg",
-    "type": "84C",
     "kind": "평면",
     "alt": ""
    }
@@ -1130,7 +1023,7 @@
   "plans": []
  },
  "https://www.gd3-hoban.co.kr/": {
-  "checked": "2026-12-06",
+  "checked": "2026-12-14",
   "plans": [
    {
     "url": "https://www.gd3-hoban.co.kr/final/assets/images/sub/img_top_plan.png",
@@ -1189,11 +1082,11 @@
   ]
  },
  "https://detre-hangang.co.kr": {
-  "checked": "2026-12-06",
+  "checked": "2026-12-14",
   "plans": []
  },
  "https://gy-thehue.com": {
-  "checked": "2026-12-06",
+  "checked": "2026-12-14",
   "plans": [
    {
     "url": "https://gy-thehue.com/img/main_b/unit2_sofa.png",
@@ -1228,7 +1121,7 @@
   ]
  },
  "https://ws-thehue.com": {
-  "checked": "2026-12-06",
+  "checked": "2026-12-14",
   "plans": [
    {
     "url": "https://ws-thehue.com/home/design/images/new/unit_01_obj.png",
@@ -1549,11 +1442,11 @@
   ]
  },
  "https://용인동일하이빌파크밸리2단지.com": {
-  "checked": "2026-12-06",
+  "checked": "2026-12-14",
   "plans": []
  },
  "https://www.송도대광로제비앙모아엘가.com": {
-  "checked": "2026-12-06",
+  "checked": "2026-12-14",
   "plans": [
    {
     "url": "https://www.xn--o39a6tm6lnwac2o2wd1qixohu5i7fw5cz4o.com/final/assets/images/final/unit_top.webp",

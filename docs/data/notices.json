@@ -1,5 +1,46 @@
 [
  {
+  "id": "sh:rent:314674",
+  "source": "SH",
+  "sector": "공공",
+  "region": "서울",
+  "cat": "임대",
+  "kind": "매입임대",
+  "name": "[청년형] 특화형 매입임대주택(서초구) 입주자 모집 공고(운영기관 : 한지붕 협동조합)",
+  "address": null,
+  "gu": "서초구",
+  "units": null,
+  "dates": {
+   "notice": "2026-12-14"
+  },
+  "dateBasis": "없음",
+  "moveIn": null,
+  "models": [],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [],
+  "targets": [
+   "청년"
+  ],
+  "builder": null,
+  "supplier": "SH공사 매입주택공급부",
+  "tel": null,
+  "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=314674",
+  "homepage": null,
+  "files": [
+   {
+    "name": "[한지붕협동조합]SH특화형 매입임대주택(청년) 입주자 모집 공고문_20261214.pdf",
+    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314674&data_tp=A&file_seq=1"
+   }
+  ],
+  "firstSeen": "2026-12-14",
+  "geo": {
+   "lat": 37.4837,
+   "lng": 127.0324,
+   "precision": "구"
+  }
+ },
+ {
   "id": "lh:2015122300021201",
   "source": "LH",
   "sector": "공공",
@@ -113,8 +154,7 @@
    "lat": 37.32172,
    "lng": 126.83086,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "gh:rent:930",
@@ -149,8 +189,7 @@
    "lat": 37.59359,
    "lng": 127.12979,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "gh:rent:929",
@@ -185,8 +224,7 @@
    "lat": 37.73807,
    "lng": 127.03397,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "gh:rent:928",
@@ -221,8 +259,7 @@
    "lat": 37.65819,
    "lng": 126.83195,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:apt:2026000644:2026000644",
@@ -2007,8 +2044,7 @@
    "lat": 37.63594,
    "lng": 127.21651,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:urbty:2026950102:2026950102",
@@ -2039,16 +2075,22 @@
     "price": 59520
    },
    {
-    "type": "38D",
-    "excl": 38.04,
-    "units": 4,
-    "price": 58999
+    "type": "32E",
+    "excl": 32.84,
+    "units": 1,
+    "price": 57018
    },
    {
     "type": "37F",
     "excl": 37.26,
     "units": 1,
     "price": 58478
+   },
+   {
+    "type": "38D",
+    "excl": 38.04,
+    "units": 4,
+    "price": 58999
    },
    {
     "type": "37B",
@@ -2061,12 +2103,6 @@
     "excl": 36.25,
     "units": 5,
     "price": 59312
-   },
-   {
-    "type": "32E",
-    "excl": 32.84,
-    "units": 1,
-    "price": 57018
    }
   ],
   "priceMin": 57018,
@@ -2854,12 +2890,6 @@
     "price": 139100
    },
    {
-    "type": "84OPA",
-    "excl": 84.95,
-    "units": 2,
-    "price": 139100
-   },
-   {
     "type": "84OB",
     "excl": 84.97,
     "units": 56,
@@ -2876,6 +2906,12 @@
     "excl": 84.73,
     "units": 56,
     "price": 132200
+   },
+   {
+    "type": "84OPA",
+    "excl": 84.95,
+    "units": 2,
+    "price": 139100
    }
   ],
   "priceMin": 132200,
@@ -2949,11 +2985,11 @@
   "moveIn": "2031-02",
   "models": [
    {
-    "type": "186",
-    "excl": 186.9725,
-    "units": 8,
-    "price": 478600,
-    "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_186_plan.png?v=261203zg"
+    "type": "121B",
+    "excl": 121.7587,
+    "units": 284,
+    "price": 183740,
+    "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_121b_plan.png?v=261203zg"
    },
    {
     "type": "121A",
@@ -2963,11 +2999,11 @@
     "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_121a_plan.png?v=261203zg"
    },
    {
-    "type": "121B",
-    "excl": 121.7587,
-    "units": 284,
-    "price": 183740,
-    "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_121b_plan.png?v=261203zg"
+    "type": "186",
+    "excl": 186.9725,
+    "units": 8,
+    "price": 478600,
+    "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_186_plan.png?v=261203zg"
    }
   ],
   "priceMin": 175170,
@@ -4031,8 +4067,7 @@
   "tel": null,
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=855",
   "homepage": null,
-  "firstSeen": "2026-11-28",
-  "stale": true
+  "firstSeen": "2026-11-28"
  },
  {
   "id": "ah:apt:2026000612:2026000612",
@@ -4627,10 +4662,10 @@
     "price": 111130
    },
    {
-    "type": "84OD",
-    "excl": 84.994,
+    "type": "84OE",
+    "excl": 84.9937,
     "units": 44,
-    "price": 107430
+    "price": 104210
    },
    {
     "type": "84OB",
@@ -4639,10 +4674,10 @@
     "price": 105650
    },
    {
-    "type": "84OE",
-    "excl": 84.9937,
+    "type": "84OD",
+    "excl": 84.994,
     "units": 44,
-    "price": 104210
+    "price": 107430
    }
   ],
   "priceMin": 98040,
@@ -5587,8 +5622,7 @@
    "lat": 37.39385,
    "lng": 126.95706,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "lh:2015122300021134",
@@ -6629,36 +6663,6 @@
     "price": 98890
    },
    {
-    "type": "136OA",
-    "excl": 136.8426,
-    "units": 141,
-    "price": 140500
-   },
-   {
-    "type": "136OB",
-    "excl": 136.9776,
-    "units": 141,
-    "price": 139220
-   },
-   {
-    "type": "121OB",
-    "excl": 121.9796,
-    "units": 141,
-    "price": 120690
-   },
-   {
-    "type": "121OA",
-    "excl": 121.9951,
-    "units": 141,
-    "price": 123690
-   },
-   {
-    "type": "105OD",
-    "excl": 105.9949,
-    "units": 47,
-    "price": 104350
-   },
-   {
     "type": "105OB",
     "excl": 105.9997,
     "units": 141,
@@ -6669,6 +6673,36 @@
     "excl": 105.9992,
     "units": 94,
     "price": 99230
+   },
+   {
+    "type": "136OB",
+    "excl": 136.9776,
+    "units": 141,
+    "price": 139220
+   },
+   {
+    "type": "121OA",
+    "excl": 121.9951,
+    "units": 141,
+    "price": 123690
+   },
+   {
+    "type": "121OB",
+    "excl": 121.9796,
+    "units": 141,
+    "price": 120690
+   },
+   {
+    "type": "136OA",
+    "excl": 136.8426,
+    "units": 141,
+    "price": 140500
+   },
+   {
+    "type": "105OD",
+    "excl": 105.9949,
+    "units": 47,
+    "price": 104350
    }
   ],
   "priceMin": 98890,
@@ -7629,16 +7663,16 @@
     "price": 75800
    },
    {
-    "type": "NEO84B",
-    "excl": 84.9212,
-    "units": 74,
-    "price": 73500
-   },
-   {
     "type": "NEO84C",
     "excl": 84.9584,
     "units": 148,
     "price": 75000
+   },
+   {
+    "type": "NEO84B",
+    "excl": 84.9212,
+    "units": 74,
+    "price": 73500
    }
   ],
   "priceMin": 73500,
@@ -8371,78 +8405,6 @@
     "type": null,
     "kind": "평면",
     "alt": ""
-   },
-   {
-    "url": "https://www.prugio.com/hb/2026/pravenue/assets/images/sub/unit_60a.jpg",
-    "type": "60A",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.prugio.com/hb/2026/pravenue/m/assets/images/sub/m_unit_60a.jpg",
-    "type": "60A",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.prugio.com/hb/2026/pravenue/assets/images/sub/unit_60b.jpg",
-    "type": "60B",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.prugio.com/hb/2026/pravenue/m/assets/images/sub/m_unit_60b.jpg",
-    "type": "60B",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.prugio.com/hb/2026/pravenue/assets/images/sub/unit_60c.jpg",
-    "type": "60C",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.prugio.com/hb/2026/pravenue/m/assets/images/sub/m_unit_60c.jpg",
-    "type": "60C",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.prugio.com/hb/2026/pravenue/assets/images/sub/unit_84a.jpg",
-    "type": "84A",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.prugio.com/hb/2026/pravenue/m/assets/images/sub/m_unit_84a.jpg",
-    "type": "84A",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.prugio.com/hb/2026/pravenue/assets/images/sub/unit_84b.jpg",
-    "type": "84B",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.prugio.com/hb/2026/pravenue/m/assets/images/sub/m_unit_84b.jpg",
-    "type": "84B",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.prugio.com/hb/2026/pravenue/assets/images/sub/unit_84c.jpg",
-    "type": "84C",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.prugio.com/hb/2026/pravenue/m/assets/images/sub/m_unit_84c.jpg",
-    "type": "84C",
-    "kind": "평면",
-    "alt": ""
    }
   ]
  },
@@ -8747,8 +8709,7 @@
   "tel": null,
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=852",
   "homepage": null,
-  "firstSeen": "2026-11-14",
-  "stale": true
+  "firstSeen": "2026-11-14"
  },
  {
   "id": "ah:apt:2026000560:2026000560",
@@ -9037,10 +8998,23 @@
   "moveIn": "2029-02",
   "models": [
    {
+    "type": "20OA",
+    "excl": 20.158,
+    "units": 12,
+    "price": 17800
+   },
+   {
     "type": "41OA",
     "excl": 41.513,
     "units": 26,
     "price": 36800
+   },
+   {
+    "type": "59OB",
+    "excl": 59.914,
+    "units": 2,
+    "price": 54800,
+    "plan": "https://jh-raon.com/assets/images/sub/261113_unit_59.jpg"
    },
    {
     "type": "59OA",
@@ -9054,19 +9028,6 @@
     "excl": 41.513,
     "units": 2,
     "price": 37200
-   },
-   {
-    "type": "59OB",
-    "excl": 59.914,
-    "units": 2,
-    "price": 54800,
-    "plan": "https://jh-raon.com/assets/images/sub/261113_unit_59.jpg"
-   },
-   {
-    "type": "20OA",
-    "excl": 20.158,
-    "units": 12,
-    "price": 17800
    }
   ],
   "priceMin": 17800,
@@ -9475,30 +9436,6 @@
   "moveIn": "2028-05",
   "models": [
    {
-    "type": "34",
-    "excl": 34.194,
-    "units": 2,
-    "price": 49420
-   },
-   {
-    "type": "59A",
-    "excl": 59.945,
-    "units": 2,
-    "price": 86700
-   },
-   {
-    "type": "59B",
-    "excl": 59.989,
-    "units": 1,
-    "price": 95460
-   },
-   {
-    "type": "19A",
-    "excl": 19.891,
-    "units": 2,
-    "price": 30510
-   },
-   {
     "type": "19B",
     "excl": 19.891,
     "units": 1,
@@ -9515,6 +9452,30 @@
     "excl": 24.771,
     "units": 1,
     "price": 37360
+   },
+   {
+    "type": "19A",
+    "excl": 19.891,
+    "units": 2,
+    "price": 30510
+   },
+   {
+    "type": "34",
+    "excl": 34.194,
+    "units": 2,
+    "price": 49420
+   },
+   {
+    "type": "59A",
+    "excl": 59.945,
+    "units": 2,
+    "price": 86700
+   },
+   {
+    "type": "59B",
+    "excl": 59.989,
+    "units": 1,
+    "price": 95460
    },
    {
     "type": "29",
@@ -11448,241 +11409,6 @@
   }
  },
  {
-  "id": "ah:apt:2026000518:2026000518",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "아파트",
-  "name": "GTX운정중앙역 시티프라디움 4단지(후속사업)",
-  "address": "경기도 파주시 파주운정3지구 주상복합 4블록(경기도 파주시 동패동 400-7번지 일원)",
-  "region": "경기",
-  "gu": "파주시",
-  "units": 358,
-  "dates": {
-   "notice": "2026-10-23",
-   "start": "2026-11-02",
-   "end": "2026-11-04",
-   "special_start": "2026-11-02",
-   "special_end": "2026-11-02",
-   "rank1_start": "2026-11-03",
-   "rank1_end": "2026-11-03",
-   "rank2_start": "2026-11-04",
-   "rank2_end": "2026-11-04",
-   "winner": "2026-11-11",
-   "contract_start": "2026-11-25",
-   "contract_end": "2026-11-29"
-  },
-  "dateBasis": "api",
-  "moveIn": "2030-07",
-  "models": [
-   {
-    "type": "60",
-    "area": 84.8223,
-    "excl": 60.0,
-    "units": 33,
-    "special": 59,
-    "price": 60100,
-    "plan": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-60-20261028.webp"
-   },
-   {
-    "type": "84",
-    "area": 114.9317,
-    "excl": 84.0,
-    "units": 95,
-    "special": 171,
-    "price": 81400,
-    "plan": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-84a-20261028.webp"
-   }
-  ],
-  "priceMin": 60100,
-  "priceMax": 81400,
-  "tags": [
-   "분양가상한제",
-   "대규모택지"
-  ],
-  "targets": [],
-  "builder": "주식회사 시티건설, 주식회사 시티, 주식회사 시티종합건설",
-  "supplier": "(주)넥스트건설",
-  "tel": "18996995",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000518&pblancNo=2026000518",
-  "homepage": "https://www.gtx운정중앙역시티프라디움.com",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000518&pblancNo=2026000518&atchmnflSeqNo=1999325&atchmnflSn=5"
-   }
-  ],
-  "firstSeen": "2026-10-24",
-  "geo": {
-   "lat": 37.7599,
-   "lng": 126.78015,
-   "precision": "구"
-  },
-  "homePlans": [
-   {
-    "url": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-60-20261028.webp",
-    "type": "60",
-    "kind": "평면",
-    "alt": "60㎡ 확장기본형 평면 및 3·4단지 면적"
-   },
-   {
-    "url": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-84a-20261028.webp",
-    "type": "84A",
-    "kind": "평면",
-    "alt": "84A 확장기본형 평면 및 3·4단지 면적"
-   },
-   {
-    "url": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-84b-20261028.webp",
-    "type": "84B",
-    "kind": "평면",
-    "alt": "84B 확장기본형 평면 및 면적"
-   },
-   {
-    "url": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-88-20261028.webp",
-    "type": "88",
-    "kind": "평면",
-    "alt": "88㎡ 확장기본형 평면 및 면적"
-   },
-   {
-    "url": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-115-20261028.webp",
-    "type": "115",
-    "kind": "평면",
-    "alt": "115㎡ 확장기본형 평면 및 면적"
-   }
-  ]
- },
- {
-  "id": "ah:apt:2026000517:2026000517",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "아파트",
-  "name": "GTX운정중앙역 시티프라디움 3단지(후속사업)",
-  "address": "경기도 파주시 파주운정3지구 주상복합 3블록(경기도 파주시 동패동 1673번지 일원)",
-  "region": "경기",
-  "gu": "파주시",
-  "units": 337,
-  "dates": {
-   "notice": "2026-10-23",
-   "start": "2026-11-02",
-   "end": "2026-11-04",
-   "special_start": "2026-11-02",
-   "special_end": "2026-11-02",
-   "rank1_start": "2026-11-03",
-   "rank1_end": "2026-11-03",
-   "rank2_start": "2026-11-04",
-   "rank2_end": "2026-11-04",
-   "winner": "2026-11-10",
-   "contract_start": "2026-11-25",
-   "contract_end": "2026-11-29"
-  },
-  "dateBasis": "api",
-  "moveIn": "2030-07",
-  "models": [
-   {
-    "type": "60",
-    "area": 83.0332,
-    "excl": 60.0,
-    "units": 12,
-    "special": 21,
-    "price": 58900,
-    "plan": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-60-20261028.webp"
-   },
-   {
-    "type": "84",
-    "area": 112.4399,
-    "excl": 84.0,
-    "units": 29,
-    "special": 48,
-    "price": 79800,
-    "plan": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-84a-20261028.webp"
-   },
-   {
-    "type": "84",
-    "area": 114.2095,
-    "excl": 84.0,
-    "units": 31,
-    "special": 55,
-    "price": 79400,
-    "plan": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-84a-20261028.webp"
-   },
-   {
-    "type": "88",
-    "area": 116.828,
-    "excl": 88.0,
-    "units": 55,
-    "special": 7,
-    "price": 84100,
-    "plan": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-88-20261028.webp"
-   },
-   {
-    "type": "115",
-    "area": 151.5064,
-    "excl": 115.0,
-    "units": 69,
-    "special": 10,
-    "price": 99400,
-    "plan": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-115-20261028.webp"
-   }
-  ],
-  "priceMin": 58900,
-  "priceMax": 99400,
-  "tags": [
-   "분양가상한제",
-   "대규모택지"
-  ],
-  "targets": [],
-  "builder": "주식회사 시티건설, 주식회사 시티, 주식회사 시티종합건설",
-  "supplier": "(주)넥스트건설",
-  "tel": "18996995",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000517&pblancNo=2026000517",
-  "homepage": "https://www.gtx운정중앙역시티프라디움.com",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000517&pblancNo=2026000517&atchmnflSeqNo=2001261&atchmnflSn=6"
-   }
-  ],
-  "firstSeen": "2026-10-24",
-  "geo": {
-   "lat": 37.7599,
-   "lng": 126.78015,
-   "precision": "구"
-  },
-  "homePlans": [
-   {
-    "url": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-60-20261028.webp",
-    "type": "60",
-    "kind": "평면",
-    "alt": "60㎡ 확장기본형 평면 및 3·4단지 면적"
-   },
-   {
-    "url": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-84a-20261028.webp",
-    "type": "84A",
-    "kind": "평면",
-    "alt": "84A 확장기본형 평면 및 3·4단지 면적"
-   },
-   {
-    "url": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-84b-20261028.webp",
-    "type": "84B",
-    "kind": "평면",
-    "alt": "84B 확장기본형 평면 및 면적"
-   },
-   {
-    "url": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-88-20261028.webp",
-    "type": "88",
-    "kind": "평면",
-    "alt": "88㎡ 확장기본형 평면 및 면적"
-   },
-   {
-    "url": "https://xn--gtx-k74mh0hgtyn8d37ae1cudt6noxdy02c2cg.com/assets/images/final-20261028/unit-115-20261028.webp",
-    "type": "115",
-    "kind": "평면",
-    "alt": "115㎡ 확장기본형 평면 및 면적"
-   }
-  ]
- },
- {
   "id": "ih:rent:4469",
   "source": "iH",
   "sector": "공공",
@@ -12098,8 +11824,7 @@
   "tel": null,
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=823",
   "homepage": null,
-  "firstSeen": "2026-10-13",
-  "stale": true
+  "firstSeen": "2026-10-13"
  },
  {
   "id": "sh:rent:310653",
