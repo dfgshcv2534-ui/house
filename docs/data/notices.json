@@ -1,5 +1,49 @@
 [
  {
+  "id": "sh:rent:314905",
+  "source": "SH",
+  "sector": "공공",
+  "region": "서울",
+  "cat": "임대",
+  "kind": "매입임대",
+  "name": "[청년형] 특화형 매입임대주택 입주자 모집 공고(운영기관 : 백암복지재단)",
+  "address": null,
+  "gu": null,
+  "units": null,
+  "dates": {
+   "notice": "2026-12-15"
+  },
+  "dateBasis": "없음",
+  "moveIn": null,
+  "models": [],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [],
+  "targets": [
+   "청년"
+  ],
+  "builder": null,
+  "supplier": "SH공사 매입주택공급부",
+  "tel": null,
+  "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=314905",
+  "homepage": null,
+  "files": [
+   {
+    "name": "[백암복지재단]SH특화형 매입임대주택(청년) 입주자 모집 공고문_20261215.pdf",
+    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314905&data_tp=A&file_seq=1"
+   },
+   {
+    "name": "[붙임1] 백암복지재단 장학관(특화형 매입임대주택) 소개.pdf",
+    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314905&data_tp=A&file_seq=2"
+   },
+   {
+    "name": "[붙임2] 백암복지재단 주거지원장학생 신청 서류.pdf",
+    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314905&data_tp=A&file_seq=3"
+   }
+  ],
+  "firstSeen": "2026-12-15"
+ },
+ {
   "id": "sh:rent:314821",
   "source": "SH",
   "sector": "공공",
@@ -206,8 +250,7 @@
    "lat": 37.32172,
    "lng": 126.83086,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "gh:rent:930",
@@ -242,8 +285,7 @@
    "lat": 37.59359,
    "lng": 127.12979,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "gh:rent:929",
@@ -278,8 +320,7 @@
    "lat": 37.73807,
    "lng": 127.03397,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "gh:rent:928",
@@ -314,8 +355,7 @@
    "lat": 37.65819,
    "lng": 126.83195,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:apt:2026000644:2026000644",
@@ -2080,10 +2120,10 @@
   "units": null,
   "dates": {
    "notice": "2026-12-04",
-   "end": "2026-12-17"
+   "end": "2026-12-14"
   },
   "dateBasis": "api",
-  "statusHint": "공고중",
+  "statusHint": "접수마감",
   "moveIn": null,
   "models": [],
   "priceMin": null,
@@ -2100,8 +2140,7 @@
    "lat": 37.63594,
    "lng": 127.21651,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:urbty:2026950102:2026950102",
@@ -2132,22 +2171,16 @@
     "price": 59520
    },
    {
-    "type": "32E",
-    "excl": 32.84,
-    "units": 1,
-    "price": 57018
+    "type": "38D",
+    "excl": 38.04,
+    "units": 4,
+    "price": 58999
    },
    {
     "type": "37F",
     "excl": 37.26,
     "units": 1,
     "price": 58478
-   },
-   {
-    "type": "38D",
-    "excl": 38.04,
-    "units": 4,
-    "price": 58999
    },
    {
     "type": "37B",
@@ -2160,6 +2193,12 @@
     "excl": 36.25,
     "units": 5,
     "price": 59312
+   },
+   {
+    "type": "32E",
+    "excl": 32.84,
+    "units": 1,
+    "price": 57018
    }
   ],
   "priceMin": 57018,
@@ -2947,6 +2986,12 @@
     "price": 139100
    },
    {
+    "type": "84OPA",
+    "excl": 84.95,
+    "units": 2,
+    "price": 139100
+   },
+   {
     "type": "84OB",
     "excl": 84.97,
     "units": 56,
@@ -2963,12 +3008,6 @@
     "excl": 84.73,
     "units": 56,
     "price": 132200
-   },
-   {
-    "type": "84OPA",
-    "excl": 84.95,
-    "units": 2,
-    "price": 139100
    }
   ],
   "priceMin": 132200,
@@ -3042,11 +3081,11 @@
   "moveIn": "2031-02",
   "models": [
    {
-    "type": "121B",
-    "excl": 121.7587,
-    "units": 284,
-    "price": 183740,
-    "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_121b_plan.png?v=261203zg"
+    "type": "186",
+    "excl": 186.9725,
+    "units": 8,
+    "price": 478600,
+    "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_186_plan.png?v=261203zg"
    },
    {
     "type": "121A",
@@ -3056,11 +3095,11 @@
     "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_121a_plan.png?v=261203zg"
    },
    {
-    "type": "186",
-    "excl": 186.9725,
-    "units": 8,
-    "price": 478600,
-    "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_186_plan.png?v=261203zg"
+    "type": "121B",
+    "excl": 121.7587,
+    "units": 284,
+    "price": 183740,
+    "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_121b_plan.png?v=261203zg"
    }
   ],
   "priceMin": 175170,
@@ -4124,8 +4163,7 @@
   "tel": null,
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=855",
   "homepage": null,
-  "firstSeen": "2026-11-28",
-  "stale": true
+  "firstSeen": "2026-11-28"
  },
  {
   "id": "ah:apt:2026000612:2026000612",
@@ -5680,8 +5718,7 @@
    "lat": 37.39385,
    "lng": 126.95706,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "lh:2015122300021134",
@@ -6855,75 +6892,6 @@
   ]
  },
  {
-  "id": "ah:opt:2026940264:2026940264",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "임의공급",
-  "name": "용인 고림 동문 디 이스트",
-  "address": "경기도 용인시 처인구 고림동 620번지 일원",
-  "region": "경기",
-  "gu": "용인시",
-  "units": 23,
-  "dates": {
-   "notice": "2026-11-20",
-   "start": "2026-11-24",
-   "end": "2026-11-24",
-   "winner": "2026-11-27",
-   "contract_start": "2026-11-30",
-   "contract_end": "2026-11-30"
-  },
-  "dateBasis": "api",
-  "moveIn": "2028-10",
-  "models": [
-   {
-    "type": "75A",
-    "excl": 75.0,
-    "units": 9,
-    "price": 67770
-   },
-   {
-    "type": "75B",
-    "excl": 75.0,
-    "units": 4,
-    "price": 66930
-   },
-   {
-    "type": "84A",
-    "excl": 84.0,
-    "units": 6,
-    "price": 71570
-   },
-   {
-    "type": "84B",
-    "excl": 84.0,
-    "units": 4,
-    "price": 70570
-   }
-  ],
-  "priceMin": 66930,
-  "priceMax": 71570,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "신영부동산신탁 주식회사",
-  "tel": "0312760525",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940264&pblancNo=2026940264",
-  "homepage": "http://yongin-dmapt.co.kr",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026940264&pblancNo=2026940264&atchmnflSeqNo=2022302&atchmnflSn=2"
-   }
-  ],
-  "firstSeen": "2026-11-21",
-  "geo": {
-   "lat": 37.24755,
-   "lng": 127.22553,
-   "precision": "동"
-  }
- },
- {
   "id": "ah:opt:2026940258:2026940258",
   "source": "청약홈",
   "sector": "민간",
@@ -7029,7 +6997,7 @@
     "units": 4,
     "special": 5,
     "price": 55932,
-    "plan": "https://www.xn--s22bi8ec7buzab60f.com/common/img/59a.png?v=1796578566255"
+    "plan": "https://www.xn--s22bi8ec7buzab60f.com/common/img/59a.png?v=1797313735415"
    },
    {
     "type": "59B",
@@ -7103,7 +7071,7 @@
   },
   "homePlans": [
    {
-    "url": "https://www.xn--s22bi8ec7buzab60f.com/common/img/59a.png?v=1796578566255",
+    "url": "https://www.xn--s22bi8ec7buzab60f.com/common/img/59a.png?v=1797313735415",
     "type": "59A",
     "kind": "평면",
     "alt": "59A 타입 평면도"
@@ -8768,8 +8736,7 @@
   "tel": null,
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=852",
   "homepage": null,
-  "firstSeen": "2026-11-14",
-  "stale": true
+  "firstSeen": "2026-11-14"
  },
  {
   "id": "ah:apt:2026000560:2026000560",
@@ -9496,6 +9463,12 @@
   "moveIn": "2028-05",
   "models": [
    {
+    "type": "19A",
+    "excl": 19.891,
+    "units": 2,
+    "price": 30510
+   },
+   {
     "type": "19B",
     "excl": 19.891,
     "units": 1,
@@ -9508,16 +9481,16 @@
     "price": 38130
    },
    {
-    "type": "24B",
-    "excl": 24.771,
+    "type": "59B",
+    "excl": 59.989,
     "units": 1,
-    "price": 37360
+    "price": 95460
    },
    {
-    "type": "19A",
-    "excl": 19.891,
-    "units": 2,
-    "price": 30510
+    "type": "29",
+    "excl": 29.036,
+    "units": 1,
+    "price": 45590
    },
    {
     "type": "34",
@@ -9532,16 +9505,10 @@
     "price": 86700
    },
    {
-    "type": "59B",
-    "excl": 59.989,
+    "type": "24B",
+    "excl": 24.771,
     "units": 1,
-    "price": 95460
-   },
-   {
-    "type": "29",
-    "excl": 29.036,
-    "units": 1,
-    "price": 45590
+    "price": 37360
    }
   ],
   "priceMin": 29300,
@@ -11051,87 +11018,6 @@
   ]
  },
  {
-  "id": "ah:apt:2026000525:2026000525",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "아파트",
-  "name": "엘리프 시흥 더프라임",
-  "address": "경기도 시흥시 거모동 시흥거모지구 B-5블록",
-  "region": "경기",
-  "gu": "시흥시",
-  "units": 304,
-  "dates": {
-   "notice": "2026-10-29",
-   "start": "2026-11-09",
-   "end": "2026-11-11",
-   "special_start": "2026-11-09",
-   "special_end": "2026-11-09",
-   "rank1_start": "2026-11-10",
-   "rank1_end": "2026-11-10",
-   "rank2_start": "2026-11-11",
-   "rank2_end": "2026-11-11",
-   "winner": "2026-11-17",
-   "contract_start": "2026-11-28",
-   "contract_end": "2026-11-30"
-  },
-  "dateBasis": "api",
-  "moveIn": "2029-08",
-  "models": [
-   {
-    "type": "84A",
-    "area": 109.1983,
-    "excl": 84.0,
-    "units": 95,
-    "special": 164,
-    "price": 59930
-   },
-   {
-    "type": "84B",
-    "area": 109.154,
-    "excl": 84.0,
-    "units": 19,
-    "special": 26,
-    "price": 59910,
-    "plan": "plans/ah_apt_2026000525_2026000525-p39.jpg"
-   }
-  ],
-  "priceMin": 59910,
-  "priceMax": 59930,
-  "tags": [
-   "분양가상한제",
-   "공공주택지구",
-   "대규모택지"
-  ],
-  "targets": [],
-  "builder": "계룡건설산업(주)",
-  "supplier": "시흥거모피에프브이(주)",
-  "tel": "16441966",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000525&pblancNo=2026000525",
-  "homepage": "https://www.엘리프시흥더프라임.com",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000525&pblancNo=2026000525&atchmnflSeqNo=2006172&atchmnflSn=6"
-   }
-  ],
-  "firstSeen": "2026-10-30",
-  "geo": {
-   "lat": 37.3553,
-   "lng": 126.77519,
-   "precision": "동"
-  },
-  "planPages": [
-   {
-    "page": 39,
-    "url": "plans/ah_apt_2026000525_2026000525-p39.jpg",
-    "types": [
-     "84B"
-    ]
-   }
-  ]
- },
- {
   "id": "ah:apt:2026000499:2026000499",
   "source": "청약홈",
   "sector": "민간",
@@ -11884,8 +11770,7 @@
   "tel": null,
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=823",
   "homepage": null,
-  "firstSeen": "2026-10-13",
-  "stale": true
+  "firstSeen": "2026-10-13"
  },
  {
   "id": "sh:rent:310653",
