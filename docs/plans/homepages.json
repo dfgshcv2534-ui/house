@@ -156,71 +156,6 @@
    }
   ]
  },
- "https://jije.forena.co.kr/": {
-  "checked": "2026-12-12",
-  "plans": [
-   {
-    "url": "https://jije.forena.co.kr/img/main/type_thumb_5.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jije.forena.co.kr/img/main/type_thumb_1.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jije.forena.co.kr/img/main/type_thumb_2.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jije.forena.co.kr/img/main/type_thumb_3.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jije.forena.co.kr/img/main/type_thumb_4.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jije.forena.co.kr/img/sub/unit01.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jije.forena.co.kr/img/sub/unit02.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jije.forena.co.kr/img/sub/unit03.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jije.forena.co.kr/img/sub/unit04.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jije.forena.co.kr/img/sub/unit05.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   }
-  ]
- },
  "https://www.gy-bando.com": {
   "checked": "2026-12-12",
   "plans": []
@@ -305,10 +240,6 @@
   "plans": []
  },
  "https://www.i-sh.co.kr/main/index.do": {
-  "checked": "2026-12-13",
-  "plans": []
- },
- "https://www.xi.co.kr/sangokxi": {
   "checked": "2026-12-13",
   "plans": []
  },
@@ -814,7 +745,7 @@
   "plans": []
  },
  "https://www.해링턴플레이스문래.com": {
-  "checked": "2026-12-08",
+  "checked": "2026-12-16",
   "plans": [
    {
     "url": "https://www.xn--hj2b8hr9b52bo7rgihfns6hhx0a.com/assets/images/main/unit-obj.png",
@@ -861,8 +792,14 @@
   ]
  },
  "https://brand.hldni.com/gyeonghuigung/": {
-  "checked": "2026-12-08",
+  "checked": "2026-12-16",
   "plans": [
+   {
+    "url": "https://brand.hldni.com/gyeonghuigung/upload/20261210171645_URr8x3.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": "전타입1순위마감(정당계약)"
+   },
    {
     "url": "https://brand.hldni.com/gyeonghuigung/image/main/unit_tit.png",
     "type": null,

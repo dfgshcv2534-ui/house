@@ -149,7 +149,7 @@
   "units": 401,
   "dates": {
    "notice": "2026-12-11",
-   "end": "2026-12-16",
+   "end": "2026-12-15",
    "start": "2026-12-15",
    "winner": "2027-05-07",
    "contract_start": "2027-05-08",
@@ -427,13 +427,18 @@
    {
     "label": "LH 공고",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061230&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+   },
+   {
+    "label": "LH 공고",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061230&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
    }
   ],
   "geo": {
    "lat": 37.3553,
    "lng": 126.77519,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000635:2026000635",
@@ -613,7 +618,8 @@
     "kind": "평면",
     "alt": "에피트 시흥 은계 59㎡C"
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:apt:2026000610:2026000610",
@@ -786,7 +792,8 @@
     "kind": "평면",
     "alt": "104㎡ 평면 : 총 20세대 중 일반분양 16세대, 주거전용면적 104"
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "lh:2015122300021192",
@@ -1317,7 +1324,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:opt:2026940273:2026940273",
@@ -1691,7 +1699,8 @@
     "kind": "입체",
     "alt": "84㎡ 확장기본형 평면도"
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:opt:2026940269:2026940269",
@@ -1904,7 +1913,8 @@
     "kind": "평면",
     "alt": "103㎡B 평면 및 라이프업 옵션 안내"
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910320:2026910320",
@@ -1956,7 +1966,8 @@
    "lat": 36.9925,
    "lng": 127.11272,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "sh:rent:314237",
@@ -2307,7 +2318,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910310:2026910310",
@@ -2366,7 +2378,8 @@
    "lat": 37.55679,
    "lng": 126.75714,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910309:2026910309",
@@ -2425,7 +2438,8 @@
    "lat": 37.55679,
    "lng": 126.75714,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000621:2026000621",
@@ -2504,13 +2518,18 @@
    {
     "label": "LH 공고",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061233&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+   },
+   {
+    "label": "LH 공고",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061233&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
    }
   ],
   "geo": {
    "lat": 37.73143,
    "lng": 127.10433,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000617:2026000617",
@@ -2589,13 +2608,18 @@
    {
     "label": "LH 공고",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061232&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+   },
+   {
+    "label": "LH 공고",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061232&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
    }
   ],
   "geo": {
    "lat": 37.73143,
    "lng": 127.10433,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000595:2026000595",
@@ -2755,7 +2779,8 @@
     "kind": "평면",
     "alt": "84㎡ 평면도"
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "lh:2015122300021163",
@@ -3056,7 +3081,8 @@
     "kind": "평면",
     "alt": "84OPB 타입 평면도 - 침실 3개, 거실, 주방/식당, 욕실 2개, "
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:urbty:2026950100:2026950100",
@@ -3160,7 +3186,8 @@
     "kind": "평면",
     "alt": "186㎡ 동·호수 위치"
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:apt:2026000619:2026000619",
@@ -3241,7 +3268,8 @@
    "lat": 37.23549,
    "lng": 127.27986,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000547:2026000547",
@@ -3351,7 +3379,8 @@
     "url": "plans/ah_apt_2026000547_2026000547-p55.jpg",
     "types": []
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:remndr:2026930049:2026930049",
@@ -3406,7 +3435,8 @@
    "lat": 37.37989,
    "lng": 126.80323,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910313:2026910313",
@@ -3481,7 +3511,8 @@
     "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910313&pblancNo=2026910313&atchmnflSeqNo=2039044&atchmnflSn=1"
    }
   ],
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-03",
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910312:2026910312",
@@ -3549,7 +3580,8 @@
     "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910312&pblancNo=2026910312&atchmnflSeqNo=2039045&atchmnflSn=2"
    }
   ],
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-03",
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910308:2026910308",
@@ -3601,7 +3633,8 @@
    "lat": 37.13246,
    "lng": 126.92033,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000618:2026000618",
@@ -3687,7 +3720,8 @@
    "lat": 37.31948,
    "lng": 126.95704,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "sh:rent:314150",
@@ -4248,7 +4282,8 @@
    "lat": 37.16651,
    "lng": 127.31338,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000574:2026000574",
@@ -4438,7 +4473,8 @@
     "kind": "평면",
     "alt": "84㎡E 평면도"
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "lh:2015122300021149",
@@ -4942,7 +4978,8 @@
     "kind": "평면",
     "alt": "비데"
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:remndr:2026930047:2026930047",
@@ -4997,7 +5034,8 @@
    "lat": 37.58821,
    "lng": 127.04625,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910311:2026910311",
@@ -5094,7 +5132,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:apt:2026000611:2026000611",
@@ -5212,13 +5251,18 @@
    {
     "label": "LH 공고",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061217&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+   },
+   {
+    "label": "LH 공고",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061217&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
    }
   ],
   "geo": {
    "lat": 37.20721,
    "lng": 127.04199,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "sh:rent:313843",
@@ -5925,238 +5969,6 @@
   }
  },
  {
-  "id": "lh:2015122300021131",
-  "source": "LH",
-  "sector": "공공",
-  "region": "서울",
-  "cat": "임대",
-  "kind": "행복주택",
-  "name": "서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고",
-  "address": "서울특별시 강동구 천호동",
-  "gu": "강동구",
-  "units": 2044,
-  "dates": {
-   "notice": "2026-11-23",
-   "end": "2026-12-01",
-   "start": "2026-11-30",
-   "winner": "2027-03-26"
-  },
-  "dateBasis": "api",
-  "moveIn": null,
-  "models": [
-   {
-    "type": "36B(청년, 신혼부부, 한부모가족)",
-    "area": 66.2005,
-    "excl": 36.33,
-    "units": 7
-   },
-   {
-    "type": "14A(대학생/청년)",
-    "area": 23.009,
-    "excl": 14.69,
-    "units": 420
-   },
-   {
-    "type": "26A(주거급여수급자)",
-    "area": 40.4612,
-    "excl": 26.54,
-    "units": 86
-   },
-   {
-    "type": "36A,B(청년, 신혼부부·한부모가족)",
-    "area": 55.1753,
-    "excl": 36.6,
-    "units": 120
-   },
-   {
-    "type": "44A(신혼부부·한부모가족)",
-    "area": 67.5198,
-    "excl": 44.89,
-    "units": 120
-   },
-   {
-    "type": "14A(대학생/청년)",
-    "area": 22.0083,
-    "excl": 14.69,
-    "units": 276
-   },
-   {
-    "type": "26A(청년)",
-    "area": 39.7619,
-    "excl": 26.54,
-    "units": 102
-   },
-   {
-    "type": "26B(고령자-주거약자)",
-    "area": 39.7619,
-    "excl": 26.54,
-    "units": 108
-   },
-   {
-    "type": "36A(청년, 신혼부부, 한부모가족)",
-    "area": 55.1932,
-    "excl": 36.84,
-    "units": 350
-   },
-   {
-    "type": "36B(청년, 신혼부부, 한부모가족)",
-    "area": 54.8336,
-    "excl": 36.6,
-    "units": 62
-   },
-   {
-    "type": "44A(신혼부부, 한부모가족)",
-    "area": 67.2536,
-    "excl": 44.89,
-    "units": 132
-   },
-   {
-    "type": "44C(신혼부부, 한부모가족)",
-    "area": 66.909,
-    "excl": 44.66,
-    "units": 24
-   },
-   {
-    "type": "26형(신혼부부)",
-    "area": 40.3906,
-    "excl": 26.21,
-    "units": 12
-   },
-   {
-    "type": "41형(신혼부부)",
-    "area": 62.8687,
-    "excl": 41.39,
-    "units": 8
-   }
-  ],
-  "priceMin": null,
-  "priceMax": null,
-  "tags": [
-   "정정공고",
-   "개별난방"
-  ],
-  "targets": [],
-  "builder": null,
-  "supplier": "LH",
-  "tel": null,
-  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021131&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-  "homepage": null,
-  "area": "16.25~36.89㎡",
-  "files": [
-   {
-    "name": "LH수서1(수서역세권A1BL)행복주택팸플릿.pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69535341"
-   },
-   {
-    "name": "LH수서2(수서역세권A2BL)행복주택팸플릿.pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69535343"
-   },
-   {
-    "name": "★(정정공고)서울삼전,강동천호,LH수서1,LH수서2,행복주택예비입주자모집공고(2026.11.19).hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547448"
-   },
-   {
-    "name": "★(정정공고)서울삼전,강동천호,LH수서1,LH수서2,행복주택예비입주자모집공고(2026.11.19).pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69547465"
-   },
-   {
-    "name": "강동천호행복주택팸플릿.pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69535345"
-   },
-   {
-    "name": "서울삼전행복주택_조감도및평면도.pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69535348"
-   },
-   {
-    "name": "행복주택제출서류.zip",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69535938"
-   }
-  ],
-  "images": [
-   {
-    "label": "강동천호행복주택교통망도",
-    "name": "강동천호행복주택교통망도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54898465"
-   },
-   {
-    "label": "강동천호행복주택조감도",
-    "name": "강동천호행복주택조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54898466"
-   },
-   {
-    "label": "강동천호행복주택_단지배치도",
-    "name": "강동천호행복주택_단지배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54898467"
-   },
-   {
-    "label": "강동천호행복주택동호배치도",
-    "name": "강동천호행복주택동호배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54898468"
-   },
-   {
-    "label": "강동천호행복주택투시도-저용량",
-    "name": "강동천호행복주택투시도-저용량.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54898756"
-   },
-   {
-    "label": "수서역세권A1BL행복주택단지조감도",
-    "name": "수서역세권A1BL행복주택단지조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=42298342"
-   },
-   {
-    "label": "수서역세권A1BL행복주택단지배치도",
-    "name": "수서역세권A1BL행복주택단지배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=42298343"
-   },
-   {
-    "label": "수서역세권동호배치도",
-    "name": "수서역세권동호배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=50002011"
-   },
-   {
-    "label": "지역조감도",
-    "name": "지역조감도.JPG",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=46440653"
-   },
-   {
-    "label": "2021.11.26서울수서조감도",
-    "name": "2021.11.26서울수서조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=46440617"
-   },
-   {
-    "label": "211129수서A2단지배치도",
-    "name": "211129수서A2단지배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=46440619"
-   },
-   {
-    "label": "211129수서역세권동호배치도",
-    "name": "211129수서역세권동호배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=46440620"
-   },
-   {
-    "label": "2021.11.26서울수서투시도",
-    "name": "2021.11.26서울수서투시도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=46440618"
-   },
-   {
-    "label": "지역조감도",
-    "name": "지역조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=32090973"
-   },
-   {
-    "label": "단지조감도",
-    "name": "단지조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=32090974"
-   }
-  ],
-  "firstSeen": "2026-11-24",
-  "geo": {
-   "lat": 37.54294,
-   "lng": 127.12733,
-   "precision": "주소"
-  }
- },
- {
   "id": "ah:remndr:2026930048:2026930048",
   "source": "청약홈",
   "sector": "민간",
@@ -6209,7 +6021,8 @@
    "lat": 37.18391,
    "lng": 127.14197,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910305:2026910305",
@@ -6261,7 +6074,8 @@
    "lat": 37.42016,
    "lng": 127.12621,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910304:2026910304",
@@ -6379,7 +6193,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910303:2026910303",
@@ -6438,7 +6253,8 @@
    "lat": 37.19947,
    "lng": 126.83126,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910302:2026910302",
@@ -6497,7 +6313,8 @@
    "lat": 37.27355,
    "lng": 127.05915,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910301:2026910301",
@@ -6556,7 +6373,8 @@
    "lat": 37.2764,
    "lng": 127.46016,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:pvtrent:2026850057:2026850057",
@@ -6889,7 +6707,8 @@
     "kind": "평면",
     "alt": "103㎡B 평면 및 라이프업 옵션 안내"
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:opt:2026940258:2026940258",
@@ -7088,7 +6907,8 @@
     "kind": "평면",
     "alt": "59A 타입 기본형 입체 평면도"
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "sh:rent:313610",
@@ -7722,7 +7542,8 @@
    "lat": 37.32169,
    "lng": 126.84957,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910307:2026910307",
@@ -7830,101 +7651,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
- },
- {
-  "id": "ah:remndr:2026910300:2026910300",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "무순위·잔여세대",
-  "name": "산곡역자이힐스테이트앤하늘채",
-  "address": "인천광역시 부평구 산곡동 10번지 일원(산곡6 주택재개발정비사업)",
-  "region": "인천",
-  "gu": "부평구",
-  "units": 550,
-  "dates": {
-   "notice": "2026-11-19",
-   "start": "2026-11-24",
-   "end": "2026-11-24",
-   "winner": "2026-11-27",
-   "contract_start": "2026-12-01",
-   "contract_end": "2026-12-01"
-  },
-  "dateBasis": "api",
-  "moveIn": "2029-12",
-  "models": [
-   {
-    "type": "50A",
-    "excl": 50.0,
-    "units": 92,
-    "special": 0,
-    "price": 55600
-   },
-   {
-    "type": "50B",
-    "excl": 50.0,
-    "units": 28,
-    "special": 0,
-    "price": 56000
-   },
-   {
-    "type": "59B",
-    "excl": 59.0,
-    "units": 230,
-    "special": 0,
-    "price": 78000
-   },
-   {
-    "type": "75A",
-    "excl": 75.0,
-    "units": 96,
-    "special": 0,
-    "price": 91000
-   },
-   {
-    "type": "75B",
-    "excl": 75.0,
-    "units": 47,
-    "special": 0,
-    "price": 89400
-   },
-   {
-    "type": "84A",
-    "excl": 84.0,
-    "units": 16,
-    "special": 0,
-    "price": 94100
-   },
-   {
-    "type": "84B",
-    "excl": 84.0,
-    "units": 41,
-    "special": 0,
-    "price": 102200
-   }
   ],
-  "priceMin": 55600,
-  "priceMax": 102200,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "산곡6주택재개발정비사업조합",
-  "tel": "18332563",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910300&pblancNo=2026910300",
-  "homepage": "https://www.xi.co.kr/sangokxi",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910300&pblancNo=2026910300&atchmnflSeqNo=2027185&atchmnflSn=2"
-   }
-  ],
-  "firstSeen": "2026-11-20",
-  "geo": {
-   "lat": 37.49918,
-   "lng": 126.70242,
-   "precision": "동"
-  }
+  "stale": true
  },
  {
   "id": "ah:opt:2026940261:2026940261",
@@ -8153,7 +7881,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:apt:2026000575:2026000575",
@@ -8265,7 +7994,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:remndr:2026930046:2026930046",
@@ -8328,7 +8058,8 @@
    "lat": 37.42667,
    "lng": 127.25783,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910292:2026910292",
@@ -8433,7 +8164,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:remndr:2026930045:2026930045",
@@ -8607,7 +8339,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "lh:0000061211",
@@ -8861,7 +8594,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:apt:2026000505:2026000505",
@@ -8953,6 +8687,12 @@
   },
   "homePlans": [
    {
+    "url": "https://brand.hldni.com/gyeonghuigung/upload/20261210171645_URr8x3.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": "전타입1순위마감(정당계약)"
+   },
+   {
     "url": "https://brand.hldni.com/gyeonghuigung/image/main/unit_tit.png",
     "type": null,
     "kind": "평면",
@@ -9000,7 +8740,8 @@
     "kind": "평면",
     "alt": "59㎡ 평면안내"
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:urbty:2026950090:2026950090",
@@ -9187,7 +8928,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:apt:2026000576:2026000576",
@@ -9286,7 +9028,8 @@
    "lat": 37.32169,
    "lng": 126.84957,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000457:2026000457",
@@ -9389,7 +9132,8 @@
     "url": "plans/ah_apt_2026000457_2026000457-p44.jpg",
     "types": []
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "sh:rent:312903",
@@ -9545,7 +9289,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:apt:2026820015:2026820015",
@@ -9625,7 +9370,8 @@
    "lat": 37.37989,
    "lng": 126.80323,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000557:2026000557",
@@ -9706,7 +9452,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:apt:2026000553:2026000553",
@@ -9819,7 +9566,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:apt:2026000497:2026000497",
@@ -10074,7 +9822,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:apt:2026820014:2026820014",
@@ -10138,7 +9887,8 @@
    "lat": 37.72284,
    "lng": 127.19764,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "sh:rent:312053",
@@ -10243,7 +9993,8 @@
    "lat": 37.33352,
    "lng": 126.77378,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000533:2026000533",
@@ -10355,7 +10106,8 @@
    "lat": 37.33352,
    "lng": 126.77378,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000528:2026000528",
@@ -10489,7 +10241,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:apt:2026000527:2026000527",
@@ -10632,141 +10385,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
- },
- {
-  "id": "ah:apt:2026000515:2026000515",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "아파트",
-  "name": "평택 고덕 우미 린 더 프리미어",
-  "address": "경기도 평택시 고덕 국제화계획지구 내 Abc-33블록",
-  "region": "경기",
-  "gu": "평택시",
-  "units": 623,
-  "dates": {
-   "notice": "2026-10-30",
-   "start": "2026-11-09",
-   "end": "2026-11-11",
-   "special_start": "2026-11-09",
-   "special_end": "2026-11-09",
-   "rank1_start": "2026-11-10",
-   "rank1_end": "2026-11-10",
-   "rank2_start": "2026-11-11",
-   "rank2_end": "2026-11-11",
-   "winner": "2026-11-17",
-   "contract_start": "2026-11-29",
-   "contract_end": "2026-12-01"
-  },
-  "dateBasis": "api",
-  "moveIn": "2029-05",
-  "models": [
-   {
-    "type": "84A",
-    "area": 110.2002,
-    "excl": 84.0,
-    "units": 109,
-    "special": 200,
-    "price": 59130
-   },
-   {
-    "type": "84B",
-    "area": 110.5732,
-    "excl": 84.0,
-    "units": 21,
-    "special": 40,
-    "price": 59130
-   },
-   {
-    "type": "84D",
-    "area": 111.0782,
-    "excl": 84.0,
-    "units": 10,
-    "special": 20,
-    "price": 57890
-   },
-   {
-    "type": "94A",
-    "area": 121.5382,
-    "excl": 94.0,
-    "units": 42,
-    "special": 7,
-    "price": 62010
-   },
-   {
-    "type": "94B",
-    "area": 121.9112,
-    "excl": 94.0,
-    "units": 20,
-    "special": 4,
-    "price": 62010
-   },
-   {
-    "type": "94D",
-    "area": 122.5975,
-    "excl": 94.0,
-    "units": 5,
-    "special": 1,
-    "price": 56790
-   },
-   {
-    "type": "101A",
-    "area": 131.0502,
-    "excl": 101.0,
-    "units": 65,
-    "special": 10,
-    "price": 68190
-   },
-   {
-    "type": "101B",
-    "area": 131.6827,
-    "excl": 101.0,
-    "units": 48,
-    "special": 6,
-    "price": 68100
-   },
-   {
-    "type": "111A",
-    "area": 142.8475,
-    "excl": 111.0,
-    "units": 6,
-    "special": 0,
-    "price": 66760
-   },
-   {
-    "type": "111B",
-    "area": 143.2625,
-    "excl": 111.0,
-    "units": 9,
-    "special": 0,
-    "price": 68100
-   }
   ],
-  "priceMin": 56790,
-  "priceMax": 68190,
-  "tags": [
-   "분양가상한제",
-   "대규모택지"
-  ],
-  "targets": [],
-  "builder": "우미건설(주),지에스건설(주),이에스아이주식회사",
-  "supplier": "우미건설(주),지에스건설(주),이에스아이주식회사",
-  "tel": "0316661003",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000515&pblancNo=2026000515",
-  "homepage": "https://pg2.lynn.co.kr/",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000515&pblancNo=2026000515&atchmnflSeqNo=2008103&atchmnflSn=8"
-   }
-  ],
-  "firstSeen": "2026-10-31",
-  "geo": {
-   "lat": 36.9925,
-   "lng": 127.11272,
-   "precision": "구"
-  }
+  "stale": true
  },
  {
   "id": "ah:apt:2026000472:2026000472",
@@ -10839,7 +10459,8 @@
    "lat": 37.59359,
    "lng": 127.12979,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000535:2026000535",
@@ -11015,160 +10636,8 @@
     "kind": "입체",
     "alt": "84㎡ 확장기본형 평면도"
    }
-  ]
- },
- {
-  "id": "ah:apt:2026000499:2026000499",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "아파트",
-  "name": "한화포레나 지제역",
-  "address": "경기도 평택시 세교동 725번지 일원",
-  "region": "경기",
-  "gu": "평택시",
-  "units": 1098,
-  "dates": {
-   "notice": "2026-10-29",
-   "start": "2026-11-09",
-   "end": "2026-11-11",
-   "special_start": "2026-11-09",
-   "special_end": "2026-11-09",
-   "rank1_start": "2026-11-10",
-   "rank1_end": "2026-11-10",
-   "rank2_start": "2026-11-11",
-   "rank2_end": "2026-11-11",
-   "winner": "2026-11-18",
-   "contract_start": "2026-11-29",
-   "contract_end": "2026-12-01"
-  },
-  "dateBasis": "api",
-  "moveIn": "2029-11",
-  "models": [
-   {
-    "type": "84A",
-    "area": 109.3948,
-    "excl": 84.0,
-    "units": 207,
-    "special": 245,
-    "price": 70875
-   },
-   {
-    "type": "84B",
-    "area": 109.8412,
-    "excl": 84.0,
-    "units": 97,
-    "special": 111,
-    "price": 70095
-   },
-   {
-    "type": "84C",
-    "area": 110.6976,
-    "excl": 84.0,
-    "units": 79,
-    "special": 89,
-    "price": 72450
-   },
-   {
-    "type": "84D",
-    "area": 109.5072,
-    "excl": 84.0,
-    "units": 57,
-    "special": 65,
-    "price": 72350
-   },
-   {
-    "type": "116",
-    "area": 148.8094,
-    "excl": 116.0,
-    "units": 130,
-    "special": 18,
-    "price": 96845
-   }
   ],
-  "priceMin": 70095,
-  "priceMax": 96845,
-  "tags": [],
-  "targets": [],
-  "builder": "(주)한화",
-  "supplier": "한국투자부동산신탁(주)",
-  "tel": "16611098",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000499&pblancNo=2026000499",
-  "homepage": "https://jije.forena.co.kr/",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000499&pblancNo=2026000499&atchmnflSeqNo=2008162&atchmnflSn=4"
-   }
-  ],
-  "firstSeen": "2026-10-30",
-  "geo": {
-   "lat": 37.00615,
-   "lng": 127.08347,
-   "precision": "동"
-  },
-  "homePlans": [
-   {
-    "url": "https://jije.forena.co.kr/img/main/type_thumb_5.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jije.forena.co.kr/img/main/type_thumb_1.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jije.forena.co.kr/img/main/type_thumb_2.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jije.forena.co.kr/img/main/type_thumb_3.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jije.forena.co.kr/img/main/type_thumb_4.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jije.forena.co.kr/img/sub/unit01.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jije.forena.co.kr/img/sub/unit02.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jije.forena.co.kr/img/sub/unit03.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jije.forena.co.kr/img/sub/unit04.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jije.forena.co.kr/img/sub/unit05.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   }
-  ]
+  "stale": true
  },
  {
   "id": "sh:rent:312339",
@@ -11280,7 +10749,8 @@
    "lat": 37.39744,
    "lng": 126.80001,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000531:2026000531",
@@ -11352,7 +10822,8 @@
    "lat": 37.3553,
    "lng": 126.77519,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ih:rent:4469",
@@ -11691,6 +11162,10 @@
    {
     "label": "SH 공고",
     "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C296/www/brd/m_244/view.do?multi_itm_seq=1&seq=312005"
+   },
+   {
+    "label": "SH 공고",
+    "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C296/www/brd/m_244/view.do?multi_itm_seq=1&seq=312005"
    }
   ],
   "geo": {
@@ -11739,7 +11214,8 @@
      "49C"
     ]
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "gh:buy:823",
@@ -11960,7 +11436,8 @@
    "lat": 37.56683,
    "lng": 126.74383,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "sh:rent:310673",
@@ -12103,7 +11580,8 @@
    "lat": 37.39744,
    "lng": 126.80001,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "sh:rent:310258",
@@ -12396,7 +11874,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "sh:rent:309467",
@@ -12489,7 +11968,8 @@
    "lat": 37.70337,
    "lng": 127.1636,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000414:2026000414",
@@ -12641,7 +12121,8 @@
    "lat": 37.56683,
    "lng": 126.74383,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "sh:rent:310107",
@@ -12819,7 +12300,8 @@
    "lat": 37.84549,
    "lng": 127.06579,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000409:2026000409",
@@ -12882,7 +12364,8 @@
    "lat": 37.76328,
    "lng": 127.03418,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "sh:rent:308944",
@@ -13037,7 +12520,8 @@
    "lat": 37.44668,
    "lng": 127.14705,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026820006:2026820006",
@@ -13101,102 +12585,7 @@
    "lat": 37.3553,
    "lng": 126.77519,
    "precision": "주소"
-  }
- },
- {
-  "id": "ah:apt:2026000313:2026000313",
-  "source": "청약홈",
-  "sector": "공공",
-  "cat": "특수형",
-  "kind": "나눔형(이익공유)",
-  "name": "고양창릉지구 S-3블록 이익공유형 분양주택(본청약)",
-  "address": "경기도 고양시 덕양구 도내동 외 8개 동 일원 고양창릉 공공주택지구 내 S-3블록",
-  "region": "경기",
-  "gu": "고양시",
-  "units": 1282,
-  "dates": {
-   "notice": "2026-06-30",
-   "start": "2026-07-20",
-   "end": "2026-07-29",
-   "rank1_start": "2026-07-20",
-   "rank1_end": "2026-07-21",
-   "rank2_start": "2026-07-27",
-   "rank2_end": "2026-07-29",
-   "winner": "2026-08-18",
-   "contract_start": "2026-11-26",
-   "contract_end": "2026-12-01"
   },
-  "dateBasis": "api",
-  "moveIn": "2030-02",
-  "models": [
-   {
-    "type": "46A",
-    "area": 65.5948,
-    "excl": 46.0,
-    "units": 2,
-    "special": 9,
-    "price": 39033
-   },
-   {
-    "type": "55A",
-    "area": 78.4252,
-    "excl": 55.0,
-    "units": 14,
-    "special": 57,
-    "price": 46667
-   },
-   {
-    "type": "59A",
-    "area": 84.028,
-    "excl": 59.0,
-    "units": 30,
-    "special": 114,
-    "price": 50001
-   },
-   {
-    "type": "59B",
-    "area": 83.7619,
-    "excl": 59.0,
-    "units": 12,
-    "special": 47,
-    "price": 49843
-   },
-   {
-    "type": "74A",
-    "area": 104.6743,
-    "excl": 74.0,
-    "units": 6,
-    "special": 21,
-    "price": 62249
-   },
-   {
-    "type": "84A",
-    "area": 119.0455,
-    "excl": 84.0,
-    "units": 18,
-    "special": 72,
-    "price": 70796
-   }
-  ],
-  "priceMin": 39033,
-  "priceMax": 70796,
-  "tags": [
-   "분양가상한제",
-   "공공주택지구",
-   "대규모택지",
-   "공공주택특별법"
-  ],
-  "targets": [],
-  "builder": "에치에스화성㈜, 대성베르힐건설㈜, ㈜디에이치에스건설",
-  "supplier": "한국토지주택공사 경기북부지역본부",
-  "tel": "0319464501",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000313&pblancNo=2026000313",
-  "homepage": "https://apply.lh.or.kr",
-  "firstSeen": "2026-10-13",
-  "geo": {
-   "lat": 37.62669,
-   "lng": 126.86185,
-   "precision": "주소"
-  }
+  "stale": true
  }
 ]
