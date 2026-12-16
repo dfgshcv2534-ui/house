@@ -1,15 +1,11 @@
 {
- "updatedAt": "2026-12-16T00:16+09:00",
+ "updatedAt": "2026-12-16T13:07+09:00",
  "baseDate": "2026-12-16",
  "sources": {
   "청약홈": {
-   "ok": false,
-   "count": 8,
-   "failedParts": [
-    "apt",
-    "remndr",
-    "urbty"
-   ]
+   "ok": true,
+   "count": 80,
+   "failedParts": []
   },
   "SH": {
    "ok": true,
@@ -17,14 +13,14 @@
    "failedParts": []
   },
   "GH": {
-   "ok": true,
-   "count": 15,
-   "failedParts": []
-  },
-  "iH": {
    "ok": false,
    "count": 0,
-   "message": "RuntimeError: https://apis.data.go.kr/B552831/ih/slls-posts 요청 실패: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=30)"
+   "message": "GH 게시판을 하나도 읽지 못했습니다"
+  },
+  "iH": {
+   "ok": true,
+   "count": 5,
+   "failedParts": []
   },
   "LH": {
    "ok": true,
@@ -42,6 +38,6 @@
    "failedParts": []
   }
  },
- "total": 145,
- "newToday": 0
+ "total": 146,
+ "newToday": 2
 }
