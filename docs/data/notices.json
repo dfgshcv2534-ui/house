@@ -110,6 +110,135 @@
   }
  },
  {
+  "id": "lh:2015122300021178",
+  "source": "LH",
+  "sector": "공공",
+  "region": "경기",
+  "cat": "임대",
+  "kind": "행복주택(신혼희망)",
+  "name": "과천주암 C2블록 신혼희망타운 행복주택 입주자 모집공고",
+  "address": "경기도 과천시 주암동",
+  "gu": "과천시",
+  "units": 344,
+  "dates": {
+   "notice": "2026-12-16",
+   "end": "2026-12-30",
+   "start": "2026-12-28",
+   "winner": "2027-04-27",
+   "contract_start": "2027-05-18",
+   "contract_end": "2027-05-20"
+  },
+  "dateBasis": "api",
+  "moveIn": "2028-06",
+  "models": [
+   {
+    "type": "46A",
+    "area": 66.4917,
+    "excl": 46.79,
+    "units": 30
+   },
+   {
+    "type": "55A",
+    "area": 79.5513,
+    "excl": 55.98,
+    "units": 211
+   },
+   {
+    "type": "55AS(주거약자)",
+    "area": 79.5229,
+    "excl": 55.96,
+    "units": 28
+   },
+   {
+    "type": "55B",
+    "area": 79.5655,
+    "excl": 55.99,
+    "units": 51
+   },
+   {
+    "type": "55C",
+    "area": 79.5655,
+    "excl": 55.99,
+    "units": 24
+   }
+  ],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [
+   "지역난방"
+  ],
+  "targets": [],
+  "builder": null,
+  "supplier": "LH",
+  "tel": null,
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021178&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
+  "homepage": null,
+  "area": "46.79~55.99㎡",
+  "files": [
+   {
+    "name": "과천주암_C2블록_신혼희망타운_행복주택_입주자모집공고문.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69948398"
+   },
+   {
+    "name": "과천주암_C2블록_신혼희망타운_행복주택_입주자모집공고문.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69948406"
+   },
+   {
+    "name": "과천주암_C2블록_신혼희망타운_행복주택_팸플릿.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69948417"
+   },
+   {
+    "name": "별첨1.공통제출서류(개인정보,자산,금융정보,예비자)_전원필수제출.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69948422"
+   },
+   {
+    "name": "별첨2.예비신혼부부신청확인서,세대구성확인서_예비신혼부부만제출.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69948431"
+   },
+   {
+    "name": "별첨3.위임장(양식)_해당자만제출.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69948437"
+   },
+   {
+    "name": "별첨4.본인행정정보제공요구서.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69948445"
+   }
+  ],
+  "images": [
+   {
+    "label": "교통망도_과천주암C2블록_1209",
+    "name": "교통망도_과천주암C2블록_1209.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69867883"
+   },
+   {
+    "label": "토지이용계획도_과천주암C2블록_1209",
+    "name": "토지이용계획도_과천주암C2블록_1209.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69867881"
+   },
+   {
+    "label": "단지조감도_과천주암C2블록_1209",
+    "name": "단지조감도_과천주암C2블록_1209.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69867886"
+   },
+   {
+    "label": "단지(조경)배치도_과천주암C2블록_1209",
+    "name": "단지(조경)배치도_과천주암C2블록_1209.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69867878"
+   },
+   {
+    "label": "동호배치도_과천주암C2블록_1209",
+    "name": "동호배치도_과천주암C2블록_1209.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69867887"
+   }
+  ],
+  "firstSeen": "2026-12-16",
+  "geo": {
+   "lat": 37.45159,
+   "lng": 127.0227,
+   "precision": "주소"
+  }
+ },
+ {
   "id": "sh:rent:314905",
   "source": "SH",
   "sector": "공공",
@@ -334,7 +463,7 @@
   "region": "경기",
   "cat": "임대",
   "kind": "장기전세",
-  "name": "e편한세상초지역센트럴포레(59형) 장기전세주택 예비입주자 모집",
+  "name": "[정정공고] e편한세상초지역센트럴포레(59형) 장기전세주택 예비입주자 모집",
   "address": null,
   "gu": "안산시",
   "units": null,
@@ -348,7 +477,9 @@
   "models": [],
   "priceMin": null,
   "priceMax": null,
-  "tags": [],
+  "tags": [
+   "정정공고"
+  ],
   "targets": [],
   "builder": null,
   "supplier": "GH",
@@ -360,8 +491,7 @@
    "lat": 37.32172,
    "lng": 126.83086,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "gh:rent:930",
@@ -370,7 +500,7 @@
   "region": "경기",
   "cat": "임대",
   "kind": "장기전세",
-  "name": "힐스테이트 구리역(59형) 장기전세주택 입주자 및 예비입주자 모집",
+  "name": "[정정공고] 힐스테이트 구리역(59형) 장기전세주택 입주자 및 예비입주자 모집",
   "address": null,
   "gu": "구리시",
   "units": null,
@@ -384,7 +514,9 @@
   "models": [],
   "priceMin": null,
   "priceMax": null,
-  "tags": [],
+  "tags": [
+   "정정공고"
+  ],
   "targets": [],
   "builder": null,
   "supplier": "GH",
@@ -396,8 +528,7 @@
    "lat": 37.59359,
    "lng": 127.12979,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "gh:rent:929",
@@ -432,8 +563,7 @@
    "lat": 37.73807,
    "lng": 127.03397,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "gh:rent:928",
@@ -468,8 +598,7 @@
    "lat": 37.65819,
    "lng": 126.83195,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:apt:2026000644:2026000644",
@@ -830,7 +959,7 @@
   "files": [
    {
     "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000610&pblancNo=2026000610&atchmnflSeqNo=2039029&atchmnflSn=3"
+    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000610&pblancNo=2026000610&atchmnflSeqNo=2039029&atchmnflSn=4"
    }
   ],
   "firstSeen": "2026-12-12",
@@ -2144,8 +2273,7 @@
    "lat": 37.63594,
    "lng": 127.21651,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:urbty:2026950102:2026950102",
@@ -4168,8 +4296,7 @@
   "tel": null,
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=855",
   "homepage": null,
-  "firstSeen": "2026-11-28",
-  "stale": true
+  "firstSeen": "2026-11-28"
  },
  {
   "id": "ah:apt:2026000612:2026000612",
@@ -5724,8 +5851,7 @@
    "lat": 37.39385,
    "lng": 126.95706,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "lh:2015122300021134",
@@ -7985,7 +8111,8 @@
    "lat": 37.545,
    "lng": 126.676,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:remndr:2026930046:2026930046",
@@ -8456,8 +8583,7 @@
   "tel": null,
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=852",
   "homepage": null,
-  "firstSeen": "2026-11-14",
-  "stale": true
+  "firstSeen": "2026-11-14"
  },
  {
   "id": "ah:apt:2026000560:2026000560",
@@ -10843,7 +10969,8 @@
    "lat": 37.4098,
    "lng": 126.6787,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ih:rent:4468",
@@ -10910,7 +11037,8 @@
    "lat": 37.48641,
    "lng": 126.63388,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000373:2026000373",
@@ -11208,8 +11336,7 @@
   "tel": null,
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=823",
   "homepage": null,
-  "firstSeen": "2026-10-13",
-  "stale": true
+  "firstSeen": "2026-10-13"
  },
  {
   "id": "sh:rent:310653",
