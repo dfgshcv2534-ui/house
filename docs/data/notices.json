@@ -107,7 +107,8 @@
    "lat": 37.50958,
    "lng": 127.16167,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "lh:2015122300021178",
@@ -236,7 +237,8 @@
    "lat": 37.45159,
    "lng": 127.0227,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "sh:rent:314905",
@@ -454,7 +456,8 @@
    "lat": 37.54399,
    "lng": 127.20643,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "gh:rent:931",
@@ -666,12 +669,6 @@
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644",
   "homepage": "https://apply.lh.or.kr",
   "firstSeen": "2026-12-12",
-  "links": [
-   {
-    "label": "LH 공고",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061230&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
-   }
-  ],
   "geo": {
    "lat": 37.3553,
    "lng": 126.77519,
@@ -1250,7 +1247,8 @@
    "lat": 37.48882,
    "lng": 126.74882,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "lh:2015122300021154",
@@ -1299,7 +1297,8 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69849276"
    }
   ],
-  "firstSeen": "2026-12-10"
+  "firstSeen": "2026-12-10",
+  "stale": true
  },
  {
   "id": "lh:2015122300021150",
@@ -1353,7 +1352,8 @@
    "lat": 37.59359,
    "lng": 127.12979,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910314:2026910314",
@@ -2238,7 +2238,8 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69761239"
    }
   ],
-  "firstSeen": "2026-12-04"
+  "firstSeen": "2026-12-04",
+  "stale": true
  },
  {
   "id": "gh:rent:864",
@@ -2633,12 +2634,6 @@
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000621&pblancNo=2026000621",
   "homepage": "https://apply.lh.or.kr",
   "firstSeen": "2026-12-05",
-  "links": [
-   {
-    "label": "LH 공고",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061233&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
-   }
-  ],
   "geo": {
    "lat": 37.73143,
    "lng": 127.10433,
@@ -2718,12 +2713,6 @@
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617",
   "homepage": "https://apply.lh.or.kr/",
   "firstSeen": "2026-12-05",
-  "links": [
-   {
-    "label": "LH 공고",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061232&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
-   }
-  ],
   "geo": {
    "lat": 37.73143,
    "lng": 127.10433,
@@ -2937,7 +2926,8 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69742191"
    }
   ],
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-03",
+  "stale": true
  },
  {
   "id": "lh:2015122300021160",
@@ -2990,7 +2980,8 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69762607"
    }
   ],
-  "firstSeen": "2026-12-04"
+  "firstSeen": "2026-12-04",
+  "stale": true
  },
  {
   "id": "lh:2015122300021157",
@@ -3039,7 +3030,8 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69718129"
    }
   ],
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-03",
+  "stale": true
  },
  {
   "id": "lh:2015122300021156",
@@ -3088,7 +3080,8 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69718006"
    }
   ],
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-03",
+  "stale": true
  },
  {
   "id": "ah:urbty:2026950101:2026950101",
@@ -4054,7 +4047,8 @@
    "lat": 37.39385,
    "lng": 126.95706,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "lh:2015122300021145",
@@ -4199,7 +4193,8 @@
    "lat": 37.56915,
    "lng": 126.9133,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:opt:2026940266:2026940266",
@@ -4713,7 +4708,8 @@
    "lat": 37.28513,
    "lng": 126.94459,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "lh:2015122300021146",
@@ -4854,7 +4850,8 @@
    "lat": 37.2557,
    "lng": 126.96725,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:urbty:2026950099:2026950099",
@@ -4879,16 +4876,10 @@
   "moveIn": "2029-08",
   "models": [
    {
-    "type": "84OA",
-    "excl": 84.9758,
-    "units": 44,
-    "price": 98040
-   },
-   {
-    "type": "84OC",
-    "excl": 84.993,
+    "type": "84OB",
+    "excl": 84.9657,
     "units": 88,
-    "price": 111130
+    "price": 105650
    },
    {
     "type": "84OE",
@@ -4897,16 +4888,22 @@
     "price": 104210
    },
    {
-    "type": "84OB",
-    "excl": 84.9657,
-    "units": 88,
-    "price": 105650
-   },
-   {
     "type": "84OD",
     "excl": 84.994,
     "units": 44,
     "price": 107430
+   },
+   {
+    "type": "84OC",
+    "excl": 84.993,
+    "units": 88,
+    "price": 111130
+   },
+   {
+    "type": "84OA",
+    "excl": 84.9758,
+    "units": 44,
+    "price": 98040
    }
   ],
   "priceMin": 98040,
@@ -5341,12 +5338,6 @@
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
   "homepage": "https://apply.lh.or.kr",
   "firstSeen": "2026-11-27",
-  "links": [
-   {
-    "label": "LH 공고",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061217&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
-   }
-  ],
   "geo": {
    "lat": 37.20721,
    "lng": 127.04199,
@@ -5572,7 +5563,8 @@
    "lat": 37.31036,
    "lng": 126.95474,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "lh:2015122300021055",
@@ -5699,7 +5691,8 @@
    "lat": 37.97329,
    "lng": 124.7178,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "lh:2015122300021054",
@@ -5816,7 +5809,8 @@
    "lat": 37.97329,
    "lng": 124.7178,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "gh:rent:844",
@@ -5904,7 +5898,8 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69550904"
    }
   ],
-  "firstSeen": "2026-11-24"
+  "firstSeen": "2026-11-24",
+  "stale": true
  },
  {
   "id": "lh:2015122300021124",
@@ -6014,7 +6009,8 @@
    "lat": 37.28165,
    "lng": 127.45799,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "sh:rent:313481",
@@ -7167,7 +7163,8 @@
    "lat": 37.40471,
    "lng": 126.71781,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "lh:2015122300021117",
@@ -7237,7 +7234,8 @@
    "lat": 37.44007,
    "lng": 126.65645,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "lh:2015122300021109",
@@ -7322,7 +7320,8 @@
    "lat": 37.6033,
    "lng": 127.10752,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "lh:2015122300021099",
@@ -7509,7 +7508,8 @@
    "lat": 37.4024,
    "lng": 126.71846,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "lh:2015122300021074",
@@ -7560,7 +7560,8 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69481369"
    }
   ],
-  "firstSeen": "2026-11-20"
+  "firstSeen": "2026-11-20",
+  "stale": true
  },
  {
   "id": "ah:urbty:2026950098:2026950098",
@@ -7788,69 +7789,6 @@
    "lat": 37.80273,
    "lng": 126.70377,
    "precision": "주소"
-  }
- },
- {
-  "id": "ah:opt:2026940257:2026940257",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "임의공급",
-  "name": "강동한강 디에트르",
-  "address": "서울특별시 강동구 암사동 447-8번지",
-  "region": "서울",
-  "gu": "강동구",
-  "units": 13,
-  "dates": {
-   "notice": "2026-11-19",
-   "start": "2026-11-24",
-   "end": "2026-11-25",
-   "winner": "2026-11-30",
-   "contract_start": "2026-12-01",
-   "contract_end": "2026-12-02"
-  },
-  "dateBasis": "api",
-  "moveIn": "2027-04",
-  "models": [
-   {
-    "type": "59B",
-    "excl": 59.0,
-    "units": 10,
-    "price": 113500
-   },
-   {
-    "type": "79A",
-    "excl": 79.0,
-    "units": 2,
-    "price": 141500
-   },
-   {
-    "type": "80A",
-    "excl": 80.0,
-    "units": 1,
-    "price": 139500
-   }
-  ],
-  "priceMin": 113500,
-  "priceMax": 141500,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "대명아파트가로주택정비사업조합",
-  "tel": "024271192",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940257&pblancNo=2026940257",
-  "homepage": "https://detre-hangang.co.kr",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026940257&pblancNo=2026940257&atchmnflSeqNo=2028027&atchmnflSn=6"
-   }
-  ],
-  "firstSeen": "2026-11-20",
-  "geo": {
-   "lat": 37.55824,
-   "lng": 127.13085,
-   "precision": "동"
   }
  },
  {
@@ -8552,7 +8490,8 @@
    "lat": 37.76328,
    "lng": 127.03418,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "gh:buy:852",
@@ -9316,6 +9255,12 @@
   "moveIn": "2028-05",
   "models": [
    {
+    "type": "19A",
+    "excl": 19.891,
+    "units": 2,
+    "price": 30510
+   },
+   {
     "type": "19B",
     "excl": 19.891,
     "units": 1,
@@ -9328,16 +9273,16 @@
     "price": 38130
    },
    {
-    "type": "24B",
-    "excl": 24.771,
+    "type": "59B",
+    "excl": 59.989,
     "units": 1,
-    "price": 37360
+    "price": 95460
    },
    {
-    "type": "19A",
-    "excl": 19.891,
-    "units": 2,
-    "price": 30510
+    "type": "29",
+    "excl": 29.036,
+    "units": 1,
+    "price": 45590
    },
    {
     "type": "34",
@@ -9352,16 +9297,10 @@
     "price": 86700
    },
    {
-    "type": "59B",
-    "excl": 59.989,
+    "type": "24B",
+    "excl": 24.771,
     "units": 1,
-    "price": 95460
-   },
-   {
-    "type": "29",
-    "excl": 29.036,
-    "units": 1,
-    "price": 45590
+    "price": 37360
    }
   ],
   "priceMin": 29300,
@@ -10488,255 +10427,6 @@
   ]
  },
  {
-  "id": "ah:apt:2026000472:2026000472",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "아파트",
-  "name": "구리갈매역세권 B-1블록 신안인스빌 디센트",
-  "address": "경기도 구리시 구리갈매역세권 B-1블록",
-  "region": "경기",
-  "gu": "구리시",
-  "units": 213,
-  "dates": {
-   "notice": "2026-10-30",
-   "start": "2026-11-09",
-   "end": "2026-11-11",
-   "special_start": "2026-11-09",
-   "special_end": "2026-11-09",
-   "rank1_start": "2026-11-10",
-   "rank1_end": "2026-11-10",
-   "rank2_start": "2026-11-11",
-   "rank2_end": "2026-11-11",
-   "winner": "2026-11-17",
-   "contract_start": "2026-11-30",
-   "contract_end": "2026-12-02"
-  },
-  "dateBasis": "api",
-  "moveIn": "2028-08",
-  "models": [
-   {
-    "type": "75",
-    "area": 98.2284,
-    "excl": 75.0,
-    "units": 38,
-    "special": 70,
-    "price": 69580
-   },
-   {
-    "type": "84",
-    "area": 109.6218,
-    "excl": 84.0,
-    "units": 35,
-    "special": 70,
-    "price": 78500
-   }
-  ],
-  "priceMin": 69580,
-  "priceMax": 78500,
-  "tags": [
-   "분양가상한제",
-   "투기과열지구",
-   "조정대상지역",
-   "공공주택지구",
-   "대규모택지"
-  ],
-  "targets": [],
-  "builder": "(주)신안",
-  "supplier": "(주)신안",
-  "tel": "0315669450",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000472&pblancNo=2026000472",
-  "homepage": "https://guri.ensvil.com/",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000472&pblancNo=2026000472&atchmnflSeqNo=2012076&atchmnflSn=4"
-   }
-  ],
-  "firstSeen": "2026-10-31",
-  "geo": {
-   "lat": 37.59359,
-   "lng": 127.12979,
-   "precision": "구"
-  }
- },
- {
-  "id": "ah:apt:2026000535:2026000535",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "아파트",
-  "name": "중앙하이츠 구성 플랫폼시티",
-  "address": "경기도 용인시 기흥구 마북동 298-1번지 일원",
-  "region": "경기",
-  "gu": "용인시",
-  "units": 76,
-  "dates": {
-   "notice": "2026-10-29",
-   "start": "2026-11-09",
-   "end": "2026-11-12",
-   "special_start": "2026-11-09",
-   "special_end": "2026-11-09",
-   "rank1_start": "2026-11-10",
-   "rank1_end": "2026-11-10",
-   "rank2_start": "2026-11-12",
-   "rank2_end": "2026-11-12",
-   "winner": "2026-11-18",
-   "contract_start": "2026-11-30",
-   "contract_end": "2026-12-02"
-  },
-  "dateBasis": "api",
-  "moveIn": "2028-06",
-  "models": [
-   {
-    "type": "59A",
-    "area": 77.9443,
-    "excl": 59.0,
-    "units": 7,
-    "special": 11,
-    "price": 62500
-   },
-   {
-    "type": "59B",
-    "area": 77.9093,
-    "excl": 59.0,
-    "units": 7,
-    "special": 6,
-    "price": 62530
-   },
-   {
-    "type": "68",
-    "area": 90.223,
-    "excl": 68.0,
-    "units": 4,
-    "special": 1,
-    "price": 71680
-   },
-   {
-    "type": "74",
-    "area": 98.0971,
-    "excl": 74.0,
-    "units": 12,
-    "special": 11,
-    "price": 77110
-   },
-   {
-    "type": "79",
-    "area": 105.6823,
-    "excl": 79.0,
-    "units": 7,
-    "special": 5,
-    "price": 82270
-   },
-   {
-    "type": "84",
-    "area": 110.44,
-    "excl": 84.0,
-    "units": 4,
-    "special": 1,
-    "price": 85210
-   }
-  ],
-  "priceMin": 62500,
-  "priceMax": 85210,
-  "tags": [
-   "투기과열지구",
-   "조정대상지역"
-  ],
-  "targets": [],
-  "builder": "씨에이이앤씨 주식회사",
-  "supplier": "마북동298의1번지일원가로주택정비사업조합",
-  "tel": "18991008",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000535&pblancNo=2026000535",
-  "homepage": "https://www.중앙하이츠구성플랫폼시티.com",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000535&pblancNo=2026000535&atchmnflSeqNo=2008131&atchmnflSn=7"
-   }
-  ],
-  "firstSeen": "2026-10-30",
-  "geo": {
-   "lat": 37.30033,
-   "lng": 127.11703,
-   "precision": "동"
-  },
-  "homePlans": [
-   {
-    "url": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/iso/iso_59A.png?v=20261111iso2",
-    "type": "59A",
-    "kind": "입체",
-    "alt": "59㎡ A 아이소메트릭"
-   },
-   {
-    "url": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/plan/plan_59A_ext.png?v=20261028plan145d",
-    "type": "59A",
-    "kind": "입체",
-    "alt": "59㎡ A 확장기본형 평면도"
-   },
-   {
-    "url": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/iso/iso_59B.png?v=20261111iso2",
-    "type": "59B",
-    "kind": "입체",
-    "alt": "59㎡ B 아이소메트릭"
-   },
-   {
-    "url": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/plan/plan_59B_ext.png?v=20261028plan145d",
-    "type": "59B",
-    "kind": "입체",
-    "alt": "59㎡ B 확장기본형 평면도"
-   },
-   {
-    "url": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/iso/iso_68.png?v=20261111iso2",
-    "type": "68",
-    "kind": "입체",
-    "alt": "68㎡ 아이소메트릭"
-   },
-   {
-    "url": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/plan/plan_68_ext.png?v=20261028plan145d",
-    "type": "68",
-    "kind": "입체",
-    "alt": "68㎡ 확장기본형 평면도"
-   },
-   {
-    "url": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/iso/iso_74.png?v=20261111iso2",
-    "type": "74",
-    "kind": "입체",
-    "alt": "74㎡ 아이소메트릭"
-   },
-   {
-    "url": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/plan/plan_74_ext.png?v=20261028plan145d",
-    "type": "74",
-    "kind": "입체",
-    "alt": "74㎡ 확장기본형 평면도"
-   },
-   {
-    "url": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/iso/iso_79.png?v=20261111iso2",
-    "type": "79",
-    "kind": "입체",
-    "alt": "79㎡ 아이소메트릭"
-   },
-   {
-    "url": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/plan/plan_79_ext.png?v=20261028plan145d",
-    "type": "79",
-    "kind": "입체",
-    "alt": "79㎡ 확장기본형 평면도"
-   },
-   {
-    "url": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/iso/iso_84.png?v=20261111iso2",
-    "type": "84",
-    "kind": "입체",
-    "alt": "84㎡ 아이소메트릭"
-   },
-   {
-    "url": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/plan/plan_84_ext.png?v=20261028plan145d",
-    "type": "84",
-    "kind": "입체",
-    "alt": "84㎡ 확장기본형 평면도"
-   }
-  ]
- },
- {
   "id": "sh:rent:312339",
   "source": "SH",
   "sector": "공공",
@@ -11772,6 +11462,12 @@
   "moveIn": "2029-10",
   "models": [
    {
+    "type": "76A",
+    "excl": 76.9986,
+    "units": 14,
+    "price": 168100
+   },
+   {
     "type": "90C",
     "excl": 90.9834,
     "units": 1,
@@ -11782,12 +11478,6 @@
     "excl": 90.9868,
     "units": 2,
     "price": 185100
-   },
-   {
-    "type": "76A",
-    "excl": 76.9986,
-    "units": 14,
-    "price": 168100
    },
    {
     "type": "84A",
