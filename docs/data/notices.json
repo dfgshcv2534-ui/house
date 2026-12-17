@@ -1,5 +1,50 @@
 [
  {
+  "id": "sh:rent:315082",
+  "source": "SH",
+  "sector": "공공",
+  "region": "서울",
+  "cat": "임대",
+  "kind": "사회주택",
+  "name": "[토지임대부 사회주택] 옥류서원 입주자 모집 공고문",
+  "address": "서울시 종로구 옥인동 47-334",
+  "gu": "종로구",
+  "units": 2,
+  "dates": {
+   "notice": "2026-12-17",
+   "start": "2026-12-17",
+   "end": "2026-12-23"
+  },
+  "dateBasis": "본문",
+  "moveIn": "2027-01",
+  "models": [],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [],
+  "targets": [],
+  "builder": null,
+  "supplier": "SH공사 빈집사업부",
+  "tel": null,
+  "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=315082",
+  "homepage": null,
+  "files": [
+   {
+    "name": "옥류서원 입주자모집공고문.pdf",
+    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=315082&data_tp=A&file_seq=3"
+   },
+   {
+    "name": "[별지1~3] 옥류서원 입주신청서양식 (261216).docx",
+    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=315082&data_tp=A&file_seq=4"
+   }
+  ],
+  "firstSeen": "2026-12-18",
+  "geo": {
+   "lat": 37.58348,
+   "lng": 126.96385,
+   "precision": "동"
+  }
+ },
+ {
   "id": "lh:2015122300021224",
   "source": "LH",
   "sector": "공공",
@@ -670,13 +715,18 @@
    {
     "label": "LH 공고",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061230&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+   },
+   {
+    "label": "LH 공고",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061230&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
    }
   ],
   "geo": {
    "lat": 37.3553,
    "lng": 126.77519,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000635:2026000635",
@@ -856,7 +906,8 @@
     "kind": "평면",
     "alt": "에피트 시흥 은계 59㎡C"
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:apt:2026000610:2026000610",
@@ -1029,7 +1080,8 @@
     "kind": "평면",
     "alt": "104㎡ 평면 : 총 20세대 중 일반분양 16세대, 주거전용면적 104"
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "lh:2015122300021191",
@@ -1450,7 +1502,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:opt:2026940273:2026940273",
@@ -1635,51 +1688,6 @@
   ]
  },
  {
-  "id": "sh:rent:314619",
-  "source": "SH",
-  "sector": "공공",
-  "region": "서울",
-  "cat": "임대",
-  "kind": "사회주택",
-  "name": "[토지임대부 사회주택] 옥류서원 입주자 모집 공고문",
-  "address": "서울시 종로구 옥인동 47-334",
-  "gu": "종로구",
-  "units": 2,
-  "dates": {
-   "notice": "2026-12-09",
-   "start": "2026-12-09",
-   "end": "2026-12-15"
-  },
-  "dateBasis": "본문",
-  "moveIn": "2027-01",
-  "models": [],
-  "priceMin": null,
-  "priceMax": null,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "SH공사 빈집사업부",
-  "tel": null,
-  "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=314619",
-  "homepage": null,
-  "files": [
-   {
-    "name": "옥류서원 입주자모집공고문.pdf",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314619&data_tp=A&file_seq=3"
-   },
-   {
-    "name": "[별지1~3] 옥류서원 입주신청서양식 (261209).docx",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=314619&data_tp=A&file_seq=4"
-   }
-  ],
-  "firstSeen": "2026-12-09",
-  "geo": {
-   "lat": 37.58348,
-   "lng": 126.96385,
-   "precision": "동"
-  }
- },
- {
   "id": "ah:remndr:2026910315:2026910315",
   "source": "청약홈",
   "sector": "민간",
@@ -1824,7 +1832,8 @@
     "kind": "입체",
     "alt": "84㎡ 확장기본형 평면도"
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:opt:2026940269:2026940269",
@@ -2037,7 +2046,8 @@
     "kind": "평면",
     "alt": "103㎡B 평면 및 라이프업 옵션 안내"
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910320:2026910320",
@@ -2089,7 +2099,8 @@
    "lat": 36.9925,
    "lng": 127.11272,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "sh:rent:314237",
@@ -2440,7 +2451,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910310:2026910310",
@@ -2499,7 +2511,8 @@
    "lat": 37.55679,
    "lng": 126.75714,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910309:2026910309",
@@ -2558,7 +2571,8 @@
    "lat": 37.55679,
    "lng": 126.75714,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000621:2026000621",
@@ -2637,13 +2651,18 @@
    {
     "label": "LH 공고",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061233&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+   },
+   {
+    "label": "LH 공고",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061233&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
    }
   ],
   "geo": {
    "lat": 37.73143,
    "lng": 127.10433,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000617:2026000617",
@@ -2722,13 +2741,18 @@
    {
     "label": "LH 공고",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061232&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+   },
+   {
+    "label": "LH 공고",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061232&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
    }
   ],
   "geo": {
    "lat": 37.73143,
    "lng": 127.10433,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000595:2026000595",
@@ -2888,7 +2912,8 @@
     "kind": "평면",
     "alt": "84㎡ 평면도"
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "lh:2015122300021163",
@@ -3189,7 +3214,8 @@
     "kind": "평면",
     "alt": "84OPB 타입 평면도 - 침실 3개, 거실, 주방/식당, 욕실 2개, "
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:urbty:2026950100:2026950100",
@@ -3293,7 +3319,8 @@
     "kind": "평면",
     "alt": "186㎡ 동·호수 위치"
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:apt:2026000619:2026000619",
@@ -3374,7 +3401,8 @@
    "lat": 37.23549,
    "lng": 127.27986,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000547:2026000547",
@@ -3484,7 +3512,8 @@
     "url": "plans/ah_apt_2026000547_2026000547-p55.jpg",
     "types": []
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:remndr:2026930049:2026930049",
@@ -3539,7 +3568,8 @@
    "lat": 37.37989,
    "lng": 126.80323,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910313:2026910313",
@@ -3614,7 +3644,8 @@
     "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910313&pblancNo=2026910313&atchmnflSeqNo=2039044&atchmnflSn=1"
    }
   ],
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-03",
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910312:2026910312",
@@ -3682,7 +3713,8 @@
     "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910312&pblancNo=2026910312&atchmnflSeqNo=2039045&atchmnflSn=2"
    }
   ],
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-03",
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910308:2026910308",
@@ -3734,7 +3766,8 @@
    "lat": 37.13246,
    "lng": 126.92033,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000618:2026000618",
@@ -3820,7 +3853,8 @@
    "lat": 37.31948,
    "lng": 126.95704,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "sh:rent:314150",
@@ -4381,7 +4415,8 @@
    "lat": 37.16651,
    "lng": 127.31338,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000574:2026000574",
@@ -4571,7 +4606,8 @@
     "kind": "평면",
     "alt": "84㎡E 평면도"
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "lh:2015122300021146",
@@ -4933,7 +4969,8 @@
     "kind": "평면",
     "alt": "비데"
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:remndr:2026930047:2026930047",
@@ -4988,7 +5025,8 @@
    "lat": 37.58821,
    "lng": 127.04625,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910311:2026910311",
@@ -5085,7 +5123,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:apt:2026000611:2026000611",
@@ -5203,13 +5242,18 @@
    {
     "label": "LH 공고",
     "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061217&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+   },
+   {
+    "label": "LH 공고",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061217&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
    }
   ],
   "geo": {
    "lat": 37.20721,
    "lng": 127.04199,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "sh:rent:313843",
@@ -5712,59 +5756,6 @@
   }
  },
  {
-  "id": "lh:2015122300021134",
-  "source": "LH",
-  "sector": "공공",
-  "region": "경기",
-  "cat": "임대",
-  "kind": "매입임대",
-  "name": "[경기북부] 2026년 3차 신혼·신생아 매입임대Ⅰ예비입주자 모집 공고",
-  "address": null,
-  "gu": null,
-  "units": null,
-  "dates": {
-   "notice": "2026-11-24",
-   "end": "2026-12-03",
-   "start": "2026-12-01",
-   "winner": "2027-02-26",
-   "contract_start": "2027-03-01",
-   "contract_end": "2027-04-30"
-  },
-  "dateBasis": "api",
-  "moveIn": null,
-  "models": [],
-  "priceMin": null,
-  "priceMax": null,
-  "tags": [
-   "정정공고"
-  ],
-  "targets": [],
-  "builder": null,
-  "supplier": "LH",
-  "tel": null,
-  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021134&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-  "homepage": null,
-  "files": [
-   {
-    "name": "(261119)경기북부신혼·신생아매입임대Ⅰ예비입주자모집공고문(정정).hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69550892"
-   },
-   {
-    "name": "(261119)경기북부신혼·신생아매입임대Ⅰ예비입주자모집공고문(정정).pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69550896"
-   },
-   {
-    "name": "(261119)경기북부신혼신생아Ⅰ공급대상주택목록(정정).xlsx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69550901"
-   },
-   {
-    "name": "신혼신생아매입임대Ⅰ_QnA.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69550904"
-   }
-  ],
-  "firstSeen": "2026-11-24"
- },
- {
   "id": "lh:2015122300021124",
   "source": "LH",
   "sector": "공공",
@@ -5968,7 +5959,8 @@
    "lat": 37.18391,
    "lng": 127.14197,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910305:2026910305",
@@ -6020,7 +6012,8 @@
    "lat": 37.42016,
    "lng": 127.12621,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910304:2026910304",
@@ -6138,7 +6131,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910303:2026910303",
@@ -6197,7 +6191,8 @@
    "lat": 37.19947,
    "lng": 126.83126,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910302:2026910302",
@@ -6256,7 +6251,8 @@
    "lat": 37.27355,
    "lng": 127.05915,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910301:2026910301",
@@ -6315,7 +6311,8 @@
    "lat": 37.2764,
    "lng": 127.46016,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:pvtrent:2026850057:2026850057",
@@ -6648,7 +6645,8 @@
     "kind": "평면",
     "alt": "103㎡B 평면 및 라이프업 옵션 안내"
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:opt:2026940258:2026940258",
@@ -6847,7 +6845,8 @@
     "kind": "평면",
     "alt": "59A 타입 기본형 입체 평면도"
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "sh:rent:313610",
@@ -6892,76 +6891,6 @@
    }
   ],
   "firstSeen": "2026-11-20"
- },
- {
-  "id": "lh:2015122300021117",
-  "source": "LH",
-  "sector": "공공",
-  "region": "인천",
-  "cat": "임대",
-  "kind": "국민임대",
-  "name": "학익 SK VIEW(학익 1구역 주택재개발정비사업) 국민임대주택 입주자 모집 공고(당해 사업지구 철거민)",
-  "address": "인천광역시 미추홀구 학익동",
-  "gu": "미추홀구",
-  "units": 80,
-  "dates": {
-   "notice": "2026-11-19",
-   "end": "2026-12-03",
-   "winner": "2027-01-13",
-   "contract_start": "2027-01-26",
-   "contract_end": "2027-01-28"
-  },
-  "dateBasis": "api",
-  "statusHint": "접수마감",
-  "moveIn": "2027-02",
-  "models": [
-   {
-    "type": "철거민",
-    "area": 52.6216,
-    "excl": 38.9945,
-    "units": 80
-   }
-  ],
-  "priceMin": null,
-  "priceMax": null,
-  "tags": [
-   "개별난방"
-  ],
-  "targets": [],
-  "builder": null,
-  "supplier": "LH",
-  "tel": null,
-  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021117&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
-  "homepage": null,
-  "area": "38.9945㎡",
-  "files": [
-   {
-    "name": "(공사양식1)개인정보수집이용및제3자제공동의서_전원필수제출.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69497479"
-   },
-   {
-    "name": "(공사양식2)예비입주자중복선정불가사항확인서_전원필수제출.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69497480"
-   },
-   {
-    "name": "(공사양식3)위임장(현장대리인신청시)_해당자만제출.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69499051"
-   },
-   {
-    "name": "261119학익SKVIEW(학익1구역)국민임대입주자모집공고문(당해사업지구철거민).hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69497482"
-   },
-   {
-    "name": "261119학익SKVIEW(학익1구역)국민임대입주자모집공고문(당해사업지구철거민).pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69497481"
-   }
-  ],
-  "firstSeen": "2026-11-20",
-  "geo": {
-   "lat": 37.44007,
-   "lng": 126.65645,
-   "precision": "주소"
-  }
  },
  {
   "id": "lh:2015122300021109",
@@ -7049,244 +6978,6 @@
   }
  },
  {
-  "id": "lh:2015122300021099",
-  "source": "LH",
-  "sector": "공공",
-  "region": "인천",
-  "cat": "임대",
-  "kind": "행복주택",
-  "name": "'26년 11월 인천시(남동구) 행복주택 입주자격완화 예비입주자 모집",
-  "address": "인천광역시 남동구 논현로 81(논현동)",
-  "gu": "남동구",
-  "units": 1622,
-  "dates": {
-   "notice": "2026-11-19",
-   "end": "2026-12-03",
-   "start": "2026-12-01",
-   "winner": "2027-03-11"
-  },
-  "dateBasis": "api",
-  "moveIn": null,
-  "models": [
-   {
-    "type": "16B 고령자(주거약자형)",
-    "area": 25.64,
-    "excl": 16.65,
-    "units": 36
-   },
-   {
-    "type": "26A 주거급여수급자",
-    "area": 41.1318,
-    "excl": 26.71,
-    "units": 40
-   },
-   {
-    "type": "36 신혼부부·한부모가족",
-    "area": 58.8144,
-    "excl": 36.76,
-    "units": 98
-   },
-   {
-    "type": "26A 대학생·청년",
-    "area": 40.3268,
-    "excl": 26.8,
-    "units": 95
-   }
-  ],
-  "priceMin": null,
-  "priceMax": null,
-  "tags": [
-   "지역난방"
-  ],
-  "targets": [],
-  "builder": null,
-  "supplier": "LH",
-  "tel": null,
-  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021099&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-  "homepage": null,
-  "area": "16.65~36.63㎡",
-  "files": [
-   {
-    "name": "26.11.19인천남동구행복주택예비입주자모집(자격완화).hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69446669"
-   },
-   {
-    "name": "26.11.19인천남동구행복주택예비입주자모집(자격완화).pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69446670"
-   },
-   {
-    "name": "[★양식1~4]필수제출서류.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69446727"
-   },
-   {
-    "name": "[양식5]위임장(대리인신청시).hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69446730"
-   },
-   {
-    "name": "[양식6]각서(대학생계층복학예정자).hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69446734"
-   },
-   {
-    "name": "[양식7]예비신혼부부신청,세대구성확인서.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69446744"
-   },
-   {
-    "name": "논현15팸플릿.pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69446692"
-   },
-   {
-    "name": "논현4팸플릿.pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69446691"
-   },
-   {
-    "name": "마이마이서비스고객매뉴얼(V6).hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69447001"
-   },
-   {
-    "name": "마이마이서비스고객매뉴얼(V6).pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69447035"
-   },
-   {
-    "name": "서창14팸플릿.pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69446694"
-   }
-  ],
-  "images": [
-   {
-    "label": "지역조감도",
-    "name": "지역조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=31663740"
-   },
-   {
-    "label": "교통도",
-    "name": "교통도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=31663741"
-   },
-   {
-    "label": "단지조감도",
-    "name": "단지조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=31663742"
-   },
-   {
-    "label": "단지배치도",
-    "name": "단지배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=31663743"
-   },
-   {
-    "label": "동호배치도",
-    "name": "동호배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=31663744"
-   },
-   {
-    "label": "인천논현3행복주택-지역조감도",
-    "name": "인천논현3행복주택-지역조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=38140882"
-   },
-   {
-    "label": "인천논현3행복주택-교통망도",
-    "name": "인천논현3행복주택-교통망도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=38140886"
-   },
-   {
-    "label": "인천논현3행복주택-단지조감도",
-    "name": "인천논현3행복주택-단지조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=38140883"
-   },
-   {
-    "label": "인천논현3행복주택-단지배치도",
-    "name": "인천논현3행복주택-단지배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=38140884"
-   },
-   {
-    "label": "인천논현3행복주택-동호배치도",
-    "name": "인천논현3행복주택-동호배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=38140885"
-   },
-   {
-    "label": "지역조감도",
-    "name": "지역조감도.png",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=35306916"
-   },
-   {
-    "label": "교통망도",
-    "name": "교통망도.png",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=35306917"
-   },
-   {
-    "label": "단지조감도",
-    "name": "단지조감도.png",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=35306918"
-   },
-   {
-    "label": "단지배치도",
-    "name": "단지배치도.png",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=35306919"
-   },
-   {
-    "label": "동호배치도",
-    "name": "동호배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=37861138"
-   }
-  ],
-  "firstSeen": "2026-11-20",
-  "geo": {
-   "lat": 37.4024,
-   "lng": 126.71846,
-   "precision": "주소"
-  }
- },
- {
-  "id": "lh:2015122300021074",
-  "source": "LH",
-  "sector": "공공",
-  "region": "경기",
-  "cat": "임대",
-  "kind": "매입임대",
-  "name": "[경기북부] 2026년 3차 신혼·신생아 매입임대Ⅱ(전세형) 예비입주자 모집 공고",
-  "address": null,
-  "gu": null,
-  "units": null,
-  "dates": {
-   "notice": "2026-11-19",
-   "end": "2026-12-03",
-   "start": "2026-12-01",
-   "winner": "2027-02-26",
-   "contract_start": "2027-03-01",
-   "contract_end": "2027-04-30"
-  },
-  "dateBasis": "api",
-  "moveIn": null,
-  "models": [],
-  "priceMin": null,
-  "priceMax": null,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "LH",
-  "tel": null,
-  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021074&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-  "homepage": null,
-  "files": [
-   {
-    "name": "(261119)경기북부신혼·신생아Ⅱ(전세형)공급대상주택목록.xlsx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69481318"
-   },
-   {
-    "name": "(261119)경기북부신혼·신생아매입임대Ⅱ(전세형)예비입주자모집공고문.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69481315"
-   },
-   {
-    "name": "(261119)경기북부신혼·신생아매입임대Ⅱ(전세형)예비입주자모집공고문.pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69481317"
-   },
-   {
-    "name": "신혼신생아매입임대Ⅱ(전세형)_QnA.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69481369"
-   }
-  ],
-  "firstSeen": "2026-11-20"
- },
- {
   "id": "ah:urbty:2026950098:2026950098",
   "source": "청약홈",
   "sector": "민간",
@@ -7347,7 +7038,8 @@
    "lat": 37.32169,
    "lng": 126.84957,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910307:2026910307",
@@ -7455,7 +7147,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:opt:2026940261:2026940261",
@@ -7621,7 +7314,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:apt:2026000575:2026000575",
@@ -7733,7 +7427,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ih:sale:202",
@@ -7774,69 +7469,6 @@
    "precision": "구"
   },
   "stale": true
- },
- {
-  "id": "ah:remndr:2026930046:2026930046",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "무순위·잔여세대",
-  "name": "광주 송정 중흥S-클래스 파크뷰",
-  "address": "경기도 광주시 광주대로 142",
-  "region": "경기",
-  "gu": "광주시",
-  "units": 2,
-  "dates": {
-   "notice": "2026-11-18",
-   "start": "2026-11-23",
-   "end": "2026-11-23",
-   "rank1_start": "2026-11-23",
-   "rank1_end": "2026-11-23",
-   "winner": "2026-11-26",
-   "contract_start": "2026-12-03",
-   "contract_end": "2026-12-03"
-  },
-  "dateBasis": "api",
-  "moveIn": "2026-12",
-  "models": [
-   {
-    "type": "59A",
-    "area": 79.4728,
-    "excl": 59.0,
-    "units": 1,
-    "special": 0,
-    "price": 41668
-   },
-   {
-    "type": "59C",
-    "area": 79.8797,
-    "excl": 59.0,
-    "units": 1,
-    "special": 0,
-    "price": 40968
-   }
-  ],
-  "priceMin": 40968,
-  "priceMax": 41668,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "송정파크 주식회사",
-  "tel": "0312163840",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930046&pblancNo=2026930046",
-  "homepage": "https://www.s-class.co.kr/",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026930046&pblancNo=2026930046&atchmnflSeqNo=2024084&atchmnflSn=5"
-   }
-  ],
-  "firstSeen": "2026-11-19",
-  "geo": {
-   "lat": 37.42667,
-   "lng": 127.25783,
-   "precision": "주소"
-  }
  },
  {
   "id": "ah:remndr:2026910292:2026910292",
@@ -7941,7 +7573,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:remndr:2026930045:2026930045",
@@ -8115,7 +7748,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "lh:0000061211",
@@ -8369,7 +8003,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:apt:2026000505:2026000505",
@@ -8514,7 +8149,8 @@
     "kind": "평면",
     "alt": "59㎡ 평면안내"
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:urbty:2026950090:2026950090",
@@ -8701,7 +8337,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:apt:2026000576:2026000576",
@@ -8800,7 +8437,8 @@
    "lat": 37.32169,
    "lng": 126.84957,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000457:2026000457",
@@ -8903,7 +8541,8 @@
     "url": "plans/ah_apt_2026000457_2026000457-p44.jpg",
     "types": []
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "sh:rent:312903",
@@ -9059,7 +8698,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:apt:2026820015:2026820015",
@@ -9139,7 +8779,8 @@
    "lat": 37.37989,
    "lng": 126.80323,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000557:2026000557",
@@ -9220,7 +8861,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:apt:2026000553:2026000553",
@@ -9333,7 +8975,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:apt:2026000497:2026000497",
@@ -9588,7 +9231,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:apt:2026820014:2026820014",
@@ -9652,7 +9296,8 @@
    "lat": 37.72284,
    "lng": 127.19764,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "sh:rent:312053",
@@ -9757,7 +9402,8 @@
    "lat": 37.33352,
    "lng": 126.77378,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000533:2026000533",
@@ -9869,7 +9515,8 @@
    "lat": 37.33352,
    "lng": 126.77378,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000528:2026000528",
@@ -10003,7 +9650,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:apt:2026000527:2026000527",
@@ -10146,7 +9794,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "sh:rent:312339",
@@ -10258,7 +9907,8 @@
    "lat": 37.39744,
    "lng": 126.80001,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000531:2026000531",
@@ -10330,7 +9980,8 @@
    "lat": 37.3553,
    "lng": 126.77519,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ih:rent:4469",
@@ -10669,6 +10320,10 @@
    {
     "label": "SH 공고",
     "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C296/www/brd/m_244/view.do?multi_itm_seq=1&seq=312005"
+   },
+   {
+    "label": "SH 공고",
+    "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C296/www/brd/m_244/view.do?multi_itm_seq=1&seq=312005"
    }
   ],
   "geo": {
@@ -10717,7 +10372,8 @@
      "49C"
     ]
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "gh:buy:823",
@@ -10938,7 +10594,8 @@
    "lat": 37.56683,
    "lng": 126.74383,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "sh:rent:310673",
@@ -11081,7 +10738,8 @@
    "lat": 37.39744,
    "lng": 126.80001,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "sh:rent:310258",
@@ -11374,7 +11032,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "sh:rent:309467",
@@ -11467,7 +11126,8 @@
    "lat": 37.70337,
    "lng": 127.1636,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000414:2026000414",
@@ -11619,7 +11279,8 @@
    "lat": 37.56683,
    "lng": 126.74383,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "sh:rent:310107",
@@ -11797,7 +11458,8 @@
    "lat": 37.84549,
    "lng": 127.06579,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000409:2026000409",
@@ -11860,7 +11522,8 @@
    "lat": 37.76328,
    "lng": 127.03418,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "sh:rent:308944",
@@ -12015,70 +11678,7 @@
    "lat": 37.44668,
    "lng": 127.14705,
    "precision": "동"
-  }
- },
- {
-  "id": "ah:apt:2026820006:2026820006",
-  "source": "청약홈",
-  "sector": "공공",
-  "cat": "분양",
-  "kind": "신혼희망타운",
-  "name": "시흥거모 A-5블록 신혼희망타운(공공분양)(본청약)",
-  "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구 내 A-5블록",
-  "region": "경기",
-  "gu": "시흥시",
-  "units": 290,
-  "dates": {
-   "notice": "2026-08-07",
-   "start": "2026-08-18",
-   "end": "2026-08-26",
-   "rank1_start": "2026-08-18",
-   "rank1_end": "2026-08-25",
-   "rank2_start": "2026-08-26",
-   "rank2_end": "2026-08-26",
-   "winner": "2026-09-02",
-   "contract_start": "2026-12-01",
-   "contract_end": "2026-12-03"
   },
-  "dateBasis": "api",
-  "moveIn": "2029-11",
-  "models": [
-   {
-    "type": "55A",
-    "area": 82.2068,
-    "excl": 55.0,
-    "units": 0,
-    "special": 220,
-    "price": 44812
-   },
-   {
-    "type": "55B",
-    "area": 81.3813,
-    "excl": 55.0,
-    "units": 0,
-    "special": 64,
-    "price": 44555
-   }
-  ],
-  "priceMin": 44555,
-  "priceMax": 44812,
-  "tags": [
-   "분양가상한제",
-   "공공주택지구",
-   "대규모택지",
-   "공공주택특별법"
-  ],
-  "targets": [],
-  "builder": "(주)신영씨앤디",
-  "supplier": "한국토지주택공사 경기남부지역본부",
-  "tel": "03180777999",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820006&pblancNo=2026820006",
-  "homepage": "https://apply.lh.or.kr/",
-  "firstSeen": "2026-10-13",
-  "geo": {
-   "lat": 37.3553,
-   "lng": 126.77519,
-   "precision": "주소"
-  }
+  "stale": true
  }
 ]

@@ -1,11 +1,15 @@
 {
- "updatedAt": "2026-12-17T10:45+09:00",
- "baseDate": "2026-12-17",
+ "updatedAt": "2026-12-18T00:30+09:00",
+ "baseDate": "2026-12-18",
  "sources": {
   "청약홈": {
-   "ok": true,
-   "count": 77,
-   "failedParts": []
+   "ok": false,
+   "count": 7,
+   "failedParts": [
+    "apt",
+    "remndr",
+    "urbty"
+   ]
   },
   "SH": {
    "ok": true,
@@ -24,7 +28,7 @@
   },
   "LH": {
    "ok": true,
-   "count": 27,
+   "count": 23,
    "failedParts": []
   },
   "LH 사전청약": {
@@ -38,6 +42,6 @@
    "failedParts": []
   }
  },
- "total": 142,
- "newToday": 0
+ "total": 136,
+ "newToday": 1
 }
