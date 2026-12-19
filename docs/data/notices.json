@@ -1340,7 +1340,8 @@
    "lat": 37.32172,
    "lng": 126.83086,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "gh:rent:930",
@@ -1377,7 +1378,8 @@
    "lat": 37.59359,
    "lng": 127.12979,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "gh:rent:929",
@@ -1412,7 +1414,8 @@
    "lat": 37.73807,
    "lng": 127.03397,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "gh:rent:928",
@@ -1447,7 +1450,8 @@
    "lat": 37.65819,
    "lng": 126.83195,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000644:2026000644",
@@ -3077,7 +3081,8 @@
    "lat": 37.63594,
    "lng": 127.21651,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:urbty:2026950102:2026950102",
@@ -5100,7 +5105,8 @@
   "tel": null,
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=855",
   "homepage": null,
-  "firstSeen": "2026-11-28"
+  "firstSeen": "2026-11-28",
+  "stale": true
  },
  {
   "id": "ah:apt:2026000612:2026000612",
@@ -5374,227 +5380,6 @@
     "type": "84E",
     "kind": "평면",
     "alt": "84㎡E 평면도"
-   }
-  ]
- },
- {
-  "id": "ah:urbty:2026950099:2026950099",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "오피스텔",
-  "name": "더샵 퍼스트월드",
-  "address": "서울특별시 중랑구 상봉동 83-1번지 일대",
-  "region": "서울",
-  "gu": "중랑구",
-  "units": 308,
-  "dates": {
-   "notice": "2026-11-26",
-   "start": "2026-12-01",
-   "end": "2026-12-01",
-   "winner": "2026-12-04",
-   "contract_start": "2026-12-05",
-   "contract_end": "2026-12-05"
-  },
-  "dateBasis": "api",
-  "moveIn": "2029-08",
-  "models": [
-   {
-    "type": "84OA",
-    "excl": 84.9758,
-    "units": 44,
-    "price": 98040
-   },
-   {
-    "type": "84OC",
-    "excl": 84.993,
-    "units": 88,
-    "price": 111130
-   },
-   {
-    "type": "84OE",
-    "excl": 84.9937,
-    "units": 44,
-    "price": 104210
-   },
-   {
-    "type": "84OB",
-    "excl": 84.9657,
-    "units": 88,
-    "price": 105650
-   },
-   {
-    "type": "84OD",
-    "excl": 84.994,
-    "units": 44,
-    "price": 107430
-   }
-  ],
-  "priceMin": 98040,
-  "priceMax": 111130,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "우리자산신탁 주식회사",
-  "tel": "15999996",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950099&pblancNo=2026950099&houseSecd=02",
-  "homepage": "https://ot.더샵퍼스트월드.kr",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026950099&pblancNo=2026950099&atchmnflSeqNo=2038048&atchmnflSn=4"
-   }
-  ],
-  "firstSeen": "2026-11-27",
-  "geo": {
-   "lat": 37.60016,
-   "lng": 127.0909,
-   "precision": "동"
-  },
-  "homePlans": [
-   {
-    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/main/unit_card_01.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/main/unit_plan_01.png",
-    "type": null,
-    "kind": "평면",
-    "alt": "84OA 타입 평면"
-   },
-   {
-    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/main/unit_card_02.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/main/unit_plan_02.png",
-    "type": null,
-    "kind": "평면",
-    "alt": "84OB 타입 평면"
-   },
-   {
-    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/main/unit_card_03.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/main/unit_plan_03.png",
-    "type": null,
-    "kind": "평면",
-    "alt": "84OC 타입 평면"
-   },
-   {
-    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/main/unit_card_04.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/main/unit_plan_04.png",
-    "type": null,
-    "kind": "평면",
-    "alt": "84OD 타입 평면"
-   },
-   {
-    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/main/unit_card_05.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/main/unit_plan_05.png",
-    "type": null,
-    "kind": "평면",
-    "alt": "84OE 타입 평면"
-   },
-   {
-    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/data/cyber/unit_head.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/data/cyber/84OA/plan.png",
-    "type": null,
-    "kind": "평면",
-    "alt": "84OA 기본형 평면도"
-   },
-   {
-    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/data/cyber/84OA/legend.png",
-    "type": null,
-    "kind": "평면",
-    "alt": "84OA 평면 범례"
-   },
-   {
-    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/sub/unit_material_facility_01.png",
-    "type": null,
-    "kind": "평면",
-    "alt": "양변기"
-   },
-   {
-    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/sub/unit_material_facility_02.png",
-    "type": null,
-    "kind": "평면",
-    "alt": "세면기"
-   },
-   {
-    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/sub/unit_material_facility_03.png",
-    "type": null,
-    "kind": "평면",
-    "alt": "싱글레버"
-   },
-   {
-    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/sub/unit_material_facility_04.png",
-    "type": null,
-    "kind": "평면",
-    "alt": "욕조"
-   },
-   {
-    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/sub/unit_material_facility_05.png",
-    "type": null,
-    "kind": "평면",
-    "alt": "벽붙이 수전"
-   },
-   {
-    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/sub/unit_material_facility_06.png",
-    "type": null,
-    "kind": "평면",
-    "alt": "슬라이드바"
-   },
-   {
-    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/sub/unit_material_facility_07.png",
-    "type": null,
-    "kind": "평면",
-    "alt": "수건걸이"
-   },
-   {
-    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/sub/unit_material_facility_08.png",
-    "type": null,
-    "kind": "평면",
-    "alt": "휴지걸이"
-   },
-   {
-    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/sub/unit_material_facility_09.png",
-    "type": null,
-    "kind": "평면",
-    "alt": "코너선반"
-   },
-   {
-    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/sub/unit_material_facility_10.png",
-    "type": "10",
-    "kind": "평면",
-    "alt": "양변기"
-   },
-   {
-    "url": "https://ot.xn--9m1b22ap9xjubf7i2vufhb.kr/resources/img/sub/unit_material_facility_11.png",
-    "type": "11",
-    "kind": "평면",
-    "alt": "비데"
    }
   ]
  },
@@ -6372,7 +6157,8 @@
    "lat": 37.39385,
    "lng": 126.95706,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "sh:rent:313481",
@@ -6521,124 +6307,6 @@
    "lng": 127.12621,
    "precision": "구"
   }
- },
- {
-  "id": "ah:remndr:2026910304:2026910304",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "무순위·잔여세대",
-  "name": "더샵 분당하이스트(2차)",
-  "address": "경기도 성남시 분당구 정자동 90번지",
-  "region": "경기",
-  "gu": "성남시",
-  "units": 34,
-  "dates": {
-   "notice": "2026-11-23",
-   "start": "2026-11-30",
-   "end": "2026-11-30",
-   "winner": "2026-12-03",
-   "contract_start": "2026-12-05",
-   "contract_end": "2026-12-05"
-  },
-  "dateBasis": "api",
-  "moveIn": "2027-12",
-  "models": [
-   {
-    "type": "74A",
-    "excl": 74.0,
-    "units": 1,
-    "special": 0,
-    "price": 234200
-   },
-   {
-    "type": "74D",
-    "excl": 74.0,
-    "units": 1,
-    "special": 0,
-    "price": 230200
-   },
-   {
-    "type": "84A",
-    "excl": 84.0,
-    "units": 18,
-    "special": 0,
-    "price": 298100
-   },
-   {
-    "type": "84C",
-    "excl": 84.0,
-    "units": 2,
-    "special": 0,
-    "price": 273900
-   },
-   {
-    "type": "84G",
-    "excl": 84.0,
-    "units": 12,
-    "special": 0,
-    "price": 292000
-   }
-  ],
-  "priceMin": 230200,
-  "priceMax": 298100,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "느티마을4단지 리모델링주택조합",
-  "tel": "18001430",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910304&pblancNo=2026910304",
-  "homepage": "https://더샵분당하이스트.kr",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910304&pblancNo=2026910304&atchmnflSeqNo=2027367&atchmnflSn=2"
-   }
-  ],
-  "firstSeen": "2026-11-24",
-  "geo": {
-   "lat": 37.36628,
-   "lng": 127.11873,
-   "precision": "동"
-  },
-  "homePlans": [
-   {
-    "url": "https://xn--ok1btgm3zxqdwrcgyl3jvsze.kr/img/unit_iso01.png",
-    "type": null,
-    "kind": "입체",
-    "alt": ""
-   },
-   {
-    "url": "https://xn--ok1btgm3zxqdwrcgyl3jvsze.kr/img/unit_iso02.png",
-    "type": null,
-    "kind": "입체",
-    "alt": ""
-   },
-   {
-    "url": "https://xn--ok1btgm3zxqdwrcgyl3jvsze.kr/img/unit_iso03.png",
-    "type": null,
-    "kind": "입체",
-    "alt": ""
-   },
-   {
-    "url": "https://xn--ok1btgm3zxqdwrcgyl3jvsze.kr/sub/unit01.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://xn--ok1btgm3zxqdwrcgyl3jvsze.kr/sub/unit02.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://xn--ok1btgm3zxqdwrcgyl3jvsze.kr/sub/unit03.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   }
-  ]
  },
  {
   "id": "ah:remndr:2026910303:2026910303",
@@ -7012,34 +6680,10 @@
   "moveIn": "2031-08",
   "models": [
    {
-    "type": "105OA",
-    "excl": 105.8507,
+    "type": "136OA",
+    "excl": 136.8426,
     "units": 141,
-    "price": 98890
-   },
-   {
-    "type": "105OB",
-    "excl": 105.9997,
-    "units": 141,
-    "price": 104060
-   },
-   {
-    "type": "105OC",
-    "excl": 105.9992,
-    "units": 94,
-    "price": 99230
-   },
-   {
-    "type": "136OB",
-    "excl": 136.9776,
-    "units": 141,
-    "price": 139220
-   },
-   {
-    "type": "121OA",
-    "excl": 121.9951,
-    "units": 141,
-    "price": 123690
+    "price": 140500
    },
    {
     "type": "121OB",
@@ -7048,16 +6692,40 @@
     "price": 120690
    },
    {
-    "type": "136OA",
-    "excl": 136.8426,
+    "type": "121OA",
+    "excl": 121.9951,
     "units": 141,
-    "price": 140500
+    "price": 123690
    },
    {
     "type": "105OD",
     "excl": 105.9949,
     "units": 47,
     "price": 104350
+   },
+   {
+    "type": "105OC",
+    "excl": 105.9992,
+    "units": 94,
+    "price": 99230
+   },
+   {
+    "type": "105OB",
+    "excl": 105.9997,
+    "units": 141,
+    "price": 104060
+   },
+   {
+    "type": "105OA",
+    "excl": 105.8507,
+    "units": 141,
+    "price": 98890
+   },
+   {
+    "type": "136OB",
+    "excl": 136.9776,
+    "units": 141,
+    "price": 139220
    }
   ],
   "priceMin": 98890,
@@ -7394,69 +7062,6 @@
   "firstSeen": "2026-11-20"
  },
  {
-  "id": "ah:urbty:2026950098:2026950098",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "오피스텔",
-  "name": "아르뮤제자이",
-  "address": "경기도 안산시 상록구 성포동 586번지",
-  "region": "경기",
-  "gu": "안산시",
-  "units": 370,
-  "dates": {
-   "notice": "2026-11-19",
-   "start": "2026-11-24",
-   "end": "2026-11-24",
-   "winner": "2026-12-01",
-   "contract_start": "2026-12-04",
-   "contract_end": "2026-12-05"
-  },
-  "dateBasis": "api",
-  "moveIn": "2031-03",
-  "models": [
-   {
-    "type": "NEO84A",
-    "excl": 84.9808,
-    "units": 148,
-    "price": 75800
-   },
-   {
-    "type": "NEO84C",
-    "excl": 84.9584,
-    "units": 148,
-    "price": 75000
-   },
-   {
-    "type": "NEO84B",
-    "excl": 84.9212,
-    "units": 74,
-    "price": 73500
-   }
-  ],
-  "priceMin": 73500,
-  "priceMax": 75800,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "우리자산신탁(주)",
-  "tel": "18333367",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950098&pblancNo=2026950098&houseSecd=02",
-  "homepage": "https://xi.co.kr/armusee",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026950098&pblancNo=2026950098&atchmnflSeqNo=2028188&atchmnflSn=3"
-   }
-  ],
-  "firstSeen": "2026-11-20",
-  "geo": {
-   "lat": 37.32169,
-   "lng": 126.84957,
-   "precision": "동"
-  }
- },
- {
   "id": "ah:remndr:2026910307:2026910307",
   "source": "청약홈",
   "sector": "민간",
@@ -7563,63 +7168,6 @@
     "alt": ""
    }
   ]
- },
- {
-  "id": "ah:opt:2026940261:2026940261",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "임의공급",
-  "name": "e편한세상 헤이리",
-  "address": "경기도 파주시 탄현면 헤이리로 372",
-  "region": "경기",
-  "gu": "파주시",
-  "units": 15,
-  "dates": {
-   "notice": "2026-11-19",
-   "start": "2026-11-23",
-   "end": "2026-11-23",
-   "winner": "2026-11-27",
-   "contract_start": "2026-12-05",
-   "contract_end": "2026-12-05"
-  },
-  "dateBasis": "api",
-  "moveIn": "2026-12",
-  "models": [
-   {
-    "type": "84A",
-    "excl": 84.0,
-    "units": 3,
-    "price": 43600
-   },
-   {
-    "type": "84B",
-    "excl": 84.0,
-    "units": 12,
-    "price": 43100
-   }
-  ],
-  "priceMin": 43100,
-  "priceMax": 43600,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "신한자산신탁(주)",
-  "tel": "0319417740",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940261&pblancNo=2026940261",
-  "homepage": null,
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026940261&pblancNo=2026940261&atchmnflSeqNo=2026068&atchmnflSn=6"
-   }
-  ],
-  "firstSeen": "2026-11-20",
-  "geo": {
-   "lat": 37.80273,
-   "lng": 126.70377,
-   "precision": "주소"
-  }
  },
  {
   "id": "ah:apt:2026000585:2026000585",
@@ -8009,7 +7557,8 @@
   "tel": null,
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=852",
   "homepage": null,
-  "firstSeen": "2026-11-14"
+  "firstSeen": "2026-11-14",
+  "stale": true
  },
  {
   "id": "ah:apt:2026000560:2026000560",
@@ -8304,18 +7853,6 @@
   "moveIn": "2029-02",
   "models": [
    {
-    "type": "20OA",
-    "excl": 20.158,
-    "units": 12,
-    "price": 17800
-   },
-   {
-    "type": "41OA",
-    "excl": 41.513,
-    "units": 26,
-    "price": 36800
-   },
-   {
     "type": "59OB",
     "excl": 59.914,
     "units": 2,
@@ -8334,6 +7871,18 @@
     "excl": 41.513,
     "units": 2,
     "price": 37200
+   },
+   {
+    "type": "41OA",
+    "excl": 41.513,
+    "units": 26,
+    "price": 36800
+   },
+   {
+    "type": "20OA",
+    "excl": 20.158,
+    "units": 12,
+    "price": 17800
    }
   ],
   "priceMin": 17800,
@@ -8742,6 +8291,42 @@
   "moveIn": "2028-05",
   "models": [
    {
+    "type": "59B",
+    "excl": 59.989,
+    "units": 1,
+    "price": 95460
+   },
+   {
+    "type": "59A",
+    "excl": 59.945,
+    "units": 2,
+    "price": 86700
+   },
+   {
+    "type": "34",
+    "excl": 34.194,
+    "units": 2,
+    "price": 49420
+   },
+   {
+    "type": "29",
+    "excl": 29.036,
+    "units": 1,
+    "price": 45590
+   },
+   {
+    "type": "24B",
+    "excl": 24.771,
+    "units": 1,
+    "price": 37360
+   },
+   {
+    "type": "24A",
+    "excl": 24.771,
+    "units": 2,
+    "price": 38130
+   },
+   {
     "type": "19A",
     "excl": 19.891,
     "units": 2,
@@ -8752,42 +8337,6 @@
     "excl": 19.891,
     "units": 1,
     "price": 29300
-   },
-   {
-    "type": "24A",
-    "excl": 24.771,
-    "units": 2,
-    "price": 38130
-   },
-   {
-    "type": "59B",
-    "excl": 59.989,
-    "units": 1,
-    "price": 95460
-   },
-   {
-    "type": "29",
-    "excl": 29.036,
-    "units": 1,
-    "price": 45590
-   },
-   {
-    "type": "34",
-    "excl": 34.194,
-    "units": 2,
-    "price": 49420
-   },
-   {
-    "type": "59A",
-    "excl": 59.945,
-    "units": 2,
-    "price": 86700
-   },
-   {
-    "type": "24B",
-    "excl": 24.771,
-    "units": 1,
-    "price": 37360
    }
   ],
   "priceMin": 29300,
@@ -10513,7 +10062,8 @@
   "tel": null,
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=823",
   "homepage": null,
-  "firstSeen": "2026-10-13"
+  "firstSeen": "2026-10-13",
+  "stale": true
  },
  {
   "id": "sh:rent:310653",
@@ -11626,43 +11176,6 @@
    "lng": 127.03418,
    "precision": "동"
   }
- },
- {
-  "id": "sh:rent:308944",
-  "source": "SH",
-  "sector": "공공",
-  "region": "서울",
-  "cat": "임대",
-  "kind": "장기전세(미리내집)",
-  "name": "제8차 장기전세주택2(미리내집) 입주자 모집 공고",
-  "address": null,
-  "gu": null,
-  "units": 496,
-  "dates": {
-   "notice": "2026-08-21",
-   "start": "2026-09-07",
-   "end": "2026-09-09",
-   "winner": "2027-01-22"
-  },
-  "dateBasis": "본문",
-  "moveIn": null,
-  "models": [],
-  "priceMin": null,
-  "priceMax": null,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "SH공사 미리내집공급부",
-  "tel": null,
-  "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=308944",
-  "homepage": null,
-  "files": [
-   {
-    "name": "제8차 장기전세주택2(미리내집) 입주자 모집 공고문.pdf",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=308944&data_tp=A&file_seq=1"
-   }
-  ],
-  "firstSeen": "2026-10-11"
  },
  {
   "id": "ah:apt:2026820008:2026820008",
