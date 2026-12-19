@@ -1880,5 +1880,205 @@
  "https://hillstate.co.kr/s/gd": {
   "checked": "2026-12-18",
   "plans": []
+ },
+ "https://sales.g-well.co.kr/yjdg/": {
+  "checked": "2026-12-19",
+  "plans": [
+   {
+    "url": "https://sales.g-well.co.kr/yjdg/home/img/plan_img_n.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://sales.g-well.co.kr/yjdg/home/img/unit/unit_49.jpg",
+    "type": "49",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://sales.g-well.co.kr/yjdg/home/img/unit/unit_84a.jpg",
+    "type": "84A",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://sales.g-well.co.kr/yjdg/home/img/unit/unit_84b.jpg",
+    "type": "84B",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://sales.g-well.co.kr/yjdg/home/img/unit/unit_84c.jpg",
+    "type": "84C",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://sales.g-well.co.kr/yjdg/home/img/unit/unit_122a.jpg",
+    "type": "122A",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://sales.g-well.co.kr/yjdg/home/img/unit/unit_122b.jpg",
+    "type": "122B",
+    "kind": "평면",
+    "alt": ""
+   }
+  ]
+ },
+ "https://영종에테르자이르네.com": {
+  "checked": "2026-12-19",
+  "plans": [
+   {
+    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/img/unit05.png",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/img/unit01.png",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/img/unit02.png",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/img/unit03.png",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/img/unit04.png",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84a_basic.jpg?v=2612140",
+    "type": "84A",
+    "kind": "평면",
+    "alt": "84A 확장 기본형 평면도"
+   },
+   {
+    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84a_option.jpg?v=2612140",
+    "type": "84A",
+    "kind": "평면",
+    "alt": "84A 옵션사항 평면도"
+   },
+   {
+    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84a_kitchen.jpg?v=2612140",
+    "type": "84A",
+    "kind": "평면",
+    "alt": "주방 옵션 평면"
+   },
+   {
+    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84a_storage1.jpg?v=2612140",
+    "type": "84A",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84a_storage2.jpg?v=2612140",
+    "type": "84A",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84a_storage3.jpg?v=2612140",
+    "type": "84A",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84b_basic.jpg?v=2612140",
+    "type": "84B",
+    "kind": "평면",
+    "alt": "84B 확장 기본형 평면도"
+   },
+   {
+    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84b_option.jpg?v=2612140",
+    "type": "84B",
+    "kind": "평면",
+    "alt": "84B 옵션사항 평면도"
+   },
+   {
+    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84b_kitchen.jpg?v=2612140",
+    "type": "84B",
+    "kind": "평면",
+    "alt": "주방 옵션 평면"
+   },
+   {
+    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84b_storage1.jpg?v=2612140",
+    "type": "84B",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84b_storage2.jpg?v=2612140",
+    "type": "84B",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84b_storage3.jpg?v=2612140",
+    "type": "84B",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84c_basic.jpg?v=2612140",
+    "type": "84C",
+    "kind": "평면",
+    "alt": "84C 확장 기본형 평면도"
+   },
+   {
+    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84c_option.jpg?v=2612140",
+    "type": "84C",
+    "kind": "평면",
+    "alt": "84C 옵션사항 평면도"
+   },
+   {
+    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84c_kitchen.jpg?v=2612140",
+    "type": "84C",
+    "kind": "평면",
+    "alt": "주방 옵션 평면"
+   },
+   {
+    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84c_storage1.jpg?v=2612140",
+    "type": "84C",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84c_storage2.jpg?v=2612140",
+    "type": "84C",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84c_storage3.jpg?v=2612140",
+    "type": "84C",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84d_basic.jpg?v=2612140",
+    "type": "84D",
+    "kind": "평면",
+    "alt": "84D 확장 기본형 평면도"
+   }
+  ]
+ },
+ "https://www.검단서해그랑블라비에.com": {
+  "checked": "2026-12-19",
+  "plans": []
  }
 }
