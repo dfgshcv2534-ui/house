@@ -131,12 +131,6 @@
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648",
   "homepage": "https://apply.lh.or.kr",
   "firstSeen": "2026-12-19",
-  "links": [
-   {
-    "label": "LH 공고",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061235&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
-   }
-  ],
   "geo": {
    "lat": 37.2729,
    "lng": 126.95214,
@@ -956,7 +950,8 @@
    "lat": 37.50958,
    "lng": 127.16167,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "lh:2015122300021178",
@@ -1085,7 +1080,8 @@
    "lat": 37.45159,
    "lng": 127.0227,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "sh:rent:314905",
@@ -1303,7 +1299,8 @@
    "lat": 37.54399,
    "lng": 127.20643,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "gh:rent:931",
@@ -1340,8 +1337,7 @@
    "lat": 37.32172,
    "lng": 126.83086,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "gh:rent:930",
@@ -1378,8 +1374,7 @@
    "lat": 37.59359,
    "lng": 127.12979,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "gh:rent:929",
@@ -1414,8 +1409,7 @@
    "lat": 37.73807,
    "lng": 127.03397,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "gh:rent:928",
@@ -1450,8 +1444,7 @@
    "lat": 37.65819,
    "lng": 126.83195,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:apt:2026000644:2026000644",
@@ -1519,12 +1512,6 @@
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644",
   "homepage": "https://apply.lh.or.kr",
   "firstSeen": "2026-12-12",
-  "links": [
-   {
-    "label": "LH 공고",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061230&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
-   }
-  ],
   "geo": {
    "lat": 37.3553,
    "lng": 126.77519,
@@ -2103,7 +2090,8 @@
    "lat": 37.48882,
    "lng": 126.74882,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "lh:2015122300021154",
@@ -2152,7 +2140,8 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69849276"
    }
   ],
-  "firstSeen": "2026-12-10"
+  "firstSeen": "2026-12-10",
+  "stale": true
  },
  {
   "id": "lh:2015122300021150",
@@ -2206,7 +2195,8 @@
    "lat": 37.59359,
    "lng": 127.12979,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910314:2026910314",
@@ -3046,7 +3036,8 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69761239"
    }
   ],
-  "firstSeen": "2026-12-04"
+  "firstSeen": "2026-12-04",
+  "stale": true
  },
  {
   "id": "gh:rent:864",
@@ -3081,8 +3072,7 @@
    "lat": 37.63594,
    "lng": 127.21651,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:urbty:2026950102:2026950102",
@@ -3442,12 +3432,6 @@
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000621&pblancNo=2026000621",
   "homepage": "https://apply.lh.or.kr",
   "firstSeen": "2026-12-05",
-  "links": [
-   {
-    "label": "LH 공고",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061233&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
-   }
-  ],
   "geo": {
    "lat": 37.73143,
    "lng": 127.10433,
@@ -3527,12 +3511,6 @@
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617",
   "homepage": "https://apply.lh.or.kr/",
   "firstSeen": "2026-12-05",
-  "links": [
-   {
-    "label": "LH 공고",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061232&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
-   }
-  ],
   "geo": {
    "lat": 37.73143,
    "lng": 127.10433,
@@ -3746,7 +3724,8 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69742191"
    }
   ],
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-03",
+  "stale": true
  },
  {
   "id": "lh:2015122300021160",
@@ -3799,7 +3778,8 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69762607"
    }
   ],
-  "firstSeen": "2026-12-04"
+  "firstSeen": "2026-12-04",
+  "stale": true
  },
  {
   "id": "lh:2015122300021157",
@@ -3848,7 +3828,8 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69718129"
    }
   ],
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-03",
+  "stale": true
  },
  {
   "id": "lh:2015122300021156",
@@ -3897,7 +3878,8 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69718006"
    }
   ],
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-03",
+  "stale": true
  },
  {
   "id": "ah:urbty:2026950101:2026950101",
@@ -4863,7 +4845,8 @@
    "lat": 37.39385,
    "lng": 126.95706,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "lh:2015122300021145",
@@ -5008,7 +4991,8 @@
    "lat": 37.56915,
    "lng": 126.9133,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:opt:2026940266:2026940266",
@@ -5105,8 +5089,7 @@
   "tel": null,
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=855",
   "homepage": null,
-  "firstSeen": "2026-11-28",
-  "stale": true
+  "firstSeen": "2026-11-28"
  },
  {
   "id": "ah:apt:2026000612:2026000612",
@@ -5647,12 +5630,6 @@
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
   "homepage": "https://apply.lh.or.kr",
   "firstSeen": "2026-11-27",
-  "links": [
-   {
-    "label": "LH 공고",
-    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061217&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
-   }
-  ],
   "geo": {
    "lat": 37.20721,
    "lng": 127.04199,
@@ -5878,7 +5855,8 @@
    "lat": 37.31036,
    "lng": 126.95474,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "lh:2015122300021055",
@@ -6005,7 +5983,8 @@
    "lat": 37.97329,
    "lng": 124.7178,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "lh:2015122300021054",
@@ -6122,7 +6101,8 @@
    "lat": 37.97329,
    "lng": 124.7178,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "gh:rent:844",
@@ -6157,8 +6137,7 @@
    "lat": 37.39385,
    "lng": 126.95706,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "sh:rent:313481",
@@ -6577,84 +6556,6 @@
    "lat": 37.34491,
    "lng": 126.96899,
    "precision": "구"
-  }
- },
- {
-  "id": "sh:rent:313509",
-  "source": "SH",
-  "sector": "공공",
-  "region": "서울",
-  "cat": "임대",
-  "kind": "사회주택",
-  "name": "[토지지원 사회주택]에어스페이스 신림4호점_어울리 입주자 모집 공고",
-  "address": "서울시 관악구 신림로 23",
-  "gu": "관악구",
-  "units": null,
-  "dates": {
-   "notice": "2026-11-20"
-  },
-  "dateBasis": "없음",
-  "moveIn": null,
-  "models": [],
-  "priceMin": null,
-  "priceMax": null,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "SH공사 공공개발금융부",
-  "tel": null,
-  "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=313509",
-  "homepage": null,
-  "files": [
-   {
-    "name": "1_어울리_에어스페이스_신림4호점_303호_입주자추가모집_공고문_2611.pdf",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=313509&data_tp=A&file_seq=1"
-   }
-  ],
-  "firstSeen": "2026-11-20",
-  "geo": {
-   "lat": 37.47092,
-   "lng": 126.93593,
-   "precision": "주소"
-  }
- },
- {
-  "id": "sh:rent:313503",
-  "source": "SH",
-  "sector": "공공",
-  "region": "서울",
-  "cat": "임대",
-  "kind": "사회주택",
-  "name": "[토지지원 사회주택]에어스페이스 신림3호점_어울리 입주자 모집 공고",
-  "address": "서울시 관악구 신림로 7",
-  "gu": "관악구",
-  "units": null,
-  "dates": {
-   "notice": "2026-11-20"
-  },
-  "dateBasis": "없음",
-  "moveIn": null,
-  "models": [],
-  "priceMin": null,
-  "priceMax": null,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "SH공사 공공개발금융부",
-  "tel": null,
-  "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=313503",
-  "homepage": null,
-  "files": [
-   {
-    "name": "1_어울리_에어스페이스_신림3호점_입주자추가모집_202호_공고문.pdf",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=313503&data_tp=A&file_seq=1"
-   }
-  ],
-  "firstSeen": "2026-11-20",
-  "geo": {
-   "lat": 37.4767,
-   "lng": 126.93757,
-   "precision": "주소"
   }
  },
  {
@@ -7526,7 +7427,8 @@
    "lat": 37.76328,
    "lng": 127.03418,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "gh:buy:852",
@@ -7557,8 +7459,7 @@
   "tel": null,
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=852",
   "homepage": null,
-  "firstSeen": "2026-11-14",
-  "stale": true
+  "firstSeen": "2026-11-14"
  },
  {
   "id": "ah:apt:2026000560:2026000560",
@@ -10062,8 +9963,7 @@
   "tel": null,
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=823",
   "homepage": null,
-  "firstSeen": "2026-10-13",
-  "stale": true
+  "firstSeen": "2026-10-13"
  },
  {
   "id": "sh:rent:310653",
