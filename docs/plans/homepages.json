@@ -396,23 +396,6 @@
    }
   ]
  },
- "https://www.thehive-first.com": {
-  "checked": "2026-12-17",
-  "plans": [
-   {
-    "url": "https://www.thehive-first.com/sub/plan.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.thehive-first.com/sub/unit11.jpg",
-    "type": "11",
-    "kind": "평면",
-    "alt": ""
-   }
-  ]
- },
  "http://jeil-foredu.co.kr": {
   "checked": "2026-12-17",
   "plans": [
@@ -799,67 +782,8 @@
    }
   ]
  },
- "https://www.gd3-hoban.co.kr/": {
-  "checked": "2026-12-14",
-  "plans": [
-   {
-    "url": "https://www.gd3-hoban.co.kr/final/assets/images/sub/img_top_plan.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.gd3-hoban.co.kr/final/assets/images/sub/img_plan.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.gd3-hoban.co.kr/final/assets/images/sub/img_top_unit.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.gd3-hoban.co.kr/final/assets/images/sub/img_unit_01.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.gd3-hoban.co.kr/final/assets/images/sub/img_unit_02.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.gd3-hoban.co.kr/final/assets/images/sub/img_unit_03.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.gd3-hoban.co.kr/final/assets/images/sub/img_unit_04.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.gd3-hoban.co.kr/final/assets/images/sub/img_unit_05.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.gd3-hoban.co.kr/final/assets/images/sub/img_unit_06.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   }
-  ]
- },
  "https://gy-thehue.com": {
-  "checked": "2026-12-14",
+  "checked": "2026-12-22",
   "plans": [
    {
     "url": "https://gy-thehue.com/img/main_b/unit2_sofa.png",
@@ -894,7 +818,7 @@
   ]
  },
  "https://ws-thehue.com": {
-  "checked": "2026-12-14",
+  "checked": "2026-12-22",
   "plans": [
    {
     "url": "https://ws-thehue.com/home/design/images/new/unit_01_obj.png",
@@ -1021,11 +945,11 @@
   ]
  },
  "https://용인동일하이빌파크밸리2단지.com": {
-  "checked": "2026-12-14",
+  "checked": "2026-12-22",
   "plans": []
  },
  "https://www.송도대광로제비앙모아엘가.com": {
-  "checked": "2026-12-14",
+  "checked": "2026-12-22",
   "plans": [
    {
     "url": "https://www.xn--o39a6tm6lnwac2o2wd1qixohu5i7fw5cz4o.com/final/assets/images/final/unit_top.webp",
