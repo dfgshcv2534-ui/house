@@ -131,6 +131,12 @@
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648",
   "homepage": "https://apply.lh.or.kr",
   "firstSeen": "2026-12-19",
+  "links": [
+   {
+    "label": "LH 공고",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061235&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+   }
+  ],
   "geo": {
    "lat": 37.2729,
    "lng": 126.95214,
@@ -950,8 +956,7 @@
    "lat": 37.50958,
    "lng": 127.16167,
    "precision": "주소"
-  },
-  "stale": true
+  }
  },
  {
   "id": "lh:2015122300021178",
@@ -1080,8 +1085,7 @@
    "lat": 37.45159,
    "lng": 127.0227,
    "precision": "주소"
-  },
-  "stale": true
+  }
  },
  {
   "id": "sh:rent:314905",
@@ -1299,8 +1303,7 @@
    "lat": 37.54399,
    "lng": 127.20643,
    "precision": "주소"
-  },
-  "stale": true
+  }
  },
  {
   "id": "gh:rent:931",
@@ -1512,6 +1515,12 @@
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644",
   "homepage": "https://apply.lh.or.kr",
   "firstSeen": "2026-12-12",
+  "links": [
+   {
+    "label": "LH 공고",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061230&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+   }
+  ],
   "geo": {
    "lat": 37.3553,
    "lng": 126.77519,
@@ -2090,8 +2099,7 @@
    "lat": 37.48882,
    "lng": 126.74882,
    "precision": "동"
-  },
-  "stale": true
+  }
  },
  {
   "id": "lh:2015122300021154",
@@ -2140,8 +2148,7 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69849276"
    }
   ],
-  "firstSeen": "2026-12-10",
-  "stale": true
+  "firstSeen": "2026-12-10"
  },
  {
   "id": "lh:2015122300021150",
@@ -2195,8 +2202,7 @@
    "lat": 37.59359,
    "lng": 127.12979,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:remndr:2026910314:2026910314",
@@ -3036,8 +3042,7 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69761239"
    }
   ],
-  "firstSeen": "2026-12-04",
-  "stale": true
+  "firstSeen": "2026-12-04"
  },
  {
   "id": "gh:rent:864",
@@ -3432,6 +3437,12 @@
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000621&pblancNo=2026000621",
   "homepage": "https://apply.lh.or.kr",
   "firstSeen": "2026-12-05",
+  "links": [
+   {
+    "label": "LH 공고",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061233&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+   }
+  ],
   "geo": {
    "lat": 37.73143,
    "lng": 127.10433,
@@ -3511,6 +3522,12 @@
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617",
   "homepage": "https://apply.lh.or.kr/",
   "firstSeen": "2026-12-05",
+  "links": [
+   {
+    "label": "LH 공고",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061232&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+   }
+  ],
   "geo": {
    "lat": 37.73143,
    "lng": 127.10433,
@@ -3724,8 +3741,7 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69742191"
    }
   ],
-  "firstSeen": "2026-12-03",
-  "stale": true
+  "firstSeen": "2026-12-03"
  },
  {
   "id": "lh:2015122300021160",
@@ -3778,8 +3794,7 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69762607"
    }
   ],
-  "firstSeen": "2026-12-04",
-  "stale": true
+  "firstSeen": "2026-12-04"
  },
  {
   "id": "lh:2015122300021157",
@@ -3828,8 +3843,7 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69718129"
    }
   ],
-  "firstSeen": "2026-12-03",
-  "stale": true
+  "firstSeen": "2026-12-03"
  },
  {
   "id": "lh:2015122300021156",
@@ -3878,8 +3892,7 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69718006"
    }
   ],
-  "firstSeen": "2026-12-03",
-  "stale": true
+  "firstSeen": "2026-12-03"
  },
  {
   "id": "ah:urbty:2026950101:2026950101",
@@ -4845,8 +4858,7 @@
    "lat": 37.39385,
    "lng": 126.95706,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "lh:2015122300021145",
@@ -4991,8 +5003,7 @@
    "lat": 37.56915,
    "lng": 126.9133,
    "precision": "주소"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:opt:2026940266:2026940266",
@@ -5630,6 +5641,12 @@
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611",
   "homepage": "https://apply.lh.or.kr",
   "firstSeen": "2026-11-27",
+  "links": [
+   {
+    "label": "LH 공고",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061217&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+   }
+  ],
   "geo": {
    "lat": 37.20721,
    "lng": 127.04199,
@@ -5855,8 +5872,7 @@
    "lat": 37.31036,
    "lng": 126.95474,
    "precision": "주소"
-  },
-  "stale": true
+  }
  },
  {
   "id": "lh:2015122300021055",
@@ -5983,8 +5999,7 @@
    "lat": 37.97329,
    "lng": 124.7178,
    "precision": "주소"
-  },
-  "stale": true
+  }
  },
  {
   "id": "lh:2015122300021054",
@@ -6101,8 +6116,7 @@
    "lat": 37.97329,
    "lng": 124.7178,
    "precision": "주소"
-  },
-  "stale": true
+  }
  },
  {
   "id": "gh:rent:844",
@@ -6581,34 +6595,10 @@
   "moveIn": "2031-08",
   "models": [
    {
-    "type": "136OA",
-    "excl": 136.8426,
+    "type": "105OA",
+    "excl": 105.8507,
     "units": 141,
-    "price": 140500
-   },
-   {
-    "type": "121OB",
-    "excl": 121.9796,
-    "units": 141,
-    "price": 120690
-   },
-   {
-    "type": "121OA",
-    "excl": 121.9951,
-    "units": 141,
-    "price": 123690
-   },
-   {
-    "type": "105OD",
-    "excl": 105.9949,
-    "units": 47,
-    "price": 104350
-   },
-   {
-    "type": "105OC",
-    "excl": 105.9992,
-    "units": 94,
-    "price": 99230
+    "price": 98890
    },
    {
     "type": "105OB",
@@ -6617,16 +6607,40 @@
     "price": 104060
    },
    {
-    "type": "105OA",
-    "excl": 105.8507,
-    "units": 141,
-    "price": 98890
+    "type": "105OC",
+    "excl": 105.9992,
+    "units": 94,
+    "price": 99230
    },
    {
     "type": "136OB",
     "excl": 136.9776,
     "units": 141,
     "price": 139220
+   },
+   {
+    "type": "121OA",
+    "excl": 121.9951,
+    "units": 141,
+    "price": 123690
+   },
+   {
+    "type": "121OB",
+    "excl": 121.9796,
+    "units": 141,
+    "price": 120690
+   },
+   {
+    "type": "136OA",
+    "excl": 136.8426,
+    "units": 141,
+    "price": 140500
+   },
+   {
+    "type": "105OD",
+    "excl": 105.9949,
+    "units": 47,
+    "price": 104350
    }
   ],
   "priceMin": 98890,
@@ -7427,8 +7441,7 @@
    "lat": 37.76328,
    "lng": 127.03418,
    "precision": "동"
-  },
-  "stale": true
+  }
  },
  {
   "id": "gh:buy:852",
@@ -7754,6 +7767,18 @@
   "moveIn": "2029-02",
   "models": [
    {
+    "type": "20OA",
+    "excl": 20.158,
+    "units": 12,
+    "price": 17800
+   },
+   {
+    "type": "41OA",
+    "excl": 41.513,
+    "units": 26,
+    "price": 36800
+   },
+   {
     "type": "59OB",
     "excl": 59.914,
     "units": 2,
@@ -7772,18 +7797,6 @@
     "excl": 41.513,
     "units": 2,
     "price": 37200
-   },
-   {
-    "type": "41OA",
-    "excl": 41.513,
-    "units": 26,
-    "price": 36800
-   },
-   {
-    "type": "20OA",
-    "excl": 20.158,
-    "units": 12,
-    "price": 17800
    }
   ],
   "priceMin": 17800,
@@ -8192,34 +8205,10 @@
   "moveIn": "2028-05",
   "models": [
    {
-    "type": "59B",
-    "excl": 59.989,
+    "type": "19B",
+    "excl": 19.891,
     "units": 1,
-    "price": 95460
-   },
-   {
-    "type": "59A",
-    "excl": 59.945,
-    "units": 2,
-    "price": 86700
-   },
-   {
-    "type": "34",
-    "excl": 34.194,
-    "units": 2,
-    "price": 49420
-   },
-   {
-    "type": "29",
-    "excl": 29.036,
-    "units": 1,
-    "price": 45590
-   },
-   {
-    "type": "24B",
-    "excl": 24.771,
-    "units": 1,
-    "price": 37360
+    "price": 29300
    },
    {
     "type": "24A",
@@ -8228,16 +8217,40 @@
     "price": 38130
    },
    {
+    "type": "24B",
+    "excl": 24.771,
+    "units": 1,
+    "price": 37360
+   },
+   {
     "type": "19A",
     "excl": 19.891,
     "units": 2,
     "price": 30510
    },
    {
-    "type": "19B",
-    "excl": 19.891,
+    "type": "34",
+    "excl": 34.194,
+    "units": 2,
+    "price": 49420
+   },
+   {
+    "type": "59A",
+    "excl": 59.945,
+    "units": 2,
+    "price": 86700
+   },
+   {
+    "type": "59B",
+    "excl": 59.989,
     "units": 1,
-    "price": 29300
+    "price": 95460
+   },
+   {
+    "type": "29",
+    "excl": 29.036,
+    "units": 1,
+    "price": 45590
    }
   ],
   "priceMin": 29300,
@@ -10193,49 +10206,6 @@
   "firstSeen": "2026-10-11"
  },
  {
-  "id": "sh:rent:310575",
-  "source": "SH",
-  "sector": "공공",
-  "region": "서울",
-  "cat": "임대",
-  "kind": "사회주택",
-  "name": "[토지임대부 사회주택] 쌍문생활 302호 입주자 모집 공고문",
-  "address": "서울특별시 도봉구 쌍문동 460-50",
-  "gu": "도봉구",
-  "units": 1,
-  "dates": {
-   "notice": "2026-09-21"
-  },
-  "dateBasis": "없음",
-  "moveIn": null,
-  "models": [],
-  "priceMin": null,
-  "priceMax": null,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "SH공사 빈집사업부",
-  "tel": null,
-  "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=310575",
-  "homepage": null,
-  "files": [
-   {
-    "name": "쌍문생활 입주자모집공고문 2609.pdf",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=310575&data_tp=A&file_seq=3"
-   },
-   {
-    "name": "어반업사이클링 사회주택 입주신청서.hwp",
-    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=310575&data_tp=A&file_seq=4"
-   }
-  ],
-  "firstSeen": "2026-10-11",
-  "geo": {
-   "lat": 37.65347,
-   "lng": 127.02715,
-   "precision": "주소"
-  }
- },
- {
   "id": "ah:apt:2026820011:2026820011",
   "source": "청약홈",
   "sector": "공공",
@@ -10399,12 +10369,6 @@
   "moveIn": "2029-10",
   "models": [
    {
-    "type": "76A",
-    "excl": 76.9986,
-    "units": 14,
-    "price": 168100
-   },
-   {
     "type": "90C",
     "excl": 90.9834,
     "units": 1,
@@ -10421,6 +10385,12 @@
     "excl": 84.9809,
     "units": 3,
     "price": 170900
+   },
+   {
+    "type": "76A",
+    "excl": 76.9986,
+    "units": 14,
+    "price": 168100
    }
   ],
   "priceMin": 168100,
