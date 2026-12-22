@@ -1,15 +1,4 @@
 {
- "https://www.중앙하이츠원종역.com": {
-  "checked": "2026-12-17",
-  "plans": [
-   {
-    "url": "https://www.xn--2e5bqkuw2tw6b5xac3xm4o.com/img/sub/unitplan_69a.png",
-    "type": "69A",
-    "kind": "평면",
-    "alt": "69A"
-   }
-  ]
- },
  "https://apply.lh.or.kr/": {
   "checked": "2026-12-20",
   "plans": []
@@ -556,7 +545,7 @@
   ]
  },
  "https://jh-raon.com": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-23",
   "plans": [
    {
     "url": "https://jh-raon.com/assets/images/main/com-unit.png",
@@ -669,11 +658,11 @@
   ]
  },
  "https://xi.co.kr/armusee": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-23",
   "plans": []
  },
  "https://www.부천대장하우스토리디센트.com": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-23",
   "plans": []
  },
  "https://www.해링턴플레이스문래.com": {
@@ -853,10 +842,10 @@
   ]
  },
  "https://www.소사휴먼빌.com": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-23",
   "plans": [
    {
-    "url": "https://www.xn--s22bi8ec7buzab60f.com/common/img/59a.png?v=1797313735415",
+    "url": "https://www.xn--s22bi8ec7buzab60f.com/common/img/59a.png?v=1797956457978",
     "type": "59A",
     "kind": "평면",
     "alt": "59A 타입 평면도"
@@ -876,10 +865,6 @@
   ]
  },
  "https://blog.naver.com/kkvista": {
-  "checked": "2026-12-18",
-  "plans": []
- },
- "http://www.이천서희스타힐스스카이.com": {
   "checked": "2026-12-18",
   "plans": []
  },
@@ -1814,5 +1799,128 @@
  "https://www.검단서해그랑블라비에.com": {
   "checked": "2026-12-19",
   "plans": []
+ },
+ "https://www.xi.co.kr/kps": {
+  "checked": "2026-12-23",
+  "plans": []
+ },
+ "https://www.장안솔렌시아아파트.com": {
+  "checked": "2026-12-23",
+  "plans": [
+   {
+    "url": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/main/bn02_title01.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "Unit Plan"
+   },
+   {
+    "url": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/main/bn02_title02.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "Unit"
+   },
+   {
+    "url": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/main/bn02_ico.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "평면안내 페이지로 이동"
+   },
+   {
+    "url": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_key01.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "54 타입 세대 위치 및 방위 안내"
+   },
+   {
+    "url": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_54.jpg",
+    "type": "54",
+    "kind": "평면",
+    "alt": "54 타입 아파트 세대 내부 평면도"
+   },
+   {
+    "url": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_key02.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "55 타입 세대 위치 및 방위 안내"
+   },
+   {
+    "url": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_55.jpg",
+    "type": "55",
+    "kind": "평면",
+    "alt": "55 타입 아파트 세대 내부 평면도"
+   },
+   {
+    "url": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_key03.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "58A 타입 세대 위치 및 방위 안내"
+   },
+   {
+    "url": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_58-A.jpg",
+    "type": "58",
+    "kind": "평면",
+    "alt": "58A 타입 아파트 세대 내부 평면도"
+   },
+   {
+    "url": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_key04.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "58B 타입 세대 위치 및 방위 안내"
+   },
+   {
+    "url": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_58-B.jpg",
+    "type": "58",
+    "kind": "평면",
+    "alt": "58B 타입 아파트 세대 내부 평면도"
+   },
+   {
+    "url": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_key05.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "58C 타입 세대 위치 및 방위 안내"
+   },
+   {
+    "url": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_58-C.jpg",
+    "type": "58",
+    "kind": "평면",
+    "alt": "58C 타입 아파트 세대 내부 평면도"
+   },
+   {
+    "url": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_key06.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "59A 타입 세대 위치 및 방위 안내"
+   },
+   {
+    "url": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_59-A.jpg",
+    "type": "59",
+    "kind": "평면",
+    "alt": "59A 타입 아파트 세대 내부 평면도"
+   },
+   {
+    "url": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_key07.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "59B 타입 세대 위치 및 방위 안내"
+   },
+   {
+    "url": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_59-B.jpg",
+    "type": "59",
+    "kind": "평면",
+    "alt": "59B 타입 아파트 세대 내부 평면도"
+   },
+   {
+    "url": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_key08.png",
+    "type": null,
+    "kind": "평면",
+    "alt": "59C 타입 세대 위치 및 방위 안내"
+   },
+   {
+    "url": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_59-C.jpg",
+    "type": "59",
+    "kind": "평면",
+    "alt": "59C 타입 아파트 세대 내부 평면도"
+   }
+  ]
  }
 }
