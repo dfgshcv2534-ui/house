@@ -1050,7 +1050,8 @@
    "lat": 37.50958,
    "lng": 127.16167,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "lh:2015122300021178",
@@ -1179,7 +1180,8 @@
    "lat": 37.45159,
    "lng": 127.0227,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "sh:rent:314905",
@@ -1397,7 +1399,8 @@
    "lat": 37.54399,
    "lng": 127.20643,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "gh:rent:931",
@@ -2200,7 +2203,8 @@
    "lat": 37.48882,
    "lng": 126.74882,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "lh:2015122300021154",
@@ -2249,7 +2253,8 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69849276"
    }
   ],
-  "firstSeen": "2026-12-10"
+  "firstSeen": "2026-12-10",
+  "stale": true
  },
  {
   "id": "lh:2015122300021150",
@@ -2303,7 +2308,8 @@
    "lat": 37.59359,
    "lng": 127.12979,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910314:2026910314",
@@ -3147,7 +3153,8 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69761239"
    }
   ],
-  "firstSeen": "2026-12-04"
+  "firstSeen": "2026-12-04",
+  "stale": true
  },
  {
   "id": "gh:rent:864",
@@ -3860,7 +3867,8 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69742191"
    }
   ],
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-03",
+  "stale": true
  },
  {
   "id": "lh:2015122300021160",
@@ -3913,7 +3921,8 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69762607"
    }
   ],
-  "firstSeen": "2026-12-04"
+  "firstSeen": "2026-12-04",
+  "stale": true
  },
  {
   "id": "lh:2015122300021157",
@@ -3962,7 +3971,8 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69718129"
    }
   ],
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-03",
+  "stale": true
  },
  {
   "id": "lh:2015122300021156",
@@ -4011,7 +4021,8 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69718006"
    }
   ],
-  "firstSeen": "2026-12-03"
+  "firstSeen": "2026-12-03",
+  "stale": true
  },
  {
   "id": "ah:urbty:2026950101:2026950101",
@@ -4986,7 +4997,8 @@
    "lat": 37.39385,
    "lng": 126.95706,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "lh:2015122300021145",
@@ -5131,7 +5143,8 @@
    "lat": 37.56915,
    "lng": 126.9133,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:opt:2026940266:2026940266",
@@ -6009,7 +6022,8 @@
    "lat": 37.31036,
    "lng": 126.95474,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "lh:2015122300021055",
@@ -6136,7 +6150,8 @@
    "lat": 37.97329,
    "lng": 124.7178,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "lh:2015122300021054",
@@ -6253,7 +6268,8 @@
    "lat": 37.97329,
    "lng": 124.7178,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "gh:rent:844",
@@ -7479,7 +7495,8 @@
    "lat": 37.76328,
    "lng": 127.03418,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "gh:buy:852",
@@ -9841,6 +9858,10 @@
   ],
   "firstSeen": "2026-10-20",
   "links": [
+   {
+    "label": "SH 공고",
+    "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C296/www/brd/m_244/view.do?multi_itm_seq=1&seq=312005"
+   },
    {
     "label": "SH 공고",
     "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C296/www/brd/m_244/view.do?multi_itm_seq=1&seq=312005"
