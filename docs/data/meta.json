@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T01:21+09:00",
+ "updatedAt": "2026-12-23T09:54+09:00",
  "baseDate": "2026-12-23",
  "sources": {
   "청약홈": {
@@ -13,9 +13,9 @@
    "failedParts": []
   },
   "GH": {
-   "ok": false,
-   "count": 0,
-   "message": "GH 게시판을 하나도 읽지 못했습니다"
+   "ok": true,
+   "count": 13,
+   "failedParts": []
   },
   "iH": {
    "ok": false,
