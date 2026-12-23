@@ -1,5 +1,471 @@
 [
  {
+  "id": "sh:rent:315316",
+  "source": "SH",
+  "sector": "공공",
+  "region": "서울",
+  "cat": "임대",
+  "kind": "행복주택",
+  "name": "2026년 3차 행복주택 입주자 모집공고",
+  "address": null,
+  "gu": null,
+  "units": 486,
+  "dates": {
+   "notice": "2026-12-23",
+   "start": "2027-01-11",
+   "end": "2027-01-13",
+   "winner": "2027-05-28"
+  },
+  "dateBasis": "본문",
+  "moveIn": null,
+  "models": [],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [],
+  "targets": [],
+  "builder": null,
+  "supplier": "SH공사 공공주택공급부",
+  "tel": null,
+  "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=315316",
+  "homepage": null,
+  "files": [
+   {
+    "name": "2026년 3차 행복주택 공고문(2026_12_23_ 공고).pdf",
+    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=315316&data_tp=A&file_seq=1"
+   },
+   {
+    "name": "위임장(행복주택).pdf",
+    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=315316&data_tp=A&file_seq=2"
+   }
+  ],
+  "firstSeen": "2026-12-24"
+ },
+ {
+  "id": "mh:21700",
+  "source": "광명도시공사",
+  "sector": "공공",
+  "region": "경기",
+  "cat": "임대",
+  "kind": "행복주택",
+  "name": "광명소하 행복주택(일자리연계형 지원주택) 입주자 추가모집",
+  "address": "경기도 광명시 소하동 1342-5",
+  "gu": "광명시",
+  "units": 8,
+  "dates": {
+   "notice": "2026-12-23",
+   "start": "2027-01-04",
+   "end": "2027-01-06",
+   "winner": "2027-04-02"
+  },
+  "dateBasis": "api",
+  "statusHint": "일반공고",
+  "moveIn": null,
+  "models": [],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [],
+  "targets": [],
+  "builder": null,
+  "supplier": "광명도시공사",
+  "tel": "02-2610-2035,2071,2039",
+  "url": "https://house.gmuc.co.kr/?menu=notice",
+  "homepage": null,
+  "via": "마이홈",
+  "rent": {
+   "deposit": 4556,
+   "monthly": 104360
+  },
+  "firstSeen": "2026-12-24",
+  "geo": {
+   "lat": 37.44328,
+   "lng": 126.88234,
+   "precision": "주소"
+  }
+ },
+ {
+  "id": "lh:2015122300021238",
+  "source": "LH",
+  "sector": "공공",
+  "region": "경기",
+  "cat": "임대",
+  "kind": "행복주택(신혼희망)",
+  "name": "수원당수 A-5블록 신혼희망타운 행복주택 예비입주자 모집공고",
+  "address": "경기도 수원시 권선구 당수동",
+  "gu": "수원시",
+  "units": 242,
+  "dates": {
+   "notice": "2026-12-23",
+   "end": "2027-01-07",
+   "start": "2027-01-05",
+   "winner": "2027-04-15",
+   "contract_start": "2027-04-27",
+   "contract_end": "2027-04-29"
+  },
+  "dateBasis": "api",
+  "moveIn": "2027-06",
+  "models": [
+   {
+    "type": "46A-s(주거약자용)",
+    "area": 66.5715,
+    "excl": 46.9,
+    "units": 5
+   },
+   {
+    "type": "46B",
+    "area": 66.6251,
+    "excl": 46.75,
+    "units": 6
+   },
+   {
+    "type": "55A-s(주거약자용)",
+    "area": 79.0289,
+    "excl": 55.87,
+    "units": 5
+   },
+   {
+    "type": "55B-s(주거약자용)",
+    "area": 78.6213,
+    "excl": 55.91,
+    "units": 5
+   },
+   {
+    "type": "55D",
+    "area": 79.5017,
+    "excl": 55.75,
+    "units": 42
+   },
+   {
+    "type": "55D-s(주거약자용)",
+    "area": 79.5017,
+    "excl": 55.75,
+    "units": 5
+   }
+  ],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [
+   "지역난방"
+  ],
+  "targets": [],
+  "builder": null,
+  "supplier": "LH",
+  "tel": null,
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021238&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
+  "homepage": null,
+  "area": "46.75~55.95㎡",
+  "files": [
+   {
+    "name": "별첨1.(필수)개인정보수집이용및제3자제공동의서등.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70078112"
+   },
+   {
+    "name": "별첨2.예비신혼부부신청확인서,세대구성확인서.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70078113"
+   },
+   {
+    "name": "별첨3.본인행정정보제공요구서.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70078114"
+   },
+   {
+    "name": "별첨4.위임장(양식).hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70078115"
+   },
+   {
+    "name": "수원당수A-5블록신혼희망타운행복주택예비입주자공고문.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70119375"
+   },
+   {
+    "name": "수원당수A-5블록신혼희망타운행복주택예비입주자공고문.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70119381"
+   },
+   {
+    "name": "수원당수A-5블록행복주택_카다로그Fn(웹용).pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70078116"
+   }
+  ],
+  "images": [
+   {
+    "label": "교통망도",
+    "name": "교통망도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=64192819"
+   },
+   {
+    "label": "토지이용계획도",
+    "name": "토지이용계획도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=64192822"
+   },
+   {
+    "label": "조감도",
+    "name": "조감도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=64192820"
+   },
+   {
+    "label": "단지배치도",
+    "name": "단지배치도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=64192821"
+   }
+  ],
+  "firstSeen": "2026-12-24",
+  "geo": {
+   "lat": 37.29062,
+   "lng": 126.94474,
+   "precision": "주소"
+  }
+ },
+ {
+  "id": "ah:remndr:2026930052:2026930052",
+  "source": "청약홈",
+  "sector": "민간",
+  "cat": "분양",
+  "kind": "무순위·잔여세대",
+  "name": "평택지제역자이",
+  "address": "경기도 평택시 지제동삭3로 11(영신지구 도시개발사업구역 A3BL)",
+  "region": "경기",
+  "gu": "평택시",
+  "units": 1,
+  "dates": {
+   "notice": "2026-12-23",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "special_start": "2026-12-28",
+   "special_end": "2026-12-28",
+   "winner": "2027-01-04",
+   "contract_start": "2027-01-12",
+   "contract_end": "2027-01-12"
+  },
+  "dateBasis": "api",
+  "moveIn": "2027-03",
+  "models": [
+   {
+    "type": "84B",
+    "area": 111.0872,
+    "excl": 84.0,
+    "units": 0,
+    "special": 1,
+    "price": 48680
+   }
+  ],
+  "priceMin": 48680,
+  "priceMax": 48680,
+  "tags": [],
+  "targets": [],
+  "builder": null,
+  "supplier": "교보자산신탁(주)",
+  "tel": "07071328174",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930052&pblancNo=2026930052",
+  "homepage": null,
+  "files": [
+   {
+    "name": "모집공고문 보기 (PDF)",
+    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026930052&pblancNo=2026930052&atchmnflSeqNo=2050286&atchmnflSn=4"
+   }
+  ],
+  "firstSeen": "2026-12-24",
+  "geo": {
+   "lat": 37.0225,
+   "lng": 127.08242,
+   "precision": "주소"
+  }
+ },
+ {
+  "id": "ah:remndr:2026910327:2026910327",
+  "source": "청약홈",
+  "sector": "민간",
+  "cat": "분양",
+  "kind": "무순위·잔여세대",
+  "name": "해링턴 플레이스 문래",
+  "address": "서울특별시 영등포구 문래동3가 27-1번지 일원",
+  "region": "서울",
+  "gu": "영등포구",
+  "units": 128,
+  "dates": {
+   "notice": "2026-12-23",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "winner": "2027-01-04",
+   "contract_start": "2027-01-09",
+   "contract_end": "2027-01-09"
+  },
+  "dateBasis": "api",
+  "moveIn": "2030-03",
+  "models": [
+   {
+    "type": "84A",
+    "excl": 84.0,
+    "units": 56,
+    "special": 0,
+    "price": 182700,
+    "plan": "https://www.xn--hj2b8hr9b52bo7rgihfns6hhx0a.com/assets/images/main/unit-84a.png"
+   },
+   {
+    "type": "84B",
+    "excl": 84.0,
+    "units": 33,
+    "special": 0,
+    "price": 178500,
+    "plan": "https://www.xn--hj2b8hr9b52bo7rgihfns6hhx0a.com/assets/images/main/unit-84b.png"
+   },
+   {
+    "type": "84C",
+    "excl": 84.0,
+    "units": 39,
+    "special": 0,
+    "price": 177500,
+    "plan": "https://www.xn--hj2b8hr9b52bo7rgihfns6hhx0a.com/assets/images/main/unit-84c.png"
+   }
+  ],
+  "priceMin": 177500,
+  "priceMax": 182700,
+  "tags": [],
+  "targets": [],
+  "builder": null,
+  "supplier": "우리자산신탁 주식회사",
+  "tel": "0234637774",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910327&pblancNo=2026910327",
+  "homepage": "https://www.해링턴플레이스문래.com",
+  "files": [
+   {
+    "name": "모집공고문 보기 (PDF)",
+    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910327&pblancNo=2026910327&atchmnflSeqNo=2070004&atchmnflSn=2"
+   }
+  ],
+  "firstSeen": "2026-12-24",
+  "geo": {
+   "lat": 37.5264,
+   "lng": 126.8962,
+   "precision": "구"
+  },
+  "homePlans": [
+   {
+    "url": "https://www.xn--hj2b8hr9b52bo7rgihfns6hhx0a.com/assets/images/main/unit-obj.png",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://www.xn--hj2b8hr9b52bo7rgihfns6hhx0a.com/assets/images/main/unit-84a.png",
+    "type": "84A",
+    "kind": "평면",
+    "alt": "84㎡A 평면"
+   },
+   {
+    "url": "https://www.xn--hj2b8hr9b52bo7rgihfns6hhx0a.com/assets/images/main/unit-84b.png",
+    "type": "84B",
+    "kind": "평면",
+    "alt": "84㎡B 평면"
+   },
+   {
+    "url": "https://www.xn--hj2b8hr9b52bo7rgihfns6hhx0a.com/assets/images/main/unit-84c.png",
+    "type": "84C",
+    "kind": "평면",
+    "alt": "84㎡C 평면"
+   },
+   {
+    "url": "https://www.xn--hj2b8hr9b52bo7rgihfns6hhx0a.com/assets/images/sub/unit_84a.jpg",
+    "type": "84A",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://www.xn--hj2b8hr9b52bo7rgihfns6hhx0a.com/assets/images/sub/unit_84b.jpg",
+    "type": "84B",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://www.xn--hj2b8hr9b52bo7rgihfns6hhx0a.com/assets/images/sub/unit_84c.jpg",
+    "type": "84C",
+    "kind": "평면",
+    "alt": ""
+   }
+  ]
+ },
+ {
+  "id": "ah:apt:2026000651:2026000651",
+  "source": "청약홈",
+  "sector": "민간",
+  "cat": "분양",
+  "kind": "아파트",
+  "name": "영등포자이 디그니티(조합원 취소분)",
+  "address": "서울특별시 영등포구 양평동1가 265-1 일원",
+  "region": "서울",
+  "gu": "영등포구",
+  "units": 4,
+  "dates": {
+   "notice": "2026-12-23",
+   "start": "2027-01-04",
+   "end": "2027-01-06",
+   "rank1_start": "2027-01-04",
+   "rank1_end": "2027-01-04",
+   "rank2_start": "2027-01-06",
+   "rank2_end": "2027-01-06",
+   "winner": "2027-01-12",
+   "contract_start": "2027-01-25",
+   "contract_end": "2027-01-27"
+  },
+  "dateBasis": "api",
+  "moveIn": "2027-01",
+  "models": [
+   {
+    "type": "59A",
+    "area": 80.5214,
+    "excl": 59.0,
+    "units": 1,
+    "special": 0,
+    "price": 183400
+   },
+   {
+    "type": "59C",
+    "area": 80.6452,
+    "excl": 59.0,
+    "units": 1,
+    "special": 0,
+    "price": 183400
+   },
+   {
+    "type": "84A",
+    "area": 112.9362,
+    "excl": 84.0,
+    "units": 1,
+    "special": 0,
+    "price": 239400
+   },
+   {
+    "type": "84B",
+    "area": 113.2574,
+    "excl": 84.0,
+    "units": 1,
+    "special": 0,
+    "price": 234600
+   }
+  ],
+  "priceMin": 183400,
+  "priceMax": 239400,
+  "tags": [
+   "투기과열지구",
+   "조정대상지역",
+   "정비사업"
+  ],
+  "targets": [],
+  "builder": "지에스건설 주식회사",
+  "supplier": "양평제12구역도시환경정비사업조합",
+  "tel": "0220520180",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000651&pblancNo=2026000651",
+  "homepage": "https://xi.co.kr/ydp",
+  "files": [
+   {
+    "name": "모집공고문 보기 (PDF)",
+    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000651&pblancNo=2026000651&atchmnflSeqNo=2070058&atchmnflSn=2"
+   }
+  ],
+  "firstSeen": "2026-12-24",
+  "geo": {
+   "lat": 37.5264,
+   "lng": 126.8962,
+   "precision": "구"
+  }
+ },
+ {
   "id": "lh:2015122300021143",
   "source": "LH",
   "sector": "공공",
@@ -121,10 +587,10 @@
   "dates": {
    "notice": "2026-12-22",
    "end": "2027-01-06",
+   "start": "2027-01-04",
    "winner": "2027-05-27"
   },
   "dateBasis": "api",
-  "statusHint": "공고중",
   "moveIn": null,
   "models": [
    {
@@ -3812,12 +4278,6 @@
   "moveIn": "2026-12",
   "models": [
    {
-    "type": "37F",
-    "excl": 37.26,
-    "units": 1,
-    "price": 58478
-   },
-   {
     "type": "38D",
     "excl": 38.04,
     "units": 4,
@@ -3836,16 +4296,22 @@
     "price": 57018
    },
    {
-    "type": "36C",
-    "excl": 36.25,
-    "units": 5,
-    "price": 59312
+    "type": "37F",
+    "excl": 37.26,
+    "units": 1,
+    "price": 58478
    },
    {
     "type": "37B",
     "excl": 37.05,
     "units": 3,
     "price": 59520
+   },
+   {
+    "type": "36C",
+    "excl": 36.25,
+    "units": 5,
+    "price": 59312
    }
   ],
   "priceMin": 57018,
@@ -4639,12 +5105,6 @@
     "price": 139100
    },
    {
-    "type": "84OPA",
-    "excl": 84.95,
-    "units": 2,
-    "price": 139100
-   },
-   {
     "type": "84OA1",
     "excl": 84.73,
     "units": 26,
@@ -4655,6 +5115,12 @@
     "excl": 84.97,
     "units": 56,
     "price": 132500
+   },
+   {
+    "type": "84OPA",
+    "excl": 84.95,
+    "units": 2,
+    "price": 139100
    }
   ],
   "priceMin": 132200,
@@ -4728,11 +5194,11 @@
   "moveIn": "2031-02",
   "models": [
    {
-    "type": "121A",
-    "excl": 121.9062,
-    "units": 284,
-    "price": 175170,
-    "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_121a_plan.png?v=261203zg"
+    "type": "186",
+    "excl": 186.9725,
+    "units": 8,
+    "price": 478600,
+    "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_186_plan.png?v=261203zg"
    },
    {
     "type": "121B",
@@ -4742,11 +5208,11 @@
     "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_121b_plan.png?v=261203zg"
    },
    {
-    "type": "186",
-    "excl": 186.9725,
-    "units": 8,
-    "price": 478600,
-    "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_186_plan.png?v=261203zg"
+    "type": "121A",
+    "excl": 121.9062,
+    "units": 284,
+    "price": 175170,
+    "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_121a_plan.png?v=261203zg"
    }
   ],
   "priceMin": 175170,
@@ -6585,285 +7051,6 @@
   }
  },
  {
-  "id": "lh:2015122300021055",
-  "source": "LH",
-  "sector": "공공",
-  "region": "인천",
-  "cat": "임대",
-  "kind": "영구임대",
-  "name": "옹진백령 영구임대(마을정비형) 예비입주자 모집 공고",
-  "address": "인천광역시 옹진군 백령면 백령로278번길 133-31",
-  "gu": "옹진군",
-  "units": 30,
-  "dates": {
-   "notice": "2026-11-25",
-   "end": "2026-12-09",
-   "winner": "2027-02-24"
-  },
-  "dateBasis": "api",
-  "statusHint": "접수마감",
-  "moveIn": null,
-  "models": [
-   {
-    "type": "26A",
-    "area": 43.7387,
-    "excl": 26.8,
-    "units": 23,
-    "plan": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=37110687"
-   }
-  ],
-  "priceMin": null,
-  "priceMax": null,
-  "tags": [
-   "개별가스난방"
-  ],
-  "targets": [],
-  "builder": null,
-  "supplier": "LH",
-  "tel": null,
-  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021055&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
-  "homepage": null,
-  "area": "26.8㎡",
-  "files": [
-   {
-    "name": "별표1영구임대주택공급신청서(마을정비형).hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69386318"
-   },
-   {
-    "name": "별표2개인정보수집이용및제3자제공동의서.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69386319"
-   },
-   {
-    "name": "별표3금융정보등(금융,신용,보험정보)제공동의서.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69386320"
-   },
-   {
-    "name": "별표4예비입주자중복선정불가사항확인서.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69386321"
-   },
-   {
-    "name": "별표5자산보유사실확인서.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69386322"
-   },
-   {
-    "name": "별표6위임장양식(대리인신청용).hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69386323"
-   },
-   {
-    "name": "별표7예비신혼부부신청확인서및세대구성확인서.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69386324"
-   },
-   {
-    "name": "옹진백령영구임대(마을정비형)예비입주자모집공고문.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69386325"
-   },
-   {
-    "name": "옹진백령영구임대(마을정비형)예비입주자모집공고문.pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69386326"
-   }
-  ],
-  "images": [
-   {
-    "label": "옹진백령전체조감도",
-    "name": "옹진백령전체조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=37126484"
-   },
-   {
-    "label": "옹진백령마을정비조감도",
-    "name": "옹진백령마을정비조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=37126483"
-   },
-   {
-    "label": "옹진백령단지배치도",
-    "name": "옹진백령단지배치도.PNG",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=37126485"
-   },
-   {
-    "label": "옹진백령동호배치도",
-    "name": "옹진백령동호배치도.PNG",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=37126486"
-   },
-   {
-    "label": "옹진백령마을정비26A투시도",
-    "name": "옹진백령마을정비26A투시도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=37110688"
-   },
-   {
-    "label": "옹진백령마을정비26B평면도",
-    "name": "옹진백령마을정비26B평면도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=37110689"
-   },
-   {
-    "label": "옹진백령마을정비26B투시도",
-    "name": "옹진백령마을정비26B투시도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=37110690"
-   },
-   {
-    "label": "옹진백령마을정비26A평면도",
-    "name": "옹진백령마을정비26A평면도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=37110687"
-   }
-  ],
-  "firstSeen": "2026-11-25",
-  "geo": {
-   "lat": 37.97329,
-   "lng": 124.7178,
-   "precision": "주소"
-  }
- },
- {
-  "id": "lh:2015122300021054",
-  "source": "LH",
-  "sector": "공공",
-  "region": "인천",
-  "cat": "임대",
-  "kind": "영구임대",
-  "name": "옹진백령 영구임대(공공실버) 예비입주자 모집 공고",
-  "address": "인천광역시 옹진군 백령면 백령로278번길 133-20",
-  "gu": "옹진군",
-  "units": 72,
-  "dates": {
-   "notice": "2026-11-25",
-   "end": "2026-12-09",
-   "winner": "2027-02-24"
-  },
-  "dateBasis": "api",
-  "statusHint": "접수마감",
-  "moveIn": null,
-  "models": [
-   {
-    "type": "26(공공실버)",
-    "area": 45.8404,
-    "excl": 26.8,
-    "units": 72,
-    "plan": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=37110052"
-   }
-  ],
-  "priceMin": null,
-  "priceMax": null,
-  "tags": [
-   "개별가스난방"
-  ],
-  "targets": [],
-  "builder": null,
-  "supplier": "LH",
-  "tel": null,
-  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021054&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026",
-  "homepage": null,
-  "area": "26.8㎡",
-  "files": [
-   {
-    "name": "별표1영구임대주택공급신청서(공공실버).hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69386172"
-   },
-   {
-    "name": "별표2개인정보수집이용및제3자제공동의서.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69386173"
-   },
-   {
-    "name": "별표3금융정보등(금융,신용,보험정보)제공동의서.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69386174"
-   },
-   {
-    "name": "별표4예비입주자중복선정불가사항확인서.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69386175"
-   },
-   {
-    "name": "별표5자산보유사실확인서.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69386176"
-   },
-   {
-    "name": "별표6위임장양식(대리인신청용).hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69386177"
-   },
-   {
-    "name": "별표7예비신혼부부신청확인서및세대구성확인서.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69386178"
-   },
-   {
-    "name": "옹진백령영구임대(공공실버)예비입주자모집공고문.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69386223"
-   },
-   {
-    "name": "옹진백령영구임대(공공실버)예비입주자모집공고문.pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69386179"
-   }
-  ],
-  "images": [
-   {
-    "label": "옹진백령전체조감도",
-    "name": "옹진백령전체조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=37110051"
-   },
-   {
-    "label": "옹진백령공공실버조감도",
-    "name": "옹진백령공공실버조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=37110050"
-   },
-   {
-    "label": "옹진백령단지배치도",
-    "name": "옹진백령단지배치도.PNG",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=37109830"
-   },
-   {
-    "label": "옹진백령동호배치도",
-    "name": "옹진백령동호배치도.PNG",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=37109831"
-   },
-   {
-    "label": "옹진백령공공실버26평면도",
-    "name": "옹진백령공공실버26평면도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=37110052"
-   },
-   {
-    "label": "옹진백령공공실버26투시도",
-    "name": "옹진백령공공실버26투시도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=37110053"
-   }
-  ],
-  "firstSeen": "2026-11-25",
-  "geo": {
-   "lat": 37.97329,
-   "lng": 124.7178,
-   "precision": "주소"
-  }
- },
- {
-  "id": "gh:rent:844",
-  "source": "GH",
-  "sector": "공공",
-  "region": "경기",
-  "cat": "임대",
-  "kind": "행복주택",
-  "name": "안양냉천 경기행복주택 입주자 모집 공고",
-  "address": null,
-  "gu": "안양시",
-  "units": null,
-  "dates": {
-   "notice": "2026-11-25",
-   "end": "2026-12-09"
-  },
-  "dateBasis": "api",
-  "statusHint": "접수마감",
-  "moveIn": null,
-  "models": [],
-  "priceMin": null,
-  "priceMax": null,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "GH",
-  "tel": null,
-  "url": "https://apply.gh.or.kr/sb/sr/sr7150/selectPbancDetailView.do?pbancNo=844",
-  "homepage": null,
-  "firstSeen": "2026-11-26",
-  "geo": {
-   "lat": 37.39385,
-   "lng": 126.95706,
-   "precision": "구"
-  }
- },
- {
   "id": "sh:rent:313481",
   "source": "SH",
   "sector": "공공",
@@ -8161,12 +8348,6 @@
   },
   "homePlans": [
    {
-    "url": "https://brand.hldni.com/gyeonghuigung/upload/20261210171645_URr8x3.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": "전타입1순위마감(정당계약)"
-   },
-   {
     "url": "https://brand.hldni.com/gyeonghuigung/image/main/unit_tit.png",
     "type": null,
     "kind": "평면",
@@ -8213,193 +8394,6 @@
     "type": "59",
     "kind": "평면",
     "alt": "59㎡ 평면안내"
-   }
-  ]
- },
- {
-  "id": "ah:urbty:2026950090:2026950090",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "오피스텔",
-  "name": "중화역 라온프라이빗 센트로",
-  "address": "서울특별시 중랑구 중화동 303-9번지 일원",
-  "region": "서울",
-  "gu": "중랑구",
-  "units": 74,
-  "dates": {
-   "notice": "2026-11-12",
-   "start": "2026-11-25",
-   "end": "2026-11-26",
-   "winner": "2026-12-02",
-   "contract_start": "2026-12-08",
-   "contract_end": "2026-12-09"
-  },
-  "dateBasis": "api",
-  "moveIn": "2029-02",
-  "models": [
-   {
-    "type": "20OA",
-    "excl": 20.158,
-    "units": 12,
-    "price": 17800
-   },
-   {
-    "type": "41OA",
-    "excl": 41.513,
-    "units": 26,
-    "price": 36800
-   },
-   {
-    "type": "59OB",
-    "excl": 59.914,
-    "units": 2,
-    "price": 54800,
-    "plan": "https://jh-raon.com/assets/images/sub/261113_unit_59.jpg"
-   },
-   {
-    "type": "59OA",
-    "excl": 59.914,
-    "units": 32,
-    "price": 52000,
-    "plan": "https://jh-raon.com/assets/images/sub/261113_unit_59.jpg"
-   },
-   {
-    "type": "41OB",
-    "excl": 41.513,
-    "units": 2,
-    "price": 37200
-   }
-  ],
-  "priceMin": 17800,
-  "priceMax": 54800,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "중화3재정비촉진구역도시환경정비사업토지등소유자",
-  "tel": "15556223",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950090&pblancNo=2026950090&houseSecd=02",
-  "homepage": "https://jh-raon.com",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026950090&pblancNo=2026950090&atchmnflSeqNo=2023059&atchmnflSn=1"
-   }
-  ],
-  "firstSeen": "2026-11-13",
-  "geo": {
-   "lat": 37.60051,
-   "lng": 127.07938,
-   "precision": "동"
-  },
-  "homePlans": [
-   {
-    "url": "https://jh-raon.com/assets/images/main/com-unit.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jh-raon.com/assets/images/main/unit-img-01.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jh-raon.com/assets/images/main/unit-img-02.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jh-raon.com/assets/images/sub/261113_unit_45.jpg",
-    "type": "45",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jh-raon.com/assets/images/sub/261113_unit_58.jpg",
-    "type": "58",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jh-raon.com/assets/images/sub/261113_unit_59.jpg",
-    "type": "59",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jh-raon.com/assets/images/sub/261113_unit_70.jpg",
-    "type": "70",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jh-raon.com/assets/images/sub/261113_unit_84.jpg",
-    "type": "84",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jh-raon.com/assets/images/sub/261113_unit_73t.jpg",
-    "type": "73T",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jh-raon.com/assets/images/sub/261113_unit_84t.jpg",
-    "type": "84T",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jh-raon.com/assets/images/sub/261113_unit_93t.jpg",
-    "type": "93T",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jh-raon.com/assets/images/sub/261113_unit_98t.jpg",
-    "type": "98T",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jh-raon.com/assets/images/sub/261113_unit_126t.jpg",
-    "type": "126T",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jh-raon.com/assets/images/sub/unit_20oa.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jh-raon.com/assets/images/sub/unit_41oa.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jh-raon.com/assets/images/sub/unit_41ob.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jh-raon.com/assets/images/sub/unit_59oa.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://jh-raon.com/assets/images/sub/unit_59ob.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
    }
   ]
  },
@@ -8733,455 +8727,6 @@
    "lng": 126.80323,
    "precision": "구"
   }
- },
- {
-  "id": "ah:apt:2026000557:2026000557",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "아파트",
-  "name": "제일풍경채 광주 포에듀",
-  "address": "경기도 광주시 탄벌동 203-4번지 일원 (탄벌A지구 A5블럭)",
-  "region": "경기",
-  "gu": "광주시",
-  "units": 572,
-  "dates": {
-   "notice": "2026-11-06",
-   "start": "2026-11-16",
-   "end": "2026-11-18",
-   "special_start": "2026-11-16",
-   "special_end": "2026-11-16",
-   "rank1_start": "2026-11-17",
-   "rank1_end": "2026-11-17",
-   "rank2_start": "2026-11-18",
-   "rank2_end": "2026-11-18",
-   "winner": "2026-11-24",
-   "contract_start": "2026-12-07",
-   "contract_end": "2026-12-09"
-  },
-  "dateBasis": "api",
-  "moveIn": "2029-11",
-  "models": [
-   {
-    "type": "84A",
-    "area": 111.9429,
-    "excl": 84.0,
-    "units": 193,
-    "special": 226,
-    "price": 69100
-   },
-   {
-    "type": "84B",
-    "area": 113.054,
-    "excl": 84.0,
-    "units": 72,
-    "special": 81,
-    "price": 69100
-   }
-  ],
-  "priceMin": 69100,
-  "priceMax": 69100,
-  "tags": [],
-  "targets": [],
-  "builder": "제일건설 주식회사",
-  "supplier": "주식회사 브랜드뉴탄벌",
-  "tel": "15337767",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000557&pblancNo=2026000557",
-  "homepage": "http://jeil-foredu.co.kr",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000557&pblancNo=2026000557&atchmnflSeqNo=2013018&atchmnflSn=3"
-   }
-  ],
-  "firstSeen": "2026-11-07",
-  "geo": {
-   "lat": 37.4319,
-   "lng": 127.22279,
-   "precision": "동"
-  },
-  "homePlans": [
-   {
-    "url": "http://jeil-foredu.co.kr/sub/unit01.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "http://jeil-foredu.co.kr/sub/unit02.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   }
-  ]
- },
- {
-  "id": "ah:apt:2026000553:2026000553",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "아파트",
-  "name": "의정부역 펠리스타워 양우내안애",
-  "address": "경기도 의정부시 의정부동 424번지 일원",
-  "region": "경기",
-  "gu": "의정부시",
-  "units": 414,
-  "dates": {
-   "notice": "2026-11-06",
-   "start": "2026-11-16",
-   "end": "2026-11-18",
-   "special_start": "2026-11-16",
-   "special_end": "2026-11-16",
-   "rank1_start": "2026-11-17",
-   "rank1_end": "2026-11-17",
-   "rank2_start": "2026-11-18",
-   "rank2_end": "2026-11-18",
-   "winner": "2026-11-24",
-   "contract_start": "2026-12-07",
-   "contract_end": "2026-12-09"
-  },
-  "dateBasis": "api",
-  "moveIn": "2031-01",
-  "models": [
-   {
-    "type": "59",
-    "area": 86.9194,
-    "excl": 59.0,
-    "units": 6,
-    "special": 20,
-    "price": 63720,
-    "plan": "https://feliztower-yangwoo.co.kr/sub/unit59.jpg"
-   },
-   {
-    "type": "84A",
-    "area": 119.5155,
-    "excl": 84.0,
-    "units": 85,
-    "special": 92,
-    "price": 85692,
-    "plan": "https://feliztower-yangwoo.co.kr/sub/unit84a.jpg"
-   },
-   {
-    "type": "84B",
-    "area": 117.8963,
-    "excl": 84.0,
-    "units": 58,
-    "special": 65,
-    "price": 83678,
-    "plan": "https://feliztower-yangwoo.co.kr/sub/unit84b.jpg"
-   },
-   {
-    "type": "84C",
-    "area": 118.8064,
-    "excl": 84.0,
-    "units": 39,
-    "special": 49,
-    "price": 86314,
-    "plan": "https://feliztower-yangwoo.co.kr/sub/unit84c.jpg"
-   }
-  ],
-  "priceMin": 63720,
-  "priceMax": 86314,
-  "tags": [],
-  "targets": [],
-  "builder": "양우건설(주)",
-  "supplier": "의정부동지역주택조합,양우건설(주)",
-  "tel": "15773197",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000553&pblancNo=2026000553",
-  "homepage": "https://feliztower-yangwoo.co.kr",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000553&pblancNo=2026000553&atchmnflSeqNo=2016014&atchmnflSn=9"
-   }
-  ],
-  "firstSeen": "2026-11-07",
-  "geo": {
-   "lat": 37.73935,
-   "lng": 127.04646,
-   "precision": "동"
-  },
-  "homePlans": [
-   {
-    "url": "https://feliztower-yangwoo.co.kr/sub/unit59.jpg",
-    "type": "59",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://feliztower-yangwoo.co.kr/sub/unit84a.jpg",
-    "type": "84A",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://feliztower-yangwoo.co.kr/sub/unit84b.jpg",
-    "type": "84B",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://feliztower-yangwoo.co.kr/sub/unit84c.jpg",
-    "type": "84C",
-    "kind": "평면",
-    "alt": ""
-   }
-  ]
- },
- {
-  "id": "ah:apt:2026000497:2026000497",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "아파트",
-  "name": "중화역 라온프라이빗 센트로",
-  "address": "서울특별시 중랑구 중화동 303-9번지 일원",
-  "region": "서울",
-  "gu": "중랑구",
-  "units": 113,
-  "dates": {
-   "notice": "2026-11-06",
-   "start": "2026-11-16",
-   "end": "2026-11-19",
-   "special_start": "2026-11-16",
-   "special_end": "2026-11-16",
-   "rank1_start": "2026-11-17",
-   "rank1_end": "2026-11-17",
-   "rank2_start": "2026-11-19",
-   "rank2_end": "2026-11-19",
-   "winner": "2026-11-25",
-   "contract_start": "2026-12-07",
-   "contract_end": "2026-12-09"
-  },
-  "dateBasis": "api",
-  "moveIn": "2029-02",
-  "models": [
-   {
-    "type": "45",
-    "area": 60.801,
-    "excl": 45.0,
-    "units": 4,
-    "special": 3,
-    "price": 65800,
-    "plan": "https://www.jh-raon.com/assets/images/sub/261113_unit_45.jpg"
-   },
-   {
-    "type": "58",
-    "area": 78.046,
-    "excl": 58.0,
-    "units": 7,
-    "special": 10,
-    "price": 86200,
-    "plan": "https://www.jh-raon.com/assets/images/sub/261113_unit_58.jpg"
-   },
-   {
-    "type": "59",
-    "area": 79.871,
-    "excl": 59.0,
-    "units": 9,
-    "special": 11,
-    "price": 95600,
-    "plan": "https://www.jh-raon.com/assets/images/sub/261113_unit_59.jpg"
-   },
-   {
-    "type": "70",
-    "area": 93.78,
-    "excl": 70.0,
-    "units": 10,
-    "special": 16,
-    "price": 110100,
-    "plan": "https://www.jh-raon.com/assets/images/sub/261113_unit_70.jpg"
-   },
-   {
-    "type": "73T",
-    "area": 99.704,
-    "excl": 73.0,
-    "units": 1,
-    "special": 0,
-    "price": 119200,
-    "plan": "https://www.jh-raon.com/assets/images/sub/261113_unit_73t.jpg"
-   },
-   {
-    "type": "84",
-    "area": 112.141,
-    "excl": 84.0,
-    "units": 15,
-    "special": 20,
-    "price": 127700,
-    "plan": "https://www.jh-raon.com/assets/images/sub/261113_unit_84.jpg"
-   },
-   {
-    "type": "84T",
-    "area": 114.018,
-    "excl": 84.0,
-    "units": 2,
-    "special": 0,
-    "price": 139100,
-    "plan": "https://www.jh-raon.com/assets/images/sub/261113_unit_84.jpg"
-   },
-   {
-    "type": "93T",
-    "area": 125.936,
-    "excl": 93.0,
-    "units": 1,
-    "special": 0,
-    "price": 150600,
-    "plan": "https://www.jh-raon.com/assets/images/sub/261113_unit_93t.jpg"
-   },
-   {
-    "type": "98T",
-    "area": 131.873,
-    "excl": 98.0,
-    "units": 2,
-    "special": 0,
-    "price": 160900,
-    "plan": "https://www.jh-raon.com/assets/images/sub/261113_unit_98t.jpg"
-   },
-   {
-    "type": "126T",
-    "area": 168.957,
-    "excl": 126.0,
-    "units": 2,
-    "special": 0,
-    "price": 202100,
-    "plan": "https://www.jh-raon.com/assets/images/sub/261113_unit_126t.jpg"
-   }
-  ],
-  "priceMin": 65800,
-  "priceMax": 202100,
-  "tags": [
-   "투기과열지구",
-   "조정대상지역",
-   "정비사업"
-  ],
-  "targets": [],
-  "builder": "라온건설(주)",
-  "supplier": "중화3재정비촉진구역 도시환경정비사업 토지등소유자",
-  "tel": "15556223",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000497&pblancNo=2026000497",
-  "homepage": "https://www.jh-raon.com",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000497&pblancNo=2026000497&atchmnflSeqNo=2015048&atchmnflSn=2"
-   }
-  ],
-  "firstSeen": "2026-11-07",
-  "geo": {
-   "lat": 37.60051,
-   "lng": 127.07938,
-   "precision": "동"
-  },
-  "homePlans": [
-   {
-    "url": "https://www.jh-raon.com/assets/images/main/com-unit.png",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.jh-raon.com/assets/images/main/unit-img-01.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.jh-raon.com/assets/images/main/unit-img-02.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.jh-raon.com/assets/images/sub/261113_unit_45.jpg",
-    "type": "45",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.jh-raon.com/assets/images/sub/261113_unit_58.jpg",
-    "type": "58",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.jh-raon.com/assets/images/sub/261113_unit_59.jpg",
-    "type": "59",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.jh-raon.com/assets/images/sub/261113_unit_70.jpg",
-    "type": "70",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.jh-raon.com/assets/images/sub/261113_unit_84.jpg",
-    "type": "84",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.jh-raon.com/assets/images/sub/261113_unit_73t.jpg",
-    "type": "73T",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.jh-raon.com/assets/images/sub/261113_unit_84t.jpg",
-    "type": "84T",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.jh-raon.com/assets/images/sub/261113_unit_93t.jpg",
-    "type": "93T",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.jh-raon.com/assets/images/sub/261113_unit_98t.jpg",
-    "type": "98T",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.jh-raon.com/assets/images/sub/261113_unit_126t.jpg",
-    "type": "126T",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.jh-raon.com/assets/images/sub/unit_20oa.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.jh-raon.com/assets/images/sub/unit_41oa.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.jh-raon.com/assets/images/sub/unit_41ob.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.jh-raon.com/assets/images/sub/unit_59oa.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.jh-raon.com/assets/images/sub/unit_59ob.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   }
-  ]
  },
  {
   "id": "ah:apt:2026820014:2026820014",
@@ -10734,28 +10279,28 @@
   "moveIn": "2029-10",
   "models": [
    {
-    "type": "90C",
-    "excl": 90.9834,
-    "units": 1,
-    "price": 179400
-   },
-   {
-    "type": "84A",
-    "excl": 84.9809,
-    "units": 3,
-    "price": 170900
-   },
-   {
     "type": "76A",
     "excl": 76.9986,
     "units": 14,
     "price": 168100
    },
    {
+    "type": "90C",
+    "excl": 90.9834,
+    "units": 1,
+    "price": 179400
+   },
+   {
     "type": "90A",
     "excl": 90.9868,
     "units": 2,
     "price": 185100
+   },
+   {
+    "type": "84A",
+    "excl": 84.9809,
+    "units": 3,
+    "price": 170900
    }
   ],
   "priceMin": 168100,
