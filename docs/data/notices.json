@@ -479,10 +479,10 @@
   "dates": {
    "notice": "2026-12-22",
    "end": "2027-01-06",
+   "start": "2027-01-04",
    "winner": "2027-05-27"
   },
   "dateBasis": "api",
-  "statusHint": "공고중",
   "moveIn": null,
   "models": [
    {
