@@ -590,14 +590,6 @@
   "checked": "2026-12-18",
   "plans": []
  },
- "https://백운밸리리젠시빌란트.com": {
-  "checked": "2026-12-18",
-  "plans": []
- },
- "https://www.lottecastle.co.kr/APT/AT00395/main/index.do": {
-  "checked": "2026-12-21",
-  "plans": []
- },
  "https://향남역스위첸.com": {
   "checked": "2026-12-21",
   "plans": [
@@ -751,7 +743,7 @@
   ]
  },
  "http://개성로니엘.kr": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-25",
   "plans": [
    {
     "url": "https://xn--h49ao0kn4enskhzf.kr/html/images/sub/plan_img.jpg",
@@ -1647,6 +1639,147 @@
  },
  "https://xi.co.kr/ydp": {
   "checked": "2026-12-24",
+  "plans": []
+ },
+ "https://www.서대문포레스트힐중앙하이츠.com": {
+  "checked": "2026-12-25",
+  "plans": [
+   {
+    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/36G.webp",
+    "type": "36G",
+    "kind": "평면",
+    "alt": "36G 평면도"
+   },
+   {
+    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/59A.webp",
+    "type": "59A",
+    "kind": "평면",
+    "alt": "59A 평면도"
+   },
+   {
+    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/61B.webp",
+    "type": "61B",
+    "kind": "평면",
+    "alt": "61B 평면도"
+   },
+   {
+    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/73C.webp",
+    "type": "73C",
+    "kind": "평면",
+    "alt": "73C 평면도"
+   },
+   {
+    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/73D.webp",
+    "type": "73D",
+    "kind": "입체",
+    "alt": "73D 평면도"
+   },
+   {
+    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/73H.webp",
+    "type": "73H",
+    "kind": "평면",
+    "alt": "73H 평면도"
+   },
+   {
+    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/73P.webp",
+    "type": "73P",
+    "kind": "평면",
+    "alt": "73P 평면도"
+   },
+   {
+    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/79P.webp",
+    "type": "79P",
+    "kind": "평면",
+    "alt": "79P 평면도"
+   },
+   {
+    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/79F.webp",
+    "type": "79F",
+    "kind": "평면",
+    "alt": "79F 평면도"
+   },
+   {
+    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/84E.webp",
+    "type": "84E",
+    "kind": "평면",
+    "alt": "84E 평면도"
+   },
+   {
+    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/84P.webp",
+    "type": "84P",
+    "kind": "평면",
+    "alt": "84P 평면도"
+   },
+   {
+    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_36g.jpg?v=1",
+    "type": "36G",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_59a.jpg?v=1",
+    "type": "59A",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_61b.jpg?v=1",
+    "type": "61B",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_73c.jpg?v=1",
+    "type": "73C",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_73d.jpg?v=1",
+    "type": "73D",
+    "kind": "입체",
+    "alt": ""
+   },
+   {
+    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_73h.jpg?v=1",
+    "type": "73H",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_73p.jpg?v=1",
+    "type": "73P",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_79p.jpg?v=1",
+    "type": "79P",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_79f.jpg?v=1",
+    "type": "79F",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_84e.jpg?v=1",
+    "type": "84E",
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_84p.jpg?v=1",
+    "type": "84P",
+    "kind": "평면",
+    "alt": ""
+   }
+  ]
+ },
+ "https://the-h-banpo124.com": {
+  "checked": "2026-12-25",
   "plans": []
  }
 }
