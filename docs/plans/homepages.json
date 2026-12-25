@@ -1781,5 +1781,63 @@
  "https://the-h-banpo124.com": {
   "checked": "2026-12-25",
   "plans": []
+ },
+ "https://www.선유노블레르.com": {
+  "checked": "2026-12-25",
+  "plans": [
+   {
+    "url": "https://static.wixstatic.com/media/a5ff46_2e6aa70994e44f23b50dbc5340d5f3bf~mv2.png/v1/fill/w_991,h_618,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/%ED%8F%89%EB%A9%B4%EC%95%88%EB%82%B4.png",
+    "type": "89",
+    "kind": "평면",
+    "alt": "평면안내.png"
+   },
+   {
+    "url": "https://static.wixstatic.com/media/a5ff46_f210e1bffe1648edb4f84631b3cb5bf7~mv2.png/v1/fill/w_972,h_175,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%ED%8F%89%EB%A9%B4%EC%95%88%EB%82%B4_%EC%84%A4%EB%AA%85.png",
+    "type": "89",
+    "kind": "평면",
+    "alt": "평면안내_설명.png"
+   },
+   {
+    "url": "https://static.wixstatic.com/media/a5ff46_276a8e47594f4e268e9003a925e5d80f~mv2.png/v1/fill/w_979,h_245,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%ED%8F%89%EB%A9%B4%EC%95%88%EB%82%B4_%EC%98%B5%EC%85%98.png",
+    "type": "89",
+    "kind": "평면",
+    "alt": "평면안내_옵션.png"
+   }
+  ]
+ },
+ "https://pricent.co.kr/": {
+  "checked": "2026-12-25",
+  "plans": [
+   {
+    "url": "https://pricent.co.kr/upload_design/popup/261120739/1795158561tp_otype.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://pricent.co.kr/images/living/living-space_29p_240610.jpg",
+    "type": "29P",
+    "kind": "평면",
+    "alt": "P타입 29㎡ 오피스텔 평면도 및 투시도"
+   },
+   {
+    "url": "https://pricent.co.kr/upload_design/popup/261120739/1795158560tp_o2.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": "O타입 기본형과 확장형 평면 비교"
+   },
+   {
+    "url": "https://pricent.co.kr/upload_design/popup/261120739/1795158575tp_ptype.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": "P타입 오피스텔 입체 평면도"
+   },
+   {
+    "url": "https://pricent.co.kr/upload_design/popup/261120739/1795158563tp_p2.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": "P타입 기본형과 확장형 평면 비교"
+   }
+  ]
  }
 }

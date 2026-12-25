@@ -161,6 +161,181 @@
   "firstSeen": "2026-12-25"
  },
  {
+  "id": "ah:urbty:2026950104:2026950104",
+  "source": "청약홈",
+  "sector": "민간",
+  "cat": "분양",
+  "kind": "오피스텔",
+  "name": "선유 노블레르",
+  "address": "서울특별시 영등포구 양평동6가 2-1",
+  "region": "서울",
+  "gu": "영등포구",
+  "units": 6,
+  "dates": {
+   "notice": "2026-12-24",
+   "start": "2026-12-29",
+   "end": "2027-01-05",
+   "winner": "2027-01-08",
+   "contract_start": "2027-01-11",
+   "contract_end": "2027-01-13"
+  },
+  "dateBasis": "api",
+  "moveIn": "2027-01",
+  "models": [
+   {
+    "type": "A",
+    "excl": 49.37,
+    "units": 6,
+    "price": 59670
+   }
+  ],
+  "priceMin": 59670,
+  "priceMax": 59670,
+  "tags": [],
+  "targets": [],
+  "builder": null,
+  "supplier": "노블레르",
+  "tel": "16681252",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950104&pblancNo=2026950104&houseSecd=02",
+  "homepage": "https://www.선유노블레르.com",
+  "files": [
+   {
+    "name": "모집공고문 보기 (PDF)",
+    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026950104&pblancNo=2026950104&atchmnflSeqNo=2045146&atchmnflSn=4"
+   }
+  ],
+  "firstSeen": "2026-12-25",
+  "geo": {
+   "lat": 37.54183,
+   "lng": 126.89021,
+   "precision": "주소"
+  },
+  "planPages": [
+   {
+    "page": 3,
+    "url": "plans/ah_urbty_2026950104_2026950104-p3.jpg",
+    "types": []
+   }
+  ],
+  "homePlans": [
+   {
+    "url": "https://static.wixstatic.com/media/a5ff46_2e6aa70994e44f23b50dbc5340d5f3bf~mv2.png/v1/fill/w_991,h_618,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/%ED%8F%89%EB%A9%B4%EC%95%88%EB%82%B4.png",
+    "type": "89",
+    "kind": "평면",
+    "alt": "평면안내.png"
+   },
+   {
+    "url": "https://static.wixstatic.com/media/a5ff46_f210e1bffe1648edb4f84631b3cb5bf7~mv2.png/v1/fill/w_972,h_175,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%ED%8F%89%EB%A9%B4%EC%95%88%EB%82%B4_%EC%84%A4%EB%AA%85.png",
+    "type": "89",
+    "kind": "평면",
+    "alt": "평면안내_설명.png"
+   },
+   {
+    "url": "https://static.wixstatic.com/media/a5ff46_276a8e47594f4e268e9003a925e5d80f~mv2.png/v1/fill/w_979,h_245,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%ED%8F%89%EB%A9%B4%EC%95%88%EB%82%B4_%EC%98%B5%EC%85%98.png",
+    "type": "89",
+    "kind": "평면",
+    "alt": "평면안내_옵션.png"
+   }
+  ]
+ },
+ {
+  "id": "ah:remndr:2026930054:2026930054",
+  "source": "청약홈",
+  "sector": "민간",
+  "cat": "분양",
+  "kind": "무순위·잔여세대",
+  "name": "동작 보라매역 프리센트",
+  "address": "서울특별시 동작구 신대방동 377-1",
+  "region": "서울",
+  "gu": "동작구",
+  "units": 2,
+  "dates": {
+   "notice": "2026-12-24",
+   "start": "2026-12-29",
+   "end": "2026-12-30",
+   "special_start": "2026-12-29",
+   "special_end": "2026-12-29",
+   "rank1_start": "2026-12-30",
+   "rank1_end": "2026-12-30",
+   "winner": "2027-01-05",
+   "contract_start": "2027-01-19",
+   "contract_end": "2027-01-21"
+  },
+  "dateBasis": "api",
+  "moveIn": "2027-01",
+  "models": [
+   {
+    "type": "42C",
+    "area": 69.867,
+    "excl": 42.0,
+    "units": 1,
+    "special": 0,
+    "price": 66100
+   },
+   {
+    "type": "43D",
+    "area": 70.6039,
+    "excl": 43.0,
+    "units": 0,
+    "special": 1,
+    "price": 68700
+   }
+  ],
+  "priceMin": 66100,
+  "priceMax": 68700,
+  "tags": [],
+  "targets": [],
+  "builder": null,
+  "supplier": "대신자산신탁 주식회사",
+  "tel": "15774830",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930054&pblancNo=2026930054",
+  "homepage": "https://pricent.co.kr/",
+  "files": [
+   {
+    "name": "모집공고문 보기 (PDF)",
+    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026930054&pblancNo=2026930054&atchmnflSeqNo=2070041&atchmnflSn=4"
+   }
+  ],
+  "firstSeen": "2026-12-25",
+  "geo": {
+   "lat": 37.49558,
+   "lng": 126.91958,
+   "precision": "주소"
+  },
+  "homePlans": [
+   {
+    "url": "https://pricent.co.kr/upload_design/popup/261120739/1795158561tp_otype.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": ""
+   },
+   {
+    "url": "https://pricent.co.kr/images/living/living-space_29p_240610.jpg",
+    "type": "29P",
+    "kind": "평면",
+    "alt": "P타입 29㎡ 오피스텔 평면도 및 투시도"
+   },
+   {
+    "url": "https://pricent.co.kr/upload_design/popup/261120739/1795158560tp_o2.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": "O타입 기본형과 확장형 평면 비교"
+   },
+   {
+    "url": "https://pricent.co.kr/upload_design/popup/261120739/1795158575tp_ptype.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": "P타입 오피스텔 입체 평면도"
+   },
+   {
+    "url": "https://pricent.co.kr/upload_design/popup/261120739/1795158563tp_p2.jpg",
+    "type": null,
+    "kind": "평면",
+    "alt": "P타입 기본형과 확장형 평면 비교"
+   }
+  ]
+ },
+ {
   "id": "ah:apt:2026000652:2026000652",
   "source": "청약홈",
   "sector": "민간",
@@ -872,8 +1047,7 @@
    "lat": 37.0225,
    "lng": 127.08242,
    "precision": "주소"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:remndr:2026910327:2026910327",
@@ -986,8 +1160,7 @@
     "kind": "평면",
     "alt": ""
    }
-  ],
-  "stale": true
+  ]
  },
  {
   "id": "ah:apt:2026000651:2026000651",
@@ -1477,8 +1650,7 @@
    "lat": 37.32169,
    "lng": 126.84957,
    "precision": "동"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:opt:2026940275:2026940275",
@@ -1849,8 +2021,7 @@
    "lat": 37.19947,
    "lng": 126.83126,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:apt:2026000648:2026000648",
@@ -4014,8 +4185,7 @@
     "kind": "평면",
     "alt": ""
    }
-  ],
-  "stale": true
+  ]
  },
  {
   "id": "ah:opt:2026940273:2026940273",
@@ -4344,8 +4514,7 @@
     "kind": "입체",
     "alt": "84㎡ 확장기본형 평면도"
    }
-  ],
-  "stale": true
+  ]
  },
  {
   "id": "ah:opt:2026940269:2026940269",
@@ -4558,8 +4727,7 @@
     "kind": "평면",
     "alt": "103㎡B 평면 및 라이프업 옵션 안내"
    }
-  ],
-  "stale": true
+  ]
  },
  {
   "id": "ah:remndr:2026910320:2026910320",
@@ -4611,8 +4779,7 @@
    "lat": 36.9925,
    "lng": 127.11272,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "sh:rent:314237",
@@ -4827,18 +4994,6 @@
     "price": 58999
    },
    {
-    "type": "35A",
-    "excl": 35.83,
-    "units": 3,
-    "price": 59520
-   },
-   {
-    "type": "32E",
-    "excl": 32.84,
-    "units": 1,
-    "price": 57018
-   },
-   {
     "type": "37F",
     "excl": 37.26,
     "units": 1,
@@ -4855,6 +5010,18 @@
     "excl": 36.25,
     "units": 5,
     "price": 59312
+   },
+   {
+    "type": "32E",
+    "excl": 32.84,
+    "units": 1,
+    "price": 57018
+   },
+   {
+    "type": "35A",
+    "excl": 35.83,
+    "units": 3,
+    "price": 59520
    }
   ],
   "priceMin": 57018,
@@ -4963,8 +5130,7 @@
     "kind": "평면",
     "alt": ""
    }
-  ],
-  "stale": true
+  ]
  },
  {
   "id": "ah:remndr:2026910310:2026910310",
@@ -5023,8 +5189,7 @@
    "lat": 37.55679,
    "lng": 126.75714,
    "precision": "동"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:remndr:2026910309:2026910309",
@@ -5083,8 +5248,7 @@
    "lat": 37.55679,
    "lng": 126.75714,
    "precision": "동"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:apt:2026000621:2026000621",
@@ -5639,22 +5803,16 @@
   "moveIn": "2030-01",
   "models": [
    {
-    "type": "84OA",
-    "excl": 84.73,
-    "units": 56,
-    "price": 132200
-   },
-   {
     "type": "84OPB",
     "excl": 84.93,
     "units": 2,
     "price": 139100
    },
    {
-    "type": "84OA1",
-    "excl": 84.73,
-    "units": 26,
-    "price": 132200
+    "type": "84OPA",
+    "excl": 84.95,
+    "units": 2,
+    "price": 139100
    },
    {
     "type": "84OB",
@@ -5663,10 +5821,16 @@
     "price": 132500
    },
    {
-    "type": "84OPA",
-    "excl": 84.95,
-    "units": 2,
-    "price": 139100
+    "type": "84OA",
+    "excl": 84.73,
+    "units": 56,
+    "price": 132200
+   },
+   {
+    "type": "84OA1",
+    "excl": 84.73,
+    "units": 26,
+    "price": 132200
    }
   ],
   "priceMin": 132200,
@@ -5715,8 +5879,7 @@
     "kind": "평면",
     "alt": "84OPB 타입 평면도 - 침실 3개, 거실, 주방/식당, 욕실 2개, "
    }
-  ],
-  "stale": true
+  ]
  },
  {
   "id": "ah:urbty:2026950100:2026950100",
@@ -5741,18 +5904,18 @@
   "moveIn": "2031-02",
   "models": [
    {
-    "type": "186",
-    "excl": 186.9725,
-    "units": 8,
-    "price": 478600,
-    "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_186_plan.png?v=261203zg"
-   },
-   {
     "type": "121B",
     "excl": 121.7587,
     "units": 284,
     "price": 183740,
     "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_121b_plan.png?v=261203zg"
+   },
+   {
+    "type": "186",
+    "excl": 186.9725,
+    "units": 8,
+    "price": 478600,
+    "plan": "https://xn----vq9eh5f58e3bu16bsvd34fk5c121d.com/sub/web/unit_186_plan.png?v=261203zg"
    },
    {
     "type": "121A",
@@ -5820,8 +5983,7 @@
     "kind": "평면",
     "alt": "186㎡ 동·호수 위치"
    }
-  ],
-  "stale": true
+  ]
  },
  {
   "id": "ah:apt:2026000619:2026000619",
@@ -6067,8 +6229,7 @@
    "lat": 37.37989,
    "lng": 126.80323,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:remndr:2026910313:2026910313",
@@ -6143,8 +6304,7 @@
     "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910313&pblancNo=2026910313&atchmnflSeqNo=2039044&atchmnflSn=1"
    }
   ],
-  "firstSeen": "2026-12-03",
-  "stale": true
+  "firstSeen": "2026-12-03"
  },
  {
   "id": "ah:remndr:2026910312:2026910312",
@@ -6212,8 +6372,7 @@
     "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910312&pblancNo=2026910312&atchmnflSeqNo=2039045&atchmnflSn=2"
    }
   ],
-  "firstSeen": "2026-12-03",
-  "stale": true
+  "firstSeen": "2026-12-03"
  },
  {
   "id": "ah:remndr:2026910308:2026910308",
@@ -6265,8 +6424,7 @@
    "lat": 37.13246,
    "lng": 126.92033,
    "precision": "동"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:apt:2026000618:2026000618",
@@ -7200,8 +7358,7 @@
     "kind": "평면",
     "alt": ""
    }
-  ],
-  "stale": true
+  ]
  },
  {
   "id": "ah:apt:2026000611:2026000611",
@@ -7468,8 +7625,7 @@
    "lat": 37.27355,
    "lng": 127.05915,
    "precision": "동"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:urbty:2026950089:2026950089",
@@ -7630,8 +7786,7 @@
     "kind": "평면",
     "alt": "103㎡B 평면 및 라이프업 옵션 안내"
    }
-  ],
-  "stale": true
+  ]
  },
  {
   "id": "ah:apt:2026000591:2026000591",
@@ -10433,8 +10588,7 @@
     "kind": "평면",
     "alt": ""
    }
-  ],
-  "stale": true
+  ]
  },
  {
   "id": "sh:rent:309467",
