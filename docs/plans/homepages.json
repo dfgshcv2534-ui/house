@@ -587,61 +587,8 @@
   ]
  },
  "https://blog.naver.com/kkvista": {
-  "checked": "2026-12-18",
+  "checked": "2026-12-26",
   "plans": []
- },
- "https://향남역스위첸.com": {
-  "checked": "2026-12-21",
-  "plans": [
-   {
-    "url": "https://xn--q20b245acmc65au2puno.com/sub/unit01.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://xn--q20b245acmc65au2puno.com/sub/unit02.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://xn--q20b245acmc65au2puno.com/sub/unit03.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://xn--q20b245acmc65au2puno.com/sub/unit04.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://xn--q20b245acmc65au2puno.com/sub/unit05.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://xn--q20b245acmc65au2puno.com/sub/unit06.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://xn--q20b245acmc65au2puno.com/sub/unit07.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://xn--q20b245acmc65au2puno.com/sub/unit08.jpg",
-    "type": null,
-    "kind": "평면",
-    "alt": ""
-   }
-  ]
  },
  "https://용인동일하이빌파크밸리2단지.com": {
   "checked": "2026-12-22",
@@ -1004,7 +951,7 @@
   ]
  },
  "https://www.sujain-pm2.co.kr": {
-  "checked": "2026-12-18",
+  "checked": "2026-12-26",
   "plans": [
    {
     "url": "https://www.sujain-pm2.co.kr/sub/unit01.jpg",
@@ -1311,7 +1258,7 @@
   ]
  },
  "https://hillstate.co.kr/s/gd": {
-  "checked": "2026-12-18",
+  "checked": "2026-12-26",
   "plans": []
  },
  "https://sales.g-well.co.kr/yjdg/": {

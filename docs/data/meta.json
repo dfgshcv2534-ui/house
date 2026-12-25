@@ -1,21 +1,24 @@
 {
- "updatedAt": "2026-12-25T09:57+09:00",
- "baseDate": "2026-12-25",
+ "updatedAt": "2026-12-26T01:08+09:00",
+ "baseDate": "2026-12-26",
  "sources": {
   "청약홈": {
-   "ok": true,
-   "count": 73,
-   "failedParts": []
+   "ok": false,
+   "count": 49,
+   "failedParts": [
+    "remndr",
+    "urbty"
+   ]
   },
   "SH": {
    "ok": true,
-   "count": 31,
+   "count": 30,
    "failedParts": []
   },
   "GH": {
-   "ok": true,
-   "count": 14,
-   "failedParts": []
+   "ok": false,
+   "count": 0,
+   "message": "GH 게시판을 하나도 읽지 못했습니다"
   },
   "iH": {
    "ok": false,
@@ -38,6 +41,6 @@
    "failedParts": []
   }
  },
- "total": 130,
- "newToday": 6
+ "total": 126,
+ "newToday": 0
 }
