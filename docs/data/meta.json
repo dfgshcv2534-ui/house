@@ -1,14 +1,11 @@
 {
- "updatedAt": "2026-12-26T01:08+09:00",
+ "updatedAt": "2026-12-26T09:45+09:00",
  "baseDate": "2026-12-26",
  "sources": {
   "청약홈": {
-   "ok": false,
-   "count": 49,
-   "failedParts": [
-    "remndr",
-    "urbty"
-   ]
+   "ok": true,
+   "count": 70,
+   "failedParts": []
   },
   "SH": {
    "ok": true,
@@ -16,9 +13,9 @@
    "failedParts": []
   },
   "GH": {
-   "ok": false,
-   "count": 0,
-   "message": "GH 게시판을 하나도 읽지 못했습니다"
+   "ok": true,
+   "count": 14,
+   "failedParts": []
   },
   "iH": {
    "ok": false,

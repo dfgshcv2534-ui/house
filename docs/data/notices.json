@@ -158,8 +158,7 @@
   "tel": null,
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=949",
   "homepage": null,
-  "firstSeen": "2026-12-25",
-  "stale": true
+  "firstSeen": "2026-12-25"
  },
  {
   "id": "ah:urbty:2026950104:2026950104",
@@ -237,8 +236,7 @@
     "kind": "평면",
     "alt": "평면안내_옵션.png"
    }
-  ],
-  "stale": true
+  ]
  },
  {
   "id": "ah:remndr:2026930054:2026930054",
@@ -335,8 +333,7 @@
     "kind": "평면",
     "alt": "P타입 기본형과 확장형 평면 비교"
    }
-  ],
-  "stale": true
+  ]
  },
  {
   "id": "ah:apt:2026000652:2026000652",
@@ -1050,8 +1047,7 @@
    "lat": 37.0225,
    "lng": 127.08242,
    "precision": "주소"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:remndr:2026910327:2026910327",
@@ -1164,8 +1160,7 @@
     "kind": "평면",
     "alt": ""
    }
-  ],
-  "stale": true
+  ]
  },
  {
   "id": "ah:apt:2026000651:2026000651",
@@ -1655,8 +1650,7 @@
    "lat": 37.32169,
    "lng": 126.84957,
    "precision": "동"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:opt:2026940275:2026940275",
@@ -2027,8 +2021,7 @@
    "lat": 37.19947,
    "lng": 126.83126,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:apt:2026000648:2026000648",
@@ -3233,8 +3226,7 @@
    "lat": 37.32172,
    "lng": 126.83086,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "gh:rent:930",
@@ -3271,8 +3263,7 @@
    "lat": 37.59359,
    "lng": 127.12979,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "gh:rent:929",
@@ -3307,8 +3298,7 @@
    "lat": 37.73807,
    "lng": 127.03397,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "gh:rent:928",
@@ -3343,8 +3333,7 @@
    "lat": 37.65819,
    "lng": 126.83195,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:apt:2026000644:2026000644",
@@ -4196,8 +4185,7 @@
     "kind": "평면",
     "alt": ""
    }
-  ],
-  "stale": true
+  ]
  },
  {
   "id": "ah:opt:2026940273:2026940273",
@@ -4526,8 +4514,7 @@
     "kind": "입체",
     "alt": "84㎡ 확장기본형 평면도"
    }
-  ],
-  "stale": true
+  ]
  },
  {
   "id": "ah:opt:2026940269:2026940269",
@@ -4740,8 +4727,7 @@
     "kind": "평면",
     "alt": "103㎡B 평면 및 라이프업 옵션 안내"
    }
-  ],
-  "stale": true
+  ]
  },
  {
   "id": "ah:remndr:2026910320:2026910320",
@@ -4793,8 +4779,7 @@
    "lat": 36.9925,
    "lng": 127.11272,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "sh:rent:314237",
@@ -4978,8 +4963,7 @@
    "lat": 37.63594,
    "lng": 127.21651,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:urbty:2026950102:2026950102",
@@ -5146,8 +5130,7 @@
     "kind": "평면",
     "alt": ""
    }
-  ],
-  "stale": true
+  ]
  },
  {
   "id": "ah:remndr:2026910310:2026910310",
@@ -5206,8 +5189,7 @@
    "lat": 37.55679,
    "lng": 126.75714,
    "precision": "동"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:remndr:2026910309:2026910309",
@@ -5266,8 +5248,7 @@
    "lat": 37.55679,
    "lng": 126.75714,
    "precision": "동"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:apt:2026000621:2026000621",
@@ -5898,8 +5879,7 @@
     "kind": "평면",
     "alt": "84OPB 타입 평면도 - 침실 3개, 거실, 주방/식당, 욕실 2개, "
    }
-  ],
-  "stale": true
+  ]
  },
  {
   "id": "ah:urbty:2026950100:2026950100",
@@ -6003,8 +5983,7 @@
     "kind": "평면",
     "alt": "186㎡ 동·호수 위치"
    }
-  ],
-  "stale": true
+  ]
  },
  {
   "id": "ah:apt:2026000619:2026000619",
@@ -6250,8 +6229,7 @@
    "lat": 37.37989,
    "lng": 126.80323,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:remndr:2026910313:2026910313",
@@ -6326,8 +6304,7 @@
     "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910313&pblancNo=2026910313&atchmnflSeqNo=2039044&atchmnflSn=1"
    }
   ],
-  "firstSeen": "2026-12-03",
-  "stale": true
+  "firstSeen": "2026-12-03"
  },
  {
   "id": "ah:remndr:2026910312:2026910312",
@@ -6395,8 +6372,7 @@
     "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910312&pblancNo=2026910312&atchmnflSeqNo=2039045&atchmnflSn=2"
    }
   ],
-  "firstSeen": "2026-12-03",
-  "stale": true
+  "firstSeen": "2026-12-03"
  },
  {
   "id": "ah:remndr:2026910308:2026910308",
@@ -6448,8 +6424,7 @@
    "lat": 37.13246,
    "lng": 126.92033,
    "precision": "동"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:apt:2026000618:2026000618",
@@ -7623,8 +7598,7 @@
     "kind": "평면",
     "alt": "103㎡B 평면 및 라이프업 옵션 안내"
    }
-  ],
-  "stale": true
+  ]
  },
  {
   "id": "ah:apt:2026000591:2026000591",
@@ -8088,8 +8062,7 @@
   "tel": null,
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=852",
   "homepage": null,
-  "firstSeen": "2026-11-14",
-  "stale": true
+  "firstSeen": "2026-11-14"
  },
  {
   "id": "ah:apt:2026000560:2026000560",
@@ -9844,8 +9817,7 @@
   "tel": null,
   "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=823",
   "homepage": null,
-  "firstSeen": "2026-10-13",
-  "stale": true
+  "firstSeen": "2026-10-13"
  },
  {
   "id": "sh:rent:310653",
@@ -10428,8 +10400,7 @@
     "kind": "평면",
     "alt": ""
    }
-  ],
-  "stale": true
+  ]
  },
  {
   "id": "sh:rent:309467",
