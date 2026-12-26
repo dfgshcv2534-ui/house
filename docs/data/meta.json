@@ -1,15 +1,19 @@
 {
- "updatedAt": "2026-12-26T09:45+09:00",
- "baseDate": "2026-12-26",
+ "updatedAt": "2026-12-27T00:24+09:00",
+ "baseDate": "2026-12-27",
  "sources": {
   "청약홈": {
-   "ok": true,
-   "count": 70,
-   "failedParts": []
+   "ok": false,
+   "count": 5,
+   "failedParts": [
+    "apt",
+    "remndr",
+    "urbty"
+   ]
   },
   "SH": {
    "ok": true,
-   "count": 30,
+   "count": 28,
    "failedParts": []
   },
   "GH": {
@@ -38,6 +42,6 @@
    "failedParts": []
   }
  },
- "total": 126,
+ "total": 120,
  "newToday": 0
 }
