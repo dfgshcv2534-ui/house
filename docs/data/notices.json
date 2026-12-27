@@ -1,5 +1,77 @@
 [
  {
+  "id": "sh:rent:315392",
+  "source": "SH",
+  "sector": "공공",
+  "region": "서울",
+  "cat": "임대",
+  "kind": "사회주택",
+  "name": "[토지지원 사회주택]유니버설디자인하우스_창동 입주자 모집 공고",
+  "address": null,
+  "gu": null,
+  "units": 1,
+  "dates": {
+   "notice": "2026-12-28",
+   "start": "2027-01-05",
+   "end": "2027-01-05"
+  },
+  "dateBasis": "본문",
+  "moveIn": null,
+  "models": [],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [],
+  "targets": [],
+  "builder": null,
+  "supplier": "SH공사 공공개발금융부",
+  "tel": null,
+  "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=315392",
+  "homepage": null,
+  "files": [
+   {
+    "name": "01_창동 모집 공고_20261228.pdf",
+    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=315392&data_tp=A&file_seq=1"
+   }
+  ],
+  "firstSeen": "2026-12-28"
+ },
+ {
+  "id": "sh:rent:315262",
+  "source": "SH",
+  "sector": "공공",
+  "region": "서울",
+  "cat": "임대",
+  "kind": "사회주택",
+  "name": "[토지지원 사회주택]유니버설디자인하우스_장안 입주자 모집 공고",
+  "address": null,
+  "gu": null,
+  "units": 1,
+  "dates": {
+   "notice": "2026-12-28",
+   "start": "2027-01-05",
+   "end": "2027-01-05"
+  },
+  "dateBasis": "본문",
+  "moveIn": null,
+  "models": [],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [],
+  "targets": [],
+  "builder": null,
+  "supplier": "SH공사 공공개발금융부",
+  "tel": null,
+  "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C297/www/brd/m_247/view.do?multi_itm_seq=2&seq=315262",
+  "homepage": null,
+  "files": [
+   {
+    "name": "01_[유니버설디자인하우스_장안] 입주자 모집공고문_26_12_28.pdf",
+    "url": "https://www.i-sh.co.kr/app/com/util/htmlConverter.do?brd_id=GS0401&seq=315262&data_tp=A&file_seq=1"
+   }
+  ],
+  "firstSeen": "2026-12-28"
+ },
+ {
   "id": "sh:rent:315491",
   "source": "SH",
   "sector": "공공",
@@ -236,7 +308,8 @@
     "kind": "평면",
     "alt": "평면안내_옵션.png"
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:remndr:2026930054:2026930054",
@@ -333,7 +406,8 @@
     "kind": "평면",
     "alt": "P타입 기본형과 확장형 평면 비교"
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:apt:2026000652:2026000652",
@@ -1047,7 +1121,8 @@
    "lat": 37.0225,
    "lng": 127.08242,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910327:2026910327",
@@ -1160,7 +1235,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:apt:2026000651:2026000651",
@@ -1650,7 +1726,8 @@
    "lat": 37.32169,
    "lng": 126.84957,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:opt:2026940275:2026940275",
@@ -2021,7 +2098,8 @@
    "lat": 37.19947,
    "lng": 126.83126,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000648:2026000648",
@@ -4229,7 +4307,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:opt:2026940273:2026940273",
@@ -4558,7 +4637,8 @@
     "kind": "입체",
     "alt": "84㎡ 확장기본형 평면도"
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:opt:2026940269:2026940269",
@@ -4771,7 +4851,8 @@
     "kind": "평면",
     "alt": "103㎡B 평면 및 라이프업 옵션 안내"
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910320:2026910320",
@@ -4823,7 +4904,8 @@
    "lat": 36.9925,
    "lng": 127.11272,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "sh:rent:314237",
@@ -5174,7 +5256,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910310:2026910310",
@@ -5233,7 +5316,8 @@
    "lat": 37.55679,
    "lng": 126.75714,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910309:2026910309",
@@ -5292,7 +5376,8 @@
    "lat": 37.55679,
    "lng": 126.75714,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000621:2026000621",
@@ -5923,7 +6008,8 @@
     "kind": "평면",
     "alt": "84OPB 타입 평면도 - 침실 3개, 거실, 주방/식당, 욕실 2개, "
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "ah:apt:2026000619:2026000619",
@@ -6169,7 +6255,8 @@
    "lat": 37.37989,
    "lng": 126.80323,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000618:2026000618",
@@ -7183,167 +7270,6 @@
    "lng": 127.0324,
    "precision": "구"
   }
- },
- {
-  "id": "ah:urbty:2026950089:2026950089",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "오피스텔",
-  "name": "청라 아크원 푸르지오",
-  "address": "인천광역시 서해구 청라동 86-1번지(인천경제자유구역 청라국제도시 M5BL)",
-  "region": "인천",
-  "gu": "서해구",
-  "units": 987,
-  "dates": {
-   "notice": "2026-11-20",
-   "start": "2026-12-07",
-   "end": "2026-12-07",
-   "winner": "2026-12-11",
-   "contract_start": "2026-12-12",
-   "contract_end": "2026-12-13"
-  },
-  "dateBasis": "api",
-  "moveIn": "2031-08",
-  "models": [
-   {
-    "type": "105OA",
-    "excl": 105.8507,
-    "units": 141,
-    "price": 98890
-   },
-   {
-    "type": "105OB",
-    "excl": 105.9997,
-    "units": 141,
-    "price": 104060
-   },
-   {
-    "type": "105OC",
-    "excl": 105.9992,
-    "units": 94,
-    "price": 99230
-   },
-   {
-    "type": "136OB",
-    "excl": 136.9776,
-    "units": 141,
-    "price": 139220
-   },
-   {
-    "type": "121OA",
-    "excl": 121.9951,
-    "units": 141,
-    "price": 123690
-   },
-   {
-    "type": "121OB",
-    "excl": 121.9796,
-    "units": 141,
-    "price": 120690
-   },
-   {
-    "type": "136OA",
-    "excl": 136.8426,
-    "units": 141,
-    "price": 140500
-   },
-   {
-    "type": "105OD",
-    "excl": 105.9949,
-    "units": 47,
-    "price": 104350
-   }
-  ],
-  "priceMin": 98890,
-  "priceMax": 140500,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "(주)청라스마트시티",
-  "tel": "15516881",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950089&pblancNo=2026950089&houseSecd=02",
-  "homepage": "https://www.arkone-prugio.com",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026950089&pblancNo=2026950089&atchmnflSeqNo=2013062&atchmnflSn=6"
-   }
-  ],
-  "firstSeen": "2026-11-21",
-  "geo": {
-   "lat": 37.53307,
-   "lng": 126.6299,
-   "precision": "동"
-  },
-  "homePlans": [
-   {
-    "url": "https://www.arkone-prugio.com/resources/img/pages/masterplan/01.v100.jpg",
-    "type": "100",
-    "kind": "평면",
-    "alt": "펫파크"
-   },
-   {
-    "url": "https://www.arkone-prugio.com/resources/img/pages/masterplan/02.v100.jpg",
-    "type": "100",
-    "kind": "평면",
-    "alt": "리빙가든"
-   },
-   {
-    "url": "https://www.arkone-prugio.com/resources/img/pages/masterplan/03.v100.jpg",
-    "type": "100",
-    "kind": "평면",
-    "alt": "잔디광장"
-   },
-   {
-    "url": "https://www.arkone-prugio.com/resources/img/pages/masterplan/04.v100.jpg",
-    "type": "100",
-    "kind": "평면",
-    "alt": "포레스트 북 가든"
-   },
-   {
-    "url": "https://www.arkone-prugio.com/resources/img/pages/unit/info_bg.v100.jpg",
-    "type": "100",
-    "kind": "평면",
-    "alt": ""
-   },
-   {
-    "url": "https://www.arkone-prugio.com/resources/data/cyber/84A/unit_plan.jpg?v=.v100",
-    "type": null,
-    "kind": "평면",
-    "alt": "84㎡A 평면 및 라이프업 옵션 안내"
-   },
-   {
-    "url": "https://www.arkone-prugio.com/resources/data/cyber/84B/unit_plan.jpg?v=.v100",
-    "type": null,
-    "kind": "평면",
-    "alt": "84㎡B 평면 및 라이프업 옵션 안내"
-   },
-   {
-    "url": "https://www.arkone-prugio.com/resources/data/cyber/84C/unit_plan.jpg?v=.v100",
-    "type": null,
-    "kind": "평면",
-    "alt": "84㎡C 평면 및 라이프업 옵션 안내"
-   },
-   {
-    "url": "https://www.arkone-prugio.com/resources/data/cyber/84D/unit_plan.jpg?v=.v100",
-    "type": null,
-    "kind": "평면",
-    "alt": "84㎡D 평면 및 라이프업 옵션 안내"
-   },
-   {
-    "url": "https://www.arkone-prugio.com/resources/data/cyber/103A/unit_plan.jpg?v=.v100",
-    "type": null,
-    "kind": "평면",
-    "alt": "103㎡A 평면 및 라이프업 옵션 안내"
-   },
-   {
-    "url": "https://www.arkone-prugio.com/resources/data/cyber/103B/unit_plan.jpg?v=.v100",
-    "type": null,
-    "kind": "평면",
-    "alt": "103㎡B 평면 및 라이프업 옵션 안내"
-   }
-  ]
  },
  {
   "id": "ah:apt:2026000591:2026000591",
@@ -10145,7 +10071,8 @@
     "kind": "평면",
     "alt": ""
    }
-  ]
+  ],
+  "stale": true
  },
  {
   "id": "sh:rent:309467",
