@@ -1,15 +1,11 @@
 {
- "updatedAt": "2026-12-27T00:24+09:00",
+ "updatedAt": "2026-12-27T09:14+09:00",
  "baseDate": "2026-12-27",
  "sources": {
   "청약홈": {
-   "ok": false,
-   "count": 5,
-   "failedParts": [
-    "apt",
-    "remndr",
-    "urbty"
-   ]
+   "ok": true,
+   "count": 66,
+   "failedParts": []
   },
   "SH": {
    "ok": true,
