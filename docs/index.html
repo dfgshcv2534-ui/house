@@ -64,6 +64,7 @@
       <button data-status="upcoming">접수 예정</button>
       <button data-status="check">일정 확인 필요</button>
       <button data-status="closed">마감</button>
+      <button data-has-plans="1">📐 평면도 있음</button>
       <button data-fav="1">☆ 관심</button>
     </div>
     <div class="chips" id="targetChips" role="group" aria-label="대상"></div>
@@ -83,7 +84,7 @@
 
 <footer class="wrap foot">
   <p>매일 아침·저녁 <a href="https://www.applyhome.co.kr" target="_blank" rel="noopener">청약홈</a>·<a href="https://apply.lh.or.kr" target="_blank" rel="noopener">LH</a>·<a href="https://www.i-sh.co.kr" target="_blank" rel="noopener">SH</a>·<a href="https://apply.gh.or.kr" target="_blank" rel="noopener">GH</a>·<a href="https://www.ih.co.kr" target="_blank" rel="noopener">iH</a>·<a href="https://www.myhome.go.kr" target="_blank" rel="noopener">마이홈</a> 공고를 자동으로 모읍니다.</p>
-  <p>참고용 정보예요. 자격·일정·가격은 반드시 <strong>공고문 원문</strong>으로 확인하세요. SH 일정은 공고 본문에서 자동으로 읽은 값이라 틀릴 수 있어요.</p>
+  <p>참고용 정보예요. 자격·일정·가격은 반드시 <strong>공고문 원문</strong>으로 확인하세요. SH·GH·iH 공고의 일정과 타입별 평면도는 공고문·홈페이지에서 자동으로 찾은 것이라 틀릴 수 있어요.</p>
 </footer>
 
 <dialog id="detail" class="sheet" aria-labelledby="dTitle">
@@ -92,11 +93,14 @@
 
 <dialog id="viewer" class="viewer" aria-labelledby="viewerTitle">
   <div class="viewer-bar">
-    <p id="viewerTitle"></p>
+    <p id="viewerTitle"></p><span id="viewerCount" class="viewer-count"></span>
+    <button class="close" data-shot="-1" aria-label="이전 그림">‹</button>
+    <button class="close" data-shot="1" aria-label="다음 그림">›</button>
+    <button class="close" id="viewerTurn" aria-label="옆으로 돌리기">↻</button>
     <a id="viewerOpen" href="#" target="_blank" rel="noopener">원본 ↗</a>
     <button class="close" data-viewer-close aria-label="닫기">×</button>
   </div>
-  <img id="viewerImg" alt="" referrerpolicy="no-referrer">
+  <div class="viewer-body"><div class="viewer-stage"><img id="viewerImg" alt="" referrerpolicy="no-referrer"></div></div>
 </dialog>
 
 <div id="toast" class="toast" role="status" hidden></div>

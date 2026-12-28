@@ -15,13 +15,14 @@ import sys
 from datetime import date, timedelta
 from pathlib import Path
 
-from . import applyhome, gh, homeplans, ih, lh, myhome, pdfplans, sh
+from . import applyhome, gh, homeplans, ih, lh, myhome, pdfplans, plans, sh, shhouse, shpamphlet
 from .geo import Geocoder
-from .common import SPECIAL, SourceError, api_key, kst_now, kst_today, log, make_session
+from .common import SPECIAL, SourceError, api_key, kst_now, kst_today, last_day, log, make_session, tidy_contract
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "docs" / "data"
 KEEP_AFTER_END_DAYS = 14
 KEEP_UNDATED_DAYS = 90
+KEEP_ROLLING_DAYS = 200  # 다 찰 때까지 받는 모집은 오래 열려 있다
 ID_PREFIX = {"청약홈": "ah:", "SH": "sh:", "GH": "gh:", "iH": "ih:", "LH": "lh:", "LH 사전청약": "lhp:", "마이홈": "mh:"}
 
 
@@ -68,16 +69,38 @@ def merge_board_into_myhome(items: list[dict]) -> list[dict]:
             match = next((m for m, k in mh if m["source"] == item["source"] and min(len(k), len(mine)) >= 6
                           and (k in mine or mine in k)), None)
             if match:
-                match.setdefault("links", []).append({"label": f"{item['source']} 공고", "url": item.get("url")})
-                if item.get("files") and not match.get("files"):
-                    match["files"] = item["files"]
+                absorb(match, item)
                 continue
         out.append(item)
     return out
 
 
+def _merge_by_url(a: list, b: list) -> list:
+    out, urls = list(a), {x.get("url") for x in a if isinstance(x, dict)}
+    for x in b:
+        if isinstance(x, dict) and x.get("url") in urls:
+            continue
+        out.append(x)
+        urls.add(x.get("url") if isinstance(x, dict) else None)
+    return out
+
+
+def absorb(match: dict, item: dict) -> None:
+    """같은 단지의 LH·SH 공고를 청약홈 항목에 합친다: 링크뿐 아니라 첨부(팸플릿)·단지 이미지·입주 예정월까지."""
+    link = {"label": f"{item['source']} 공고", "url": item.get("url")}
+    match["links"] = _merge_by_url(match.get("links") or [], [link])
+    for key in ("files", "images"):
+        if item.get(key):
+            match[key] = _merge_by_url(match.get(key) or [], item[key])
+    if item.get("moveIn") and not match.get("moveIn"):
+        match["moveIn"] = item["moveIn"]
+    for tag in item.get("tags") or []:
+        if tag not in ("정정공고",) and tag not in match.setdefault("tags", []):
+            match["tags"].append(tag)
+
+
 def dedupe(items: list[dict]) -> list[dict]:
-    """SH·LH 분양 공고 중 청약홈 단지명과 겹치는 것은 청약홈 항목의 '다른 공고 링크'로 합친다."""
+    """SH·LH 분양 공고 중 청약홈 단지와 같은 것은 청약홈 항목 하나로 합친다."""
     ah = [i for i in items if i["source"] == "청약홈"]
     keys = [(i, _norm_name(i["name"]), _block_key(i["name"])) for i in ah]
     out = []
@@ -86,19 +109,30 @@ def dedupe(items: list[dict]) -> list[dict]:
             mine, block = _norm_name(item["name"]), _block_key(item["name"])
             match = next((a for a, k, b in keys if (len(k) >= 4 and k in mine) or _same_block(b, block)), None)
             if match:
-                match.setdefault("links", []).append({"label": f"{item['source']} 공고", "url": item.get("url")})
+                absorb(match, item)
                 continue
         out.append(item)
     return out
 
 
+def carry_over(items: list[dict], prev_by_id: dict[str, dict]) -> None:
+    """LH·SH 목록에서 먼저 내려간 공고의 링크·첨부·이미지를 지난 데이터에서 이어받는다."""
+    for item in items:
+        old = prev_by_id.get(item["id"])
+        if item["source"] != "청약홈" or not old or not old.get("links") or item.get("links"):
+            continue
+        for key in ("links", "files", "images"):
+            if old.get(key):
+                item[key] = _merge_by_url(item.get(key) or [], old[key])
+
+
 def keep(item: dict, today: date) -> bool:
-    d = item.get("dates", {})
-    end = max((d[k] for k in ("end", "winner", "contract_end") if d.get(k)), default=None)
+    end = last_day(item.get("dates", {}))
     if end:
         return end >= (today - timedelta(days=KEEP_AFTER_END_DAYS)).isoformat()
-    notice = d.get("notice")
-    return bool(notice) and notice >= (today - timedelta(days=KEEP_UNDATED_DAYS)).isoformat()
+    notice = item.get("dates", {}).get("notice")
+    days = KEEP_ROLLING_DAYS if item.get("rolling") and "마감" not in (item.get("statusHint") or "") else KEEP_UNDATED_DAYS
+    return bool(notice) and notice >= (today - timedelta(days=days)).isoformat()
 
 
 def _ih(session, key, data_dir: Path, status_extra: dict):
@@ -162,9 +196,21 @@ def merge(previous: list[dict], results: dict[str, list[dict]], status: dict[str
                                               (seen or {}).get(item["id"])]), default=today.isoformat())
         if seen is not None:
             seen.setdefault(item["id"], item["firstSeen"])
-    merged = [i for i in dedupe(merge_board_into_myhome(merged)) if keep(i, today)]
+    merged = dedupe(merge_board_into_myhome(merged))
+    carry_over(merged, prev_by_id)
+    merged = [i for i in merged if keep(i, today)]
     merged.sort(key=lambda i: (i.get("dates", {}).get("notice") or "", i["id"]), reverse=True)
     return merged
+
+
+def attempt(name: str, job):
+    """덧붙이는 단계(평면도·위치)는 실패해도 공고 목록은 그대로 나가게 한다."""
+    try:
+        return job()
+    except Exception:
+        log.exception("%s 단계 실패", name)
+        print(f"::warning::{name} 단계에서 오류가 나 건너뛰었습니다")
+        return None
 
 
 def main(argv=None) -> int:
@@ -191,12 +237,25 @@ def main(argv=None) -> int:
     notices = merge(previous, results, status, today, seen)
     cutoff = (today - timedelta(days=400)).isoformat()
     write_json(seen_path, {k: v for k, v in seen.items() if v >= cutoff})
+    for n in notices:
+        plans.reset(n)
+        plans.from_images(n)
+    # 공고문에서 빠진 일정·주소·공급표도 채운다 → 아래의 단지 찾기·지도보다 먼저
+    attempt("공고문 PDF", lambda: pdfplans.attach(notices, args.out.parent))
+    missing = attempt("SH주택정보", lambda: shhouse.attach(notices, session, args.out)) or []
+    attempt("SH 전자팸플릿", lambda: shpamphlet.attach(missing, args.out.parent))
+    for n in notices:
+        tidy_contract(n)
+    notices = [n for n in notices if keep(n, today)]  # 접수일을 이제야 알게 된 지난 공고
     geocoder = Geocoder(session, args.out / "geocode.json")
     for n in notices:
         geocoder.locate(n)
     geocoder.save()
-    pdfplans.attach(session, notices, args.out.parent)
-    homeplans.attach(notices, args.out.parent)
+    attempt("분양 홈페이지", lambda: homeplans.attach(notices, args.out.parent))
+    for n in notices:
+        plans.finish(n)
+    log.info("평면도: 공고 %d건 중 %d건, 주택형 %d개 중 %d개", len(notices), sum(1 for n in notices if n.get("plans")),
+             sum(len(n.get("models") or []) for n in notices), sum(1 for n in notices for m in n.get("models") or [] if m.get("plan")))
     new_count = sum(1 for n in notices if n["firstSeen"] == today.isoformat())
     meta = {
         "updatedAt": kst_now().isoformat(timespec="minutes"),

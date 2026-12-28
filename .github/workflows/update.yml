@@ -17,7 +17,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 55
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
 
@@ -34,6 +34,11 @@ jobs:
         # 우분투 미러 접속 오류로 실패해도 공고 수집은 계속한다 (평면도 찾기만 건너뜀)
         continue-on-error: true
         run: python -m playwright install --with-deps chromium
+
+      - name: 그림 글자 읽기 도구 설치
+        # 타입이 그림 속 글자로만 적힌 평면도를 짝지을 때 쓴다. 실패해도 그 부분만 건너뜀
+        continue-on-error: true
+        run: sudo apt-get install -y -q tesseract-ocr tesseract-ocr-kor
 
       - name: 테스트
         run: python -m pytest -q

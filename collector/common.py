@@ -38,6 +38,7 @@ def api_key() -> str | None:
 
 def make_session() -> requests.Session:
     s = requests.Session()
+    s.max_redirects = 6  # 빠르게 요청하면 제자리로 계속 돌려보내는 사이트(SH)가 있다 → 빨리 끊고 get() 이 쉬었다 다시 한다
     s.headers.update({"User-Agent": USER_AGENT, "Accept-Language": "ko-KR,ko;q=0.9"})
     return s
 
@@ -161,6 +162,54 @@ def gu_in_text(text: str | None) -> str | None:
     return None
 
 
+# 공고 제목에 구 이름 없이 나오는 동네·지구 이름 (서울 공고에서만 쓴다).
+# 다른 뜻이나 회사 이름으로도 흔히 쓰이는 것(삼성·대림·신사·광장·시흥 등)은 빼거나, '오류동'처럼 '동'까지 붙여야 알아본다.
+SEOUL_SPOTS = {
+    "강남구": "개포 논현 대치 도곡 세곡 수서 압구정 역삼 율현 자곡 청담 일원동",
+    "강동구": "강일 고덕 길동 둔촌 명일 상일 성내 암사 천호",
+    "강북구": "미아 번동 삼양 수유 우이",
+    "강서구": "가양 등촌 마곡 발산 방화 염창 화곡",
+    "관악구": "남현 봉천 신림",
+    "광진구": "구의 군자 자양 중곡 화양",
+    "구로구": "가리봉 개봉 고척 신도림 천왕 항동 오류동",
+    "금천구": "독산 가산동",
+    "노원구": "공릉 상계 월계 중계 태릉 하계",
+    "도봉구": "방학 쌍문 창동",
+    "동대문구": "답십리 이문 장안 전농 제기 청량리 회기 휘경",
+    "동작구": "노량진 사당 상도 신대방 흑석 대방동",
+    "마포구": "공덕 망원 상암 서교 성산 신수 아현 연남 염리 합정",
+    "서대문구": "남가좌 북가좌 북아현 신촌 연희 홍은 홍제",
+    "서초구": "내곡 반포 방배 양재 우면 잠원",
+    "성동구": "금호동 마장 성수 옥수 왕십리 용답 응봉 행당",
+    "성북구": "길음 돈암 보문 상월곡 석관 안암 월곡 장위 정릉 종암 하월곡",
+    "송파구": "가락 거여 마천 문정 방이동 삼전 석촌 오금 위례 잠실 장지 풍납",
+    "양천구": "목동 신월 신정",
+    "영등포구": "당산 도림 문래 신길 여의도",
+    "용산구": "보광 서빙고 이촌 이태원 청파 한남 효창 후암",
+    "은평구": "갈현 녹번 불광 수색 역촌 응암 증산 진관",
+    "종로구": "명륜 무악 부암 숭인 옥인 창신 혜화",
+    "중구": "신당 중림 황학",
+    "중랑구": "망우 면목 묵동 상봉 신내 양원 중화",
+}
+_SPOT_GU = {spot: gu for gu, spots in SEOUL_SPOTS.items() for spot in spots.split()}
+_SPOT_GU.update({"대방": "동작구", "금호": "성동구", "일원": "강남구"})  # 아래 정규식에서 '서울대방'처럼 앞에 서울이 붙을 때만
+_SPOT_RE = re.compile(r"(?:^|[^가-힣]|서울)(" + "|".join(sorted(set(_SPOT_GU) - {"대방", "금호", "일원"}, key=len, reverse=True))
+                      + r")|서울(대방|금호|일원)")
+
+
+def seoul_gus(text: str | None) -> list[str]:
+    """글에 나오는 서울 자치구를 나온 순서대로 모두 ('서울공릉, 서울양원' → ['노원구', '중랑구'])."""
+    if not text:
+        return []
+    found: list[tuple[int, str]] = []
+    for gu in SEOUL_GU:
+        pattern = r"(?<![가-힣])중구" if gu == "중구" else gu
+        found += [(m.start(), gu) for m in re.finditer(pattern, text)]
+    if not found:
+        found = [(m.start(), _SPOT_GU[m.group(1) or m.group(2)]) for m in _SPOT_RE.finditer(text)]
+    return list(dict.fromkeys(gu for _, gu in sorted(found)))
+
+
 _REPOST_MARK = re.compile(r"[\[(]\s*(?:정정\s*공고|정정|수정|재공고)\s*[\])]")
 
 
@@ -170,6 +219,7 @@ def clean_title(title: str | None) -> str | None:
         return title
     text = _REPOST_MARK.sub(" ", title)
     text = re.sub(r"^\s*\[[^\]]*(?:지역본부|본부|센터)\]\s*", "", text)
+    text = re.sub(r"^\s*\(?(?:20)?\d{6}\)?\s*[_\-]\s*", "", text)  # '20261207_부천시 …' 처럼 파일 이름식 날짜
     return re.sub(r"\s+", " ", text).strip()
 
 
@@ -177,17 +227,39 @@ def is_correction(title: str | None) -> bool:
     return bool(title and _REPOST_MARK.search(title))
 
 
+def _series(title: str) -> str:
+    """'… 추가(2차) 모집 공고' / '… 추가 모집 공고' / '… 모집 공고' 를 같은 묶음으로 보는 이름."""
+    return re.sub(r"추가|재모집|재공고|입주자|모집|공고|\d+\s*차|\W", "", clean_title(title) or "")
+
+
 def drop_reposts(items: list[dict]) -> list[dict]:
-    """같은 공고를 정정·재게시한 경우 가장 최근 글 하나만 남긴다."""
+    """같은 공고를 정정·재게시한 경우 가장 최근 글 하나만 남긴다.
+
+    마감일을 모르는 공고는 '추가 모집'이 새로 올라오면 앞 회차가 끝난 것이라, 가장 최근 회차만 남긴다.
+    """
     seen: set[str] = set()
+    series: set[str] = set()
     out = []
     for item in sorted(items, key=lambda i: i["dates"].get("notice") or "", reverse=True):
-        key = re.sub(r"\W", "", clean_title(item["name"]) or "")
-        if key in seen:
+        key, group = re.sub(r"\W", "", clean_title(item["name"]) or ""), _series(item["name"])
+        if key in seen or (group in series and not item["dates"].get("end")):
             continue
         seen.add(key)
+        series.add(group)
         out.append(item)
     return out
+
+
+TARGET_RULES = [
+    (r"청년", "청년"), (r"대학생|희망하우징", "대학생"), (r"신혼|신생아|미리내집|장기전세주택\s*(?:2|Ⅱ|II)", "신혼·신생아"),
+    (r"고령자|어르신|65세|의료안심", "고령자"), (r"다자녀", "다자녀"), (r"한부모", "한부모"),
+    (r"장애인", "장애인"), (r"예술인|연극인", "예술인"), (r"창업|도전숙", "창업인"), (r"주거급여", "주거급여"),
+]
+
+
+def targets_of(text: str | None) -> list[str]:
+    """제목·주택형 이름에 나오는 모집 대상."""
+    return [label for pattern, label in TARGET_RULES if re.search(pattern, text or "")]
 
 
 SPECIAL = "특수형"
@@ -250,7 +322,25 @@ GYEONGGI = [
     "구리시", "남양주시", "오산시", "시흥시", "군포시", "의왕시", "하남시", "용인시", "파주시", "이천시", "안성시",
     "김포시", "화성시", "광주시", "양주시", "포천시", "여주시", "연천군", "가평군", "양평군",
 ]
-INCHEON = ["중구", "동구", "미추홀구", "연수구", "남동구", "부평구", "계양구", "서구", "강화군", "옹진군"]
+# 2026.7.1 개편: 중구·동구 → 제물포구·영종구, 서구 → 서해구·검단구
+INCHEON = ["제물포구", "영종구", "미추홀구", "연수구", "남동구", "부평구", "계양구", "서해구", "검단구", "강화군", "옹진군"]
+_YEONGJONG = re.compile(r"영종|운서|운남|운북|중산|을왕|남북동|덕교|무의|용유")
+_GEOMDAN = re.compile(r"검단|불로|대곡|원당|당하|오류|왕길|마전|금곡|아라")
+
+
+def current_gu(region: str | None, gu: str | None, text: str | None = None) -> str | None:
+    """인천의 옛 구 이름(중구·동구·서구)을 지금 이름으로 바꾼다. 그 밖에는 그대로."""
+    if region != "인천" or gu not in ("중구", "동구", "서구"):
+        return gu
+    if gu == "서구":
+        return "검단구" if _GEOMDAN.search(text or "") else "서해구"
+    return "영종구" if gu == "중구" and _YEONGJONG.search(text or "") else "제물포구"
+
+
+def current_address(address: str | None) -> str | None:
+    """인천 옛 구 이름이 든 주소를 지금 구 이름으로 ('인천광역시 서구 검암동' → '인천광역시 서해구 검암동')."""
+    m = re.match(r"(\s*인천\S*\s+)(중구|동구|서구)(?=\s)", address or "")
+    return f"{m.group(1)}{current_gu('인천', m.group(2), address)}{address[m.end():]}" if m else address
 
 
 def region_of(*texts) -> str | None:
@@ -269,14 +359,63 @@ def sigungu(address: str | None) -> str | None:
     if not address:
         return None
     m = re.search(r"(?:서울|경기|인천)\S*\s+(\S+?[시군구])(?:\s|$|,|\()", address)
-    return m.group(1) if m else None
+    return current_gu(region_of(address), m.group(1), address) if m else None
+
+
+# ---- 글에서 주소 찾기 ---------------------------------------------------------
+
+# 도로명('강남대로2길 79', '개포로 109길5', '노해로 281', '진관3로 67') 또는 지번('강일동 174', '동소문동7가 2-26')
+_STREET = (r"[가-힣]+\d*(?:대로|로)\s*\d+\s*[가-힣]{0,2}길\s*\d+(?:-\d+)?"
+           r"|[가-힣]+\d*(?:대로|로|길)\s*\d+(?:-\d+)?(?![\d-]|\s*[가-힣]{0,2}길)"
+           r"|[가-힣]+\d*(?:동|가|리)(?![가-힣])(?:\s*산?\s*\d+(?:-\d+)?)?")
+_AREA = r"(?!서울|인천|경기도)[가-힣]{1,5}(?:시|군|구)(?:\s*[가-힣]{1,4}구)?\s+(?:[가-힣]+(?:읍|면)\s+)?"
+_ADDRESS = re.compile(rf"(서울|경기|인천)(?:특별시|광역시|시|도)?\s+({_AREA})({_STREET})")
+_LOCAL = re.compile(rf"\s*({_AREA})?({_STREET})")
+
+
+def _street(text: str) -> str:
+    """'개포로 109길5' → '개포로109길 5', '월계로372' → '월계로 372'."""
+    text = re.sub(r"\s+", "", text)
+    m = (re.fullmatch(r"([가-힣]+\d*로\d+[가-힣]{0,2}길)(\d+(?:-\d+)?)", text)
+         or re.fullmatch(r"([가-힣]+\d*(?:로|길|동|가|리))(산?\d+(?:-\d+)?)", text))
+    return f"{m.group(1)} {m.group(2)}" if m else text
+
+
+def addresses_in(text: str | None) -> list[tuple[int, int, str]]:
+    """글에 나오는 수도권 주소를 [(시작, 끝, '서울특별시 강남구 개포로109길 5')] 로."""
+    out = []
+    for m in _ADDRESS.finditer(text or ""):
+        area = re.sub(r"\s+", " ", m.group(2)).strip()
+        out.append((m.start(), m.end(), f"{REGION_FULL[m.group(1)]} {area} {_street(m.group(3))}"))
+    return out
+
+
+def road_address(text: str | None, gu: str | None = None) -> str | None:
+    """주소만 적힌 칸을 온전한 주소로: ('강남구 헌릉로590길 10') → '서울특별시 강남구 헌릉로590길 10'."""
+    found = addresses_in(text)
+    if found:
+        return found[0][2]
+    m = _LOCAL.match(text or "")
+    if not m:
+        return None
+    area = re.sub(r"\s+", " ", m.group(1) or gu or "").strip()
+    region = "서울" if area in SEOUL_GU else "경기" if area.split(" ")[0] in GYEONGGI else None
+    return f"{REGION_FULL[region]} {area} {_street(m.group(2))}" if region else None
+
+
+def address_key(address: str | None) -> str | None:
+    """같은 주소인지 견줄 때 쓰는 열쇠: 시·도 이름과 띄어쓰기 차이를 없앤다. 번호가 없으면 None."""
+    found = addresses_in(address)
+    m = re.match(r"\S+\s+(.+)", found[0][2]) if found else None
+    return re.sub(r"\s+", "", m.group(1)) if m and re.search(r"\d$", m.group(1)) else None
 
 
 # 공고 제목에 자주 나오는 동네·지구 이름 → 시·군·구 (헷갈리는 이름(위례·고덕 등)은 넣지 않음)
 LANDMARKS = {
     "인천": {"청학": "연수구", "송도": "연수구", "연수": "연수구", "구월": "남동구", "논현": "남동구", "만수": "남동구",
-             "검암": "서구", "검단": "서구", "청라": "서구", "가정": "서구", "루원": "서구", "영종": "중구", "운서": "중구",
-             "화수": "동구", "만석": "동구", "송림": "동구", "동인천": "동구", "주안": "미추홀구", "용현": "미추홀구",
+             "검암": "서해구", "검단": "검단구", "청라": "서해구", "가정": "서해구", "루원": "서해구", "영종": "영종구", "운서": "영종구",
+             "화수": "제물포구", "만석": "제물포구", "송림": "제물포구", "동인천": "제물포구", "인현": "제물포구",
+             "주안": "미추홀구", "용현": "미추홀구",
              "학익": "미추홀구", "도화": "미추홀구", "부평": "부평구", "산곡": "부평구", "십정": "부평구", "삼산": "부평구",
              "계양": "계양구", "작전": "계양구", "효성": "계양구", "강화": "강화군"},
     "경기": {"동탄": "화성시", "봉담": "화성시", "향남": "화성시", "광교": "수원시", "호매실": "수원시", "당수": "수원시",
@@ -296,7 +435,9 @@ def place_in_text(text: str | None, region: str | None) -> str | None:
         return None
     if region in (None, "서울"):
         found = gu_in_text(text)
-        if found or region == "서울":
+        if region == "서울":
+            return found or next(iter(seoul_gus(text)), None)
+        if found:
             return found
     names = GYEONGGI if region == "경기" else INCHEON if region == "인천" else GYEONGGI + INCHEON
     for name in sorted(names, key=len, reverse=True):
@@ -313,12 +454,41 @@ def place_in_text(text: str | None, region: str | None) -> str | None:
     return None
 
 
+def tidy_contract(item: dict) -> None:
+    """일정이 아닌 계약일을 뺀다.
+
+    - 예비입주자 모집의 '계약 기간'은 빈집이 나와 순번이 오면 계약할 수 있는 기간이라 1~4년씩 잡혀 있다 → onCall 로만 남긴다.
+    - 발표일보다 앞선 계약일은 일정을 정정하기 전의 값이다.
+    """
+    d = item["dates"]
+    start, end = d.get("contract_start"), d.get("contract_end")
+    if not start:
+        return
+    long = bool(end) and (date.fromisoformat(end) - date.fromisoformat(start)).days > 60
+    if long or d.get("winner") and start < d["winner"]:
+        d.pop("contract_start"), d.pop("contract_end", None)
+        if long and "예비" in (item.get("name") or ""):
+            item["onCall"] = True
+
+
+def last_day(dates: dict) -> str | None:
+    """공고가 실제로 끝나는 날: 접수 마감·발표·계약 중 가장 늦은 날.
+
+    예비입주자 모집은 '순번이 오면 계약'이라 계약 기간이 몇 년씩 잡혀 있다 → 계약은 시작 후 60일까지만 센다.
+    """
+    ends = [dates[k] for k in ("end", "winner") if dates.get(k)]
+    start, end = dates.get("contract_start"), dates.get("contract_end")
+    if start and end:
+        end = min(end, (date.fromisoformat(start) + timedelta(days=60)).isoformat())
+    if end or start:
+        ends.append(end or start)
+    return max(ends, default=None)
+
+
 def still_relevant(dates: dict, days: int = 14) -> bool:
-    """접수 마감·발표·계약 중 가장 늦은 날이 오늘-days 이후면 True. 끝나는 날이 없으면 True (판단 불가는 살려 둔다).
+    """마지막 일정(last_day)이 오늘-days 이후면 True. 끝나는 날이 없으면 True (판단 불가는 살려 둔다).
 
     build.keep 과 같은 기준이라, 여기서 False 인 공고는 어차피 화면에서 빠진다 → 상세 조회를 아낀다.
     """
-    ends = [dates[k] for k in ("end", "winner", "contract_end") if dates.get(k)]
-    if not ends:
-        return True
-    return max(ends) >= (kst_today() - timedelta(days=days)).isoformat()
+    end = last_day(dates)
+    return end is None or end >= (kst_today() - timedelta(days=days)).isoformat()

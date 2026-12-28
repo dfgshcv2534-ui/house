@@ -12,10 +12,12 @@ from urllib.parse import urljoin
 from bs4 import BeautifulSoup
 
 from .common import (
-    INCHEON, SPECIAL, SourceError, clean, drop_reposts, get, is_recruitment_title, kst_today, log, place_in_text,
+    INCHEON, SPECIAL, SourceError, addresses_in, clean, current_address, drop_reposts, get, is_recruitment_title, kst_today, log, place_in_text,
     redact, sigungu, special_kind, to_iso,
 )
-from .sh import EXCLUDE, classify, extract_schedule, targets_of, units_of
+from .common import targets_of
+from . import schedule
+from .sh import EXCLUDE, classify, units_of
 
 BASE = "https://www.ih.co.kr"
 LIST = f"{BASE}/main/bbs/bbsMsgList.do"
@@ -26,7 +28,6 @@ BOARDS = [
 LOOKBACK_DAYS = 120
 MAX_PAGES = 8
 DATE_RE = re.compile(r"20\d{2}\.\d{1,2}\.\d{1,2}")
-ADDRESS_RE = re.compile(r"인천(?:광역시|시)?\s+(\S+[구군])\s+\S+?(?:동|로|길|읍|면)(?:\s*\d+(?:-\d+)?)?")
 
 
 def parse_list(html: str, bcd: str) -> list[dict]:
@@ -60,10 +61,9 @@ def parse_detail(html: str) -> dict:
 
 
 def single_address(text: str) -> str | None:
-    found = list(ADDRESS_RE.finditer(text or ""))
-    if not found or len({m.group(1) for m in found}) != 1:
-        return None
-    return re.sub(r"\s+", " ", found[0].group(0)).strip()
+    """본문에 나온 인천 주소가 한 구에만 있으면 첫 주소."""
+    found = [a for _, _, a in addresses_in(text) if a.startswith("인천")]
+    return found[0] if found and len({a.split(" ")[1] for a in found}) == 1 else None
 
 
 def to_notice(row: dict, board: dict, detail: dict | None) -> dict:
@@ -75,13 +75,11 @@ def to_notice(row: dict, board: dict, detail: dict | None) -> dict:
     elif board["cat"] == "분양" and cat == "분양" and kind == "공공분양" and not re.search(r"공공", title):
         kind = "분양"  # iH 분양 게시판에는 민간 참여 단지(푸르지오 등)도 올라온다
     text = (detail or {}).get("text", "")
-    sched = extract_schedule(text, row["date"])
-    address = single_address(text)
-    dates = {"notice": row["date"], **{k: v for k, v in sched.items() if k in ("start", "end", "winner")}}
+    sched = schedule.read(text, row["date"])
+    address = current_address(single_address(text))
+    dates = {"notice": row["date"], **schedule.dates_of(sched)}
     gu = sigungu(address) if address else None
     gu = gu if gu in INCHEON else place_in_text(title, "인천")
-    if kind == "장기전세(미리내집)" and "미리내집" not in title:
-        kind = "장기전세"  # 미리내집은 서울(SH) 브랜드
     return {
         "id": f"ih:{board['key']}:{row['seq']}",
         "source": "iH",
@@ -95,6 +93,7 @@ def to_notice(row: dict, board: dict, detail: dict | None) -> dict:
         "units": units_of(title) or units_of(text[:1500]),
         "dates": {k: v for k, v in dates.items() if v},
         "dateBasis": "본문" if sched.get("start") else "없음",
+        **schedule.extras_of(sched),
         "moveIn": sched.get("moveIn"),
         "models": [],
         "priceMin": None,

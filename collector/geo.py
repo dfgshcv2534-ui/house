@@ -13,7 +13,7 @@ from pathlib import Path
 from .common import REGION_FULL, log
 
 NOMINATIM = "https://nominatim.openstreetmap.org/search"
-CONTACT_UA = "seoul-house-board/1.0 (+https://github.com/dfgshcv2534-ui/house)"
+CLIENT_NAME = "housing-notice-board/1.0"
 MAX_LOOKUPS = 120  # 한 번 실행에서 새로 물어보는 최대 횟수
 
 # 자치구 중심(구청 부근) 좌표: 주소를 못 찾을 때 대략적인 위치로 쓴다
@@ -67,7 +67,7 @@ class Geocoder:
         time.sleep(1.1)  # Nominatim 이용 정책: 초당 1회
         try:
             resp = self.session.get(NOMINATIM, params={"q": q, "format": "json", "limit": 1, "countrycodes": "kr"},
-                                    headers={"User-Agent": CONTACT_UA}, timeout=20)
+                                    headers={"User-Agent": CLIENT_NAME}, timeout=20)
             rows = resp.json() if resp.status_code == 200 else None
         except Exception as e:
             log.warning("좌표 찾기 실패(%s): %s", q, e)
@@ -78,15 +78,33 @@ class Geocoder:
         self.cache[q] = hit
         return hit
 
+    def _find(self, address: str) -> tuple[list[float], str] | None:
+        """(좌표, 정밀도). 번지까지 맞으면 '주소', 동 이름까지만 맞으면 '동'."""
+        queries = queries_for(address)
+        for q, precision in queries:
+            hit = self._lookup(q)
+            if hit:
+                if precision == "주소" and queries[-1][1] == "동" and self._lookup(queries[-1][0]) == hit:
+                    precision = "동"  # 번지를 몰라서 동 중심을 돌려준 것
+                return hit, precision
+        return None
+
     def locate(self, item: dict) -> None:
+        sites = item.get("sites") or []
+        for site in sites:  # 단지가 여러 개면 단지마다 (SH 단지는 이미 정확한 좌표가 있다)
+            if not site.get("geo") and site.get("address"):
+                found = self._find(site["address"])
+                if found and found[1] == "주소":
+                    site["geo"] = found[0]
+        if len(sites) == 1 and sites[0].get("geo"):
+            item["geo"] = {"lat": sites[0]["geo"][0], "lng": sites[0]["geo"][1], "precision": "주소"}
         if item.get("geo"):
             return
         if item.get("address"):
-            for q, precision in queries_for(item["address"]):
-                hit = self._lookup(q)
-                if hit:
-                    item["geo"] = {"lat": hit[0], "lng": hit[1], "precision": precision}
-                    return
+            found = self._find(item["address"])
+            if found:
+                item["geo"] = {"lat": found[0][0], "lng": found[0][1], "precision": found[1]}
+                return
         gu, region = item.get("gu"), item.get("region") or "서울"
         center = GU_CENTER.get(gu or "") if region == "서울" else None
         if center:

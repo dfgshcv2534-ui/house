@@ -5,15 +5,19 @@
 """
 from __future__ import annotations
 
+import json
 import re
 import time
-from datetime import date, timedelta
-
-from urllib.parse import urljoin
+from datetime import timedelta
+from urllib.parse import urlencode, urljoin
 
 from bs4 import BeautifulSoup
 
-from .common import SPECIAL, SourceError, clean, drop_reposts, get, is_recruitment_title, gu_in_text, kst_today, log, seoul_gu, special_kind, to_iso
+from . import schedule
+from .common import (
+    SPECIAL, SourceError, addresses_in, clean, drop_reposts, get, is_recruitment_title, kst_today, log, seoul_gu, seoul_gus,
+    special_kind, targets_of, to_iso,
+)
 
 BASE = "https://www.i-sh.co.kr"
 PREFIXES = ["/app", "/main"]  # 같은 게시판이 두 경로로 열린다. 앞의 것이 실패하면 뒤의 것으로
@@ -38,22 +42,21 @@ EXCLUDE = re.compile(
 KIND_RULES = [
     (r"사회주택", "사회주택", "임대"),
     (r"행복주택", "행복주택", "임대"),
-    (r"미리내집|장기전세", "장기전세(미리내집)", "임대"),
+    (r"미리내집|장기전세주택\s*(?:2|Ⅱ|II)", "미리내집", "임대"),  # 신혼부부용 장기전세. 일반 장기전세와 자격이 다르다
+    (r"장기전세", "장기전세", "임대"),
     (r"청년\s*안심주택", "청년안심주택", "임대"),
+    (r"장기안심", "장기안심주택(보증금 지원)", "임대"),
+    (r"의료안심", "의료안심주택", "임대"),
+    (r"도전숙", "도전숙(창업인)", "임대"),
+    (r"희망하우징", "희망하우징(대학생)", "임대"),
     (r"신혼희망타운", "신혼희망타운", "분양"),
     (r"국민임대", "국민임대", "임대"),
     (r"영구임대", "영구임대", "임대"),
     (r"재개발\s*임대", "재개발임대", "임대"),
     (r"전세\s*임대", "전세임대", "임대"),
-    (r"매입\s*임대|매입형|청년\s*매입|신혼.*매입|다가구|기존주택", "매입임대", "임대"),
+    (r"매입\s*임대|매입형|청년\s*매입|신혼.*매입|다가구|기존주택|수요자\s*맞춤형", "매입임대", "임대"),
     (r"공공\s*임대|임대주택|임대", "공공임대", "임대"),
     (r"공공\s*분양|분양", "공공분양", "분양"),
-]
-
-TARGET_RULES = [
-    (r"청년", "청년"), (r"대학생", "대학생"), (r"신혼|예비\s*신혼|신생아", "신혼·신생아"),
-    (r"고령자|어르신|65세", "고령자"), (r"다자녀", "다자녀"), (r"한부모", "한부모"),
-    (r"장애인", "장애인"), (r"예술인|연극인", "예술인"), (r"창업", "창업인"),
 ]
 
 
@@ -64,10 +67,6 @@ def classify(title: str, board_cat: str) -> tuple[str, str]:
         if re.search(pattern, title):
             return kind, cat
     return ("공공분양" if board_cat == "분양" else "공공임대"), board_cat
-
-
-def targets_of(title: str) -> list[str]:
-    return [label for pattern, label in TARGET_RULES if re.search(pattern, title)]
 
 
 def is_recruitment(title: str) -> bool:
@@ -101,10 +100,27 @@ def parse_list(html: str) -> list[dict]:
     return rows
 
 
+_DOWN_LIST = re.compile(r"initParam\.downList\s*=\s*(\[.*?\]);", re.S)
+
+
+def download_files(html: str) -> list[dict]:
+    """첨부 목록. 내려받기 단추가 쓰는 스크립트 속 목록(downList)에서 이름과 실제 파일 주소를 만든다."""
+    m = _DOWN_LIST.search(html)
+    try:
+        rows = json.loads(m.group(1)) if m else []
+    except ValueError:
+        rows = []
+    return [{"name": clean(r["oriFileNm"]), "url": f"{BASE}/app/com/file/innoFD.do?" + urlencode(
+        {"brdId": r["brdId"], "seq": r["seq"], "fileTp": r.get("fileTp") or "A", "fileSeq": r["fileSeq"]})}
+        for r in rows if isinstance(r, dict) and all(r.get(k) for k in ("oriFileNm", "brdId", "seq", "fileSeq"))]
+
+
 def parse_detail(html: str) -> dict:
     soup = BeautifulSoup(html, "html.parser")
     cont = soup.select_one("td.cont")
     text = clean(cont.get_text(" ")) if cont else ""
+    if ready := download_files(html):
+        return {"text": text or "", "files": ready}
     # 첨부: 파일 이름 링크(existFile) 뒤에 '미리보기'(htmlConverter) 링크가 짝으로 붙는다
     files: list[dict] = []
     for a in soup.select("a"):
@@ -118,92 +134,63 @@ def parse_detail(html: str) -> dict:
     return {"text": text or "", "files": files}
 
 
-# ---- 본문에서 일정 뽑기 ----------------------------------------------------
+# ---- 본문에서 주소·세대수 뽑기 ----------------------------------------------
 
-_FULL = r"(20\d{2})\s*[.\-/년]\s*(\d{1,2})\s*[.\-/월]\s*(\d{1,2})\s*일?"
-_PART = r"(?:(20\d{2})\s*[.\-/년]\s*)?(?:(\d{1,2})\s*[.\-/월]\s*)?(\d{1,2})\s*일?"
-RANGE_RE = re.compile(_FULL + r"\s*\.?\s*[~∼～\-–]\s*" + _PART)
-FULL_RE = re.compile(_FULL)
-MONTH_RE = re.compile(r"(20\d{2})\s*[.\-/년]\s*(\d{1,2})\s*월?")
-
-APPLY_KEY = re.compile(r"(?:청약|인터넷|온라인|방문)?\s*(?:접수|신청)(?!\s*자격)(?!\s*방법)(?:\s*(?:기간|일정|일시|기한))?")
-WINNER_KEY = re.compile(r"당첨자\s*(?:발표|공고)|입주\s*대상자\s*발표|발표\s*일")
-MOVEIN_KEY = re.compile(r"입주\s*(?:예정|시기|가능)")
+SH_OFFICE = re.compile(r"개포로\s*621")  # SH 본사 (접수·문의처로 모든 공고에 나온다)
+# 주소 바로 앞에 이런 말이 있으면 집 주소가 아니라 접수·문의 장소
+OFFICE_BEFORE = re.compile(
+    r"(?:접수|방문|우편|등기|제출|보내|문의|본사|공사|구청|시청|주민센터|사무실|발표|상담|계약|견본|오시는|관리자|운영기관)[^■○●▶※◆□]{0,40}$")
+OFFICE_AFTER = re.compile(r"^[^■○●▶※◆□]{0,25}(?:구청|시청|주민센터|본사|공사|사무실|접수처|우편번호)")
+# 주소 바로 앞에 이런 이름표가 붙어 있으면 집 주소가 확실하다 ('■ 주 소 : …', '소 재 지 …', 'Ⅱ. 공급주택 장안파크빌1 (장안동 장학관) …')
+HOME_LABEL = re.compile(r"(?:공급\s*주택\s*[:：]?[^.:：※▶■○□\d]{0,20}\d?[^.:：※▶■○□\d]{0,20}|(?:주택\s*주소|주택\s*위치|소\s*재\s*지|(?<!처 )(?<!처)주\s*소)\s*[:：]?\s*)$")
 
 
-def _simplify(text: str) -> str:
-    text = re.sub(r"\(\s*[월화수목금토일]\s*\)", " ", text)
-    text = re.sub(r"\d{1,2}\s*:\s*\d{2}", " ", text)
-    return re.sub(r"\s+", " ", text)
+def home_addresses(text: str, *, sure_only: bool = False) -> list[str]:
+    """글에 나오는 서울 주소 가운데 집이 있는 곳만 (SH 본사·구청 같은 접수처 주소는 뺀다).
+
+    sure_only: 이름표가 붙은 주소만. 글이 길고 온갖 주소가 나오는 공고문 PDF 에 쓴다.
+    """
+    text = text or ""
+    sure, maybe, last = [], [], None
+    for start, end, address in addresses_in(text):
+        before = text[max(0, start - 60):start]
+        if not address.startswith("서울") or SH_OFFICE.search(address):
+            continue
+        # 'A 주소, B 주소'처럼 바로 이어 적은 것도 같은 이름표에 딸린 집이다
+        if HOME_LABEL.search(before) or last is not None and re.fullmatch(r"[^.:：※▶■○□\d]{0,30}", text[last:start]):
+            sure.append(address)
+            last = end
+        elif not OFFICE_BEFORE.search(before) and not OFFICE_AFTER.search(text[end:end + 40]):
+            maybe.append(address)
+    return list(dict.fromkeys(sure or ([] if sure_only else maybe)))
 
 
-def _mk(y, m, d) -> date | None:
-    try:
-        return date(int(y), int(m), int(d))
-    except (TypeError, ValueError):
-        return None
+_RENT_PAIR = re.compile(r"(?<![\d,])(\d{1,3}(?:,\d{3}){2})(?:\s*원)?\s+(\d{2,3},\d{3}|\d,\d{3},\d{3})(?![\d,])")
 
 
-def _range_after(text: str, pos: int, window: int = 90) -> tuple[date | None, date | None]:
-    chunk = text[pos:pos + window]
-    rm = RANGE_RE.search(chunk)
-    fm = FULL_RE.search(chunk)
-    if rm and (not fm or rm.start() <= fm.start()):
-        y, m, d, y2, m2, d2 = rm.groups()
-        start = _mk(y, m, d)
-        end = _mk(y2 or y, m2 or m, d2)
-        if start and end and end < start and not m2:  # '10.30 ~ 3' 처럼 달이 넘어간 경우
-            end = _mk(int(y) + (int(m) == 12), int(m) % 12 + 1, d2)
-        return start, end
-    if fm:
-        d = _mk(*fm.groups())
-        return d, d
-    return None, None
+def cheapest_rent(text: str) -> dict | None:
+    """임대조건 표의 (보증금, 월 임대료) 짝 가운데 가장 싼 것. '보증금 … 임대료' 머리글 바로 뒤의 숫자만 본다."""
+    found = []
+    for head in re.finditer(r"보증금[^\d]{0,60}(?:월\s*)?임대료", text or ""):
+        for m in _RENT_PAIR.finditer(text, head.end(), head.end() + 700):
+            deposit, monthly = (int(v.replace(",", "")) for v in m.groups())
+            if 10_000 <= monthly < deposit * 0.5 and deposit <= 500_000_000:  # 소득·자산 표의 숫자는 이 틀에 안 맞는다
+                found.append((deposit, monthly))
+    return {"deposit": round(min(found)[0] / 10000), "monthly": min(found)[1]} if found else None
 
 
-def extract_schedule(text: str, notice: str | None) -> dict:
-    """본문에서 접수 시작·마감, 당첨자 발표, 입주 시기를 찾는다. 못 찾으면 빈 dict."""
-    if not text:
-        return {}
-    text = _simplify(text)
-    base = date.fromisoformat(notice) if notice else None
-    out: dict = {}
-    for want_range in (True, False):
-        for m in APPLY_KEY.finditer(text):
-            start, end = _range_after(text, m.end())
-            if not start or (want_range and end == start):
-                continue
-            if base and not (base - timedelta(days=14) <= start <= base + timedelta(days=180)):
-                continue
-            if end and end < start:
-                continue
-            out["start"], out["end"] = start.isoformat(), (end or start).isoformat()
-            break
-        if "start" in out:
-            break
-    for m in WINNER_KEY.finditer(text):
-        fm = FULL_RE.search(text[m.end():m.end() + 60])
-        d = _mk(*fm.groups()) if fm else None
-        if d and (not out.get("start") or d.isoformat() >= out["start"]):
-            out["winner"] = d.isoformat()
-            break
-    for m in MOVEIN_KEY.finditer(text):
-        mm = MONTH_RE.search(text[m.end():m.end() + 40])
-        if mm and 1 <= int(mm.group(2)) <= 12:
-            out["moveIn"] = f"{mm.group(1)}-{int(mm.group(2)):02d}"
-            break
-    return out
-
-
-ADDRESS_RE = re.compile(r"서울(?:특별시|시)?\s+(\S+구)\s+\S+?(?:동|로|길)(?:\s*\d+(?:-\d+)?)?(?:\s*(?:번지|번길\s*\d+))?")
+def read_file(text: str) -> dict:
+    """공고문 PDF 글에서 집 주소와 임대조건 (특화형 매입임대·사회주택처럼 집 한두 채를 모집하는 공고)."""
+    text = re.sub(r"[\x00-\x1f\ue000-\uf8ff\s]+", " ", text)
+    homes = home_addresses(text, sure_only=True)
+    rent = cheapest_rent(text) if homes else None
+    return {**({"homes": homes} if homes else {}), **({"rent": rent} if rent else {})}
 
 
 def single_address(text: str) -> str | None:
-    """본문에 나오는 서울 주소가 한 자치구뿐이면 첫 주소를 쓴다 (여러 곳 공고는 위치를 정하지 않음)."""
-    found = list(ADDRESS_RE.finditer(text or ""))
-    if not found or len({m.group(1) for m in found}) != 1:
-        return None
-    return re.sub(r"\s+", " ", found[0].group(0)).strip()
+    """집 주소가 한 자치구에만 있으면 첫 주소를 쓴다 (여러 곳 공고는 위치를 정하지 않음)."""
+    found = home_addresses(text)
+    return found[0] if found and len({seoul_gu(a) for a in found}) == 1 else None
 
 
 def units_of(text: str) -> int | None:
@@ -249,11 +236,12 @@ def to_notice(row: dict, board: dict, detail: dict | None, url: str) -> dict:
     title = row["title"]
     kind, cat = classify(title, board["cat"])
     text = (detail or {}).get("text", "")
-    sched = extract_schedule(text, row["date"])
-    dates = {"notice": row["date"]}
-    dates.update({k: v for k, v in sched.items() if k in ("start", "end", "winner")})
+    sched = schedule.read(text, row["date"])
     name = re.sub(r"\s*\(\s*(?:\d{4}|\d{2})\s*[.\-]\s*\d{1,2}\s*[.\-]\s*\d{1,2}\s*\.?\s*(?:공고)?\s*\)\s*$", "", title)
     address = single_address(text)
+    # 구: 집 주소 → 제목('신내의료안심주택' → 중랑구) → 본문에 나온 집 주소들
+    gus = seoul_gus(title) or list(dict.fromkeys(filter(None, (seoul_gu(a) for a in home_addresses(text)))))
+    gu = (seoul_gu(address) if address else None) or (gus[0] if gus else None)
     return {
         "id": f"sh:{board['key']}:{row['seq']}",
         "source": "SH",
@@ -263,10 +251,12 @@ def to_notice(row: dict, board: dict, detail: dict | None, url: str) -> dict:
         "kind": kind,
         "name": name,
         "address": address,
-        "gu": (seoul_gu(address) if address else None) or gu_in_text(title) or gu_in_text(text[:400]),
+        "gu": gu,
+        **({"gus": gus} if len(gus) > 1 else {}),
         "units": units_of(title) or units_of(text[:1500]),
-        "dates": {k: v for k, v in dates.items() if v},
+        "dates": {k: v for k, v in {"notice": row["date"], **schedule.dates_of(sched)}.items() if v},
         "dateBasis": "본문" if sched.get("start") else "없음",
+        **schedule.extras_of(sched),
         "moveIn": sched.get("moveIn"),
         "models": [],
         "priceMin": None,

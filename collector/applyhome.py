@@ -105,8 +105,8 @@ def normalize_model(row: dict) -> dict:
         "special": to_int(first(row, "SPSPLY_HSHLDCO")),
         "price": to_int(first(row, "LTTOT_TOP_AMOUNT", "SUPLY_AMOUNT")),  # 만원
     }
-    if model["excl"] is None and model["type"]:
-        m = re.match(r"(\d+)", model["type"])
+    if model["excl"] is None:  # 아파트는 전용면적 칸이 없고 주택형 이름('084.9800A')에 소수점까지 들어 있다
+        m = re.match(r"\s*0*(\d+(?:\.\d+)?)", str(first(row, "HOUSE_TY", "TP") or ""))
         model["excl"] = float(m.group(1)) if m else None
     return {k: v for k, v in model.items() if v not in (None, "")}
 

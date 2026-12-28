@@ -14,8 +14,8 @@ import re
 from datetime import timedelta
 
 from .common import (
-    SPECIAL, SourceError, clean, clean_title, drop_reposts, get, gu_in_text, is_correction, is_recruitment_title, REGIONS, region_of, sigungu, place_in_text,
-    kst_today, log, redact, special_kind, still_relevant, to_float, to_int, to_iso, to_month,
+    SPECIAL, SourceError, clean, clean_title, drop_reposts, get, is_correction, is_recruitment_title, REGIONS, region_of, sigungu, place_in_text,
+    kst_today, log, redact, seoul_gus, special_kind, still_relevant, targets_of, to_float, to_int, to_iso, to_month,
 )
 
 LIST_URL = "https://apis.data.go.kr/B552555/lhLeaseNoticeInfo1/lhLeaseNoticeInfo1"
@@ -76,21 +76,30 @@ def normalize(row: dict, cat: str, *, pre: bool = False) -> dict:
     elif "신혼희망" in text or "분양" in kind:
         cat = "분양"
     special = special_kind(kind, clean(row.get("PAN_NM")))
-    if special:
-        kind, cat = special, SPECIAL
     raw_name = clean(row.get("PAN_NM"))
     name = clean_title(raw_name)
     tags = (["사전청약"] if pre else []) + (["정정공고"] if is_correction(raw_name) else [])
+    targets = targets_of(f"{name} {kind}")
+    if "신혼희망" in text:  # 임대형은 '행복주택(신혼희망)' → 행복주택 + 신혼희망타운 표시
+        targets = targets or ["신혼·신생아"]
+        kind = "행복주택" if cat == "임대" else "신혼희망타운"
+        if cat == "임대":
+            tags.append("신혼희망타운")
+    if special:
+        kind, cat = special, SPECIAL
+    region = region_of(row.get("CNP_CD_NM")) or region_of(name) or "서울"
+    gus = seoul_gus(name) if region == "서울" else []
     return {
         "id": f"{'lhp' if pre else 'lh'}:{row.get('PAN_ID')}",
         "source": "LH",
         "sector": "공공",
-        "region": region_of(row.get("CNP_CD_NM")) or region_of(name) or "서울",
+        "region": region,
         "cat": cat,
         "kind": kind,
         "name": name,
         "address": None,
-        "gu": place_in_text(name, region_of(row.get("CNP_CD_NM")) or region_of(name)),
+        "gu": place_in_text(name, region),
+        **({"gus": gus} if len(gus) > 1 else {}),
         "units": None,  # 목록의 ALL_CNT는 검색 결과 건수라 세대수가 아니다
         "dates": {k: v for k, v in {
             "notice": to_iso(row.get("PAN_NT_ST_DT")),
@@ -103,7 +112,7 @@ def normalize(row: dict, cat: str, *, pre: bool = False) -> dict:
         "priceMin": None,
         "priceMax": None,
         "tags": tags,
-        "targets": [],
+        "targets": targets,
         "builder": None,
         "supplier": "LH",
         "tel": None,
@@ -116,23 +125,45 @@ def _dates_in(text) -> list[str]:
     return [d for d in (to_iso(m) for m in DATE_RE.findall(str(text or ""))) if d]
 
 
+def _address(sbd: dict) -> str | None:
+    address = " ".join(x for x in (clean(sbd.get("LCT_ARA_ADR") or sbd.get("LGDN_ADR")),
+                                   clean(sbd.get("LCT_ARA_DTL_ADR") or sbd.get("LGDN_DTL_ADR"))) if x)
+    # 유형마다 주소 필드 이름이 달라서, 없으면 수도권 주소가 든 *ADR 필드를 찾는다
+    return address or next((clean(v) for k, v in sbd.items() if k.endswith("ADR") and region_of(v)), None)
+
+
 def apply_detail(item: dict, body) -> None:
     """상세정보 응답으로 주소·일정·입주 예정·세대수·첨부를 채운다."""
+    _log_fields_once(f"LH 상세 묶음({item['cat']})", {k: len(v or []) if isinstance(v, list) else v for block in body if isinstance(block, dict)
+                                                 for k, v in block.items()} if isinstance(body, list) else {})
     sbds = _ds(body, "dsSbd") or [{}]
     sbd = sbds[0]
-    address = " ".join(x for x in (clean(sbd.get("LCT_ARA_ADR")), clean(sbd.get("LCT_ARA_DTL_ADR"))) if x)
-    if not address:  # 유형마다 주소 필드 이름이 달라서, 서울 주소가 든 *ADR 필드를 찾는다
-        address = next((clean(v) for k, v in sbd.items() if k.endswith("ADR") and region_of(v)), None)
+    sites = []  # 한 공고에 단지가 여러 개일 수 있다 (서울공릉 + 서울양원)
+    for b in sbds:
+        site = {"name": clean(b.get("LCC_NT_NM") or b.get("SBD_LGO_NM") or b.get("BZDT_NM")), "address": _address(b),
+                "units": to_int(b.get("HSH_CNT")) or to_int(b.get("SUM_TOT_HSH_CNT"))}
+        site["gu"] = sigungu(site["address"])
+        if site["address"] and site["address"] not in [x["address"] for x in sites]:
+            sites.append(site)
+    address = sites[0]["address"] if sites else None
     if address:
         item["address"] = address
-        item["gu"] = sigungu(address) or item["gu"]
+        item["gu"] = sites[0]["gu"] or item["gu"]
         item["region"] = region_of(address) or item["region"]
+    if len(sites) > 1:
+        item["sites"] = [{k: v for k, v in x.items() if v} for x in sites]
+        gus = list(dict.fromkeys(x["gu"] for x in sites if x["gu"]))
+        item.pop("gus", None)
+        if len(gus) > 1:
+            item["gus"] = gus
     move_in = to_month(sbd.get("MVIN_XPC_YM"))
     notice = item["dates"].get("notice") or ""
     if move_in and move_in >= notice[:7]:  # 이미 입주한 기존 단지(예비입주자 모집)의 과거 입주월은 숨긴다
         item["moveIn"] = move_in
     # 세대수: 합계 필드가 있으면 그것, 없으면 단지별 HSH_CNT 합 (공급정보 서비스 없이도 채워진다)
     item["units"] = to_int(sbd.get("SUM_TOT_HSH_CNT")) or (sum(to_int(b.get("HSH_CNT")) or 0 for b in sbds) or None) or item["units"]
+    if item["units"] and "예비" in (item["name"] or "") and "최초" not in (item["name"] or ""):
+        item["unitsBasis"] = "단지"  # 예비입주자 모집: 이 숫자는 모집 인원이 아니라 단지 전체 세대수
     heat = clean(sbd.get("HTN_FMLA_DESC") or sbd.get("HTN_FMLA_DS_CD_NM"))
     if heat and heat not in item["tags"]:
         item["tags"].append(heat)
@@ -160,6 +191,7 @@ def apply_detail(item: dict, body) -> None:
     if c_starts:
         d["contract_start"] = min(c_starts)
         d["contract_end"] = max(c_ends or c_starts)
+    drop_stale_schedule(item)
 
     files = [{"name": clean(a.get("CMN_AHFL_NM")), "url": a.get("AHFL_URL")} for a in _ds(body, "dsAhflInfo")
              if str(a.get("AHFL_URL") or "").startswith("http") and clean(a.get("CMN_AHFL_NM"))]
@@ -178,52 +210,73 @@ def apply_detail(item: dict, body) -> None:
     _log_fields_once("LH 상세 dsSbd", sbd)
 
 
+def drop_stale_schedule(item: dict) -> None:
+    """접수 마감이 공고일보다 앞이면 정정 전 일정이 남아 있는 것 → 지우고 '일정 확인'으로 둔다 (공고문 PDF 에서 다시 찾는다)."""
+    d = item["dates"]
+    if d.get("end") and d.get("notice") and d["end"] < d["notice"]:
+        log.info("LH 일정이 공고일보다 앞서서 쓰지 않음: %s %s", item["name"], d)
+        d.pop("start", None)
+        d.pop("end", None)
+        item["dateBasis"] = "없음"
+        item.pop("statusHint", None)
+
+
+def _named_field(row: dict, labels: dict[str, str], pattern: str, *guesses: str):
+    """응답에 함께 오는 이름표(dsList01Nm: 필드 코드 → 한글 이름)로 값을 찾고, 없으면 알려진 필드 이름으로 찾는다."""
+    for code, label in labels.items():
+        if re.search(pattern, label) and row.get(code) not in (None, "", " "):
+            return row[code]
+    return next((row[g] for g in guesses if row.get(g) not in (None, "", " ")), None)
+
+
 def apply_supply(item: dict, body) -> None:
-    """공급정보(주택형별 면적·세대수)로 models 와 전체 세대수를 채운다."""
+    """공급정보(주택형별 면적·세대수·보증금·월세)로 models 와 전체 세대수를 채운다."""
+    names = _ds(body, "dsList01Nm")
+    labels = {k: re.sub(r"\s", "", str(v or "")) for k, v in (names[0] if names else {}).items()}
+    _log_fields_once(f"LH 공급정보 이름표({item['cat']})", labels)
     models = []
     for r in _ds(body, "dsList01"):
-        _log_fields_once("LH 공급정보", r)
+        _log_fields_once(f"LH 공급정보({item['cat']})", r)
         ty = clean(r.get("HTY_NNA") or r.get("HTY_NM"))  # 임대는 HTY_NNA, 분양은 HTY_NM('59.7400A')
         if not ty:
             continue
-        amount = to_int(r.get("SIL_AMT"))  # 분양 공고의 분양가(원)
+        amount = to_int(_named_field(r, labels, r"분양(?:가|금액)", "SIL_AMT"))  # 원
+        rental = item["cat"] != "분양"
+        deposit = to_int(_named_field(r, labels, r"보증금", "LS_GMY")) if rental else None  # 원
+        monthly = to_int(_named_field(r, labels, r"월임대료|^임대료", "RFE")) if rental else None  # 원
+        now = to_int(_named_field(r, labels, r"금회|모집(?:호수|세대)", "NOW_HSH_CNT"))
         m = {
             "type": re.sub(r"^0*(\d+)(?:\.\d+)?", r"\1", ty),
+            "site": clean(_named_field(r, labels, r"단지명?$", "SBD_LGO_NM", "LCC_NT_NM")) if rental else None,
             "area": to_float(r.get("SPL_AR")),
             "excl": to_float(r.get("DDO_AR") or r.get("RSDN_DDO_AR"))
             or to_float(re.match(r"0*(\d+(?:\.\d+)?)", ty).group(1) if re.match(r"0*\d", ty) else None),
-            "units": to_int(r.get("HSH_CNT") or r.get("TOT_HSH_CNT") or r.get("SIL_HSH_CNT")),
+            "units": now or to_int(r.get("HSH_CNT") or r.get("TOT_HSH_CNT") or r.get("SIL_HSH_CNT")),
             "price": round(amount / 10000) if amount and amount > 10_000_000 else None,  # 만원
+            "deposit": round(deposit / 10000) if deposit else None,  # 만원
+            "monthly": monthly or None,  # 원
         }
-        models.append({k: v for k, v in m.items() if v not in (None, "")})
-    if models:
-        item["models"] = models
-        total = sum(m.get("units") or 0 for m in models)
-        if total and not item.get("units"):
-            item["units"] = total
-        prices = [m["price"] for m in models if m.get("price")]
-        if prices:
-            item["priceMin"], item["priceMax"] = min(prices), max(prices)
-
-
-TYPE_RE = re.compile(r"(\d{2,3})(?:\.\d+)?\s*(?:㎡|m2|형|타입|type)?\s*([A-Za-z])?", re.I)
-
-
-def attach_plans(item: dict) -> None:
-    """'평면'이 붙은 이미지를 파일 이름의 면적·타입(26A, 36 등)으로 주택형과 짝짓는다."""
-    plans = [im for im in item.get("images", []) if "평면" in (im["label"] + im["name"])]
-    for m in item.get("models", []):
-        mt = re.match(r"(\d+)([A-Za-z]?)", m.get("type") or "")
-        if not mt:
-            continue
-        num, letter = mt.group(1), mt.group(2).upper()
-        for im in plans:
-            for found in TYPE_RE.finditer(im["name"]):
-                if found.group(1).lstrip("0") == num.lstrip("0") and (not letter or (found.group(2) or "").upper() == letter):
-                    m["plan"] = im["url"]
-                    break
-            if "plan" in m:
-                break
+        m = {k: v for k, v in m.items() if v not in (None, "")}
+        if m not in models:
+            models.append(m)
+    if not models:
+        return
+    if len({m.get("site") for m in models}) < 2:
+        for m in models:
+            m.pop("site", None)
+    item["models"] = models
+    total = sum(m.get("units") or 0 for m in models)
+    if total and not item.get("units"):
+        item["units"] = total
+    prices = [m["price"] for m in models if m.get("price")]
+    if prices:
+        item["priceMin"], item["priceMax"] = min(prices), max(prices)
+    deposits, monthlies = [m["deposit"] for m in models if m.get("deposit")], [m["monthly"] for m in models if m.get("monthly")]
+    if deposits or monthlies:
+        item["rent"] = {"deposit": min(deposits, default=None), "monthly": min(monthlies, default=None)}
+    for t in targets_of(" ".join(m["type"] for m in models)):  # '16형(대학생/청년)'
+        if t not in item["targets"]:
+            item["targets"].append(t)
 
 
 _IMG_SRC = re.compile(r"<img[^>]+src=[\"']([^\"']+)", re.I)
@@ -320,7 +373,10 @@ def _collect(session, key: str | None, *, list_url: str, dtl_url: str, spl_url: 
     supply_on = bool(spl_url)
     for row, cat in rows:
         item = normalize(row, cat, pre=pre)
-        if not item["name"] or not is_recruitment_title(row.get("PAN_NM")) or not still_relevant(item["dates"]):
+        if not item["name"] or not is_recruitment_title(row.get("PAN_NM")):
+            continue
+        # 분양은 접수가 끝난 뒤에도 청약홈 공고(발표·계약까지 보여줌)에 팸플릿·이미지를 붙여야 해서 더 오래 받는다
+        if not still_relevant(item["dates"], 120 if item["cat"] != "임대" else 14):
             continue
         params = {"serviceKey": key, "PAN_ID": row["PAN_ID"], **{k: row.get(k) for k in DETAIL_PARAMS}}
         if detail_on:
@@ -341,7 +397,6 @@ def _collect(session, key: str | None, *, list_url: str, dtl_url: str, spl_url: 
                 supply_on = False
             except Exception as e:
                 log.warning("%s 공급정보 실패(%s): %s", what, row.get("PAN_ID"), e)
-        attach_plans(item)
         items.append(item)
     items = drop_reposts(items)
     log.info("%s: 수도권 %d건 (상세정보 %s, 공급정보 %s)", what, len(items),
