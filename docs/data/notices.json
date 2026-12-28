@@ -131,9 +131,9 @@
    }
   ],
   "geo": {
-   "lat": 37.65178,
-   "lng": 127.03961,
-   "precision": "주소"
+   "lat": 37.6688,
+   "lng": 127.0471,
+   "precision": "구"
   }
  },
  {
@@ -203,9 +203,9 @@
    }
   ],
   "geo": {
-   "lat": 37.56727,
-   "lng": 127.07462,
-   "precision": "주소"
+   "lat": 37.5744,
+   "lng": 127.0396,
+   "precision": "구"
   }
  },
  {
@@ -218,7 +218,7 @@
   "name": "군포시 영구임대주택 예비입주자 모집공고(2026.12.28.)",
   "address": "경기도 군포시 번영로 353(산본동,가야(주공)아파트)",
   "gu": "군포시",
-  "units": 2240,
+  "units": 170,
   "dates": {
    "notice": "2026-12-28",
    "end": "2027-01-29",
@@ -272,21 +272,23 @@
    {
     "name": "산본가야2단지 영구임대주택",
     "address": "경기도 군포시 번영로 353(산본동,가야(주공)아파트)",
-    "units": 900,
-    "gu": "군포시"
+    "gu": "군포시",
+    "units": 80,
+    "unitsAll": 900
    },
    {
     "name": "산본매화1단지 영구임대주택",
     "address": "경기도 군포시 곡란로 26(산본동,매화아파트)",
-    "units": 1340,
     "gu": "군포시",
     "geo": [
      37.37578,
      126.93677
-    ]
+    ],
+    "units": 90,
+    "unitsAll": 1340
    }
   ],
-  "unitsBasis": "단지",
+  "unitsBasis": "모집",
   "area": "26.37~31.59㎡",
   "files": [
    {
@@ -298,19 +300,21 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70145500"
    }
   ],
-  "images": [
-   {
-    "label": "산본가야2_단지도_평면도_위치001",
-    "name": "산본가야2_단지도_평면도_위치001.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=29314563"
-   }
-  ],
   "firstSeen": "2026-12-28",
   "geo": {
    "lat": 37.32365,
    "lng": 126.93988,
    "precision": "동"
-  }
+  },
+  "unitsAll": 2240,
+  "plans": [
+   {
+    "url": "plans/pic-8f67933bcd6840.webp",
+    "types": [],
+    "src": "LH 공고",
+    "label": "산본가야2_단지도_평면도_위치001"
+   }
+  ]
  },
  {
   "id": "sh:rent:315491",
@@ -373,7 +377,7 @@
   "name": "하남풍산3단지 국민임대 예비입주자 모집",
   "address": "경기도 하남시 덕풍동로 90(덕풍동,휴먼시아 새뜰마을)",
   "gu": "하남시",
-  "units": 401,
+  "units": 20,
   "dates": {
    "notice": "2026-12-24",
    "winner": "2027-05-21",
@@ -403,7 +407,7 @@
   "tel": null,
   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021201&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026",
   "homepage": null,
-  "unitsBasis": "단지",
+  "unitsBasis": "모집",
   "area": "39.48~51.93㎡",
   "files": [
    {
@@ -419,25 +423,35 @@
    {
     "label": "지역조감도",
     "name": "지역조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=24546611"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=24546611",
+    "thumb": "plans/pic-4aea94acee6d07s.webp"
    },
    {
     "label": "72_지구조감도",
     "name": "72_지구조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=24546612"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=24546612",
+    "thumb": "plans/pic-dd27465a4a7f0fs.webp"
    },
    {
     "label": "72_A3블럭단지조감도(2)",
     "name": "72_A3블럭단지조감도(2).jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=24546485"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=24546485",
+    "thumb": "plans/pic-4e3130f447d55ds.webp"
    },
    {
     "label": "72_교통망도",
     "name": "72_교통망도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=24546613"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=24546613",
+    "thumb": "plans/pic-af94bd95d2c997s.webp"
    }
   ],
   "firstSeen": "2026-12-11",
+  "onCall": true,
+  "geo": {
+   "lat": 37.54399,
+   "lng": 127.20643,
+   "precision": "동"
+  },
   "plans": [
    {
     "url": "plans/89e1454ffe5f-p38.webp",
@@ -450,12 +464,7 @@
     "label": "39T"
    }
   ],
-  "onCall": true,
-  "geo": {
-   "lat": 37.54399,
-   "lng": 127.20643,
-   "precision": "동"
-  }
+  "unitsAll": 401
  },
  {
   "id": "gh:buy:949",
@@ -498,12 +507,7 @@
     "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=949&atchFileSn=1811417&atchFileDtlSn=2&mode=1&v=20261224171120"
    }
   ],
-  "firstSeen": "2026-12-25",
-  "geo": {
-   "lat": 37.26333,
-   "lng": 127.02875,
-   "precision": "구"
-  }
+  "firstSeen": "2026-12-25"
  },
  {
   "id": "ah:urbty:2026950104:2026950104",
@@ -2217,21 +2221,13 @@
     "name": "상도 청석채",
     "gu": "동작구",
     "address": "서울특별시 동작구 상도로47바길 54",
-    "units": 3,
-    "geo": [
-     37.50335,
-     126.95343
-    ]
+    "units": 3
    },
    {
     "name": "사당 한누리채",
     "gu": "동작구",
     "address": "서울특별시 동작구 사당동 1046-1",
-    "units": 18,
-    "geo": [
-     37.4857,
-     126.97235
-    ]
+    "units": 18
    },
    {
     "name": "아현시티(아현동 327-10)",
@@ -2500,11 +2496,7 @@
     "name": "어반하임102(상봉동 105-90)",
     "gu": "중랑구",
     "address": "서울특별시 중랑구 상봉동 105-90",
-    "units": 2,
-    "geo": [
-     37.60002,
-     127.09283
-    ]
+    "units": 2
    }
   ],
   "gus": [
@@ -3395,7 +3387,7 @@
   "name": "수원당수 A-5블록 신혼희망타운 행복주택 예비입주자 모집공고",
   "address": "경기도 수원시 권선구 당수동 388-19",
   "gu": "수원시",
-  "units": 242,
+  "units": 120,
   "dates": {
    "notice": "2026-12-23",
    "end": "2027-01-07",
@@ -3464,7 +3456,7 @@
   "tel": null,
   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021238&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
   "homepage": null,
-  "unitsBasis": "단지",
+  "unitsBasis": "모집",
   "area": "46.75~55.95㎡",
   "files": [
    {
@@ -3500,25 +3492,34 @@
    {
     "label": "교통망도",
     "name": "교통망도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=64192819"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=64192819",
+    "thumb": "plans/pic-052b31ea096ad3s.webp"
    },
    {
     "label": "토지이용계획도",
     "name": "토지이용계획도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=64192822"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=64192822",
+    "thumb": "plans/pic-942763fd374ce6s.webp"
    },
    {
     "label": "조감도",
     "name": "조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=64192820"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=64192820",
+    "thumb": "plans/pic-e755ec71c81921s.webp"
    },
    {
     "label": "단지배치도",
     "name": "단지배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=64192821"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=64192821",
+    "thumb": "plans/pic-ad25c43af60c0cs.webp"
    }
   ],
   "firstSeen": "2026-12-24",
+  "geo": {
+   "lat": 37.29062,
+   "lng": 126.94474,
+   "precision": "동"
+  },
   "plans": [
    {
     "url": "plans/c78ecec3a4a2-p7.webp",
@@ -3548,7 +3549,7 @@
     "src": "팸플릿",
     "page": 9,
     "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70078116",
-    "label": "55A·55AS"
+    "label": "55AS·55A"
    },
    {
     "url": "plans/c78ecec3a4a2-p10.webp",
@@ -3558,7 +3559,7 @@
     "src": "팸플릿",
     "page": 10,
     "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70078116",
-    "label": "55B·55BS"
+    "label": "55BS·55B"
    },
    {
     "url": "plans/c78ecec3a4a2-p12.webp",
@@ -3572,11 +3573,7 @@
     "label": "55D·55DS"
    }
   ],
-  "geo": {
-   "lat": 37.29062,
-   "lng": 126.94474,
-   "precision": "동"
-  }
+  "unitsAll": 242
  },
  {
   "id": "ah:remndr:2026930052:2026930052",
@@ -3820,7 +3817,7 @@
   "name": "서울양원S2BL 신혼희망타운 행복주택 예비입주자 모집공고",
   "address": "서울특별시 중랑구 양원역로10길 47(망우동,중랑숲 시티프라디움)",
   "gu": "중랑구",
-  "units": 134,
+  "units": 11,
   "dates": {
    "notice": "2026-12-22",
    "end": "2027-01-06",
@@ -3867,7 +3864,7 @@
   "tel": null,
   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021143&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
   "homepage": null,
-  "unitsBasis": "단지",
+  "unitsBasis": "모집",
   "area": "46.89~55.95㎡",
   "files": [
    {
@@ -3891,35 +3888,46 @@
    {
     "label": "지역조감도",
     "name": "지역조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=40312007"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=40312007",
+    "thumb": "plans/pic-00a7921b292c15s.webp"
    },
    {
     "label": "지구조감도",
     "name": "지구조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=40312006"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=40312006",
+    "thumb": "plans/pic-d5ada5e324445ds.webp"
    },
    {
     "label": "교통망도",
     "name": "교통망도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=40312004"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=40312004",
+    "thumb": "plans/pic-a936179e149e57s.webp"
    },
    {
     "label": "토지이용계획도",
     "name": "토지이용계획도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=40312003"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=40312003",
+    "thumb": "plans/pic-f170a58eb288cfs.webp"
    },
    {
     "label": "단지조감도",
     "name": "단지조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=40312002"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=40312002",
+    "thumb": "plans/pic-e46ba96ff89993s.webp"
    },
    {
     "label": "동호배치도",
     "name": "동호배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=40312005"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=40312005",
+    "thumb": "plans/pic-df95f3f75ddc28s.webp"
    }
   ],
   "firstSeen": "2026-12-23",
+  "geo": {
+   "lat": 37.60716,
+   "lng": 127.10965,
+   "precision": "주소"
+  },
   "plans": [
    {
     "url": "plans/ac710ec5f63f-p8a.webp",
@@ -3952,11 +3960,7 @@
     "label": "55AH1S"
    }
   ],
-  "geo": {
-   "lat": 37.60716,
-   "lng": 127.10965,
-   "precision": "주소"
-  }
+  "unitsAll": 134
  },
  {
   "id": "lh:2015122300021142",
@@ -3968,7 +3972,7 @@
   "name": "서울공릉, 서울양원S1BL 행복주택 예비입주자 모집공고",
   "address": "서울특별시 노원구 공릉로51길 20(공릉동)",
   "gu": "노원구",
-  "units": 1024,
+  "units": 228,
   "dates": {
    "notice": "2026-12-22",
    "end": "2027-01-06",
@@ -4072,29 +4076,31 @@
    {
     "name": "서울공릉 행복주택",
     "address": "서울특별시 노원구 공릉로51길 20(공릉동)",
-    "units": 100,
     "gu": "노원구",
     "geo": [
      37.62876,
      127.07597
-    ]
+    ],
+    "units": 37,
+    "unitsAll": 100
    },
    {
     "name": "서울양원 S1BL 행복주택",
     "address": "서울특별시 중랑구 양원역로 92(망우동,LH서울양원1단지)",
-    "units": 924,
     "gu": "중랑구",
     "geo": [
      37.6033,
      127.10752
-    ]
+    ],
+    "units": 191,
+    "unitsAll": 924
    }
   ],
   "gus": [
    "노원구",
    "중랑구"
   ],
-  "unitsBasis": "단지",
+  "unitsBasis": "모집",
   "area": "16.77~40.32㎡",
   "files": [
    {
@@ -4122,50 +4128,64 @@
    {
     "label": "교통망도",
     "name": "교통망도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=32566689"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=32566689",
+    "thumb": "plans/pic-dea3a7abc1872es.webp"
    },
    {
     "label": "조감도",
     "name": "조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=32566690"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=32566690",
+    "thumb": "plans/pic-14b30cec7def89s.webp"
    },
    {
     "label": "단지배치",
     "name": "단지배치.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=32566692"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=32566692",
+    "thumb": "plans/pic-1c399ee85b865bs.webp"
    },
    {
     "label": "지역조감도",
     "name": "지역조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=42286885"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=42286885",
+    "thumb": "plans/pic-46f21ff9621a34s.webp"
    },
    {
     "label": "지구조감도",
     "name": "지구조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=42286886"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=42286886",
+    "thumb": "plans/pic-424ec9868c7d25s.webp"
    },
    {
     "label": "교통망도(저)2",
     "name": "교통망도(저)2.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=42286887"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=42286887",
+    "thumb": "plans/pic-1dbda90c0143ecs.webp"
    },
    {
     "label": "서울양원행복주택(저)",
     "name": "서울양원행복주택(저).jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=42286888"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=42286888",
+    "thumb": "plans/pic-16b64d021f7018s.webp"
    },
    {
     "label": "단지배치도",
     "name": "단지배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=42286889"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=42286889",
+    "thumb": "plans/pic-f94c24b79c9f0as.webp"
    },
    {
     "label": "서울양원행복주택동호배치도",
     "name": "서울양원행복주택동호배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=42286890"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=42286890",
+    "thumb": "plans/pic-fc97afe6aa225es.webp"
    }
   ],
   "firstSeen": "2026-12-23",
+  "geo": {
+   "lat": 37.62876,
+   "lng": 127.07597,
+   "precision": "주소"
+  },
   "plans": [
    {
     "url": "plans/26b25c79e3ac-p10.webp",
@@ -4260,11 +4280,7 @@
     "site": "서울양원 S1BL 행복주택"
    }
   ],
-  "geo": {
-   "lat": 37.62876,
-   "lng": 127.07597,
-   "precision": "주소"
-  }
+  "unitsAll": 1024
  },
  {
   "id": "sh:rent:315160",
@@ -5310,21 +5326,13 @@
     "name": "마곡 16단지",
     "gu": "강서구",
     "address": "서울특별시 강서구 마곡동 753",
-    "units": 240,
-    "geo": [
-     37.56658,
-     126.82624
-    ]
+    "units": 240
    },
    {
     "name": "올림픽파크 서한포레스트",
     "gu": "강동구",
     "address": "서울특별시 강동구 둔촌동 489",
-    "units": 9,
-    "geo": [
-     37.52896,
-     127.14477
-    ]
+    "units": 9
    },
    {
     "name": "마포자이힐스테이트 라첼스",
@@ -5342,11 +5350,7 @@
     "name": "아크로 리츠카운티",
     "gu": "서초구",
     "address": "서울특별시 서초구 방배동 1018-1",
-    "units": 43,
-    "geo": [
-     37.47988,
-     126.99391
-    ]
+    "units": 43
    },
    {
     "name": "오티에르 포레",
@@ -5435,11 +5439,7 @@
     "name": "마곡엠밸리17단지",
     "gu": "강서구",
     "address": "서울특별시 강서구 마곡중앙1로 84",
-    "units": 34,
-    "geo": [
-     37.55879,
-     126.81954
-    ]
+    "units": 34
    },
    {
     "name": "서초더샵포레",
@@ -9673,11 +9673,7 @@
     "name": "올림픽파크 서한포레스트",
     "gu": "강동구",
     "address": "서울특별시 강동구 둔촌동 489",
-    "units": 10,
-    "geo": [
-     37.52896,
-     127.14477
-    ]
+    "units": 10
    },
    {
     "name": "마포자이힐스테이트 라첼스",
@@ -9695,11 +9691,7 @@
     "name": "아크로 리츠카운티",
     "gu": "서초구",
     "address": "서울특별시 서초구 방배동 1018-1",
-    "units": 43,
-    "geo": [
-     37.47988,
-     126.99391
-    ]
+    "units": 43
    },
    {
     "name": "오티에르 포레",
@@ -10717,11 +10709,7 @@
     "name": "오티에르 반포",
     "gu": "서초구",
     "address": "서울특별시 서초구 신반포로 267",
-    "units": 2,
-    "geo": [
-     37.50846,
-     127.01243
-    ]
+    "units": 2
    },
    {
     "name": "서울숲아이파크",
@@ -14638,7 +14626,8 @@
     "excl": 74.0,
     "units": 38,
     "special": 112,
-    "price": 61976
+    "price": 61976,
+    "plan": "plans/f36ea1ede844-p12.webp"
    },
    {
     "type": "84A",
@@ -14706,24 +14695,33 @@
    {
     "label": "토지이용계획도",
     "name": "수원당수B3블록_토지이용계획도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=70081240"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70081240",
+    "thumb": "plans/pic-00f4dbc35e9dacs.webp"
    },
    {
     "label": "지역위치도",
     "name": "수원당수B3블록_지역조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=70081241"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70081241",
+    "thumb": "plans/pic-5d141e46a767bbs.webp"
    },
    {
     "label": "단지조감도",
     "name": "수원당수B3블록_조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=70081243"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70081243",
+    "thumb": "plans/pic-bea29ad5860c79s.webp"
    },
    {
     "label": "단지배치도",
     "name": "수원당수B3블록_단지배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=70081244"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70081244",
+    "thumb": "plans/pic-9702c563cd2068s.webp"
    }
   ],
+  "geo": {
+   "lat": 37.2729,
+   "lng": 126.95214,
+   "precision": "주소"
+  },
   "plans": [
    {
     "url": "plans/f36ea1ede844-p10.webp",
@@ -14733,7 +14731,17 @@
     "src": "팸플릿",
     "page": 10,
     "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70085665",
-    "label": "59A"
+    "label": "59A·59A-1"
+   },
+   {
+    "url": "plans/f36ea1ede844-p12.webp",
+    "types": [
+     "74A"
+    ],
+    "src": "팸플릿",
+    "page": 12,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70085665",
+    "label": "74A·74A-1"
    },
    {
     "url": "plans/f36ea1ede844-p14.webp",
@@ -14743,14 +14751,9 @@
     "src": "팸플릿",
     "page": 14,
     "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70085665",
-    "label": "84A"
+    "label": "84A·84A-1"
    }
-  ],
-  "geo": {
-   "lat": 37.2729,
-   "lng": 126.95214,
-   "precision": "주소"
-  }
+  ]
  },
  {
   "id": "ah:apt:2026000642:2026000642",
@@ -14817,31 +14820,6 @@
     "types": [
      "49"
     ],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "https://sales.g-well.co.kr/yjdg/home/img/unit/84a.jpg",
-    "types": [],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "https://sales.g-well.co.kr/yjdg/home/img/unit/84b.jpg",
-    "types": [],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "https://sales.g-well.co.kr/yjdg/home/img/unit/84c.jpg",
-    "types": [],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "https://sales.g-well.co.kr/yjdg/home/img/unit/122a.jpg",
-    "types": [],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "https://sales.g-well.co.kr/yjdg/home/img/unit/122b.jpg",
-    "types": [],
     "src": "분양 홈페이지"
    }
   ]
@@ -15267,9 +15245,9 @@
    }
   ],
   "geo": {
-   "lat": 37.58348,
-   "lng": 126.96385,
-   "precision": "동"
+   "lat": 37.5735,
+   "lng": 126.979,
+   "precision": "구"
   }
  },
  {
@@ -15553,7 +15531,7 @@
   "name": "2026 하남시 장기전세 예비입주자 모집공고",
   "address": "경기도 하남시 신우실로 15(감일동,감일 금강펜테리움 센트럴파크)",
   "gu": "하남시",
-  "units": 895,
+  "units": 50,
   "dates": {
    "notice": "2026-12-16",
    "end": "2026-12-23",
@@ -15601,17 +15579,19 @@
    {
     "name": "하남감일 B1BL 장기전세",
     "address": "경기도 하남시 신우실로 15(감일동,감일 금강펜테리움 센트럴파크)",
-    "units": 307,
-    "gu": "하남시"
+    "gu": "하남시",
+    "units": 20,
+    "unitsAll": 307
    },
    {
     "name": "하남미사 A26BL 장기전세",
     "address": "경기도 하남시 미사강변중앙로 100(풍산동) 하남미사A26BL",
-    "units": 588,
-    "gu": "하남시"
+    "gu": "하남시",
+    "units": 30,
+    "unitsAll": 588
    }
   ],
-  "unitsBasis": "단지",
+  "unitsBasis": "모집",
   "area": "74.93~84.95㎡",
   "files": [
    {
@@ -15631,37 +15611,44 @@
    {
     "label": "교통망도",
     "name": "교통망도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=40357674"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=40357674",
+    "thumb": "plans/pic-84745022a4a88es.webp"
    },
    {
     "label": "토지이용계획도",
     "name": "토지이용계획도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=40357673"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=40357673",
+    "thumb": "plans/pic-12e73b59566038s.webp"
    },
    {
     "label": "단지조감도",
     "name": "단지조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=40357670"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=40357670",
+    "thumb": "plans/pic-bc1db5480edc94s.webp"
    },
    {
     "label": "단지배치도",
     "name": "단지배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=40357671"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=40357671",
+    "thumb": "plans/pic-dad76ba9e145a4s.webp"
    },
    {
     "label": "동호배치도",
     "name": "동호배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=40357672"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=40357672",
+    "thumb": "plans/pic-fc812e2edff0aes.webp"
    },
    {
     "label": "단지조감도-기본이미지",
     "name": "단지조감도-기본이미지.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=24548434"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=24548434",
+    "thumb": "plans/pic-5e08c7ce535046s.webp"
    },
    {
     "label": "단지배치도-확대이미지",
     "name": "단지배치도-확대이미지.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=24548435"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=24548435",
+    "thumb": "plans/pic-491071e9aac9c7s.webp"
    }
   ],
   "firstSeen": "2026-12-16",
@@ -15669,7 +15656,8 @@
    "lat": 37.50958,
    "lng": 127.16167,
    "precision": "동"
-  }
+  },
+  "unitsAll": 895
  },
  {
   "id": "lh:2015122300021178",
@@ -15681,7 +15669,7 @@
   "name": "과천주암 C2블록 신혼희망타운 행복주택 입주자 모집공고",
   "address": "경기도 과천시 주암동 142",
   "gu": "과천시",
-  "units": 344,
+  "units": 342,
   "dates": {
    "notice": "2026-12-16",
    "end": "2026-12-30",
@@ -15778,30 +15766,40 @@
    {
     "label": "교통망도_과천주암C2블록_1209",
     "name": "교통망도_과천주암C2블록_1209.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69867883"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69867883",
+    "thumb": "plans/pic-a7c1bea919d9cds.webp"
    },
    {
     "label": "토지이용계획도_과천주암C2블록_1209",
     "name": "토지이용계획도_과천주암C2블록_1209.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69867881"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69867881",
+    "thumb": "plans/pic-b439bc19a08eb1s.webp"
    },
    {
     "label": "단지조감도_과천주암C2블록_1209",
     "name": "단지조감도_과천주암C2블록_1209.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69867886"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69867886",
+    "thumb": "plans/pic-7bb8f46be3f3bcs.webp"
    },
    {
     "label": "단지(조경)배치도_과천주암C2블록_1209",
     "name": "단지(조경)배치도_과천주암C2블록_1209.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69867878"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69867878",
+    "thumb": "plans/pic-e97387048645c1s.webp"
    },
    {
     "label": "동호배치도_과천주암C2블록_1209",
     "name": "동호배치도_과천주암C2블록_1209.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69867887"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69867887",
+    "thumb": "plans/pic-931f134fa13c97s.webp"
    }
   ],
   "firstSeen": "2026-12-16",
+  "geo": {
+   "lat": 37.45159,
+   "lng": 127.0227,
+   "precision": "동"
+  },
   "plans": [
    {
     "url": "plans/cc965dedffd9-p6.webp",
@@ -15854,11 +15852,8 @@
     "label": "55C"
    }
   ],
-  "geo": {
-   "lat": 37.45159,
-   "lng": 127.0227,
-   "precision": "동"
-  }
+  "unitsAll": 344,
+  "unitsBasis": "모집"
  },
  {
   "id": "sh:rent:314905",
@@ -15910,20 +15905,12 @@
    {
     "name": "동대문구 한천로46길 70-10",
     "address": "서울특별시 동대문구 한천로46길 70-10",
-    "gu": "동대문구",
-    "geo": [
-     37.58129,
-     127.07223
-    ]
+    "gu": "동대문구"
    },
    {
     "name": "영등포구 영신로44길 10",
     "address": "서울특별시 영등포구 영신로44길 10",
-    "gu": "영등포구",
-    "geo": [
-     37.5223,
-     126.90298
-    ]
+    "gu": "영등포구"
    }
   ],
   "gus": [
@@ -16054,9 +16041,9 @@
    "monthly": 511000
   },
   "geo": {
-   "lat": 37.46879,
-   "lng": 127.04646,
-   "precision": "주소"
+   "lat": 37.4837,
+   "lng": 127.0324,
+   "precision": "구"
   }
  },
  {
@@ -16111,14 +16098,6 @@
   "unitsBasis": "모집",
   "images": [
    {
-    "label": "평면도(59형)",
-    "name": "평면도(59형)",
-    "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2106181&rcritNmtm=4&atchFileSn=1260819&atchFlag=main&v=20240326153206",
-    "types": [
-     "59형"
-    ]
-   },
-   {
     "label": "배치도",
     "name": "배치도",
     "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2106181&rcritNmtm=4&atchFileSn=1260816&atchFlag=main&v=20240326153111"
@@ -16140,12 +16119,7 @@
     "src": "GH 공고",
     "label": "평면도(59형)"
    }
-  ],
-  "geo": {
-   "lat": 37.33045,
-   "lng": 126.79591,
-   "precision": "동"
-  }
+  ]
  },
  {
   "id": "gh:rent:930",
@@ -16199,14 +16173,6 @@
   "unitsBasis": "모집",
   "images": [
    {
-    "label": "평면도(59B)",
-    "name": "평면도(59B)",
-    "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2024601&rcritNmtm=2&atchFileSn=1264834&atchFlag=main&v=20240527104713",
-    "types": [
-     "59B"
-    ]
-   },
-   {
     "label": "단지 조감도",
     "name": "단지 조감도",
     "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2024601&rcritNmtm=2&atchFileSn=1264830&atchFlag=main&v=20240527104603"
@@ -16233,12 +16199,7 @@
     "src": "GH 공고",
     "label": "평면도(59B)"
    }
-  ],
-  "geo": {
-   "lat": 37.59627,
-   "lng": 127.14198,
-   "precision": "동"
-  }
+  ]
  },
  {
   "id": "gh:rent:929",
@@ -16290,14 +16251,6 @@
   "unitsBasis": "모집",
   "images": [
    {
-    "label": "평면도 39타입",
-    "name": "평면도 39타입",
-    "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2024521&rcritNmtm=10&atchFileSn=1263779&atchFlag=main&v=20240516174659",
-    "types": [
-     "39"
-    ]
-   },
-   {
     "label": "배치도",
     "name": "배치도",
     "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2024521&rcritNmtm=10&atchFileSn=1263777&atchFlag=main&v=20240516102246"
@@ -16319,12 +16272,7 @@
     "src": "GH 공고",
     "label": "평면도 39타입"
    }
-  ],
-  "geo": {
-   "lat": 37.73935,
-   "lng": 127.04646,
-   "precision": "동"
-  }
+  ]
  },
  {
   "id": "gh:rent:928",
@@ -16376,22 +16324,6 @@
   "unitsBasis": "모집",
   "images": [
    {
-    "label": "평면도_1",
-    "name": "평면도_1",
-    "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2207291&rcritNmtm=3&atchFileSn=1260824&atchFlag=main&v=20240326153420",
-    "types": [
-     "34형"
-    ]
-   },
-   {
-    "label": "평면도_2",
-    "name": "평면도_2",
-    "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2207291&rcritNmtm=3&atchFileSn=1260825&atchFlag=main&v=20240326153444",
-    "types": [
-     "34형"
-    ]
-   },
-   {
     "label": "조감도",
     "name": "조감도",
     "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2207291&rcritNmtm=3&atchFileSn=1260820&atchFlag=main&v=20240326153325"
@@ -16426,12 +16358,7 @@
     "src": "GH 공고",
     "label": "평면도_2"
    }
-  ],
-  "geo": {
-   "lat": 37.62397,
-   "lng": 126.81403,
-   "precision": "동"
-  }
+  ]
  },
  {
   "id": "ah:apt:2026000644:2026000644",
@@ -16443,7 +16370,7 @@
   "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구내 A-10블록",
   "region": "경기",
   "gu": "시흥시",
-  "units": 301,
+  "units": 110,
   "dates": {
    "notice": "2026-12-11",
    "start": "2026-12-21",
@@ -16543,24 +16470,33 @@
    {
     "label": "토지이용계획도",
     "name": "시흥거모A-10블록공공분양_토지이용계획도(범례포함).jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69921056"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69921056",
+    "thumb": "plans/pic-549957549a5781s.webp"
    },
    {
     "label": "지역위치도",
     "name": "시흥거모A-10블록공공분양_지역조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69921058"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69921058",
+    "thumb": "plans/pic-c8217c51a680dfs.webp"
    },
    {
     "label": "단지조감도",
     "name": "시흥거모A-10블록공공분양_단지조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69921059"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69921059",
+    "thumb": "plans/pic-5c9430509ab037s.webp"
    },
    {
     "label": "단지배치도",
     "name": "시흥거모A-10블록공공분양_단지배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69921060"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69921060",
+    "thumb": "plans/pic-8e179bf3f35a0ds.webp"
    }
   ],
+  "geo": {
+   "lat": 37.3553,
+   "lng": 126.77519,
+   "precision": "주소"
+  },
   "plans": [
    {
     "url": "plans/669ba9a8e493-p9.webp",
@@ -16613,11 +16549,8 @@
     "label": "59B2"
    }
   ],
-  "geo": {
-   "lat": 37.3553,
-   "lng": 126.77519,
-   "precision": "주소"
-  }
+  "unitsAll": 301,
+  "unitsBasis": "모집"
  },
  {
   "id": "ah:apt:2026000635:2026000635",
@@ -16952,7 +16885,7 @@
   "name": "부천시 행복주택 예비입주자 모집공고",
   "address": "경기도 부천시 원미구 부일로 232(상동)",
   "gu": "부천시",
-  "units": 1090,
+  "units": 420,
   "dates": {
    "notice": "2026-12-10",
    "end": "2026-12-23",
@@ -17061,39 +16994,44 @@
    {
     "name": "부천상동 행복주택",
     "address": "경기도 부천시 원미구 부일로 232(상동)",
-    "units": 630,
-    "gu": "부천시"
+    "gu": "부천시",
+    "units": 285,
+    "unitsAll": 630
    },
    {
     "name": "부천옥길 행복주택",
     "address": "경기도 부천시 소사구 양지로 151(옥길동)",
-    "units": 270,
-    "gu": "부천시"
+    "gu": "부천시",
+    "units": 90,
+    "unitsAll": 270
    },
    {
     "name": "부천도당 A1블록 행복주택",
     "address": "경기도 부천시 원미구 삼작로292번길 41-9(도당동)",
-    "units": 136,
     "gu": "부천시",
     "geo": [
      37.51874,
      126.79387
-    ]
+    ],
+    "units": 10,
+    "unitsAll": 136
    },
    {
     "name": "부천중동1 행복주택",
     "address": "경기도 부천시 원미구 중동로 88(중동)",
-    "units": 26,
-    "gu": "부천시"
+    "gu": "부천시",
+    "units": 30,
+    "unitsAll": 26
    },
    {
     "name": "부천원종 행복주택(LH참여형 가로주택정비사업)",
     "address": "경기도 부천시 오정구 원종로93번길 39(원종동,브라운스톤 원종)",
-    "units": 28,
-    "gu": "부천시"
+    "gu": "부천시",
+    "units": 5,
+    "unitsAll": 28
    }
   ],
-  "unitsBasis": "단지",
+  "unitsBasis": "모집",
   "area": "16.98~44.98㎡",
   "files": [
    {
@@ -17125,82 +17063,74 @@
    {
     "label": "단지조감도",
     "name": "단지조감도.JPG",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=44645239"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=44645239",
+    "thumb": "plans/pic-a932ee25008f9bs.webp"
    },
    {
     "label": "단지배치도",
     "name": "단지배치도.JPG",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=44645240"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=44645240",
+    "thumb": "plans/pic-8680b2dccbdf3as.webp"
    },
    {
     "label": "동호배치도",
     "name": "동호배치도.JPG",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=44645241"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=44645241",
+    "thumb": "plans/pic-931772dd0a0452s.webp"
    },
    {
     "label": "지역조감도",
     "name": "지역조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=29287017"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=29287017",
+    "thumb": "plans/pic-c32532eb1ec65as.webp"
    },
    {
     "label": "교통망도",
     "name": "교통망도.PNG",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=29306900"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=29306900",
+    "thumb": "plans/pic-8a15e58e8cdd69s.webp"
    },
    {
     "label": "2.조감도",
     "name": "2.조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=29287018"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=29287018",
+    "thumb": "plans/pic-1797485a989242s.webp"
    },
    {
     "label": "1.단지배치도",
     "name": "1.단지배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=29287019"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=29287019",
+    "thumb": "plans/pic-abddf952c73dd4s.webp"
    },
    {
     "label": "동호배치도",
     "name": "동호배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=29287021"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=29287021",
+    "thumb": "plans/pic-9e5ee3a3ba1e81s.webp"
    },
    {
     "label": "부천도당조감도",
     "name": "부천도당조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881465"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=54881465",
+    "thumb": "plans/pic-210b59c1ff9b70s.webp"
    },
    {
     "label": "부천도당교통망도",
     "name": "부천도당교통망도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881470"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=54881470",
+    "thumb": "plans/pic-7e3ff7a98a01f9s.webp"
    },
    {
     "label": "부천도당단지배치도",
     "name": "부천도당단지배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881464"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=54881464",
+    "thumb": "plans/pic-b4f7c676c86d8ds.webp"
    },
    {
     "label": "부천도당동호배차도",
     "name": "부천도당동호배차도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881463"
-   },
-   {
-    "label": "44평면",
-    "name": "44평면.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881469"
-   },
-   {
-    "label": "26B평면",
-    "name": "26B평면.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881468"
-   },
-   {
-    "label": "26A평면",
-    "name": "26A평면.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881467"
-   },
-   {
-    "label": "16평면",
-    "name": "16평면.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=54881466"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=54881463",
+    "thumb": "plans/pic-681fe24950379bs.webp"
    }
   ],
   "firstSeen": "2026-12-10",
@@ -17208,7 +17138,34 @@
    "lat": 37.48882,
    "lng": 126.74882,
    "precision": "동"
-  }
+  },
+  "unitsAll": 1090,
+  "plans": [
+   {
+    "url": "plans/pic-4b34651df104e1.webp",
+    "types": [],
+    "src": "LH 공고",
+    "label": "44평면"
+   },
+   {
+    "url": "plans/pic-1f6055499e348c.webp",
+    "types": [],
+    "src": "LH 공고",
+    "label": "26B평면"
+   },
+   {
+    "url": "plans/pic-abc2a4e50168f2.webp",
+    "types": [],
+    "src": "LH 공고",
+    "label": "26A평면"
+   },
+   {
+    "url": "plans/pic-b0281ddacffd2b.webp",
+    "types": [],
+    "src": "LH 공고",
+    "label": "16평면"
+   }
+  ]
  },
  {
   "id": "lh:2015122300021154",
@@ -17654,16 +17611,6 @@
     ],
     "src": "분양 홈페이지",
     "kind": "입체"
-   },
-   {
-    "url": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/plan/plan_59B_ext.png?v=20261028plan145d",
-    "types": [],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/plan/plan_68_ext.png?v=20261028plan145d",
-    "types": [],
-    "src": "분양 홈페이지"
    }
   ]
  },
@@ -17868,46 +17815,6 @@
      "103A"
     ],
     "src": "분양 홈페이지"
-   },
-   {
-    "url": "https://www.arkone-prugio.com/resources/img/pages/unit_ot/unit_plan_105oa.jpg?v=.v101",
-    "types": [],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "https://www.arkone-prugio.com/resources/img/pages/unit_ot/unit_plan_105ob.jpg?v=.v101",
-    "types": [],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "https://www.arkone-prugio.com/resources/img/pages/unit_ot/unit_plan_105oc.jpg?v=.v101",
-    "types": [],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "https://www.arkone-prugio.com/resources/img/pages/unit_ot/unit_plan_105od.jpg?v=.v101",
-    "types": [],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "https://www.arkone-prugio.com/resources/img/pages/unit_ot/unit_plan_121oa.jpg?v=.v101",
-    "types": [],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "https://www.arkone-prugio.com/resources/img/pages/unit_ot/unit_plan_121ob.jpg?v=.v101",
-    "types": [],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "https://www.arkone-prugio.com/resources/img/pages/unit_ot/unit_plan_136oa.jpg?v=.v101",
-    "types": [],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "https://www.arkone-prugio.com/resources/img/pages/unit_ot/unit_plan_136ob.jpg?v=.v101",
-    "types": [],
-    "src": "분양 홈페이지"
    }
   ]
  },
@@ -18022,9 +17929,9 @@
   ],
   "firstSeen": "2026-12-07",
   "geo": {
-   "lat": 37.56718,
-   "lng": 126.83803,
-   "precision": "주소"
+   "lat": 37.5509,
+   "lng": 126.8495,
+   "precision": "구"
   }
  },
  {
@@ -18119,14 +18026,6 @@
   "unitsBasis": "모집",
   "images": [
    {
-    "label": "평면도",
-    "name": "평면도",
-    "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=1404301&rcritNmtm=8&atchFileSn=1217731&atchFlag=main&v=20220819103328",
-    "types": [
-     "59형"
-    ]
-   },
-   {
     "label": "조감도",
     "name": "조감도",
     "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=1404301&rcritNmtm=8&atchFileSn=1217729&atchFlag=main&v=20220819103313"
@@ -18153,12 +18052,7 @@
     "src": "GH 공고",
     "label": "평면도"
    }
-  ],
-  "geo": {
-   "lat": 37.61226,
-   "lng": 127.15983,
-   "precision": "동"
-  }
+  ]
  },
  {
   "id": "ah:urbty:2026950102:2026950102",
@@ -18287,16 +18181,6 @@
     "types": [
      "35A"
     ],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "https://static.wixstatic.com/media/9fe6d7_d49982661d824c86b856aae15378902a~mv2.jpg/v1/fill/w_1142,h_1318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/B_unit04.jpg",
-    "types": [],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "https://vr2.dreamvrad.net/modelhouse/wangsimni_urban_homes/indexdata/floorplan/floor_plan_panogroup84.png",
-    "types": [],
     "src": "분양 홈페이지"
    }
   ]
@@ -18452,7 +18336,7 @@
     "units": 49,
     "special": 144,
     "price": 44807,
-    "plan": "plans/c52f67f9aad6-p8.webp"
+    "plan": "plans/c52f67f9aad6-p9.webp"
    },
    {
     "type": "59B",
@@ -18460,7 +18344,8 @@
     "excl": 59.0,
     "units": 20,
     "special": 53,
-    "price": 44770
+    "price": 44770,
+    "plan": "plans/c52f67f9aad6-p11.webp"
    },
    {
     "type": "74A",
@@ -18468,7 +18353,8 @@
     "excl": 74.0,
     "units": 8,
     "special": 30,
-    "price": 54283
+    "price": 54283,
+    "plan": "plans/c52f67f9aad6-p13.webp"
    },
    {
     "type": "84A",
@@ -18531,39 +18417,69 @@
    {
     "label": "토지이용계획도",
     "name": "의정부법조타운S1_토지이용계획도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69928746"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69928746",
+    "thumb": "plans/pic-c3f3fc2aeeb172s.webp"
    },
    {
     "label": "단지배치도",
     "name": "의정부법조타운S1_단지배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69928747"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69928747",
+    "thumb": "plans/pic-1a4920d4d43617s.webp"
    },
    {
     "label": "단지조감도",
     "name": "의정부법조타운S1_단지조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69928748"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69928748",
+    "thumb": "plans/pic-f9a333b59732cfs.webp"
    },
    {
     "label": "동호배치도",
     "name": "의정부법조타운S1_동호배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69928749"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69928749",
+    "thumb": "plans/pic-6513f3ea0253b5s.webp"
    },
    {
     "label": "지역위치도",
     "name": "의정부법조타운S1_교통망도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69928750"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69928750",
+    "thumb": "plans/pic-86a23d9aff3a86s.webp"
    }
   ],
+  "geo": {
+   "lat": 37.73143,
+   "lng": 127.10433,
+   "precision": "동"
+  },
   "plans": [
    {
-    "url": "plans/c52f67f9aad6-p8.webp",
+    "url": "plans/c52f67f9aad6-p9.webp",
     "types": [
      "59A"
     ],
     "src": "팸플릿",
-    "page": 8,
+    "page": 9,
     "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69935508",
-    "label": "59A"
+    "label": "59A·59AL"
+   },
+   {
+    "url": "plans/c52f67f9aad6-p11.webp",
+    "types": [
+     "59B"
+    ],
+    "src": "팸플릿",
+    "page": 11,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69935508",
+    "label": "59B"
+   },
+   {
+    "url": "plans/c52f67f9aad6-p13.webp",
+    "types": [
+     "74A"
+    ],
+    "src": "팸플릿",
+    "page": 13,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69935508",
+    "label": "74A"
    },
    {
     "url": "plans/c52f67f9aad6-p15.webp",
@@ -18575,12 +18491,7 @@
     "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69935508",
     "label": "84A"
    }
-  ],
-  "geo": {
-   "lat": 37.73143,
-   "lng": 127.10433,
-   "precision": "동"
-  }
+  ]
  },
  {
   "id": "ah:apt:2026000617:2026000617",
@@ -18614,7 +18525,8 @@
     "excl": 59.0,
     "units": 70,
     "special": 199,
-    "price": 44831
+    "price": 44831,
+    "plan": "plans/cb7f74eda017-p9.webp"
    },
    {
     "type": "59B",
@@ -18622,7 +18534,8 @@
     "excl": 59.0,
     "units": 38,
     "special": 105,
-    "price": 44794
+    "price": 44794,
+    "plan": "plans/cb7f74eda017-p11.webp"
    },
    {
     "type": "81A",
@@ -18631,7 +18544,7 @@
     "units": 20,
     "special": 66,
     "price": 59352,
-    "plan": "plans/cb7f74eda017-p8.webp"
+    "plan": "plans/cb7f74eda017-p13.webp"
    },
    {
     "type": "81B",
@@ -18694,38 +18607,69 @@
    {
     "label": "지역위치도",
     "name": "의정부법조타운S3블록_교통망도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69928593"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69928593",
+    "thumb": "plans/pic-9b67d66f467d5cs.webp"
    },
    {
     "label": "단지배치도",
     "name": "의정부법조타운S3블록_단지배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69928594"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69928594",
+    "thumb": "plans/pic-71c23dd4c03be2s.webp"
    },
    {
     "label": "단지조감도",
     "name": "의정부법조타운S3블록_단지조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69928595"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69928595",
+    "thumb": "plans/pic-74fbcdf448c90fs.webp"
    },
    {
     "label": "동호배치도",
     "name": "의정부법조타운S3블록_동호배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69928596"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69928596",
+    "thumb": "plans/pic-237c4b27468574s.webp"
    },
    {
     "label": "토지이용계획도",
     "name": "의정부법조타운S3블록_토지이용계획도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69928597"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69928597",
+    "thumb": "plans/pic-f64c0dcc885585s.webp"
    }
   ],
+  "geo": {
+   "lat": 37.73143,
+   "lng": 127.10433,
+   "precision": "동"
+  },
   "plans": [
    {
-    "url": "plans/cb7f74eda017-p8.webp",
+    "url": "plans/cb7f74eda017-p9.webp",
+    "types": [
+     "59A"
+    ],
+    "src": "팸플릿",
+    "page": 9,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69936164",
+    "label": "59A"
+   },
+   {
+    "url": "plans/cb7f74eda017-p11.webp",
+    "types": [
+     "59B"
+    ],
+    "src": "팸플릿",
+    "page": 11,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69936164",
+    "label": "59B"
+   },
+   {
+    "url": "plans/cb7f74eda017-p13.webp",
     "types": [
      "81A"
     ],
     "src": "팸플릿",
-    "page": 8,
-    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69936164"
+    "page": 13,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69936164",
+    "label": "81A"
    },
    {
     "url": "plans/cb7f74eda017-p15.webp",
@@ -18736,20 +18680,8 @@
     "page": 15,
     "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69936164",
     "label": "81B"
-   },
-   {
-    "url": "plans/cb7f74eda017-p7.webp",
-    "types": [],
-    "src": "팸플릿",
-    "page": 7,
-    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69936164"
    }
-  ],
-  "geo": {
-   "lat": 37.73143,
-   "lng": 127.10433,
-   "precision": "동"
-  }
+  ]
  },
  {
   "id": "ah:apt:2026000595:2026000595",
@@ -18871,11 +18803,6 @@
     "types": [
      "84"
     ],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "https://yongin-raon.com/assets/images/main/com-plan.png",
-    "types": [],
     "src": "분양 홈페이지"
    }
   ]
@@ -19803,7 +19730,7 @@
   "name": "서울가좌,휘경 행복주택 예비입주자 모집공고(2026.11.30)",
   "address": "서울특별시 마포구 성암로 28(성산동,가좌행복주택) 일원 서울가좌 행복주택",
   "gu": "마포구",
-  "units": 562,
+  "units": 300,
   "dates": {
    "notice": "2026-11-30",
    "end": "2026-12-15",
@@ -19882,25 +19809,27 @@
    {
     "name": "서울가좌역 행복주택",
     "address": "서울특별시 마포구 성암로 28(성산동,가좌행복주택) 일원 서울가좌 행복주택",
-    "units": 362,
-    "gu": "마포구"
+    "gu": "마포구",
+    "units": 180,
+    "unitsAll": 362
    },
    {
     "name": "서울휘경 행복주택",
     "address": "서울특별시 동대문구 장안벚꽃로 317(휘경동,서울휘경 행복 아파트)",
-    "units": 200,
     "gu": "동대문구",
     "geo": [
      37.58683,
      127.07023
-    ]
+    ],
+    "units": 120,
+    "unitsAll": 200
    }
   ],
   "gus": [
    "마포구",
    "동대문구"
   ],
-  "unitsBasis": "단지",
+  "unitsBasis": "모집",
   "area": "16.19~36.39㎡",
   "files": [
    {
@@ -19928,50 +19857,64 @@
    {
     "label": "지역조감도-확대이미지",
     "name": "지역조감도-확대이미지.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=26393523"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=26393523",
+    "thumb": "plans/pic-e04d5cad797848s.webp"
    },
    {
     "label": "단지조감도-확대이미지",
     "name": "단지조감도-확대이미지.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=26393524"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=26393524",
+    "thumb": "plans/pic-a4699b87a1fc56s.webp"
    },
    {
     "label": "단지배치도-확대이미지",
     "name": "단지배치도-확대이미지.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=26393525"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=26393525",
+    "thumb": "plans/pic-899e5f08c13a19s.webp"
    },
    {
     "label": "교통망도-확대이미지",
     "name": "교통망도-확대이미지.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=26393527"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=26393527",
+    "thumb": "plans/pic-6c3586f91c7b2ds.webp"
    },
    {
     "label": "지역조감도",
     "name": "지역조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=38174830"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=38174830",
+    "thumb": "plans/pic-587b3c78f5d398s.webp"
    },
    {
     "label": "교통망도",
     "name": "교통망도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=38175059"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=38175059",
+    "thumb": "plans/pic-ef109cd4da1c28s.webp"
    },
    {
     "label": "단지조감도",
     "name": "단지조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=38175060"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=38175060",
+    "thumb": "plans/pic-ca387caf8ce20fs.webp"
    },
    {
     "label": "단지배치도",
     "name": "단지배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=38175061"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=38175061",
+    "thumb": "plans/pic-d4d08333f453das.webp"
    },
    {
     "label": "동호배치도",
     "name": "동호배치도.JPG",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=38175062"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=38175062",
+    "thumb": "plans/pic-9c815e13609a78s.webp"
    }
   ],
   "firstSeen": "2026-12-01",
+  "geo": {
+   "lat": 37.57094,
+   "lng": 126.90843,
+   "precision": "동"
+  },
   "plans": [
    {
     "url": "plans/8d51b8dc088c-p6a.webp",
@@ -20060,11 +20003,7 @@
     "site": "서울휘경 행복주택"
    }
   ],
-  "geo": {
-   "lat": 37.57094,
-   "lng": 126.90843,
-   "precision": "동"
-  }
+  "unitsAll": 562
  },
  {
   "id": "ah:opt:2026940266:2026940266",
@@ -20144,11 +20083,6 @@
     "types": [
      "81"
     ],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "https://xn--h49ao0kn4enskhzf.kr/html/images/sub/plan_img.jpg",
-    "types": [],
     "src": "분양 홈페이지"
    }
   ]
@@ -20419,7 +20353,8 @@
     "excl": 61.98,
     "units": 10,
     "special": 26,
-    "price": 50089
+    "price": 50089,
+    "plan": "plans/55fc05564abd-p11.webp"
    },
    {
     "type": "63A",
@@ -20427,7 +20362,8 @@
     "excl": 63.83,
     "units": 14,
     "special": 40,
-    "price": 51584
+    "price": 51584,
+    "plan": "plans/55fc05564abd-p13.webp"
    },
    {
     "type": "65A",
@@ -20436,7 +20372,7 @@
     "units": 20,
     "special": 58,
     "price": 53858,
-    "plan": "plans/55fc05564abd-p7.webp"
+    "plan": "plans/55fc05564abd-p15.webp"
    },
    {
     "type": "66A",
@@ -20453,7 +20389,8 @@
     "excl": 71.88,
     "units": 30,
     "special": 89,
-    "price": 58665
+    "price": 58665,
+    "plan": "plans/55fc05564abd-p19.webp"
    },
    {
     "type": "72A",
@@ -20489,7 +20426,7 @@
     "units": 10,
     "special": 32,
     "price": 69218,
-    "plan": "plans/55fc05564abd-p10.webp"
+    "plan": "plans/55fc05564abd-p27.webp"
    }
   ],
   "priceMin": 50089,
@@ -20546,32 +20483,61 @@
    {
     "label": "토지이용계획도",
     "name": "병점복합주복1_토지이용계획도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69555464"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69555464",
+    "thumb": "plans/pic-b77b7df1efae1bs.webp"
    },
    {
     "label": "단지배치도",
     "name": "병점복합주복1_단치배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69555466"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69555466",
+    "thumb": "plans/pic-5df5dac2f77170s.webp"
    },
    {
     "label": "지역위치도",
     "name": "병점복합주복1_지역조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69555470"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69555470",
+    "thumb": "plans/pic-f5c43da22f2594s.webp"
    },
    {
     "label": "단지조감도",
     "name": "병점복합주복1_단지조감도.JPG",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69560121"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69560121",
+    "thumb": "plans/pic-a5fbe0d9598832s.webp"
    }
   ],
+  "geo": {
+   "lat": 37.20721,
+   "lng": 127.04199,
+   "precision": "주소"
+  },
   "plans": [
    {
-    "url": "plans/55fc05564abd-p7.webp",
+    "url": "plans/55fc05564abd-p11.webp",
+    "types": [
+     "61A"
+    ],
+    "src": "팸플릿",
+    "page": 11,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69618618",
+    "label": "61A"
+   },
+   {
+    "url": "plans/55fc05564abd-p13.webp",
+    "types": [
+     "63A"
+    ],
+    "src": "팸플릿",
+    "page": 13,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69618618",
+    "label": "63A"
+   },
+   {
+    "url": "plans/55fc05564abd-p15.webp",
     "types": [
      "65A"
     ],
     "src": "팸플릿",
-    "page": 7,
+    "page": 15,
     "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69618618",
     "label": "65A"
    },
@@ -20586,6 +20552,16 @@
     "label": "66A"
    },
    {
+    "url": "plans/55fc05564abd-p19.webp",
+    "types": [
+     "71A"
+    ],
+    "src": "팸플릿",
+    "page": 19,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69618618",
+    "label": "71A"
+   },
+   {
     "url": "plans/55fc05564abd-p21.webp",
     "types": [
      "72A"
@@ -20593,7 +20569,7 @@
     "src": "팸플릿",
     "page": 21,
     "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69618618",
-    "label": "72A·28"
+    "label": "72A"
    },
    {
     "url": "plans/55fc05564abd-p23.webp",
@@ -20616,16 +20592,6 @@
     "label": "73A"
    },
    {
-    "url": "plans/55fc05564abd-p10.webp",
-    "types": [
-     "84A"
-    ],
-    "src": "팸플릿",
-    "page": 10,
-    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69618618",
-    "label": "84A"
-   },
-   {
     "url": "plans/55fc05564abd-p27.webp",
     "types": [
      "84A"
@@ -20635,12 +20601,7 @@
     "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69618618",
     "label": "84A"
    }
-  ],
-  "geo": {
-   "lat": 37.20721,
-   "lng": 127.04199,
-   "precision": "주소"
-  }
+  ]
  },
  {
   "id": "sh:rent:313843",
@@ -20749,14 +20710,6 @@
   ],
   "images": [
    {
-    "label": "세대평면도(39)",
-    "name": "세대평면도(39)",
-    "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2021019&rcritNmtm=2&atchFileSn=1798176&atchFlag=main&v=20261124162158",
-    "types": [
-     "39(대학생·청년·신혼부부·한부모가족)"
-    ]
-   },
-   {
     "label": "조감도",
     "name": "조감도",
     "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2021019&rcritNmtm=2&atchFileSn=1798083&atchFlag=main&v=20261124150944"
@@ -20778,12 +20731,7 @@
     "src": "GH 공고",
     "label": "세대평면도(39)"
    }
-  ],
-  "geo": {
-   "lat": 37.39769,
-   "lng": 126.92257,
-   "precision": "동"
-  }
+  ]
  },
  {
   "id": "ah:apt:2026000591:2026000591",
@@ -21862,25 +21810,34 @@
    {
     "label": "단지조감도",
     "name": "단지조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69430242"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69430242",
+    "thumb": "plans/pic-000068680fa900s.webp"
    },
    {
     "label": "지역위치도",
     "name": "지역조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69430244"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69430244",
+    "thumb": "plans/pic-a07767dce7f0d1s.webp"
    },
    {
     "label": "토지이용계획도",
     "name": "토지이용계획도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69430245"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69430245",
+    "thumb": "plans/pic-17ceeaa9bde11as.webp"
    },
    {
     "label": "단지배치도",
     "name": "단지배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69430246"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69430246",
+    "thumb": "plans/pic-cd70f306b0b71es.webp"
    }
   ],
   "firstSeen": "2026-11-17",
+  "geo": {
+   "lat": 37.73877,
+   "lng": 126.76547,
+   "precision": "동"
+  },
   "plans": [
    {
     "url": "plans/5b69c79cb55e-p12.webp",
@@ -21930,12 +21887,7 @@
     "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69430296",
     "label": "84C"
    }
-  ],
-  "geo": {
-   "lat": 37.73877,
-   "lng": 126.76547,
-   "precision": "동"
-  }
+  ]
  },
  {
   "id": "lh:0000061210",
@@ -22007,7 +21959,7 @@
   "name": "의정부우정 A-1블록 공공분양주택 잔여세대 추가입주자모집공고(순번추첨 동호지정)",
   "address": "경기도 의정부시 녹양동 일원 의정부우정 공공주택지구 A-1블록",
   "gu": "의정부시",
-  "units": 538,
+  "units": 433,
   "dates": {
    "notice": "2026-11-13",
    "end": "2026-12-10",
@@ -22024,7 +21976,14 @@
     "area": 84.1905,
     "excl": 59.34,
     "units": 433,
-    "price": 38678
+    "price": 38678,
+    "plan": "plans/47f08af2995d-p10.webp",
+    "covers": [
+     "59A1",
+     "59A2",
+     "59B1",
+     "59B2"
+    ]
    }
   ],
   "priceMin": 38678,
@@ -22065,27 +22024,32 @@
    {
     "label": "단지조감도",
     "name": "의정부우정A-1블록_단지조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69418497"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69418497",
+    "thumb": "plans/pic-cce10ba7f17544s.webp"
    },
    {
     "label": "동호배치도",
     "name": "의정부우정A-1블록_동호배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69418498"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69418498",
+    "thumb": "plans/pic-7938993f4f0ac0s.webp"
    },
    {
     "label": "토지이용계획도",
     "name": "의정부우정A-1블록_토지이용계획도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69418499"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69418499",
+    "thumb": "plans/pic-bfea51c5b5d83as.webp"
    },
    {
     "label": "지역위치도",
     "name": "의정부우정A-1블록_지역위치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69418500"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69418500",
+    "thumb": "plans/pic-9a263b0669cc85s.webp"
    },
    {
     "label": "단지배치도",
     "name": "의정부우정A-1블록_단지배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69418501"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69418501",
+    "thumb": "plans/pic-98340e3b3b0d66s.webp"
    }
   ],
   "firstSeen": "2026-11-14",
@@ -22093,7 +22057,51 @@
    "lat": 37.76328,
    "lng": 127.03418,
    "precision": "동"
-  }
+  },
+  "plans": [
+   {
+    "url": "plans/47f08af2995d-p10.webp",
+    "types": [
+     "59O"
+    ],
+    "src": "팸플릿",
+    "page": 10,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69429458",
+    "label": "59A1"
+   },
+   {
+    "url": "plans/47f08af2995d-p11.webp",
+    "types": [
+     "59O"
+    ],
+    "src": "팸플릿",
+    "page": 11,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69429458",
+    "label": "59A2"
+   },
+   {
+    "url": "plans/47f08af2995d-p13.webp",
+    "types": [
+     "59O"
+    ],
+    "src": "팸플릿",
+    "page": 13,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69429458",
+    "label": "59B1"
+   },
+   {
+    "url": "plans/47f08af2995d-p14.webp",
+    "types": [
+     "59O"
+    ],
+    "src": "팸플릿",
+    "page": 14,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69429458",
+    "label": "59B2"
+   }
+  ],
+  "unitsAll": 538,
+  "unitsBasis": "모집"
  },
  {
   "id": "gh:rent:850",
@@ -22163,38 +22171,6 @@
   "unitsBasis": "모집",
   "images": [
    {
-    "label": "32B 평면도",
-    "name": "32B 평면도",
-    "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2011001&rcritNmtm=8&atchFileSn=1297511&atchFlag=main&v=20241122094909",
-    "types": [
-     "32B"
-    ]
-   },
-   {
-    "label": "34A 평면도",
-    "name": "34A 평면도",
-    "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2011001&rcritNmtm=8&atchFileSn=1297512&atchFlag=main&v=20241122095704",
-    "types": [
-     "34A"
-    ]
-   },
-   {
-    "label": "41A 평면도",
-    "name": "41A 평면도",
-    "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2011001&rcritNmtm=8&atchFileSn=1297513&atchFlag=main&v=20241122095713",
-    "types": [
-     "41A"
-    ]
-   },
-   {
-    "label": "51A 평면도",
-    "name": "51A 평면도",
-    "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2011001&rcritNmtm=8&atchFileSn=1297514&atchFlag=main&v=20241122095721",
-    "types": [
-     "51A"
-    ]
-   },
-   {
     "label": "조감도",
     "name": "조감도",
     "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2011001&rcritNmtm=8&atchFileSn=1297591&atchFlag=main&v=20241122130904"
@@ -22245,12 +22221,7 @@
     "src": "GH 공고",
     "label": "51A 평면도"
    }
-  ],
-  "geo": {
-   "lat": 37.61226,
-   "lng": 127.15983,
-   "precision": "동"
-  }
+  ]
  },
  {
   "id": "ah:apt:2026000560:2026000560",
@@ -22809,12 +22780,7 @@
   ],
   "unitsBasis": "모집",
   "area": "39.58~59.99㎡",
-  "firstSeen": "2026-11-10",
-  "geo": {
-   "lat": 36.9915,
-   "lng": 127.17214,
-   "precision": "동"
-  }
+  "firstSeen": "2026-11-10"
  },
  {
   "id": "gh:rent:845",
@@ -22865,30 +22831,6 @@
   ],
   "unitsBasis": "모집",
   "images": [
-   {
-    "label": "평면도(참고 이미지 49A)",
-    "name": "평면도(참고 이미지 49A)",
-    "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2009104&rcritNmtm=9&atchFileSn=1213377&atchFlag=main&v=20220513142504",
-    "types": [
-     "49형"
-    ]
-   },
-   {
-    "label": "평면도(참고 이미지 49B)",
-    "name": "평면도(참고 이미지 49B)",
-    "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2009104&rcritNmtm=9&atchFileSn=1213378&atchFlag=main&v=20220513142450",
-    "types": [
-     "49형"
-    ]
-   },
-   {
-    "label": "평면도(참고 이미지 49C)",
-    "name": "평면도(참고 이미지 49C)",
-    "url": "https://apply-cdn.gh.or.kr/sb/sr/sr7150/selectAtchImage.do?bizCd=2009104&rcritNmtm=9&atchFileSn=1213379&atchFlag=main&v=20220513142437",
-    "types": [
-     "49형"
-    ]
-   },
    {
     "label": "배치도",
     "name": "배치도",
@@ -22942,12 +22884,7 @@
     "src": "GH 공고",
     "label": "평면도(참고 이미지 49C)"
    }
-  ],
-  "geo": {
-   "lat": 37.73292,
-   "lng": 127.08331,
-   "precision": "동"
-  }
+  ]
  },
  {
   "id": "ah:apt:2026820015:2026820015",
@@ -22959,7 +22896,7 @@
   "address": "경기도 시흥시 거모지구 내 A-6블록",
   "region": "경기",
   "gu": "시흥시",
-  "units": 480,
+  "units": 356,
   "dates": {
    "notice": "2026-11-06",
    "start": "2026-11-16",
@@ -23076,24 +23013,33 @@
    {
     "label": "단지배치도",
     "name": "시흥거모A-6BL_단지배치도V2.png",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69295717"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69295717",
+    "thumb": "plans/pic-9aba7239316260s.webp"
    },
    {
     "label": "지역위치도",
     "name": "시흥거모A-6BL_지역도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69295729"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69295729",
+    "thumb": "plans/pic-0702e410588eb3s.webp"
    },
    {
     "label": "단지조감도",
     "name": "시흥거모A-6BL_조감도V2.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69295790"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69295790",
+    "thumb": "plans/pic-c4ddc22259530cs.webp"
    },
    {
     "label": "토지이용계획도",
     "name": "시흥거모A-6BL_토지이용계획도(수정).jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69951113"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69951113",
+    "thumb": "plans/pic-0047eb1c7fa82ds.webp"
    }
   ],
+  "geo": {
+   "lat": 37.37989,
+   "lng": 126.80323,
+   "precision": "구"
+  },
   "plans": [
    {
     "url": "plans/d56e1334bab3-p5a.webp",
@@ -23136,11 +23082,8 @@
     "label": "59C"
    }
   ],
-  "geo": {
-   "lat": 37.37989,
-   "lng": 126.80323,
-   "precision": "구"
-  }
+  "unitsAll": 480,
+  "unitsBasis": "모집"
  },
  {
   "id": "lh:0000061200",
@@ -23152,7 +23095,7 @@
   "name": "고양지축 B-1블록 공공분양주택 잔여세대 추가입주자모집공고",
   "address": "경기도 고양시 덕양구 지축동 875",
   "gu": "고양시",
-  "units": 612,
+  "units": 3,
   "dates": {
    "notice": "2026-11-03",
    "end": "2026-11-13",
@@ -23219,30 +23162,40 @@
    {
     "label": "토지이용계획도",
     "name": "210928_고양지축B-1블록_토지이용계획도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69254833"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69254833",
+    "thumb": "plans/pic-a45637a76dec4ds.webp"
    },
    {
     "label": "단지조감도",
     "name": "210928_고양지축B-1블록_단지조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69254834"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69254834",
+    "thumb": "plans/pic-7dcc8a11980ec8s.webp"
    },
    {
     "label": "지역위치도",
     "name": "210928_고양지축B-1블록_지역도(2).jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69254835"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69254835",
+    "thumb": "plans/pic-b7886457a966f2s.webp"
    },
    {
     "label": "단지배치도",
     "name": "210928_고양지축B-1블록_단지배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69254836"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69254836",
+    "thumb": "plans/pic-0974684479f42ds.webp"
    },
    {
     "label": "동호배치도",
     "name": "210928_고양지축B-1블록_동호배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69254838"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69254838",
+    "thumb": "plans/pic-cb3d81eb8ea366s.webp"
    }
   ],
   "firstSeen": "2026-11-04",
+  "geo": {
+   "lat": 37.6545,
+   "lng": 126.92421,
+   "precision": "동"
+  },
   "plans": [
    {
     "url": "plans/e266b980a9f4-p14.webp",
@@ -23265,11 +23218,8 @@
     "label": "84A"
    }
   ],
-  "geo": {
-   "lat": 37.6545,
-   "lng": 126.92421,
-   "precision": "동"
-  }
+  "unitsAll": 612,
+  "unitsBasis": "모집"
  },
  {
   "id": "lh:0000061199",
@@ -23281,7 +23231,7 @@
   "name": "고양장항 A-2, A-4, A-5블록 신혼희망타운(공공분양) 잔여세대 추가입주자모집공고",
   "address": "경기도 고양시 일산동구 장항동 장항동 일원 고양장항 공공주택지구내 A-4블록",
   "gu": "고양시",
-  "units": 1566,
+  "units": 8,
   "dates": {
    "notice": "2026-11-03",
    "end": "2026-11-13",
@@ -23315,7 +23265,7 @@
     "excl": 46.7,
     "units": 1,
     "price": 34254,
-    "plan": "plans/17c612503049-p8.webp"
+    "plan": "plans/17c612503049-p10.webp"
    },
    {
     "type": "55A",
@@ -23351,20 +23301,20 @@
    {
     "name": "고양장항 A-4",
     "address": "경기도 고양시 일산동구 장항동 장항동 일원 고양장항 공공주택지구내 A-4블록",
-    "units": 1566,
-    "gu": "고양시"
+    "gu": "고양시",
+    "unitsAll": 1566
    },
    {
     "name": "고양장항 A-5",
     "address": "경기도 고양시 일산동구 장항동 장항동 일원 고양장항 공공주택지구내 A-5블록",
-    "units": 759,
-    "gu": "고양시"
+    "gu": "고양시",
+    "unitsAll": 759
    },
    {
     "name": "고양장항 A-2",
     "address": "경기도 고양시 일산동구 장항동 일원 고양장항지구 내 A-2블록",
-    "units": 650,
-    "gu": "고양시"
+    "gu": "고양시",
+    "unitsAll": 650
    }
   ],
   "area": "56.82㎡",
@@ -23398,65 +23348,82 @@
    {
     "label": "단지조감도",
     "name": "고양장항_A4_단지조감도_저용량.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69236600"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69236600",
+    "thumb": "plans/pic-3b96edf6da023fs.webp"
    },
    {
     "label": "지역위치도",
     "name": "고양장항_지구조감도_저용량.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69236602"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69236602",
+    "thumb": "plans/pic-6126e556a5e145s.webp"
    },
    {
     "label": "토지이용계획도",
     "name": "(게시)고양장항토지이용계획도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69236604"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69236604",
+    "thumb": "plans/pic-2400c4f6e08908s.webp"
    },
    {
     "label": "단지배치도",
     "name": "고양장항_A4_단지배치도_저용량.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69236605"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69236605",
+    "thumb": "plans/pic-06b3c28b77433cs.webp"
    },
    {
     "label": "단지조감도",
     "name": "고양장항_A5_단지조감도_저용량.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69236606"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69236606",
+    "thumb": "plans/pic-3b2e7ae4adb761s.webp"
    },
    {
     "label": "지역위치도",
     "name": "고양장항_지구조감도_저용량.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69236607"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69236607",
+    "thumb": "plans/pic-c2a70aa7f8b821s.webp"
    },
    {
     "label": "단지배치도",
     "name": "고양장항_A5_단지배치도_저용량.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69236608"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69236608",
+    "thumb": "plans/pic-96bf06927b3b2as.webp"
    },
    {
     "label": "토지이용계획도",
     "name": "(게시)고양장항토지이용계획도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69236611"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69236611",
+    "thumb": "plans/pic-232fc9ca36451fs.webp"
    },
    {
     "label": "단지조감도",
     "name": "단지조감도.png",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69236595"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69236595",
+    "thumb": "plans/pic-7031b76220efces.webp"
    },
    {
     "label": "단지배치도",
     "name": "단지배치도.png",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69236596"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69236596",
+    "thumb": "plans/pic-1c4ea3924a9a7as.webp"
    },
    {
     "label": "지역위치도",
     "name": "지역위치도.png",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69236598"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69236598",
+    "thumb": "plans/pic-ec86b22db6f15cs.webp"
    },
    {
     "label": "토지이용계획도",
     "name": "(게시)고양장항토지이용계획도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69236599"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69236599",
+    "thumb": "plans/pic-274eb34098165cs.webp"
    }
   ],
   "firstSeen": "2026-11-04",
+  "geo": {
+   "lat": 37.6495,
+   "lng": 126.76539,
+   "precision": "동"
+  },
   "plans": [
    {
     "url": "plans/5bdb91a1ddbd-p11.webp",
@@ -23477,16 +23444,6 @@
     "page": 19,
     "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69272344",
     "label": "56A"
-   },
-   {
-    "url": "plans/17c612503049-p8.webp",
-    "types": [
-     "46A"
-    ],
-    "src": "팸플릿",
-    "page": 8,
-    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69272340",
-    "label": "46A"
    },
    {
     "url": "plans/17c612503049-p10.webp",
@@ -23519,11 +23476,8 @@
     "label": "55B"
    }
   ],
-  "geo": {
-   "lat": 37.6495,
-   "lng": 126.76539,
-   "precision": "동"
-  }
+  "unitsAll": 1566,
+  "unitsBasis": "모집"
  },
  {
   "id": "ah:apt:2026820014:2026820014",
@@ -23557,7 +23511,12 @@
     "excl": 46.0,
     "units": 0,
     "special": 18,
-    "price": 35276
+    "price": 35276,
+    "plan": "plans/65472e5d092e-p9.webp",
+    "covers": [
+     "46A1",
+     "46A2"
+    ]
    },
    {
     "type": "55O",
@@ -23565,7 +23524,17 @@
     "excl": 55.0,
     "units": 0,
     "special": 14,
-    "price": 41908
+    "price": 41908,
+    "plan": "plans/65472e5d092e-p11.webp",
+    "covers": [
+     "55A1",
+     "55A2",
+     "55B1",
+     "55B2",
+     "55C1",
+     "55C2",
+     "55D"
+    ]
    }
   ],
   "priceMin": 35276,
@@ -23632,34 +23601,91 @@
    {
     "label": "토지이용계획도",
     "name": "남양주왕숙A-2블록토지이용계획도2.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69120982"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69120982",
+    "thumb": "plans/pic-44c5135b4f3a47s.webp"
    },
    {
     "label": "지역위치도",
     "name": "남양주왕숙A-2블록지역조감도2.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69120983"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69120983",
+    "thumb": "plans/pic-53f681bde2a741s.webp"
    },
    {
     "label": "단지조감도",
     "name": "남양주왕숙A-2블록단지조감도2.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69120984"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69120984",
+    "thumb": "plans/pic-a2f4151496edf0s.webp"
    },
    {
     "label": "단지배치도",
     "name": "남양주왕숙A-2블록단지배치도2.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69120985"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69120985",
+    "thumb": "plans/pic-7c6a7dd7718ea1s.webp"
    },
    {
     "label": "동호배치도",
     "name": "남양주왕숙A-2블록동호배치도2.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69120986"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69120986",
+    "thumb": "plans/pic-a7c36ebb69f952s.webp"
    }
   ],
   "geo": {
    "lat": 37.72284,
    "lng": 127.19764,
    "precision": "주소"
-  }
+  },
+  "plans": [
+   {
+    "url": "plans/65472e5d092e-p9.webp",
+    "types": [
+     "46O"
+    ],
+    "src": "팸플릿",
+    "page": 9,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69269212",
+    "label": "46A1·46A2"
+   },
+   {
+    "url": "plans/65472e5d092e-p11.webp",
+    "types": [
+     "55O"
+    ],
+    "src": "팸플릿",
+    "page": 11,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69269212",
+    "label": "55A1·55A2"
+   },
+   {
+    "url": "plans/65472e5d092e-p13.webp",
+    "types": [
+     "55O"
+    ],
+    "src": "팸플릿",
+    "page": 13,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69269212",
+    "label": "55B1·55B2"
+   },
+   {
+    "url": "plans/65472e5d092e-p15.webp",
+    "types": [
+     "55O"
+    ],
+    "src": "팸플릿",
+    "page": 15,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69269212",
+    "label": "55C1·55C2"
+   },
+   {
+    "url": "plans/65472e5d092e-p17.webp",
+    "types": [
+     "55O"
+    ],
+    "src": "팸플릿",
+    "page": 17,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69269212",
+    "label": "55D"
+   }
+  ]
  },
  {
   "id": "lh:0000061197",
@@ -23671,7 +23697,7 @@
   "name": "인천가정2 A-2블록 신혼희망타운(공공분양) 잔여세대 추가 입주자모집공고",
   "address": "인천광역시 서해구 가정동 인천가정2지구 A-2블록 일원",
   "gu": "서해구",
-  "units": 801,
+  "units": 9,
   "dates": {
    "notice": "2026-10-30",
    "end": "2026-11-09",
@@ -23688,7 +23714,14 @@
     "area": 80.0167,
     "excl": 55.95,
     "units": 9,
-    "price": 37441
+    "price": 37441,
+    "plan": "plans/615a9df76abc-p12.webp",
+    "covers": [
+     "55A",
+     "55AL",
+     "55B",
+     "55C"
+    ]
    }
   ],
   "priceMin": 37441,
@@ -23739,22 +23772,26 @@
    {
     "label": "단지배치도",
     "name": "인천가정2A-2_단지배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69215172"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69215172",
+    "thumb": "plans/pic-854c1eb4b0af32s.webp"
    },
    {
     "label": "단지조감도",
     "name": "인천가정2A-2_단지조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69215173"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69215173",
+    "thumb": "plans/pic-6fe0574be03755s.webp"
    },
    {
     "label": "지역위치도",
     "name": "인천가정2A-2_교통망도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69215174"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69215174",
+    "thumb": "plans/pic-e22339ec51ccf1s.webp"
    },
    {
     "label": "토지이용계획도",
     "name": "인천가정2A-2_토지이용계획도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69215175"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69215175",
+    "thumb": "plans/pic-e698fb4a41228bs.webp"
    }
   ],
   "firstSeen": "2026-10-31",
@@ -23762,7 +23799,41 @@
    "lat": 37.52654,
    "lng": 126.67407,
    "precision": "동"
-  }
+  },
+  "plans": [
+   {
+    "url": "plans/615a9df76abc-p12.webp",
+    "types": [
+     "55O"
+    ],
+    "src": "팸플릿",
+    "page": 12,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69215079",
+    "label": "55A·55AL"
+   },
+   {
+    "url": "plans/615a9df76abc-p14.webp",
+    "types": [
+     "55O"
+    ],
+    "src": "팸플릿",
+    "page": 14,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69215079",
+    "label": "55B"
+   },
+   {
+    "url": "plans/615a9df76abc-p16.webp",
+    "types": [
+     "55O"
+    ],
+    "src": "팸플릿",
+    "page": 16,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69215079",
+    "label": "55C"
+   }
+  ],
+  "unitsAll": 801,
+  "unitsBasis": "모집"
  },
  {
   "id": "ah:apt:2026820013:2026820013",
@@ -23774,7 +23845,7 @@
   "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 A-6블록",
   "region": "경기",
   "gu": "안산시",
-  "units": 251,
+  "units": 220,
   "dates": {
    "notice": "2026-10-30",
    "start": "2026-11-16",
@@ -23797,7 +23868,7 @@
     "units": 0,
     "special": 200,
     "price": 46658,
-    "plan": "plans/fa67cc0e2b79-p7.webp"
+    "plan": "plans/fa67cc0e2b79-p9.webp"
    },
    {
     "type": "55B",
@@ -23805,7 +23876,8 @@
     "excl": 55.0,
     "units": 0,
     "special": 20,
-    "price": 45692
+    "price": 45692,
+    "plan": "plans/fa67cc0e2b79-p11.webp"
    }
   ],
   "priceMin": 45692,
@@ -23872,41 +23944,57 @@
    {
     "label": "토지이용계획도",
     "name": "안산신길A-6토지이용계획도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69173611"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69173611",
+    "thumb": "plans/pic-c134203b816fc9s.webp"
    },
    {
     "label": "단지배치도",
     "name": "안산신길A-6단지배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69173613"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69173613",
+    "thumb": "plans/pic-0cca632fec1991s.webp"
    },
    {
     "label": "지역위치도",
     "name": "안산신길A-6지역조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69173615"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69173615",
+    "thumb": "plans/pic-4d6f6dfdb62204s.webp"
    },
    {
     "label": "단지조감도",
     "name": "안산신길A-6조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69173647"
-   }
-  ],
-  "plans": [
-   {
-    "url": "plans/fa67cc0e2b79-p7.webp",
-    "types": [
-     "55A"
-    ],
-    "src": "팸플릿",
-    "page": 7,
-    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69219098",
-    "label": "55A"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69173647",
+    "thumb": "plans/pic-d2a8ba3fc3c3d2s.webp"
    }
   ],
   "geo": {
    "lat": 37.33352,
    "lng": 126.77378,
    "precision": "동"
-  }
+  },
+  "plans": [
+   {
+    "url": "plans/fa67cc0e2b79-p9.webp",
+    "types": [
+     "55A"
+    ],
+    "src": "팸플릿",
+    "page": 9,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69219098",
+    "label": "55A"
+   },
+   {
+    "url": "plans/fa67cc0e2b79-p11.webp",
+    "types": [
+     "55B"
+    ],
+    "src": "팸플릿",
+    "page": 11,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69219098",
+    "label": "55B"
+   }
+  ],
+  "unitsAll": 251,
+  "unitsBasis": "모집"
  },
  {
   "id": "ah:apt:2026000533:2026000533",
@@ -23918,7 +24006,7 @@
   "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 B-1블록",
   "region": "경기",
   "gu": "안산시",
-  "units": 387,
+  "units": 124,
   "dates": {
    "notice": "2026-10-30",
    "start": "2026-11-09",
@@ -23940,7 +24028,8 @@
     "excl": 74.94,
     "units": 6,
     "special": 22,
-    "price": 51190
+    "price": 51190,
+    "plan": "plans/9c50d062d45d-p12.webp"
    },
    {
     "type": "84A",
@@ -23957,7 +24046,8 @@
     "excl": 84.98,
     "units": 9,
     "special": 25,
-    "price": 58646
+    "price": 58646,
+    "plan": "plans/9c50d062d45d-p16.webp"
    },
    {
     "type": "84D",
@@ -23975,7 +24065,7 @@
     "units": 1,
     "special": 0,
     "price": 60116,
-    "plan": "plans/9c50d062d45d-p10.webp"
+    "plan": "plans/9c50d062d45d-p20.webp"
    },
    {
     "type": "84H",
@@ -23992,7 +24082,8 @@
     "excl": 84.54,
     "units": 1,
     "special": 0,
-    "price": 60123
+    "price": 60123,
+    "plan": "plans/9c50d062d45d-p24.webp"
    },
    {
     "type": "84J",
@@ -24000,7 +24091,8 @@
     "excl": 84.98,
     "units": 1,
     "special": 5,
-    "price": 60969
+    "price": 60969,
+    "plan": "plans/9c50d062d45d-p26.webp"
    }
   ],
   "priceMin": 51190,
@@ -24059,25 +24151,44 @@
    {
     "label": "토지이용계획도",
     "name": "신길B1_토지이용계획도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69296052"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69296052",
+    "thumb": "plans/pic-b2790f14f42064s.webp"
    },
    {
     "label": "단지배치도",
     "name": "신길B1_단지배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69296053"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69296053",
+    "thumb": "plans/pic-d275e7de8f46fcs.webp"
    },
    {
     "label": "지역위치도",
     "name": "신길B1_지역조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69296054"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69296054",
+    "thumb": "plans/pic-7f8c60e36a2056s.webp"
    },
    {
     "label": "단지조감도",
     "name": "신길B1_조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid=69296055"
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69296055",
+    "thumb": "plans/pic-b436d1ce68feaas.webp"
    }
   ],
+  "geo": {
+   "lat": 37.33352,
+   "lng": 126.77378,
+   "precision": "동"
+  },
   "plans": [
+   {
+    "url": "plans/9c50d062d45d-p12.webp",
+    "types": [
+     "74A"
+    ],
+    "src": "팸플릿",
+    "page": 12,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69296333",
+    "label": "74A"
+   },
    {
     "url": "plans/9c50d062d45d-p14.webp",
     "types": [
@@ -24089,6 +24200,16 @@
     "label": "84A"
    },
    {
+    "url": "plans/9c50d062d45d-p16.webp",
+    "types": [
+     "84B"
+    ],
+    "src": "팸플릿",
+    "page": 16,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69296333",
+    "label": "84B"
+   },
+   {
     "url": "plans/9c50d062d45d-p18.webp",
     "types": [
      "84D"
@@ -24097,16 +24218,6 @@
     "page": 18,
     "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69296333",
     "label": "84D"
-   },
-   {
-    "url": "plans/9c50d062d45d-p10.webp",
-    "types": [
-     "84G"
-    ],
-    "src": "팸플릿",
-    "page": 10,
-    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69296333",
-    "label": "84G"
    },
    {
     "url": "plans/9c50d062d45d-p20.webp",
@@ -24127,13 +24238,30 @@
     "page": 22,
     "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69296333",
     "label": "84H"
+   },
+   {
+    "url": "plans/9c50d062d45d-p24.webp",
+    "types": [
+     "84I"
+    ],
+    "src": "팸플릿",
+    "page": 24,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69296333",
+    "label": "84I"
+   },
+   {
+    "url": "plans/9c50d062d45d-p26.webp",
+    "types": [
+     "84J"
+    ],
+    "src": "팸플릿",
+    "page": 26,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69296333",
+    "label": "84J"
    }
   ],
-  "geo": {
-   "lat": 37.33352,
-   "lng": 126.77378,
-   "precision": "동"
-  }
+  "unitsAll": 387,
+  "unitsBasis": "모집"
  },
  {
   "id": "ah:apt:2026000528:2026000528",
@@ -24259,11 +24387,6 @@
     "types": [
      "84C"
     ],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/complex-info/site-plan1.jpg",
-    "types": [],
     "src": "분양 홈페이지"
    }
   ]
@@ -24416,11 +24539,6 @@
      "59D"
     ],
     "src": "분양 홈페이지"
-   },
-   {
-    "url": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/complex-info/site-plan1.jpg",
-    "types": [],
-    "src": "분양 홈페이지"
    }
   ]
  },
@@ -24548,7 +24666,7 @@
   "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구 내 S-1블록",
   "region": "경기",
   "gu": "시흥시",
-  "units": 300,
+  "units": 105,
   "dates": {
    "notice": "2026-10-23",
    "start": "2026-11-02",
@@ -24608,7 +24726,9 @@
    "lat": 37.3553,
    "lng": 126.77519,
    "precision": "주소"
-  }
+  },
+  "unitsAll": 300,
+  "unitsBasis": "모집"
  },
  {
   "id": "ih:rent:4469",
@@ -24740,7 +24860,7 @@
   "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
   "region": "서울",
   "gu": "강동구",
-  "units": 1305,
+  "units": 713,
   "dates": {
    "notice": "2026-10-16",
    "start": "2026-10-26",
@@ -24986,6 +25106,11 @@
     "url": "https://www.i-sh.co.kr/app/lay2/program/S1T294C296/www/brd/m_244/view.do?multi_itm_seq=1&seq=312005"
    }
   ],
+  "geo": {
+   "lat": 37.56723,
+   "lng": 127.1713,
+   "precision": "동"
+  },
   "plans": [
    {
     "url": "plans/9ff0c5be8098-p15.webp",
@@ -25238,11 +25363,8 @@
     "label": "59I"
    }
   ],
-  "geo": {
-   "lat": 37.56723,
-   "lng": 127.1713,
-   "precision": "동"
-  }
+  "unitsAll": 1305,
+  "unitsBasis": "모집"
  },
  {
   "id": "sh:rent:310653",
@@ -25376,7 +25498,7 @@
   "address": "인천광역시 계양구 귤현동, 동양동, 박촌동, 병방동, 상야동, 경기도 부천시 대장동, 서울특별시 강서구 오곡동 일원 인천계양 테크노밸리 공공주택지구 내 A17블록",
   "region": "인천",
   "gu": "계양구",
-  "units": 309,
+  "units": 176,
   "dates": {
    "notice": "2026-09-30",
    "start": "2026-10-19",
@@ -25436,7 +25558,9 @@
    "lat": 37.56683,
    "lng": 126.74383,
    "precision": "주소"
-  }
+  },
+  "unitsAll": 309,
+  "unitsBasis": "모집"
  },
  {
   "id": "sh:rent:310673",
@@ -25532,9 +25656,9 @@
   ],
   "firstSeen": "2026-10-11",
   "geo": {
-   "lat": 37.65347,
-   "lng": 127.02715,
-   "precision": "주소"
+   "lat": 37.6688,
+   "lng": 127.0471,
+   "precision": "구"
   }
  },
  {
@@ -25646,20 +25770,12 @@
    {
     "name": "은평구 통일로 943",
     "address": "서울특별시 은평구 통일로 943",
-    "gu": "은평구",
-    "geo": [
-     37.62466,
-     126.91989
-    ]
+    "gu": "은평구"
    },
    {
     "name": "노원구 화랑로51가길 3",
     "address": "서울특별시 노원구 화랑로51가길 3",
-    "gu": "노원구",
-    "geo": [
-     37.62455,
-     127.08965
-    ]
+    "gu": "노원구"
    }
   ],
   "gus": [
@@ -26873,41 +26989,25 @@
     "name": "두산위브더프레스티지",
     "gu": "구로구",
     "address": "서울특별시 구로구 남부순환로97길 26-2",
-    "units": 9,
-    "geo": [
-     37.49403,
-     126.85846
-    ]
+    "units": 9
    },
    {
     "name": "이문3 복합공공청사",
     "gu": "동대문구",
     "address": "서울특별시 동대문구 휘경로5길 10-3",
-    "units": 2,
-    "geo": [
-     37.5961,
-     127.06316
-    ]
+    "units": 2
    },
    {
     "name": "디에이치방배",
     "gu": "서초구",
     "address": "서울특별시 서초구 서초대로 50",
-    "units": 133,
-    "geo": [
-     37.48545,
-     126.98631
-    ]
+    "units": 133
    },
    {
     "name": "오티에르반포",
     "gu": "서초구",
     "address": "서울특별시 서초구 신반포로 267",
-    "units": 20,
-    "geo": [
-     37.50846,
-     127.01243
-    ]
+    "units": 20
    },
    {
     "name": "성동자이리버뷰",
@@ -27280,11 +27380,7 @@
     "name": "래미안대치팰리스",
     "gu": "강남구",
     "address": "서울특별시 강남구 삼성로51길 37",
-    "units": 4,
-    "geo": [
-     37.49403,
-     127.05849
-    ]
+    "units": 4
    },
    {
     "name": "청담자이",
@@ -27339,11 +27435,7 @@
     "name": "그란츠리버파크",
     "gu": "강동구",
     "address": "서울특별시 강동구 천호대로 1050",
-    "units": 13,
-    "geo": [
-     37.53803,
-     127.12511
-    ]
+    "units": 13
    },
    {
     "name": "더샵강동센트럴시티",
@@ -27458,11 +27550,7 @@
     "name": "힐스테이트장승배기역",
     "gu": "동작구",
     "address": "서울특별시 동작구 상도로 195",
-    "units": 33,
-    "geo": [
-     37.50071,
-     126.9323
-    ]
+    "units": 33
    },
    {
     "name": "래미안신반포팰리스",
@@ -29928,7 +30016,7 @@
   "address": "인천광역시 계양구 귤현동, 동양동, 박촌동, 병방동, 상야동 및 경기도 부천시 대장동, 서울특별시 강서구 오곡동 일원 인천계양 테크노밸리 공공주택지구 내 A6블록",
   "region": "인천",
   "gu": "계양구",
-  "units": 663,
+  "units": 251,
   "dates": {
    "notice": "2026-08-31",
    "start": "2026-09-17",
@@ -30068,7 +30156,9 @@
    "lat": 37.56683,
    "lng": 126.74383,
    "precision": "주소"
-  }
+  },
+  "unitsAll": 663,
+  "unitsBasis": "모집"
  },
  {
   "id": "ah:apt:2026000416:2026000416",
@@ -30168,7 +30258,7 @@
   "address": "경기도 의정부시 녹양동 일원 의정부우정 공공주택지구 내 A-2블록",
   "region": "경기",
   "gu": "의정부시",
-  "units": 463,
+  "units": 185,
   "dates": {
    "notice": "2026-08-26",
    "start": "2026-09-07",
@@ -30219,6 +30309,8 @@
    "lat": 37.76328,
    "lng": 127.03418,
    "precision": "동"
-  }
+  },
+  "unitsAll": 463,
+  "unitsBasis": "모집"
  }
 ]
