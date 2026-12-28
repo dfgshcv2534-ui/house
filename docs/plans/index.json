@@ -7277,34 +7277,6 @@
    }
   }
  },
- "https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=GS0401&seq=310258&fileTp=A&fileSeq=1": {
-  "v": 6,
-  "name": "2026년 2차 희망하우징(공공기숙사) 입주자 모집공고(2026_ 9_ 17_).pdf",
-  "checked": "2026-12-28",
-  "pages": [],
-  "made": "20260915153520",
-  "info": {
-   "dates": {
-    "start": "2026-10-01",
-    "end": "2026-10-02"
-   },
-   "homes": [
-    "서울특별시 은평구 통일로 943",
-    "서울특별시 노원구 화랑로51가길 3"
-   ],
-   "rent": {
-    "deposit": 109,
-    "monthly": 96600
-   }
-  }
- },
- "https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=GS0401&seq=310258&fileTp=A&fileSeq=2": {
-  "v": 6,
-  "name": "희망하우징(공공기숙사) 신청 관련 부모 범위 기준.pdf",
-  "checked": "2026-12-28",
-  "pages": [],
-  "made": "20251127141204"
- },
  "https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=GS0401&seq=310041&fileTp=A&fileSeq=1": {
   "v": 6,
   "name": "2026년 재개발임대주택 입주자 모집공고.pdf",
@@ -11967,5 +11939,19 @@
   "checked": "2026-12-28",
   "pages": [],
   "made": "20241223135126"
+ },
+ "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910322&pblancNo=2026910322&atchmnflSeqNo=2048129&atchmnflSn=4": {
+  "v": 6,
+  "name": "모집공고문 보기 (PDF)",
+  "checked": "2026-12-29",
+  "pages": [],
+  "made": "20261224165743"
+ },
+ "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000636&pblancNo=2026000636&atchmnflSeqNo=2062088&atchmnflSn=8": {
+  "v": 6,
+  "name": "모집공고문 보기 (PDF)",
+  "checked": "2026-12-29",
+  "pages": [],
+  "made": "20261228105506"
  }
 }
