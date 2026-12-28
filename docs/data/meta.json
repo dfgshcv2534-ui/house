@@ -1,14 +1,11 @@
 {
- "updatedAt": "2026-12-28T00:47+09:00",
+ "updatedAt": "2026-12-28T09:25+09:00",
  "baseDate": "2026-12-28",
  "sources": {
   "청약홈": {
-   "ok": false,
-   "count": 49,
-   "failedParts": [
-    "remndr",
-    "urbty"
-   ]
+   "ok": true,
+   "count": 65,
+   "failedParts": []
   },
   "SH": {
    "ok": true,
