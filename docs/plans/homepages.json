@@ -1,162 +1,168 @@
 {
  "http://www.gwanggyo-centreville.com": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": [
    {
-    "url": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/space/unit_59a.jpg",
+    "url": "plans/home-7d36333ad43005.webp",
     "types": [
      "59A"
     ],
     "kind": "평면",
     "file": "unit_59a.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/space/unit_59a.jpg"
    },
    {
-    "url": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/space/unit_59b_261102.jpg",
+    "url": "plans/home-71ff116ea4aea2.webp",
     "types": [
      "59B"
     ],
     "kind": "평면",
     "file": "unit_59b_261102.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/space/unit_59b_261102.jpg"
    },
    {
-    "url": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/space/unit_59d.jpg",
+    "url": "plans/home-936b3a33122a62.webp",
     "types": [
      "59D"
     ],
     "kind": "평면",
     "file": "unit_59d.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/space/unit_59d.jpg"
    },
    {
-    "url": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/space/unit_84a.jpg",
+    "url": "plans/home-3308ee4333f278.webp",
     "types": [
      "84A"
     ],
     "kind": "평면",
     "file": "unit_84a.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/space/unit_84a.jpg"
    },
    {
-    "url": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/space/unit_84b.jpg",
+    "url": "plans/home-7102856ea9c526.webp",
     "types": [
      "84B"
     ],
     "kind": "평면",
     "file": "unit_84b.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/space/unit_84b.jpg"
    },
    {
-    "url": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/space/unit_59c.jpg",
+    "url": "plans/home-8436ca4e3f59c9.webp",
     "types": [
      "59C"
     ],
     "kind": "평면",
     "file": "unit_59c.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/space/unit_59c.jpg"
    },
    {
-    "url": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/space/unit_84c.jpg",
+    "url": "plans/home-d12f9b3815bba6.webp",
     "types": [
      "84C"
     ],
     "kind": "평면",
     "file": "unit_84c.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/space/unit_84c.jpg"
    },
    {
-    "url": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/complex-info/site-plan1.jpg",
-    "types": [],
-    "kind": "평면",
-    "file": "site-plan1.jpg",
-    "score": 6,
-    "read": true
-   },
-   {
-    "url": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/main/img_59b.jpg",
+    "url": "plans/home-bcc8fa06d48345.webp",
     "types": [
      "59B"
     ],
     "kind": "평면",
     "file": "img_59b.jpg",
     "near": "59㎡B",
-    "score": 4
+    "score": 4,
+    "from": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/main/img_59b.jpg"
    },
    {
-    "url": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/main/img_84a.jpg",
+    "url": "plans/home-0222861e1bb59b.webp",
     "types": [
      "84A"
     ],
     "kind": "평면",
     "file": "img_84a.jpg",
     "near": "84㎡A",
-    "score": 4
+    "score": 4,
+    "from": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/main/img_84a.jpg"
    },
    {
-    "url": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/main/img_59a.jpg",
+    "url": "plans/home-691dd21b30063e.webp",
     "types": [
      "59A"
     ],
     "kind": "평면",
     "file": "img_59a.jpg",
     "near": "59㎡A",
-    "score": 4
+    "score": 4,
+    "from": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/main/img_59a.jpg"
    },
    {
-    "url": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/main/img_84c.jpg",
+    "url": "plans/home-23a53c69d4db37.webp",
     "types": [
      "84C"
     ],
     "kind": "평면",
     "file": "img_84c.jpg",
     "near": "84㎡C",
-    "score": 4
+    "score": 4,
+    "from": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/main/img_84c.jpg"
    },
    {
-    "url": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/main/img_59c.jpg",
+    "url": "plans/home-c4757b99704c49.webp",
     "types": [
      "59C"
     ],
     "kind": "평면",
     "file": "img_59c.jpg",
     "near": "59㎡C",
-    "score": 4
+    "score": 4,
+    "from": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/main/img_59c.jpg"
    },
    {
-    "url": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/main/img_59d.jpg",
+    "url": "plans/home-1e20c45fa5326b.webp",
     "types": [
      "59D"
     ],
     "kind": "평면",
     "file": "img_59d.jpg",
     "near": "59㎡D",
-    "score": 4
+    "score": 4,
+    "from": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/main/img_59d.jpg"
    },
    {
-    "url": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/main/img_84b.jpg",
+    "url": "plans/home-5f07d4826ca724.webp",
     "types": [
      "84B"
     ],
     "kind": "평면",
     "file": "img_84b.jpg",
     "near": "84㎡B",
-    "score": 4
+    "score": 4,
+    "from": "https://xn--hc0bse624alpgn0dn2h81ac9gr89a.com/images/main/img_84b.jpg"
    }
   ]
  },
  "https://pg2.lynn.co.kr/": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": []
  },
  "https://www.중앙하이츠구성플랫폼시티.com": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": [
    {
-    "url": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/plan/plan_74_ext.png?v=20261028plan145d",
+    "url": "plans/home-35daa0ab498aa7.webp",
     "types": [
      "74"
     ],
@@ -164,10 +170,11 @@
     "alt": "74㎡ 확장기본형 평면도",
     "file": "plan_74_ext.png",
     "near": "74 총 30세대 (일반분양 23세대) 전용면적 74.9857㎡ 공용면적 23.1114㎡ 공급면적 98.0971㎡ 계약면적 154.4841㎡ 기",
-    "score": 9
+    "score": 9,
+    "from": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/plan/plan_74_ext.png?v=20261028plan145d"
    },
    {
-    "url": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/plan/plan_59A_ext.png?v=20261028plan145d",
+    "url": "plans/home-1e7d562870c403.webp",
     "types": [
      "59A"
     ],
@@ -175,10 +182,11 @@
     "alt": "59㎡ A 확장기본형 평면도",
     "file": "plan_59A_ext.png",
     "near": "59A 총 28세대 (일반분양 18세대) 전용면적 59.9670㎡ 공용면적 17.9773㎡ 공급면적 77.9443㎡ 계약면적 123.0377㎡ ",
-    "score": 9
+    "score": 9,
+    "from": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/plan/plan_59A_ext.png?v=20261028plan145d"
    },
    {
-    "url": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/plan/plan_79_ext.png?v=20261028plan145d",
+    "url": "plans/home-0bc6252491fc35.webp",
     "types": [
      "79"
     ],
@@ -186,10 +194,11 @@
     "alt": "79㎡ 확장기본형 평면도",
     "file": "plan_79_ext.png",
     "near": "79 총 15세대 (일반분양 12세대) 전용면적 79.9780㎡ 공용면적 25.7043㎡ 공급면적 105.6823㎡ 계약면적 165.8234㎡ ",
-    "score": 9
+    "score": 9,
+    "from": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/plan/plan_79_ext.png?v=20261028plan145d"
    },
    {
-    "url": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/plan/plan_84_ext.png?v=20261028plan145d",
+    "url": "plans/home-80ccb3469903c0.webp",
     "types": [
      "84"
     ],
@@ -197,30 +206,11 @@
     "alt": "84㎡ 확장기본형 평면도",
     "file": "plan_84_ext.png",
     "near": "84 총 28세대 (일반분양 5세대) 전용면적 84.9932㎡ 공용면적 25.4468㎡ 공급면적 110.4400㎡ 계약면적 174.3525㎡ 기",
-    "score": 9
+    "score": 9,
+    "from": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/plan/plan_84_ext.png?v=20261028plan145d"
    },
    {
-    "url": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/plan/plan_59B_ext.png?v=20261028plan145d",
-    "types": [],
-    "kind": "평면",
-    "alt": "59㎡ B 확장기본형 평면도",
-    "file": "plan_59B_ext.png",
-    "near": "59B 총 13세대 (일반분양 13세대) 전용면적 59.9898㎡ 공용면적 17.9195㎡ 공급면적 77.9093㎡ 계약면적 123.0199㎡ ",
-    "score": 6,
-    "read": true
-   },
-   {
-    "url": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/plan/plan_68_ext.png?v=20261028plan145d",
-    "types": [],
-    "kind": "평면",
-    "alt": "68㎡ 확장기본형 평면도",
-    "file": "plan_68_ext.png",
-    "near": "68 총 15세대 (일반분양 5세대) 전용면적 68.9683㎡ 공용면적 21.2547㎡ 공급면적 90.2230㎡ 계약면적 142.0851㎡ 기타",
-    "score": 6,
-    "read": true
-   },
-   {
-    "url": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/iso/iso_84.png?v=20261111iso2",
+    "url": "plans/home-a0d24236711cc6.webp",
     "types": [
      "84"
     ],
@@ -228,10 +218,11 @@
     "alt": "84㎡ 아이소메트릭",
     "file": "iso_84.png",
     "near": "84 총 28세대 (일반분양 5세대) 전용면적 84.9932㎡ 공용면적 25.4468㎡ 공급면적 110.4400㎡ 계약면적 174.3525㎡ 기",
-    "score": 8
+    "score": 8,
+    "from": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/iso/iso_84.png?v=20261111iso2"
    },
    {
-    "url": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/iso/iso_79.png?v=20261111iso2",
+    "url": "plans/home-013a31f9432e81.webp",
     "types": [
      "79"
     ],
@@ -239,10 +230,11 @@
     "alt": "79㎡ 아이소메트릭",
     "file": "iso_79.png",
     "near": "79 총 15세대 (일반분양 12세대) 전용면적 79.9780㎡ 공용면적 25.7043㎡ 공급면적 105.6823㎡ 계약면적 165.8234㎡ ",
-    "score": 8
+    "score": 8,
+    "from": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/iso/iso_79.png?v=20261111iso2"
    },
    {
-    "url": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/iso/iso_74.png?v=20261111iso2",
+    "url": "plans/home-5fed0e7a209d15.webp",
     "types": [
      "74"
     ],
@@ -250,10 +242,11 @@
     "alt": "74㎡ 아이소메트릭",
     "file": "iso_74.png",
     "near": "74 총 30세대 (일반분양 23세대) 전용면적 74.9857㎡ 공용면적 23.1114㎡ 공급면적 98.0971㎡ 계약면적 154.4841㎡ 기",
-    "score": 8
+    "score": 8,
+    "from": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/iso/iso_74.png?v=20261111iso2"
    },
    {
-    "url": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/iso/iso_59A.png?v=20261111iso2",
+    "url": "plans/home-f60e21269e5250.webp",
     "types": [
      "59A"
     ],
@@ -261,21 +254,22 @@
     "alt": "59㎡ A 아이소메트릭",
     "file": "iso_59A.png",
     "near": "59A 총 28세대 (일반분양 18세대) 전용면적 59.9670㎡ 공용면적 17.9773㎡ 공급면적 77.9443㎡ 계약면적 123.0377㎡ ",
-    "score": 8
+    "score": 8,
+    "from": "https://xn--2e0b97q70h3ub54eo3dtwdc4o60ksscp5d6za.com/assets/site/project/unit/iso/iso_59A.png?v=20261111iso2"
    }
   ]
  },
  "https://www.gy-bando.com": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": []
  },
  "https://www.arkone-prugio.com": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": [
    {
-    "url": "https://www.arkone-prugio.com/resources/data/cyber/103A/unit_plan.jpg?v=.v101",
+    "url": "plans/home-a7a201d99665a0.webp",
     "types": [
      "103A"
     ],
@@ -283,20 +277,11 @@
     "alt": "103㎡A 평면 및 라이프업 옵션 안내",
     "file": "unit_plan.jpg",
     "near": "103㎡A 일반분양 124세대 주거전용면적 103.8518㎡ 주거공용면적 43.1930㎡ 공급면적 147.0448㎡ 기타공용면적 81.9881㎡",
-    "score": 6
-   },
-   {
-    "url": "https://www.arkone-prugio.com/resources/img/pages/unit_ot/unit_plan_105oa.jpg?v=.v101",
-    "types": [],
-    "kind": "평면",
-    "alt": "105OA 평면 안내",
-    "file": "unit_plan_105oa.jpg",
-    "near": "105OA 총 141실 전용면적 105.8507㎡ 공용면적 40.7148㎡ 공급면적 146.5655㎡ 기타공용면적 75.1236㎡ 계약면적 22",
     "score": 6,
-    "read": true
+    "from": "https://www.arkone-prugio.com/resources/data/cyber/103A/unit_plan.jpg?v=.v101"
    },
    {
-    "url": "https://www.arkone-prugio.com/resources/data/cyber/84D/unit_plan.jpg?v=.v101",
+    "url": "plans/home-05100390b26060.webp",
     "types": [
      "84D"
     ],
@@ -304,10 +289,11 @@
     "alt": "84㎡D 평면 및 라이프업 옵션 안내",
     "file": "unit_plan.jpg",
     "near": "84㎡D 일반분양 124세대 주거전용면적 84.9540㎡ 주거공용면적 36.9529㎡ 공급면적 121.9069㎡ 기타공용면적 67.0687㎡ 계",
-    "score": 6
+    "score": 6,
+    "from": "https://www.arkone-prugio.com/resources/data/cyber/84D/unit_plan.jpg?v=.v101"
    },
    {
-    "url": "https://www.arkone-prugio.com/resources/data/cyber/84B/unit_plan.jpg?v=.v101",
+    "url": "plans/home-591425aece3e3a.webp",
     "types": [
      "84B"
     ],
@@ -315,10 +301,11 @@
     "alt": "84㎡B 평면 및 라이프업 옵션 안내",
     "file": "unit_plan.jpg",
     "near": "84㎡B 일반분양 124세대 주거전용면적 84.9210㎡ 주거공용면적 36.7429㎡ 공급면적 121.6639㎡ 기타공용면적 67.0427㎡ 계",
-    "score": 6
+    "score": 6,
+    "from": "https://www.arkone-prugio.com/resources/data/cyber/84B/unit_plan.jpg?v=.v101"
    },
    {
-    "url": "https://www.arkone-prugio.com/resources/data/cyber/84C/unit_plan.jpg?v=.v101",
+    "url": "plans/home-20c8404ff06e79.webp",
     "types": [
      "84C"
     ],
@@ -326,10 +313,11 @@
     "alt": "84㎡C 평면 및 라이프업 옵션 안내",
     "file": "unit_plan.jpg",
     "near": "84㎡C 일반분양 124세대 주거전용면적 84.8592㎡ 주거공용면적 35.4322㎡ 공급면적 120.2914㎡ 기타공용면적 66.9939㎡ 계",
-    "score": 6
+    "score": 6,
+    "from": "https://www.arkone-prugio.com/resources/data/cyber/84C/unit_plan.jpg?v=.v101"
    },
    {
-    "url": "https://www.arkone-prugio.com/resources/data/cyber/84A/unit_plan.jpg?v=.v101",
+    "url": "plans/home-9bc21ced78b85f.webp",
     "types": [
      "84A"
     ],
@@ -337,91 +325,22 @@
     "alt": "84㎡A 평면 및 라이프업 옵션 안내",
     "file": "unit_plan.jpg",
     "near": "84㎡A 일반분양 248세대 주거전용면적 84.9443㎡ 주거공용면적 37.2676㎡ 공급면적 122.2119㎡ 기타공용면적 67.0610㎡ 계",
-    "score": 6
-   },
-   {
-    "url": "https://www.arkone-prugio.com/resources/img/pages/unit_ot/unit_plan_105ob.jpg?v=.v101",
-    "types": [],
-    "kind": "평면",
-    "alt": "105OB 평면 안내",
-    "file": "unit_plan_105ob.jpg",
-    "near": "105OB 총 141실 전용면적 105.9997㎡ 공용면적 39.7470㎡ 공급면적 145.7467㎡ 기타공용면적 75.2293㎡ 계약면적 22",
-    "score": 5,
-    "read": true
-   },
-   {
-    "url": "https://www.arkone-prugio.com/resources/img/pages/unit_ot/unit_plan_105oc.jpg?v=.v101",
-    "types": [],
-    "kind": "평면",
-    "alt": "105OC 평면 안내",
-    "file": "unit_plan_105oc.jpg",
-    "near": "105OC 총 94실 전용면적 105.9992㎡ 공용면적 40.9298㎡ 공급면적 146.9290㎡ 기타공용면적 75.2289㎡ 계약면적 222",
-    "score": 5,
-    "read": true
-   },
-   {
-    "url": "https://www.arkone-prugio.com/resources/img/pages/unit_ot/unit_plan_105od.jpg?v=.v101",
-    "types": [],
-    "kind": "평면",
-    "alt": "105OD 평면 안내",
-    "file": "unit_plan_105od.jpg",
-    "near": "105OD 총 47실 전용면적 105.9949㎡ 공용면적 40.9800㎡ 공급면적 146.9749㎡ 기타공용면적 75.2259㎡ 계약면적 222",
-    "score": 5,
-    "read": true
-   },
-   {
-    "url": "https://www.arkone-prugio.com/resources/img/pages/unit_ot/unit_plan_121oa.jpg?v=.v101",
-    "types": [],
-    "kind": "평면",
-    "alt": "121OA 평면 안내",
-    "file": "unit_plan_121oa.jpg",
-    "near": "121OA 총 141실 전용면적 121.9951㎡ 공용면적 45.4781㎡ 공급면적 167.4732㎡ 기타공용면적 86.5814㎡ 계약면적 25",
-    "score": 5,
-    "read": true
-   },
-   {
-    "url": "https://www.arkone-prugio.com/resources/img/pages/unit_ot/unit_plan_121ob.jpg?v=.v101",
-    "types": [],
-    "kind": "평면",
-    "alt": "121OB 평면 안내",
-    "file": "unit_plan_121ob.jpg",
-    "near": "121OB 총 141실 전용면적 121.9796㎡ 공용면적 46.5209㎡ 공급면적 168.5005㎡ 기타공용면적 86.5705㎡ 계약면적 25",
-    "score": 5,
-    "read": true
-   },
-   {
-    "url": "https://www.arkone-prugio.com/resources/img/pages/unit_ot/unit_plan_136oa.jpg?v=.v101",
-    "types": [],
-    "kind": "평면",
-    "alt": "136OA 평면 안내",
-    "file": "unit_plan_136oa.jpg",
-    "near": "136OA 총 141실 전용면적 136.8426㎡ 공용면적 48.7334㎡ 공급면적 185.5760㎡ 기타공용면적 97.1189㎡ 계약면적 28",
-    "score": 5,
-    "read": true
-   },
-   {
-    "url": "https://www.arkone-prugio.com/resources/img/pages/unit_ot/unit_plan_136ob.jpg?v=.v101",
-    "types": [],
-    "kind": "평면",
-    "alt": "136OB 평면 안내",
-    "file": "unit_plan_136ob.jpg",
-    "near": "136OB 총 141실 전용면적 136.9776㎡ 공용면적 51.3164㎡ 공급면적 188.2940㎡ 기타공용면적 97.2147㎡ 계약면적 28",
-    "score": 5,
-    "read": true
+    "score": 6,
+    "from": "https://www.arkone-prugio.com/resources/data/cyber/84A/unit_plan.jpg?v=.v101"
    }
   ]
  },
  "https://www.starhills-yg.co.kr": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": []
  },
  "https://xi.co.kr/armusee": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": [
    {
-    "url": "https://xi.co.kr/Files/apt_area_kind/20261112_092846_809001.jpg",
+    "url": "plans/home-db0bc0a099704f.webp",
     "types": [
      "99B"
     ],
@@ -429,10 +348,11 @@
     "alt": "99㎡B 평형정보",
     "file": "20261112_092846_809001.jpg",
     "near": "평면정보 84㎡A 84㎡B 84㎡C 99㎡A 99㎡B 104㎡ NEO 84㎡A NEO 84㎡B NEO 84㎡C",
-    "score": 5
+    "score": 5,
+    "from": "https://xi.co.kr/Files/apt_area_kind/20261112_092846_809001.jpg"
    },
    {
-    "url": "https://xi.co.kr/Files/apt_area_kind/20261112_092802_142001.jpg",
+    "url": "plans/home-5e75da070984f3.webp",
     "types": [
      "84A"
     ],
@@ -440,10 +360,11 @@
     "alt": "84㎡A 평형정보",
     "file": "20261112_092802_142001.jpg",
     "near": "평면정보 84㎡A 84㎡B 84㎡C 99㎡A 99㎡B 104㎡ NEO 84㎡A NEO 84㎡B NEO 84㎡C",
-    "score": 5
+    "score": 5,
+    "from": "https://xi.co.kr/Files/apt_area_kind/20261112_092802_142001.jpg"
    },
    {
-    "url": "https://xi.co.kr/Files/apt_area_kind/20261112_092813_604001.jpg",
+    "url": "plans/home-81fcfadd78832e.webp",
     "types": [
      "84B"
     ],
@@ -451,10 +372,11 @@
     "alt": "84㎡B 평형정보",
     "file": "20261112_092813_604001.jpg",
     "near": "평면정보 84㎡A 84㎡B 84㎡C 99㎡A 99㎡B 104㎡ NEO 84㎡A NEO 84㎡B NEO 84㎡C",
-    "score": 5
+    "score": 5,
+    "from": "https://xi.co.kr/Files/apt_area_kind/20261112_092813_604001.jpg"
    },
    {
-    "url": "https://xi.co.kr/Files/apt_area_kind/20261112_092824_231001.jpg",
+    "url": "plans/home-7471cababb9dc3.webp",
     "types": [
      "84C"
     ],
@@ -462,10 +384,11 @@
     "alt": "84㎡C 평형정보",
     "file": "20261112_092824_231001.jpg",
     "near": "평면정보 84㎡A 84㎡B 84㎡C 99㎡A 99㎡B 104㎡ NEO 84㎡A NEO 84㎡B NEO 84㎡C",
-    "score": 5
+    "score": 5,
+    "from": "https://xi.co.kr/Files/apt_area_kind/20261112_092824_231001.jpg"
    },
    {
-    "url": "https://xi.co.kr/Files/apt_area_kind/20261112_092836_563001.jpg",
+    "url": "plans/home-8834f27eda152c.webp",
     "types": [
      "99A"
     ],
@@ -473,10 +396,11 @@
     "alt": "99㎡A 평형정보",
     "file": "20261112_092836_563001.jpg",
     "near": "평면정보 84㎡A 84㎡B 84㎡C 99㎡A 99㎡B 104㎡ NEO 84㎡A NEO 84㎡B NEO 84㎡C",
-    "score": 5
+    "score": 5,
+    "from": "https://xi.co.kr/Files/apt_area_kind/20261112_092836_563001.jpg"
    },
    {
-    "url": "https://xi.co.kr/Files/apt_area_kind/20261112_092859_697001.jpg",
+    "url": "plans/home-971ce32f1eac95.webp",
     "types": [
      "104"
     ],
@@ -484,10 +408,11 @@
     "alt": "104㎡ 평형정보",
     "file": "20261112_092859_697001.jpg",
     "near": "평면정보 84㎡A 84㎡B 84㎡C 99㎡A 99㎡B 104㎡ NEO 84㎡A NEO 84㎡B NEO 84㎡C",
-    "score": 5
+    "score": 5,
+    "from": "https://xi.co.kr/Files/apt_area_kind/20261112_092859_697001.jpg"
    },
    {
-    "url": "https://xi.co.kr/Files/apt_area_kind/20261120_100845_484001.jpg",
+    "url": "plans/home-a8ddb24c353528.webp",
     "types": [
      "84B"
     ],
@@ -495,10 +420,11 @@
     "alt": "NEO 84㎡B 평형정보",
     "file": "20261120_100845_484001.jpg",
     "near": "평면정보 84㎡A 84㎡B 84㎡C 99㎡A 99㎡B 104㎡ NEO 84㎡A NEO 84㎡B NEO 84㎡C",
-    "score": 5
+    "score": 5,
+    "from": "https://xi.co.kr/Files/apt_area_kind/20261120_100845_484001.jpg"
    },
    {
-    "url": "https://xi.co.kr/Files/apt_area_kind/20261120_100855_058001.jpg",
+    "url": "plans/home-3289caccd466ad.webp",
     "types": [
      "84C"
     ],
@@ -506,10 +432,11 @@
     "alt": "NEO 84㎡C 평형정보",
     "file": "20261120_100855_058001.jpg",
     "near": "평면정보 84㎡A 84㎡B 84㎡C 99㎡A 99㎡B 104㎡ NEO 84㎡A NEO 84㎡B NEO 84㎡C",
-    "score": 5
+    "score": 5,
+    "from": "https://xi.co.kr/Files/apt_area_kind/20261120_100855_058001.jpg"
    },
    {
-    "url": "https://xi.co.kr/Files/apt_area_kind/20261120_100834_012001.jpg",
+    "url": "plans/home-4c4fb7dd264845.webp",
     "types": [
      "84A"
     ],
@@ -517,149 +444,160 @@
     "alt": "NEO 84㎡A 평형정보",
     "file": "20261120_100834_012001.jpg",
     "near": "평면정보 84㎡A 84㎡B 84㎡C 99㎡A 99㎡B 104㎡ NEO 84㎡A NEO 84㎡B NEO 84㎡C",
-    "score": 5
+    "score": 5,
+    "from": "https://xi.co.kr/Files/apt_area_kind/20261120_100834_012001.jpg"
    }
   ]
  },
  "https://www.부천대장하우스토리디센트.com": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": [
    {
-    "url": "https://www.xn--vk1bl3b19f7xexvfwncgul82b1wt8smd2ch4k.com/images/sub41_59a.jpg?ver=2",
+    "url": "plans/home-6b5a63a97de5f6.webp",
     "types": [
      "59A"
     ],
     "kind": "평면",
     "file": "sub41_59a.jpg",
-    "score": 5
+    "score": 5,
+    "from": "https://www.xn--vk1bl3b19f7xexvfwncgul82b1wt8smd2ch4k.com/images/sub41_59a.jpg?ver=2"
    },
    {
-    "url": "https://www.xn--vk1bl3b19f7xexvfwncgul82b1wt8smd2ch4k.com/images/sub41_59b.jpg?ver=2",
+    "url": "plans/home-26add1fe5ba1c8.webp",
     "types": [
      "59B"
     ],
     "kind": "평면",
     "file": "sub41_59b.jpg",
-    "score": 5
+    "score": 5,
+    "from": "https://www.xn--vk1bl3b19f7xexvfwncgul82b1wt8smd2ch4k.com/images/sub41_59b.jpg?ver=2"
    },
    {
-    "url": "https://www.xn--vk1bl3b19f7xexvfwncgul82b1wt8smd2ch4k.com/images/sub41_59c.jpg?ver=2",
+    "url": "plans/home-fdd8cd0379f343.webp",
     "types": [
      "59C"
     ],
     "kind": "평면",
     "file": "sub41_59c.jpg",
-    "score": 5
+    "score": 5,
+    "from": "https://www.xn--vk1bl3b19f7xexvfwncgul82b1wt8smd2ch4k.com/images/sub41_59c.jpg?ver=2"
    },
    {
-    "url": "https://www.xn--vk1bl3b19f7xexvfwncgul82b1wt8smd2ch4k.com/images/sub41_74a.jpg?ver=2",
+    "url": "plans/home-f530857181519b.webp",
     "types": [
      "74A"
     ],
     "kind": "평면",
     "file": "sub41_74a.jpg",
-    "score": 5
+    "score": 5,
+    "from": "https://www.xn--vk1bl3b19f7xexvfwncgul82b1wt8smd2ch4k.com/images/sub41_74a.jpg?ver=2"
    },
    {
-    "url": "https://www.xn--vk1bl3b19f7xexvfwncgul82b1wt8smd2ch4k.com/images/sub41_84a.jpg?ver=2",
+    "url": "plans/home-f42809bc596264.webp",
     "types": [
      "84A"
     ],
     "kind": "평면",
     "file": "sub41_84a.jpg",
-    "score": 5
+    "score": 5,
+    "from": "https://www.xn--vk1bl3b19f7xexvfwncgul82b1wt8smd2ch4k.com/images/sub41_84a.jpg?ver=2"
    }
   ]
  },
  "https://www.해링턴플레이스문래.com": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": [
    {
-    "url": "https://www.xn--hj2b8hr9b52bo7rgihfns6hhx0a.com/assets/images/sub/unit_84b.jpg",
+    "url": "plans/home-7f6c1c22d3e869.webp",
     "types": [
      "84B"
     ],
     "kind": "평면",
     "file": "unit_84b.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://www.xn--hj2b8hr9b52bo7rgihfns6hhx0a.com/assets/images/sub/unit_84b.jpg"
    },
    {
-    "url": "https://www.xn--hj2b8hr9b52bo7rgihfns6hhx0a.com/assets/images/sub/unit_84c.jpg",
+    "url": "plans/home-f08a8d2b1617a4.webp",
     "types": [
      "84C"
     ],
     "kind": "평면",
     "file": "unit_84c.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://www.xn--hj2b8hr9b52bo7rgihfns6hhx0a.com/assets/images/sub/unit_84c.jpg"
    },
    {
-    "url": "https://www.xn--hj2b8hr9b52bo7rgihfns6hhx0a.com/assets/images/sub/unit_84a.jpg",
+    "url": "plans/home-b5102d3f681559.webp",
     "types": [
      "84A"
     ],
     "kind": "평면",
     "file": "unit_84a.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://www.xn--hj2b8hr9b52bo7rgihfns6hhx0a.com/assets/images/sub/unit_84a.jpg"
    }
   ]
  },
  "https://brand.hldni.com/gyeonghuigung/": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": []
  },
  "https://gy-thehue.com": {
-  "v": 2,
-  "checked": "2026-12-23",
+  "v": 3,
+  "checked": "2026-12-28",
   "plans": []
  },
  "https://ws-thehue.com": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": [
    {
-    "url": "https://ws-thehue.com/home/design/images/new/m_plan.jpg",
+    "url": "plans/home-69d9799157ca7d.webp",
     "types": [],
     "kind": "평면",
     "file": "m_plan.jpg",
     "near": "단지안내 특화설계 특화설계",
     "score": 6,
-    "read": true
+    "read": true,
+    "from": "https://ws-thehue.com/home/design/images/new/m_plan.jpg"
    },
    {
-    "url": "https://ws-thehue.com/home/design/images/new/plan.jpg",
+    "url": "plans/home-bc513400ee0824.webp",
     "types": [],
     "kind": "평면",
     "file": "plan.jpg",
     "near": "단지안내 특화설계 특화설계",
     "score": 6,
-    "read": true
+    "read": true,
+    "from": "https://ws-thehue.com/home/design/images/new/plan.jpg"
    }
   ]
  },
  "https://www.소사휴먼빌.com": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-23",
   "plans": []
  },
  "https://blog.naver.com/kkvista": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": []
  },
  "https://용인동일하이빌파크밸리2단지.com": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": []
  },
  "https://www.송도대광로제비앙모아엘가.com": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": [
    {
-    "url": "https://www.xn--o39a6tm6lnwac2o2wd1qixohu5i7fw5cz4o.com/final/assets/images/final/unit_84e.webp?v=20261130a",
+    "url": "plans/home-3ef9afb0952a3a.webp",
     "types": [
      "84E"
     ],
@@ -667,10 +605,11 @@
     "alt": "84㎡E 평면도",
     "file": "unit_84e.webp",
     "near": "84m2E 96세대 전용면적84.8040㎡ 주거공용면적26.4943㎡ 공급면적111.2983㎡ 기타공용면적56.8477㎡ 계약면적168.1460",
-    "score": 9
+    "score": 9,
+    "from": "https://www.xn--o39a6tm6lnwac2o2wd1qixohu5i7fw5cz4o.com/final/assets/images/final/unit_84e.webp?v=20261130a"
    },
    {
-    "url": "https://www.xn--o39a6tm6lnwac2o2wd1qixohu5i7fw5cz4o.com/final/assets/images/final/unit_84d1.webp?v=20261126",
+    "url": "plans/home-aba11ba847b86f.webp",
     "types": [
      "84D"
     ],
@@ -678,10 +617,11 @@
     "alt": "84㎡D-1 평면도",
     "file": "unit_84d1.webp",
     "near": "84m2D-1 96세대 전용면적84.8959㎡ 주거공용면적25.2139㎡ 공급면적110.1098㎡ 기타공용면적56.9095㎡ 계약면적167.01",
-    "score": 9
+    "score": 9,
+    "from": "https://www.xn--o39a6tm6lnwac2o2wd1qixohu5i7fw5cz4o.com/final/assets/images/final/unit_84d1.webp?v=20261126"
    },
    {
-    "url": "https://www.xn--o39a6tm6lnwac2o2wd1qixohu5i7fw5cz4o.com/final/assets/images/final/unit_84d.webp?v=20261126",
+    "url": "plans/home-9d40c49b444039.webp",
     "types": [
      "84D"
     ],
@@ -689,10 +629,11 @@
     "alt": "84㎡D 평면도",
     "file": "unit_84d.webp",
     "near": "84m2D 96세대 전용면적84.8959㎡ 주거공용면적25.2139㎡ 공급면적110.1098㎡ 기타공용면적56.9095㎡ 계약면적167.0193",
-    "score": 9
+    "score": 9,
+    "from": "https://www.xn--o39a6tm6lnwac2o2wd1qixohu5i7fw5cz4o.com/final/assets/images/final/unit_84d.webp?v=20261126"
    },
    {
-    "url": "https://www.xn--o39a6tm6lnwac2o2wd1qixohu5i7fw5cz4o.com/final/assets/images/final/unit_84b.webp?v=20261127a",
+    "url": "plans/home-30fc746596fa9d.webp",
     "types": [
      "84B"
     ],
@@ -700,10 +641,11 @@
     "alt": "84㎡B 평면도",
     "file": "unit_84b.webp",
     "near": "84m2B 48세대 전용면적84.8150㎡ 주거공용면적26.6847㎡ 공급면적111.4997㎡ 기타공용면적56.8551㎡ 계약면적168.3548",
-    "score": 9
+    "score": 9,
+    "from": "https://www.xn--o39a6tm6lnwac2o2wd1qixohu5i7fw5cz4o.com/final/assets/images/final/unit_84b.webp?v=20261127a"
    },
    {
-    "url": "https://www.xn--o39a6tm6lnwac2o2wd1qixohu5i7fw5cz4o.com/final/assets/images/final/unit_84c.webp?v=20261127a",
+    "url": "plans/home-fd0a6193e1ca60.webp",
     "types": [
      "84C"
     ],
@@ -711,10 +653,11 @@
     "alt": "84㎡C 평면도",
     "file": "unit_84c.webp",
     "near": "84m2C 96세대 전용면적84.8052㎡ 주거공용면적26.2994㎡ 공급면적111.1046㎡ 기타공용면적56.8485㎡ 계약면적167.9531",
-    "score": 9
+    "score": 9,
+    "from": "https://www.xn--o39a6tm6lnwac2o2wd1qixohu5i7fw5cz4o.com/final/assets/images/final/unit_84c.webp?v=20261127a"
    },
    {
-    "url": "https://www.xn--o39a6tm6lnwac2o2wd1qixohu5i7fw5cz4o.com/final/assets/images/final/unit_84a1.webp?v=20261126",
+    "url": "plans/home-909693a679f36e.webp",
     "types": [
      "84A"
     ],
@@ -722,77 +665,62 @@
     "alt": "84㎡A-1 평면도",
     "file": "unit_84a1.webp",
     "near": "84m2A-1 54세대 전용면적84.8890㎡ 주거공용면적25.3525㎡ 공급면적110.2415㎡ 기타공용면적56.9047㎡ 계약면적167.14",
-    "score": 9
+    "score": 9,
+    "from": "https://www.xn--o39a6tm6lnwac2o2wd1qixohu5i7fw5cz4o.com/final/assets/images/final/unit_84a1.webp?v=20261126"
    },
    {
-    "url": "https://www.xn--o39a6tm6lnwac2o2wd1qixohu5i7fw5cz4o.com/final/assets/images/final/unit_84a.webp?v=20261126",
+    "url": "plans/home-5d0445ab6bf2bc.webp",
     "types": [
      "84A"
     ],
     "kind": "평면",
     "alt": "84㎡A 평면도",
     "file": "unit_84a.webp",
-    "near": "84m2A 106세대 전 용 면 적 42.7666㎡ 주 거 공 용 면 적 12.7725㎡ 공 급 면 적 55.5391㎡ 기 타 공 용 면 적 2",
-    "score": 9
+    "near": "84m2A 106세대 전 용 면 적 44.4108㎡ 주 거 공 용 면 적 13.2635㎡ 공 급 면 적 57.6743㎡ 기 타 공 용 면 적 2",
+    "score": 9,
+    "from": "https://www.xn--o39a6tm6lnwac2o2wd1qixohu5i7fw5cz4o.com/final/assets/images/final/unit_84a.webp?v=20261126"
    }
   ]
  },
  "http://개성로니엘.kr": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": [
    {
-    "url": "https://xn--h49ao0kn4enskhzf.kr/html/images/sub/plan_img.jpg",
-    "types": [],
-    "kind": "평면",
-    "file": "plan_img.jpg",
-    "near": "단지배치도",
-    "score": 6,
-    "read": true
-   },
-   {
-    "url": "https://xn--h49ao0kn4enskhzf.kr/html/images/sub/81.jpg",
+    "url": "plans/home-3c9041ac94e204.webp",
     "types": [
      "81"
     ],
     "kind": "평면",
     "file": "81.jpg",
     "near": "72㎡ 81㎡",
-    "score": 5
+    "score": 5,
+    "from": "https://xn--h49ao0kn4enskhzf.kr/html/images/sub/81.jpg"
    },
    {
-    "url": "https://xn--h49ao0kn4enskhzf.kr/html/images/sub/72a.jpg",
+    "url": "plans/home-ac9751bae6afdb.webp",
     "types": [
      "72"
     ],
     "kind": "평면",
     "file": "72a.jpg",
     "near": "72㎡ 81㎡",
-    "score": 4
-   },
-   {
-    "url": "https://i.ytimg.com/vi/pjAhK8nqwo4/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgWyhUMA8=&rs=AOn4CLBV5q1FbhRA1ZBbfcSiRVNS5gKSHQ",
-    "types": [
-     "81"
-    ],
-    "kind": "평면",
-    "file": "maxresdefault.jpg",
-    "near": "금정역 개성로니엘 81타입 아파트 개성건설 개성건설 구독자 없음 다음에서 보기:",
-    "score": 4
+    "score": 4,
+    "from": "https://xn--h49ao0kn4enskhzf.kr/html/images/sub/72a.jpg"
    }
   ]
  },
  "https://의왕역한신더휴.kr": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": []
  },
  "https://에르노플레이스위례.kr": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": [
    {
-    "url": "https://xn--o80bm8j2e70ccy0adteznctza280g.kr/images/sub/unit/unit-84oa.jpg",
+    "url": "plans/home-ddfe6a1d7bd1f4.webp",
     "types": [
      "84OA"
     ],
@@ -800,10 +728,11 @@
     "alt": "84OA·84OA1 타입 평면도 - 침실 3개, 거실, 주방/식당, 욕실 2개, 드레스룸, 발코니 구성 (84OA와 84OA1은 침실1 발코니가 다름)",
     "file": "unit-84oa.jpg",
     "near": "84OA 56실 84OA1 26실 전용면적 84.73㎡ 공급면적 120.01㎡ 계약면적 193.39㎡",
-    "score": 6
+    "score": 6,
+    "from": "https://xn--o80bm8j2e70ccy0adteznctza280g.kr/images/sub/unit/unit-84oa.jpg"
    },
    {
-    "url": "https://xn--o80bm8j2e70ccy0adteznctza280g.kr/images/sub/unit/unit-84opb.jpg",
+    "url": "plans/home-d22de21f2d121e.webp",
     "types": [
      "84OPB"
     ],
@@ -811,10 +740,11 @@
     "alt": "84OPB 타입 평면도 - 침실 3개, 거실, 주방/식당, 욕실 2개, 드레스룸, 다용도실, 넓은 발코니 구성",
     "file": "unit-84opb.jpg",
     "near": "84OPB 2실 전용면적 84.93㎡ 공급면적 122.56㎡ 계약면적 196.17㎡",
-    "score": 6
+    "score": 6,
+    "from": "https://xn--o80bm8j2e70ccy0adteznctza280g.kr/images/sub/unit/unit-84opb.jpg"
    },
    {
-    "url": "https://xn--o80bm8j2e70ccy0adteznctza280g.kr/images/sub/unit/unit-84opa.jpg",
+    "url": "plans/home-be6bd9021494e1.webp",
     "types": [
      "84OPA"
     ],
@@ -822,10 +752,12 @@
     "alt": "84OPA 타입 평면도 - 침실 3개, 거실, 주방/식당, 욕실 2개, 드레스룸, 다용도실, 넓은 발코니 구성",
     "file": "unit-84opa.jpg",
     "near": "84OPA 2실 전용면적 84.95㎡ 공급면적 122.58㎡ 계약면적 196.22㎡",
-    "score": 6
+    "score": 6,
+    "read": true,
+    "from": "https://xn--o80bm8j2e70ccy0adteznctza280g.kr/images/sub/unit/unit-84opa.jpg"
    },
    {
-    "url": "https://xn--o80bm8j2e70ccy0adteznctza280g.kr/images/sub/unit/unit-84ob.jpg",
+    "url": "plans/home-c096711a16a3e8.webp",
     "types": [
      "84OB"
     ],
@@ -833,272 +765,256 @@
     "alt": "84OA 타입 평면도 - 침실 3개, 거실, 주방/식당, 욕실 2개, 파우더룸, 드레스룸, 다용도실, 발코니 구성",
     "file": "unit-84ob.jpg",
     "near": "84OB 56실 전용면적 84.97㎡ 공급면적 120.17㎡ 계약면적 193.76㎡",
-    "score": 6
+    "score": 6,
+    "from": "https://xn--o80bm8j2e70ccy0adteznctza280g.kr/images/sub/unit/unit-84ob.jpg"
    }
   ]
  },
  "https://www.lottecastle.co.kr": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": []
  },
  "https://www.왕십리역어반홈스.kr": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": [
    {
-    "url": "https://static.wixstatic.com/media/9fe6d7_70b43396898e4313af1ae852ea129979~mv2.jpg/v1/fill/w_1143,h_1318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/unit01.jpg",
+    "url": "plans/home-7372f4ec200876.webp",
     "types": [
      "35A"
     ],
     "kind": "평면",
     "alt": "unit01.jpg",
     "file": "unit01.jpg",
-    "score": 7
+    "score": 7,
+    "from": "https://static.wixstatic.com/media/9fe6d7_70b43396898e4313af1ae852ea129979~mv2.jpg/v1/fill/w_1143,h_1318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/unit01.jpg"
    },
    {
-    "url": "https://static.wixstatic.com/media/9fe6d7_4e8e6233b0a1445b9b064db2b5973d83~mv2.jpg/v1/fill/w_1142,h_1318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/unit02.jpg",
+    "url": "plans/home-0d5e69f94f8df8.webp",
     "types": [
      "37B"
     ],
     "kind": "평면",
     "alt": "unit02.jpg",
     "file": "unit02.jpg",
-    "score": 7
+    "score": 7,
+    "from": "https://static.wixstatic.com/media/9fe6d7_4e8e6233b0a1445b9b064db2b5973d83~mv2.jpg/v1/fill/w_1142,h_1318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/unit02.jpg"
    },
    {
-    "url": "https://static.wixstatic.com/media/9fe6d7_d731df3d28144b9ebc0fa0bcf01727a1~mv2.jpg/v1/fill/w_1142,h_1318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/unit03.jpg",
+    "url": "plans/home-cff01dd5e6ba12.webp",
     "types": [
      "36C"
     ],
     "kind": "평면",
     "alt": "unit03.jpg",
     "file": "unit03.jpg",
-    "score": 7
+    "score": 7,
+    "from": "https://static.wixstatic.com/media/9fe6d7_d731df3d28144b9ebc0fa0bcf01727a1~mv2.jpg/v1/fill/w_1142,h_1318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/unit03.jpg"
    },
    {
-    "url": "https://static.wixstatic.com/media/9fe6d7_cf4fb7259af147d78f8e11eb896b1c0c~mv2.jpg/v1/fill/w_1142,h_1318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/unit04.jpg",
+    "url": "plans/home-9b8ed2a9636f80.webp",
     "types": [
      "38D"
     ],
     "kind": "평면",
     "alt": "unit04.jpg",
     "file": "unit04.jpg",
-    "score": 7
+    "score": 7,
+    "from": "https://static.wixstatic.com/media/9fe6d7_cf4fb7259af147d78f8e11eb896b1c0c~mv2.jpg/v1/fill/w_1142,h_1318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/unit04.jpg"
    },
    {
-    "url": "https://static.wixstatic.com/media/9fe6d7_6cd53e4b1b9f48c2adb16504ced95ff7~mv2.jpg/v1/fill/w_1142,h_1318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/unit05.jpg",
+    "url": "plans/home-034781f3b179cf.webp",
     "types": [
      "32E"
     ],
     "kind": "평면",
     "alt": "unit05.jpg",
     "file": "unit05.jpg",
-    "score": 7
+    "score": 7,
+    "from": "https://static.wixstatic.com/media/9fe6d7_6cd53e4b1b9f48c2adb16504ced95ff7~mv2.jpg/v1/fill/w_1142,h_1318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/unit05.jpg"
    },
    {
-    "url": "https://static.wixstatic.com/media/9fe6d7_6a58ae345e9b431ca32d8c89b3fb6bd7~mv2.jpg/v1/fill/w_1142,h_1318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/unit06.jpg",
+    "url": "plans/home-610dc119043f45.webp",
     "types": [
      "37F"
     ],
     "kind": "평면",
     "alt": "unit06.jpg",
     "file": "unit06.jpg",
-    "score": 7
-   },
-   {
-    "url": "https://static.wixstatic.com/media/9fe6d7_d49982661d824c86b856aae15378902a~mv2.jpg/v1/fill/w_1142,h_1318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/B_unit04.jpg",
-    "types": [],
-    "kind": "평면",
-    "alt": "B_unit04.jpg",
-    "file": "B_unit04.jpg",
-    "score": 5,
-    "read": true
-   },
-   {
-    "url": "https://vr2.dreamvrad.net/modelhouse/wangsimni_urban_homes/indexdata/floorplan/floor_plan_panogroup84.png",
-    "types": [],
-    "kind": "평면",
-    "file": "floor_plan_panogroup84.png",
-    "score": 5,
-    "read": true
+    "score": 7,
+    "from": "https://static.wixstatic.com/media/9fe6d7_6a58ae345e9b431ca32d8c89b3fb6bd7~mv2.jpg/v1/fill/w_1142,h_1318,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/unit06.jpg"
    }
   ]
  },
  "http://yongin-raon.com": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": [
    {
-    "url": "https://yongin-raon.com/assets/images/sub/unit_84.jpg",
+    "url": "plans/home-49088ba10fccfa.webp",
     "types": [
      "84"
     ],
     "kind": "평면",
     "alt": "84㎡ 평면도",
     "file": "unit_84.jpg",
-    "score": 9
+    "score": 9,
+    "from": "http://yongin-raon.com/assets/images/sub/unit_84.jpg"
    },
    {
-    "url": "https://yongin-raon.com/m/assets/images/sub/m_unit_84.jpg",
+    "url": "plans/home-f906c44a1bbbae.webp",
     "types": [
      "84"
     ],
     "kind": "평면",
     "alt": "84㎡ 평면도",
     "file": "m_unit_84.jpg",
-    "score": 9
+    "score": 9,
+    "from": "http://yongin-raon.com/m/assets/images/sub/m_unit_84.jpg"
    },
    {
-    "url": "https://yongin-raon.com/assets/images/sub/unit_59b.jpg",
+    "url": "plans/home-cf706c7ec2b950.webp",
     "types": [
      "59B"
     ],
     "kind": "평면",
     "alt": "59㎡B 평면도",
     "file": "unit_59b.jpg",
-    "score": 9
+    "score": 9,
+    "from": "http://yongin-raon.com/assets/images/sub/unit_59b.jpg"
    },
    {
-    "url": "https://yongin-raon.com/assets/images/sub/unit_59a.jpg",
+    "url": "plans/home-5313d656579b3a.webp",
     "types": [
      "59A"
     ],
     "kind": "평면",
     "alt": "59㎡A 평면도",
     "file": "unit_59a.jpg",
-    "score": 9
+    "score": 9,
+    "from": "http://yongin-raon.com/assets/images/sub/unit_59a.jpg"
    },
    {
-    "url": "https://yongin-raon.com/m/assets/images/sub/m_unit_59b.jpg",
+    "url": "plans/home-727b1da5e00927.webp",
     "types": [
      "59B"
     ],
     "kind": "평면",
     "alt": "59㎡B 평면도",
     "file": "m_unit_59b.jpg",
-    "score": 9
+    "score": 9,
+    "from": "http://yongin-raon.com/m/assets/images/sub/m_unit_59b.jpg"
    },
    {
-    "url": "https://yongin-raon.com/m/assets/images/sub/m_unit_59a.jpg",
+    "url": "plans/home-1b15ccb6b6acd6.webp",
     "types": [
      "59A"
     ],
     "kind": "평면",
     "alt": "59㎡A 평면도",
     "file": "m_unit_59a.jpg",
-    "score": 9
-   },
-   {
-    "url": "https://yongin-raon.com/assets/images/main/com-plan.png",
-    "types": [],
-    "kind": "평면",
-    "alt": "커뮤니티 평면도 (실내 골프연습장, 라운지 & 주민카페, 피트니스, 키즈카페, 도서관)",
-    "file": "com-plan.png",
-    "score": 5,
-    "read": true
+    "score": 9,
+    "from": "http://yongin-raon.com/m/assets/images/sub/m_unit_59a.jpg"
    }
   ]
  },
  "https://www.sujain-pm2.co.kr": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
-  "plans": [
-   {
-    "url": "https://www.sujain-pm2.co.kr/sub/m/vr02.jpg",
-    "types": [
-     "105"
-    ],
-    "kind": "평면",
-    "file": "vr02.jpg",
-    "near": "84 105",
-    "score": 4
-   },
-   {
-    "url": "https://www.sujain-pm2.co.kr/sub/m/vr01.jpg",
-    "types": [
-     "105"
-    ],
-    "kind": "평면",
-    "file": "vr01.jpg",
-    "near": "84 105",
-    "score": 4
-   },
-   {
-    "url": "https://www.sujain-pm2.co.kr/vr2/105/img/poster3.png",
-    "types": [
-     "105"
-    ],
-    "kind": "평면",
-    "file": "poster3.png",
-    "near": "거실 주방/식당-1 주방/식당-2 침실1 침실2 침실3 알파룸 드레스룸 파우더룸 발코니1 발코니2 주방팬트리 복도팬트리 현관팬트리 욕실1 욕실2",
-    "score": 4
-   },
-   {
-    "url": "https://www.sujain-pm2.co.kr/vr2/105/img/poster0.png",
-    "types": [
-     "105"
-    ],
-    "kind": "평면",
-    "file": "poster0.png",
-    "near": "거실 주방/식당-1 주방/식당-2 침실1 침실2 침실3 알파룸 드레스룸 파우더룸 발코니1 발코니2 주방팬트리 복도팬트리 현관팬트리 욕실1 욕실2",
-    "score": 4
-   }
-  ]
+  "plans": []
  },
  "https://천왕역모아엘가트레뷰.net": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": [
    {
-    "url": "https://xn--o39a51ut4bcye6zlnzaeep8ah72bb1o.net/sub/unit01.jpg",
+    "url": "plans/home-07bf2fd340ebca.webp",
     "types": [
      "84A"
     ],
     "kind": "평면",
     "file": "unit01.jpg",
     "near": "84㎡A 84㎡B",
-    "score": 7
+    "score": 7,
+    "from": "https://xn--o39a51ut4bcye6zlnzaeep8ah72bb1o.net/sub/unit01.jpg"
    },
    {
-    "url": "https://xn--o39a51ut4bcye6zlnzaeep8ah72bb1o.net/sub/unit02.jpg",
+    "url": "plans/home-0e34ff9f3b7618.webp",
     "types": [
      "84B"
     ],
     "kind": "평면",
     "file": "unit02.jpg",
     "near": "84㎡A 84㎡B",
-    "score": 7
+    "score": 7,
+    "from": "https://xn--o39a51ut4bcye6zlnzaeep8ah72bb1o.net/sub/unit02.jpg"
    },
    {
-    "url": "https://xn--o39a51ut4bcye6zlnzaeep8ah72bb1o.net/img/unit_iso02.png",
+    "url": "plans/home-a5b7c41c80960e.webp",
     "types": [
      "84B"
     ],
     "kind": "입체",
     "file": "unit_iso02.png",
     "near": "84㎡B 모던한 감성에 감각적인 공간미가 조화를 이룹니다 자세히 보기",
-    "score": 5
+    "score": 5,
+    "from": "https://xn--o39a51ut4bcye6zlnzaeep8ah72bb1o.net/img/unit_iso02.png"
    },
    {
-    "url": "https://xn--o39a51ut4bcye6zlnzaeep8ah72bb1o.net/img/unit_iso01.png",
+    "url": "plans/home-8b7b8f39c5bb84.webp",
     "types": [
      "84A"
     ],
     "kind": "입체",
     "file": "unit_iso01.png",
     "near": "84㎡A 트렌디한 디자인으로 우아하고 품격 있는 가치를 선사합니다 자세히 보기",
-    "score": 5
+    "score": 5,
+    "from": "https://xn--o39a51ut4bcye6zlnzaeep8ah72bb1o.net/img/unit_iso01.png"
    }
   ]
  },
  "https://su-raon.com/": {
-  "v": 2,
-  "checked": "2026-12-23",
-  "plans": []
+  "v": 3,
+  "checked": "2026-12-28",
+  "plans": [
+   {
+    "url": "plans/home-ddea3c43ea96cb.webp",
+    "types": [
+     "59A"
+    ],
+    "kind": "평면",
+    "file": "unit01.jpg",
+    "near": "59㎡A 59㎡B 84㎡",
+    "score": 7,
+    "from": "https://su-raon.com/resources/img/sub/unit01.jpg"
+   },
+   {
+    "url": "plans/home-718a63da456740.webp",
+    "types": [
+     "59B"
+    ],
+    "kind": "평면",
+    "file": "unit02.jpg",
+    "near": "59㎡A 59㎡B 84㎡",
+    "score": 7,
+    "from": "https://su-raon.com/resources/img/sub/unit02.jpg"
+   },
+   {
+    "url": "plans/home-52bf7684dc2b59.webp",
+    "types": [
+     "59A"
+    ],
+    "kind": "평면",
+    "file": "img_unit01_03.jpg",
+    "near": "MATERIAL 59A APARTMENT",
+    "score": 5,
+    "from": "https://su-raon.com/resources/img/main/img_unit01_03.jpg"
+   }
+  ]
  },
  "http://efete-eungye.com/": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": [
    {
@@ -1109,7 +1025,8 @@
     "kind": "평면",
     "alt": "에피트 시흥 은계 39㎡",
     "file": "unit_39.png",
-    "score": 8
+    "score": 8,
+    "from": "http://efete-eungye.com/asset/sub/unit_39.png"
    },
    {
     "url": "plans/home-242b7971524be0.webp",
@@ -1119,7 +1036,8 @@
     "kind": "평면",
     "alt": "에피트 시흥 은계 48㎡",
     "file": "unit_48.png",
-    "score": 8
+    "score": 8,
+    "from": "http://efete-eungye.com/asset/sub/unit_48.png"
    },
    {
     "url": "plans/home-d3dd15e4c1120b.webp",
@@ -1129,7 +1047,8 @@
     "kind": "평면",
     "alt": "에피트 시흥 은계 59㎡B",
     "file": "unit_59b.png",
-    "score": 8
+    "score": 8,
+    "from": "http://efete-eungye.com/asset/sub/unit_59b.png"
    },
    {
     "url": "plans/home-8c7b96f80c2cd6.webp",
@@ -1140,7 +1059,8 @@
     "alt": "39㎡ TYPE",
     "file": "unit01.png",
     "near": "39㎡ TYPE VIEW MORE",
-    "score": 8
+    "score": 8,
+    "from": "http://efete-eungye.com/asset/unit01.png"
    },
    {
     "url": "plans/home-f5b4e800659a64.webp",
@@ -1151,7 +1071,8 @@
     "alt": "48㎡ TYPE",
     "file": "unit02.png",
     "near": "39㎡ TYPE VIEW MORE",
-    "score": 7
+    "score": 7,
+    "from": "http://efete-eungye.com/asset/unit02.png"
    },
    {
     "url": "plans/home-903cdca548712f.webp",
@@ -1162,238 +1083,121 @@
     "alt": "59㎡ B TYPE",
     "file": "unit07.png",
     "near": "39㎡ TYPE VIEW MORE",
-    "score": 7
-   },
-   {
-    "url": "plans/home-f344c5ca9877f2.webp",
-    "types": [
-     "39"
-    ],
-    "kind": "평면",
-    "alt": "52㎡ A TYPE",
-    "file": "unit03.png",
-    "near": "39㎡ TYPE VIEW MORE",
-    "score": 6
-   },
-   {
-    "url": "plans/home-ba5a1a22bd95b1.webp",
-    "types": [
-     "39"
-    ],
-    "kind": "평면",
-    "alt": "52㎡ B TYPE",
-    "file": "unit04.png",
-    "near": "39㎡ TYPE VIEW MORE",
-    "score": 6
-   },
-   {
-    "url": "plans/home-c7ff2ae0130f83.webp",
-    "types": [
-     "39"
-    ],
-    "kind": "평면",
-    "alt": "52㎡ C TYPE",
-    "file": "unit05.png",
-    "near": "39㎡ TYPE VIEW MORE",
-    "score": 6
-   },
-   {
-    "url": "plans/home-a268c198b4a377.webp",
-    "types": [
-     "39"
-    ],
-    "kind": "평면",
-    "alt": "59㎡ A TYPE",
-    "file": "unit06.png",
-    "near": "39㎡ TYPE VIEW MORE",
-    "score": 6
-   },
-   {
-    "url": "plans/home-adac75b62fb58c.webp",
-    "types": [
-     "39"
-    ],
-    "kind": "평면",
-    "alt": "59㎡ C TYPE",
-    "file": "unit08.png",
-    "near": "39㎡ TYPE VIEW MORE",
-    "score": 6
+    "score": 7,
+    "from": "http://efete-eungye.com/asset/unit07.png"
    }
   ]
  },
  "https://arc-thehue.com": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": [
    {
-    "url": "https://arc-thehue.com/img/sub/pdf/sup_p10.jpg?v=4",
+    "url": "plans/home-df918a1cbf7597.webp",
     "types": [
      "15"
     ],
     "kind": "평면",
     "alt": "15㎡ 평면 : 총 4세대 중 일반분양 1세대, 주거전용면적 15.9900㎡, 공급면적 22.5000㎡, 계약면적 38.1800㎡",
     "file": "sup_p10.jpg",
-    "score": 9
+    "score": 9,
+    "from": "https://arc-thehue.com/img/sub/pdf/sup_p10.jpg?v=4"
    },
    {
-    "url": "https://arc-thehue.com/img/sub/pdf/sup_p11.jpg?v=3",
+    "url": "plans/home-63865107c92c74.webp",
     "types": [
      "59"
     ],
     "kind": "평면",
     "alt": "59㎡ 평면 : 총 56세대 중 일반분양 21세대, 주거전용면적 59.9900㎡, 공급면적 82.5000㎡, 계약면적 141.4700㎡ (확장기본형, 확장옵션형(유상))",
     "file": "sup_p11.jpg",
-    "score": 6
+    "score": 6,
+    "from": "https://arc-thehue.com/img/sub/pdf/sup_p11.jpg?v=3"
    },
    {
-    "url": "https://arc-thehue.com/img/sub/pdf/sup_p12.jpg?v=3",
+    "url": "plans/home-2db94df373d7d2.webp",
     "types": [
      "75A"
     ],
     "kind": "평면",
     "alt": "75A㎡ 평면 : 총 40세대 중 일반분양 17세대, 주거전용면적 75.9900㎡, 공급면적 102.7000㎡, 계약면적 177.3900㎡ (확장기본형, 확장옵션형(유상))",
     "file": "sup_p12.jpg",
-    "score": 6
+    "score": 6,
+    "from": "https://arc-thehue.com/img/sub/pdf/sup_p12.jpg?v=3"
    },
    {
-    "url": "https://arc-thehue.com/img/sub/pdf/sup_p13.jpg?v=3",
+    "url": "plans/home-dbc4a7fd45b5d3.webp",
     "types": [
      "75B"
     ],
     "kind": "평면",
     "alt": "75B㎡ 평면 : 총 40세대 중 일반분양 40세대, 주거전용면적 75.9900㎡, 공급면적 102.1900㎡, 계약면적 176.8800㎡ (확장기본형, 확장옵션형(유상))",
     "file": "sup_p13.jpg",
-    "score": 6
+    "score": 6,
+    "from": "https://arc-thehue.com/img/sub/pdf/sup_p13.jpg?v=3"
    },
    {
-    "url": "https://arc-thehue.com/img/sub/pdf/sup_p14.jpg?v=3",
+    "url": "plans/home-c260e9ef750cdc.webp",
     "types": [
      "84A"
     ],
     "kind": "평면",
     "alt": "84A㎡ 평면 : 총 35세대 중 일반분양 7세대, 주거전용면적 84.9900㎡, 공급면적 114.5000㎡, 계약면적 198.0500㎡ (확장기본형, 확장옵션형(유상))",
     "file": "sup_p14.jpg",
-    "score": 6
+    "score": 6,
+    "from": "https://arc-thehue.com/img/sub/pdf/sup_p14.jpg?v=3"
    },
    {
-    "url": "https://arc-thehue.com/img/sub/pdf/sup_p15.jpg?v=3",
+    "url": "plans/home-43b4e4e8a40e0e.webp",
     "types": [
      "84B"
     ],
     "kind": "평면",
     "alt": "84B㎡ 평면 : 총 40세대 중 일반분양 38세대, 주거전용면적 84.9900㎡, 공급면적 113.8000㎡, 계약면적 197.3500㎡ (확장기본형, 확장옵션형(유상))",
     "file": "sup_p15.jpg",
-    "score": 6
+    "score": 6,
+    "from": "https://arc-thehue.com/img/sub/pdf/sup_p15.jpg?v=3"
    },
    {
-    "url": "https://arc-thehue.com/img/sub/pdf/sup_p16.jpg?v=3",
+    "url": "plans/home-1bff5d6c4d75b0.webp",
     "types": [
      "104"
     ],
     "kind": "평면",
     "alt": "104㎡ 평면 : 총 20세대 중 일반분양 16세대, 주거전용면적 104.9900㎡, 공급면적 140.3900㎡, 계약면적 243.6200㎡ (확장기본형, 확장옵션형(유상))",
     "file": "sup_p16.jpg",
-    "score": 6
+    "score": 6,
+    "from": "https://arc-thehue.com/img/sub/pdf/sup_p16.jpg?v=3"
    }
   ]
  },
  "https://hillstate.co.kr/s/gd": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
-  "plans": [
-   {
-    "url": "plans/home-467854ba6b5968.webp",
-    "types": [
-     "84A"
-    ],
-    "kind": "평면",
-    "file": "20261218100252016994.jpg",
-    "near": "확장형",
-    "score": 4
-   },
-   {
-    "url": "plans/home-f8503a925b000e.webp",
-    "types": [
-     "84B"
-    ],
-    "kind": "평면",
-    "file": "20261218100312016733.jpg",
-    "near": "확장형",
-    "score": 4
-   },
-   {
-    "url": "plans/home-1e2fbd9c86cd0c.webp",
-    "types": [
-     "84C"
-    ],
-    "kind": "평면",
-    "file": "20261218100340018072.jpg",
-    "near": "확장형",
-    "score": 4
-   }
-  ]
+  "plans": []
  },
  "https://sales.g-well.co.kr/yjdg/": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": [
    {
-    "url": "https://sales.g-well.co.kr/yjdg/home/img/unit/49.jpg",
+    "url": "plans/home-78d3d52dd31401.webp",
     "types": [
      "49"
     ],
     "kind": "평면",
     "file": "49.jpg",
-    "score": 8
-   },
-   {
-    "url": "https://sales.g-well.co.kr/yjdg/home/img/unit/84a.jpg",
-    "types": [],
-    "kind": "평면",
-    "file": "84a.jpg",
-    "score": 5,
-    "read": true
-   },
-   {
-    "url": "https://sales.g-well.co.kr/yjdg/home/img/unit/84b.jpg",
-    "types": [],
-    "kind": "평면",
-    "file": "84b.jpg",
-    "score": 5,
-    "read": true
-   },
-   {
-    "url": "https://sales.g-well.co.kr/yjdg/home/img/unit/84c.jpg",
-    "types": [],
-    "kind": "평면",
-    "file": "84c.jpg",
-    "score": 5,
-    "read": true
-   },
-   {
-    "url": "https://sales.g-well.co.kr/yjdg/home/img/unit/122a.jpg",
-    "types": [],
-    "kind": "평면",
-    "file": "122a.jpg",
-    "score": 5,
-    "read": true
-   },
-   {
-    "url": "https://sales.g-well.co.kr/yjdg/home/img/unit/122b.jpg",
-    "types": [],
-    "kind": "평면",
-    "file": "122b.jpg",
-    "score": 5,
-    "read": true
+    "score": 8,
+    "from": "https://sales.g-well.co.kr/yjdg/home/img/unit/49.jpg"
    }
   ]
  },
  "https://영종에테르자이르네.com": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": [
    {
-    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_107a_basic.jpg?v=2612140",
+    "url": "plans/home-f4fa7b0c7289b9.webp",
     "types": [
      "107A"
     ],
@@ -1401,10 +1205,11 @@
     "alt": "107A 확장 기본형 평면도",
     "file": "unit_107a_basic.jpg",
     "near": "크게보기",
-    "score": 9
+    "score": 9,
+    "from": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_107a_basic.jpg?v=2612140"
    },
    {
-    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84a_basic.jpg?v=2612140",
+    "url": "plans/home-41d04ef54ef36d.webp",
     "types": [
      "84A"
     ],
@@ -1412,10 +1217,11 @@
     "alt": "84A 확장 기본형 평면도",
     "file": "unit_84a_basic.jpg",
     "near": "크게보기",
-    "score": 9
+    "score": 9,
+    "from": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84a_basic.jpg?v=2612140"
    },
    {
-    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84c_basic.jpg?v=2612140",
+    "url": "plans/home-2345d29da49f73.webp",
     "types": [
      "84C"
     ],
@@ -1423,10 +1229,11 @@
     "alt": "84C 확장 기본형 평면도",
     "file": "unit_84c_basic.jpg",
     "near": "크게보기",
-    "score": 9
+    "score": 9,
+    "from": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84c_basic.jpg?v=2612140"
    },
    {
-    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84b_basic.jpg?v=2612140",
+    "url": "plans/home-77458b36eb5df3.webp",
     "types": [
      "84B"
     ],
@@ -1434,10 +1241,11 @@
     "alt": "84B 확장 기본형 평면도",
     "file": "unit_84b_basic.jpg",
     "near": "크게보기",
-    "score": 9
+    "score": 9,
+    "from": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84b_basic.jpg?v=2612140"
    },
    {
-    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84d_basic.jpg?v=2612140",
+    "url": "plans/home-953d86cecef1d4.webp",
     "types": [
      "84D"
     ],
@@ -1445,20 +1253,22 @@
     "alt": "84D 확장 기본형 평면도",
     "file": "unit_84d_basic.jpg",
     "near": "크게보기",
-    "score": 9
+    "score": 9,
+    "from": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84d_basic.jpg?v=2612140"
    },
    {
-    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/img/unit05.png",
+    "url": "plans/home-66c45d804b5f7b.webp",
     "types": [
      "107A"
     ],
     "kind": "평면",
     "file": "unit05.png",
     "near": "107㎡A 전용면적 107.9914㎡ 공급면적 138.5104㎡ 계약면적 213.5645㎡ 80세대 확장 기본형",
-    "score": 7
+    "score": 7,
+    "from": "https://xn--950bq1na867j8gaq3fuf78e378a.com/img/unit05.png"
    },
    {
-    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_107a_option.jpg?v=2612140",
+    "url": "plans/home-58a76acc81c368.webp",
     "types": [
      "107A"
     ],
@@ -1466,10 +1276,11 @@
     "alt": "107A 옵션사항 평면도",
     "file": "unit_107a_option.jpg",
     "near": "크게보기",
-    "score": 6
+    "score": 6,
+    "from": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_107a_option.jpg?v=2612140"
    },
    {
-    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84a_option.jpg?v=2612140",
+    "url": "plans/home-ab1cc3331d4bd1.webp",
     "types": [
      "84A"
     ],
@@ -1477,10 +1288,11 @@
     "alt": "84A 옵션사항 평면도",
     "file": "unit_84a_option.jpg",
     "near": "크게보기",
-    "score": 6
+    "score": 6,
+    "from": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84a_option.jpg?v=2612140"
    },
    {
-    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84c_option.jpg?v=2612140",
+    "url": "plans/home-39abb750174172.webp",
     "types": [
      "84C"
     ],
@@ -1488,10 +1300,11 @@
     "alt": "84C 옵션사항 평면도",
     "file": "unit_84c_option.jpg",
     "near": "크게보기",
-    "score": 6
+    "score": 6,
+    "from": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84c_option.jpg?v=2612140"
    },
    {
-    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84b_option.jpg?v=2612140",
+    "url": "plans/home-412a6ca89f6e6b.webp",
     "types": [
      "84B"
     ],
@@ -1499,10 +1312,11 @@
     "alt": "84B 옵션사항 평면도",
     "file": "unit_84b_option.jpg",
     "near": "크게보기",
-    "score": 6
+    "score": 6,
+    "from": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84b_option.jpg?v=2612140"
    },
    {
-    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84d_option.jpg?v=2612230",
+    "url": "plans/home-bbd4af9db7d5e5.webp",
     "types": [
      "84D"
     ],
@@ -1510,60 +1324,66 @@
     "alt": "84D 옵션사항 평면도",
     "file": "unit_84d_option.jpg",
     "near": "크게보기",
-    "score": 6
+    "score": 6,
+    "from": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84d_option.jpg?v=2612230"
    },
    {
-    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84d_kitchen.jpg?v=2612230",
+    "url": "plans/home-24efad16f0cf9c.webp",
     "types": [
      "84D"
     ],
     "kind": "평면",
     "alt": "주방 옵션 평면",
     "file": "unit_84d_kitchen.jpg",
-    "score": 6
+    "score": 6,
+    "from": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84d_kitchen.jpg?v=2612230"
    },
    {
-    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/img/unit02.png",
+    "url": "plans/home-19ed0bac80c162.webp",
     "types": [
      "84B"
     ],
     "kind": "평면",
     "file": "unit02.png",
     "near": "84㎡B 전용면적 84.9468㎡ 공급면적 109.1732㎡ 계약면적 168.2113㎡ 118세대 확장 기본형",
-    "score": 6
+    "score": 6,
+    "from": "https://xn--950bq1na867j8gaq3fuf78e378a.com/img/unit02.png"
    },
    {
-    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/img/unit03.png",
+    "url": "plans/home-a5bc66af619f1c.webp",
     "types": [
      "84C"
     ],
     "kind": "평면",
     "file": "unit03.png",
     "near": "84㎡C 전용면적 84.7448㎡ 공급면적 110.1907㎡ 계약면적 169.0883㎡ 60세대 확장 기본형",
-    "score": 6
+    "score": 6,
+    "from": "https://xn--950bq1na867j8gaq3fuf78e378a.com/img/unit03.png"
    },
    {
-    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/img/unit04.png",
+    "url": "plans/home-a7a729081d41b7.webp",
     "types": [
      "84D"
     ],
     "kind": "평면",
     "file": "unit04.png",
     "near": "84㎡D 전용면적 84.8561㎡ 공급면적 110.6780㎡ 계약면적 169.6530㎡ 19세대 확장 기본형",
-    "score": 6
+    "score": 6,
+    "from": "https://xn--950bq1na867j8gaq3fuf78e378a.com/img/unit04.png"
    },
    {
-    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/img/unit01.png",
+    "url": "plans/home-197cecc15a9a65.webp",
     "types": [
      "84A"
     ],
     "kind": "평면",
     "file": "unit01.png",
     "near": "84㎡A 전용면적 84.7256㎡ 공급면적 109.1755㎡ 계약면적 168.0598㎡ 161세대 확장 기본형",
-    "score": 6
+    "score": 6,
+    "from": "https://xn--950bq1na867j8gaq3fuf78e378a.com/img/unit01.png"
    },
    {
-    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_107a_kitchen.jpg?v=2612230",
+    "url": "plans/home-1abbc863268e59.webp",
     "types": [
      "107A"
     ],
@@ -1571,10 +1391,11 @@
     "alt": "주방 옵션 평면",
     "file": "unit_107a_kitchen.jpg",
     "near": "주방 벽 : 유럽산 포셀린 타일주방 상판 : 세라믹 상판수동플랩 유리 상부장+ 장식조명+ 수입산 하드웨어 및 액세서리독립형 후드고급형 싱크수전,",
-    "score": 5
+    "score": 5,
+    "from": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_107a_kitchen.jpg?v=2612230"
    },
    {
-    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84b_kitchen.jpg?v=2612140",
+    "url": "plans/home-eb78ce4d6da508.webp",
     "types": [
      "84B"
     ],
@@ -1582,102 +1403,44 @@
     "alt": "주방 옵션 평면",
     "file": "unit_84b_kitchen.jpg",
     "near": "주방 벽 : 유럽산 포셀린 타일주방 상판 : 세라믹 상판수동플랩 유리 상부장+ 장식조명+ 수입산 하드웨어 및 액세서리독립형 후드고급형 싱크수전,",
-    "score": 5
+    "score": 5,
+    "from": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84b_kitchen.jpg?v=2612140"
    },
    {
-    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84a_kitchen.jpg?v=2612230",
+    "url": "plans/home-7c9a34baefdb72.webp",
     "types": [
      "84A"
     ],
     "kind": "평면",
     "alt": "주방 옵션 평면",
     "file": "unit_84a_kitchen.jpg",
-    "score": 5
+    "score": 5,
+    "from": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84a_kitchen.jpg?v=2612230"
    },
    {
-    "url": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84c_kitchen.jpg?v=2612230",
+    "url": "plans/home-d413d97a898921.webp",
     "types": [
      "84C"
     ],
     "kind": "평면",
     "alt": "주방 옵션 평면",
     "file": "unit_84c_kitchen.jpg",
-    "score": 5
+    "score": 5,
+    "from": "https://xn--950bq1na867j8gaq3fuf78e378a.com/sub/web/unit_84c_kitchen.jpg?v=2612230"
    }
   ]
  },
  "https://www.검단서해그랑블라비에.com": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
-  "plans": [
-   {
-    "url": "plans/home-0a83394e212981.webp",
-    "types": [
-     "84B"
-    ],
-    "kind": "평면",
-    "file": "img_unit022.jpg",
-    "near": "84A 84B 84C",
-    "score": 7
-   },
-   {
-    "url": "plans/home-8356b6b59c0022.webp",
-    "types": [
-     "84C"
-    ],
-    "kind": "평면",
-    "file": "img_unit032.jpg",
-    "near": "84A 84B 84C",
-    "score": 7
-   },
-   {
-    "url": "plans/home-4bb6749e766ccf.webp",
-    "types": [
-     "84A"
-    ],
-    "kind": "평면",
-    "file": "img_unit012.jpg",
-    "near": "84A 84B 84C",
-    "score": 7
-   },
-   {
-    "url": "plans/home-26c79f9df24212.webp",
-    "types": [
-     "84A"
-    ],
-    "kind": "평면",
-    "file": "img_unit011.jpg",
-    "near": "84A 84B 84C",
-    "score": 7
-   },
-   {
-    "url": "plans/home-cb2b0c3e3d0a3f.webp",
-    "types": [
-     "84B"
-    ],
-    "kind": "평면",
-    "file": "img_unit021.jpg",
-    "near": "84A 84B 84C",
-    "score": 7
-   },
-   {
-    "url": "plans/home-1a16bdf503727f.webp",
-    "types": [
-     "84C"
-    ],
-    "kind": "평면",
-    "file": "img_unit031.jpg",
-    "near": "84A 84B 84C",
-    "score": 7
-   }
-  ]
+  "plans": []
  },
  "https://www.xi.co.kr/kps": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": [
    {
-    "url": "https://www.xi.co.kr/Files/apt_area_kind/20231026_153950_224001.jpg",
+    "url": "plans/home-13e1eda7193c07.webp",
     "types": [
      "84B"
     ],
@@ -1685,10 +1448,11 @@
     "alt": "84B 평형정보",
     "file": "20231026_153950_224001.jpg",
     "near": "평면정보 63 76A 76B 84A 84B 105",
-    "score": 5
+    "score": 5,
+    "from": "https://www.xi.co.kr/Files/apt_area_kind/20231026_153950_224001.jpg"
    },
    {
-    "url": "https://www.xi.co.kr/Files/apt_area_kind/20231026_153939_331001.jpg",
+    "url": "plans/home-f4dc0c2bc1193f.webp",
     "types": [
      "84A"
     ],
@@ -1696,10 +1460,11 @@
     "alt": "84A 평형정보",
     "file": "20231026_153939_331001.jpg",
     "near": "평면정보 63 76A 76B 84A 84B 105",
-    "score": 5
+    "score": 5,
+    "from": "https://www.xi.co.kr/Files/apt_area_kind/20231026_153939_331001.jpg"
    },
    {
-    "url": "https://www.xi.co.kr/Files/apt_area_kind/20231026_153959_895001.jpg",
+    "url": "plans/home-cbccd0f6f9a7a5.webp",
     "types": [
      "105"
     ],
@@ -1707,608 +1472,659 @@
     "alt": "105 평형정보",
     "file": "20231026_153959_895001.jpg",
     "near": "평면정보 63 76A 76B 84A 84B 105",
-    "score": 5
+    "score": 5,
+    "from": "https://www.xi.co.kr/Files/apt_area_kind/20231026_153959_895001.jpg"
    }
   ]
  },
  "https://www.장안솔렌시아아파트.com": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": [
    {
-    "url": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_59-A.jpg",
+    "url": "plans/home-7d31b38b638f62.webp",
     "types": [
      "59A"
     ],
     "kind": "평면",
     "alt": "59A 타입 아파트 세대 내부 평면도",
     "file": "unit_59-A.jpg",
-    "score": 9
+    "score": 9,
+    "from": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_59-A.jpg"
    },
    {
-    "url": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_59-B.jpg",
+    "url": "plans/home-84e843e19a9e42.webp",
     "types": [
      "59B"
     ],
     "kind": "평면",
     "alt": "59B 타입 아파트 세대 내부 평면도",
     "file": "unit_59-B.jpg",
-    "score": 9
+    "score": 9,
+    "from": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_59-B.jpg"
    },
    {
-    "url": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_54.jpg",
+    "url": "plans/home-5ef7e21d1a52ad.webp",
     "types": [
      "54"
     ],
     "kind": "평면",
     "alt": "54 타입 아파트 세대 내부 평면도",
     "file": "unit_54.jpg",
-    "score": 9
+    "score": 9,
+    "from": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_54.jpg"
    },
    {
-    "url": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_55.jpg",
+    "url": "plans/home-eca8b3569478e2.webp",
     "types": [
      "55"
     ],
     "kind": "평면",
     "alt": "55 타입 아파트 세대 내부 평면도",
     "file": "unit_55.jpg",
-    "score": 9
+    "score": 9,
+    "from": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_55.jpg"
    },
    {
-    "url": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_59-C.jpg",
+    "url": "plans/home-751c32e3ea2811.webp",
     "types": [
      "59C"
     ],
     "kind": "평면",
     "alt": "59C 타입 아파트 세대 내부 평면도",
     "file": "unit_59-C.jpg",
-    "score": 9
+    "score": 9,
+    "from": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_59-C.jpg"
    },
    {
-    "url": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_58-B.jpg",
+    "url": "plans/home-d625cb076a1a9d.webp",
     "types": [
      "58B"
     ],
     "kind": "평면",
     "alt": "58B 타입 아파트 세대 내부 평면도",
     "file": "unit_58-B.jpg",
-    "score": 9
+    "score": 9,
+    "from": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_58-B.jpg"
    },
    {
-    "url": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_58-C.jpg",
+    "url": "plans/home-3359d0315d3982.webp",
     "types": [
      "58C"
     ],
     "kind": "평면",
     "alt": "58C 타입 아파트 세대 내부 평면도",
     "file": "unit_58-C.jpg",
-    "score": 9
+    "score": 9,
+    "from": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_58-C.jpg"
    },
    {
-    "url": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_58-A.jpg",
+    "url": "plans/home-4ec3a773dd45cc.webp",
     "types": [
      "58A"
     ],
     "kind": "평면",
     "alt": "58A 타입 아파트 세대 내부 평면도",
     "file": "unit_58-A.jpg",
-    "score": 9
+    "score": 9,
+    "from": "https://www.xn--sm2b97of2ao0eat843bg11auva.com/design/skin/img/sub/unit_58-A.jpg"
    }
   ]
  },
  "https://xi.co.kr/ydp": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": []
  },
  "https://www.서대문포레스트힐중앙하이츠.com": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": [
    {
-    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_84p.jpg?v=1",
+    "url": "plans/home-c792b8b7c65dd9.webp",
     "types": [
      "84P"
     ],
     "kind": "평면",
     "file": "unit_84p.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_84p.jpg?v=1"
    },
    {
-    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_73p.jpg?v=1",
+    "url": "plans/home-6fe5f6eb5de57d.webp",
     "types": [
      "73P"
     ],
     "kind": "평면",
     "file": "unit_73p.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_73p.jpg?v=1"
    },
    {
-    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_79p.jpg?v=1",
+    "url": "plans/home-d43fb6a194c617.webp",
     "types": [
      "79P"
     ],
     "kind": "평면",
     "file": "unit_79p.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_79p.jpg?v=1"
    },
    {
-    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_36g.jpg?v=1",
+    "url": "plans/home-7bfa546fca7463.webp",
     "types": [
      "36G"
     ],
     "kind": "평면",
     "file": "unit_36g.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_36g.jpg?v=1"
    },
    {
-    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_59a.jpg?v=1",
+    "url": "plans/home-3351a7ab4bf21e.webp",
     "types": [
      "59A"
     ],
     "kind": "평면",
     "file": "unit_59a.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_59a.jpg?v=1"
    },
    {
-    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_61b.jpg?v=1",
+    "url": "plans/home-8f39af8b5b9efa.webp",
     "types": [
      "61B"
     ],
     "kind": "평면",
     "file": "unit_61b.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_61b.jpg?v=1"
    },
    {
-    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_73c.jpg?v=1",
+    "url": "plans/home-a3befa507c4c1c.webp",
     "types": [
      "73C"
     ],
     "kind": "평면",
     "file": "unit_73c.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_73c.jpg?v=1"
    },
    {
-    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_73d.jpg?v=1",
+    "url": "plans/home-17b29d09925748.webp",
     "types": [
      "73D"
     ],
     "kind": "평면",
     "file": "unit_73d.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_73d.jpg?v=1"
    },
    {
-    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_73h.jpg?v=1",
+    "url": "plans/home-9632e49e50135f.webp",
     "types": [
      "73H"
     ],
     "kind": "평면",
     "file": "unit_73h.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_73h.jpg?v=1"
    },
    {
-    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_79f.jpg?v=1",
+    "url": "plans/home-9287aa5c091ec4.webp",
     "types": [
      "79F"
     ],
     "kind": "평면",
     "file": "unit_79f.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_79f.jpg?v=1"
    },
    {
-    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_84e.jpg?v=1",
+    "url": "plans/home-921b46c70f5504.webp",
     "types": [
      "84E"
     ],
     "kind": "평면",
     "file": "unit_84e.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/space/unit_84e.jpg?v=1"
    },
    {
-    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/84P.webp",
+    "url": "plans/home-a95459fca08c10.webp",
     "types": [
      "84P"
     ],
     "kind": "평면",
     "alt": "84P 평면도",
     "file": "84P.webp",
-    "score": 7
+    "score": 7,
+    "from": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/84P.webp"
    },
    {
-    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/79P.webp",
+    "url": "plans/home-8033756eac0303.webp",
     "types": [
      "79P"
     ],
     "kind": "평면",
     "alt": "79P 평면도",
     "file": "79P.webp",
-    "score": 7
+    "score": 7,
+    "from": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/79P.webp"
    },
    {
-    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/73P.webp",
+    "url": "plans/home-e9b01aa8c955e0.webp",
     "types": [
      "73P"
     ],
     "kind": "평면",
     "alt": "73P 평면도",
     "file": "73P.webp",
-    "score": 7
+    "score": 7,
+    "from": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/73P.webp"
    },
    {
-    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/59A.webp",
+    "url": "plans/home-177ba31fee4cba.webp",
     "types": [
      "59A"
     ],
     "kind": "평면",
     "alt": "59A 평면도",
     "file": "59A.webp",
-    "score": 7
+    "score": 7,
+    "from": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/59A.webp"
    },
    {
-    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/73H.webp",
+    "url": "plans/home-98e6121bc36d32.webp",
     "types": [
      "73H"
     ],
     "kind": "평면",
     "alt": "73H 평면도",
     "file": "73H.webp",
-    "score": 7
+    "score": 7,
+    "from": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/73H.webp"
    },
    {
-    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/84E.webp",
+    "url": "plans/home-2b3680fbf22416.webp",
     "types": [
      "84E"
     ],
     "kind": "평면",
     "alt": "84E 평면도",
     "file": "84E.webp",
-    "score": 7
+    "score": 7,
+    "from": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/84E.webp"
    },
    {
-    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/79F.webp",
+    "url": "plans/home-a0c88f5caa9184.webp",
     "types": [
      "79F"
     ],
     "kind": "평면",
     "alt": "79F 평면도",
     "file": "79F.webp",
-    "score": 7
+    "score": 7,
+    "from": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/79F.webp"
    },
    {
-    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/73D.webp",
+    "url": "plans/home-1bb53a63cdfc75.webp",
     "types": [
      "73D"
     ],
     "kind": "평면",
     "alt": "73D 평면도",
     "file": "73D.webp",
-    "score": 7
+    "score": 7,
+    "from": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/73D.webp"
    },
    {
-    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/61B.webp",
+    "url": "plans/home-2dfa60a90a03ed.webp",
     "types": [
      "61B"
     ],
     "kind": "평면",
     "alt": "61B 평면도",
     "file": "61B.webp",
-    "score": 7
+    "score": 7,
+    "from": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/61B.webp"
    },
    {
-    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/73C.webp",
+    "url": "plans/home-fd8769b5ad16ad.webp",
     "types": [
      "73C"
     ],
     "kind": "평면",
     "alt": "73C 평면도",
     "file": "73C.webp",
-    "score": 7
+    "score": 7,
+    "from": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/73C.webp"
    },
    {
-    "url": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/36G.webp",
+    "url": "plans/home-79b8e5bf0f4f4c.webp",
     "types": [
      "36G"
     ],
     "kind": "평면",
     "alt": "36G 평면도",
     "file": "36G.webp",
-    "score": 7
+    "score": 7,
+    "from": "https://xn--vk1bl9g61ckuid4b2wg2pem2dc7p5qlzjd7yf58i.com/images/main/unit/36G.webp"
    }
   ]
  },
  "https://the-h-banpo124.com": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": [
    {
-    "url": "https://the-h-banpo124.com/assets/images/sub/59A.jpg",
+    "url": "plans/home-56278afda75942.webp",
     "types": [
      "59A"
     ],
     "kind": "평면",
     "alt": "59A 타입 평면안내",
     "file": "59A.jpg",
-    "score": 9
+    "score": 9,
+    "from": "https://the-h-banpo124.com/assets/images/sub/59A.jpg"
    },
    {
-    "url": "https://the-h-banpo124.com/assets/images/sub/59B.jpg",
+    "url": "plans/home-cef50cf0b4b408.webp",
     "types": [
      "59B"
     ],
     "kind": "평면",
     "alt": "59B 타입 평면안내",
     "file": "59B.jpg",
-    "score": 9
+    "score": 9,
+    "from": "https://the-h-banpo124.com/assets/images/sub/59B.jpg"
    },
    {
-    "url": "https://the-h-banpo124.com/assets/images/sub/80A.jpg",
+    "url": "plans/home-5d1cb137e3ec01.webp",
     "types": [
      "80A"
     ],
     "kind": "평면",
     "alt": "80A 타입 평면안내",
     "file": "80A.jpg",
-    "score": 9
+    "score": 9,
+    "from": "https://the-h-banpo124.com/assets/images/sub/80A.jpg"
    },
    {
-    "url": "https://the-h-banpo124.com/assets/images/sub/80B.jpg",
+    "url": "plans/home-9c1fa9da3bef9b.webp",
     "types": [
      "80B"
     ],
     "kind": "평면",
     "alt": "80B 타입 평면안내",
     "file": "80B.jpg",
-    "score": 9
+    "score": 9,
+    "from": "https://the-h-banpo124.com/assets/images/sub/80B.jpg"
    },
    {
-    "url": "https://the-h-banpo124.com/assets/images/sub/84A.jpg",
+    "url": "plans/home-3fc935900f644b.webp",
     "types": [
      "84A"
     ],
     "kind": "평면",
     "alt": "84A 타입 평면안내",
     "file": "84A.jpg",
-    "score": 9
+    "score": 9,
+    "from": "https://the-h-banpo124.com/assets/images/sub/84A.jpg"
    },
    {
-    "url": "https://the-h-banpo124.com/assets/images/sub/84B.jpg",
+    "url": "plans/home-dcda97b53e08fa.webp",
     "types": [
      "84B"
     ],
     "kind": "평면",
     "alt": "84B 타입 평면안내",
     "file": "84B.jpg",
-    "score": 9
+    "score": 9,
+    "from": "https://the-h-banpo124.com/assets/images/sub/84B.jpg"
    },
    {
-    "url": "https://the-h-banpo124.com/assets/images/sub/84C.jpg",
+    "url": "plans/home-2fe00786ca4063.webp",
     "types": [
      "84C"
     ],
     "kind": "평면",
     "alt": "84C 타입 평면안내",
     "file": "84C.jpg",
-    "score": 9
+    "score": 9,
+    "from": "https://the-h-banpo124.com/assets/images/sub/84C.jpg"
    },
    {
-    "url": "https://the-h-banpo124.com/assets/images/sub/99A.jpg",
+    "url": "plans/home-e7719f543366a8.webp",
     "types": [
      "99A"
     ],
     "kind": "평면",
     "alt": "99A 타입 평면안내",
     "file": "99A.jpg",
-    "score": 9
+    "score": 9,
+    "from": "https://the-h-banpo124.com/assets/images/sub/99A.jpg"
    },
    {
-    "url": "https://the-h-banpo124.com/assets/images/sub/114A.jpg",
+    "url": "plans/home-96de934a96e09d.webp",
     "types": [
      "114A"
     ],
     "kind": "평면",
     "alt": "114A 타입 평면안내",
     "file": "114A.jpg",
-    "score": 9
+    "score": 9,
+    "from": "https://the-h-banpo124.com/assets/images/sub/114A.jpg"
    },
    {
-    "url": "https://the-h-banpo124.com/assets/images/sub/114B.jpg",
+    "url": "plans/home-4c823161db7af3.webp",
     "types": [
      "114B"
     ],
     "kind": "평면",
     "alt": "114B 타입 평면안내",
     "file": "114B.jpg",
-    "score": 9
+    "score": 9,
+    "from": "https://the-h-banpo124.com/assets/images/sub/114B.jpg"
    },
    {
-    "url": "https://the-h-banpo124.com/assets/images/sub/114C.jpg",
+    "url": "plans/home-f1fd382bc2a909.webp",
     "types": [
      "114C"
     ],
     "kind": "평면",
     "alt": "114C 타입 평면안내",
     "file": "114C.jpg",
-    "score": 9
+    "score": 9,
+    "from": "https://the-h-banpo124.com/assets/images/sub/114C.jpg"
    },
    {
-    "url": "https://the-h-banpo124.com/assets/images/sub/130A.jpg",
+    "url": "plans/home-767bb0248e9e7b.webp",
     "types": [
      "130A"
     ],
     "kind": "평면",
     "alt": "130A 타입 평면안내",
     "file": "130A.jpg",
-    "score": 9
+    "score": 9,
+    "from": "https://the-h-banpo124.com/assets/images/sub/130A.jpg"
    },
    {
-    "url": "https://the-h-banpo124.com/assets/images/sub/130C.jpg",
+    "url": "plans/home-116294246bf2b4.webp",
     "types": [
      "130C"
     ],
     "kind": "평면",
     "alt": "130C 타입 평면안내",
     "file": "130C.jpg",
-    "score": 9
+    "score": 9,
+    "from": "https://the-h-banpo124.com/assets/images/sub/130C.jpg"
    },
    {
-    "url": "https://the-h-banpo124.com/m/assets/images/sub/m-59A.jpg",
+    "url": "plans/home-3cce68a354d3b5.webp",
     "types": [
      "59A"
     ],
     "kind": "평면",
     "alt": "m_unit_59a",
     "file": "m-59A.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://the-h-banpo124.com/m/assets/images/sub/m-59A.jpg"
    },
    {
-    "url": "https://the-h-banpo124.com/m/assets/images/sub/m-59B.jpg",
+    "url": "plans/home-c8b73b83803d8c.webp",
     "types": [
      "59B"
     ],
     "kind": "평면",
     "alt": "m_unit_59b",
     "file": "m-59B.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://the-h-banpo124.com/m/assets/images/sub/m-59B.jpg"
    },
    {
-    "url": "https://the-h-banpo124.com/m/assets/images/sub/m-80A.jpg",
+    "url": "plans/home-651f65cde7f926.webp",
     "types": [
      "80A"
     ],
     "kind": "평면",
     "alt": "m_unit_80a",
     "file": "m-80A.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://the-h-banpo124.com/m/assets/images/sub/m-80A.jpg"
    },
    {
-    "url": "https://the-h-banpo124.com/m/assets/images/sub/m-80B.jpg",
+    "url": "plans/home-55f781437a5960.webp",
     "types": [
      "80B"
     ],
     "kind": "평면",
     "alt": "m_unit_80b",
     "file": "m-80B.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://the-h-banpo124.com/m/assets/images/sub/m-80B.jpg"
    },
    {
-    "url": "https://the-h-banpo124.com/m/assets/images/sub/m-84A.jpg",
+    "url": "plans/home-7515f422b1410b.webp",
     "types": [
      "84A"
     ],
     "kind": "평면",
     "alt": "m_unit_84a",
     "file": "m-84A.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://the-h-banpo124.com/m/assets/images/sub/m-84A.jpg"
    },
    {
-    "url": "https://the-h-banpo124.com/m/assets/images/sub/m-84B.jpg",
+    "url": "plans/home-df3ac00b4496b6.webp",
     "types": [
      "84B"
     ],
     "kind": "평면",
     "alt": "m_unit_84b",
     "file": "m-84B.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://the-h-banpo124.com/m/assets/images/sub/m-84B.jpg"
    },
    {
-    "url": "https://the-h-banpo124.com/m/assets/images/sub/m-84C.jpg",
+    "url": "plans/home-5fe77dd1cb1d55.webp",
     "types": [
      "84C"
     ],
     "kind": "평면",
     "alt": "m_unit_84c",
     "file": "m-84C.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://the-h-banpo124.com/m/assets/images/sub/m-84C.jpg"
    },
    {
-    "url": "https://the-h-banpo124.com/m/assets/images/sub/m-99A.jpg",
+    "url": "plans/home-19074693ea2753.webp",
     "types": [
      "99A"
     ],
     "kind": "평면",
     "alt": "m_unit_99a",
     "file": "m-99A.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://the-h-banpo124.com/m/assets/images/sub/m-99A.jpg"
    },
    {
-    "url": "https://the-h-banpo124.com/m/assets/images/sub/m-114A.jpg",
+    "url": "plans/home-6f43c31f5ff6bf.webp",
     "types": [
      "114A"
     ],
     "kind": "평면",
     "alt": "m_unit_114a",
     "file": "m-114A.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://the-h-banpo124.com/m/assets/images/sub/m-114A.jpg"
    },
    {
-    "url": "https://the-h-banpo124.com/m/assets/images/sub/m-114B.jpg",
+    "url": "plans/home-dd931391159f99.webp",
     "types": [
      "114B"
     ],
     "kind": "평면",
     "alt": "m_unit_114b",
     "file": "m-114B.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://the-h-banpo124.com/m/assets/images/sub/m-114B.jpg"
    },
    {
-    "url": "https://the-h-banpo124.com/m/assets/images/sub/m-114C.jpg",
+    "url": "plans/home-b5b9b9e573a8ec.webp",
     "types": [
      "114C"
     ],
     "kind": "평면",
     "alt": "m_unit_114c",
     "file": "m-114C.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://the-h-banpo124.com/m/assets/images/sub/m-114C.jpg"
    },
    {
-    "url": "https://the-h-banpo124.com/m/assets/images/sub/m-130A.jpg",
+    "url": "plans/home-15a4573d4d3991.webp",
     "types": [
      "130A"
     ],
     "kind": "평면",
     "alt": "m_unit_130a",
     "file": "m-130A.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://the-h-banpo124.com/m/assets/images/sub/m-130A.jpg"
    },
    {
-    "url": "https://the-h-banpo124.com/m/assets/images/sub/m-130C.jpg",
+    "url": "plans/home-9bfc188aedd1a0.webp",
     "types": [
      "130C"
     ],
     "kind": "평면",
     "alt": "m_unit_130c",
     "file": "m-130C.jpg",
-    "score": 8
+    "score": 8,
+    "from": "https://the-h-banpo124.com/m/assets/images/sub/m-130C.jpg"
    }
   ]
  },
  "https://www.선유노블레르.com": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": [
    {
-    "url": "https://static.wixstatic.com/media/a5ff46_2e6aa70994e44f23b50dbc5340d5f3bf~mv2.png/v1/fill/w_991,h_618,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/%ED%8F%89%EB%A9%B4%EC%95%88%EB%82%B4.png",
-    "types": [],
+    "url": "plans/home-6fa2c773865b65.webp",
+    "types": [
+     "A"
+    ],
     "kind": "평면",
     "alt": "평면안내.png",
     "file": "평면안내.png",
     "near": "49 전용면적 49.37㎡ 공용면적 11.28㎡ 공급면적 52.04㎡ 기타공용 4.00㎡ 계약면적 64.66㎡ ※ 빌트인 무상옵션",
     "score": 5,
-    "read": true
-   },
-   {
-    "url": "https://360vr.biz/modelhouse/seonyu_noble/btype/indexdata/floorplan/floor_plan_panogroup855.png",
-    "types": [],
-    "kind": "평면",
-    "file": "floor_plan_panogroup855.png",
-    "score": 4,
-    "read": true
+    "from": "https://static.wixstatic.com/media/a5ff46_2e6aa70994e44f23b50dbc5340d5f3bf~mv2.png/v1/fill/w_991,h_618,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/%ED%8F%89%EB%A9%B4%EC%95%88%EB%82%B4.png"
    }
   ]
  },
  "https://pricent.co.kr/": {
-  "v": 2,
+  "v": 3,
   "checked": "2026-12-28",
   "plans": []
  }

@@ -6812,5 +6812,7097 @@
 ]
 },
 "views": []
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=272562&fileTp=&fileSeq=2": {
+"v": 3,
+"title": "2024년 1차 청년안심주택(공공임대) 재공급 단지 (BX201, 구산, 더원역삼, 브라보, 리마크빌, 마에스트로, 모아엘가, 센텀힐스, 스타타워, 어바니엘, 엘크루, 원효 루미니, 용산베르디움, 우장산역 해링턴, 인히어 쌍문, 잠실센트럴, 준타워, 166 TOWER, 천호역 효성해링턴, 한강리슈빌, 청계로벤하임, 최강타워, 칼튼테라스, 코네스트, 호반베르디움, 홍대크리원, 힐데스)",
+"checked": "2026-12-28",
+"asked": {
+"bx201": [
+"15",
+"31"
+],
+"재공급": [
+"15",
+"31"
+],
+"2024년1차청년안심주택": [
+"15",
+"31"
+],
+"더원역삼": [
+"17",
+"18",
+"30"
+],
+"스타타워": [
+"18"
+],
+"인히어쌍문": [
+"16",
+"19"
+],
+"준타워": [
+"31"
+],
+"최강타워": [
+"18",
+"39",
+"42"
+],
+"칼튼테라스": [
+"16"
+],
+"코네스트": [
+"17"
+],
+"홍대크리원": [
+"16"
+]
+},
+"views": [
+{
+"page": 5,
+"side": 0,
+"type": "15",
+"label": "15 확장형",
+"weak": false,
+"keys": [
+"bx201"
+],
+"url": "plans/sh-b19ece4ebbde-p5.webp"
+},
+{
+"page": 6,
+"side": 0,
+"type": "31",
+"label": "31 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 8,
+"side": 0,
+"type": "08",
+"label": "08",
+"weak": false,
+"keys": []
+},
+{
+"page": 12,
+"side": 0,
+"type": "33",
+"label": "33B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 18,
+"side": 0,
+"type": "30",
+"label": "30 확장형",
+"weak": false,
+"keys": [
+"더원역삼"
+],
+"url": "plans/sh-b19ece4ebbde-p18.webp"
+},
+{
+"page": 23,
+"side": 0,
+"type": "32",
+"label": "32 확장형",
+"weak": false,
+"keys": [
+"브라보"
+]
+},
+{
+"page": 29,
+"side": 0,
+"type": "30",
+"label": "30 확장형",
+"weak": false,
+"keys": [
+"리마크빌"
+]
+},
+{
+"page": 30,
+"side": 0,
+"type": "30",
+"label": "30 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 36,
+"side": 0,
+"type": "22",
+"label": "22A 확장형",
+"weak": false,
+"keys": [
+"마에스트로"
+]
+},
+{
+"page": 37,
+"side": 0,
+"type": "27",
+"label": "27A 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 42,
+"side": 0,
+"type": "34",
+"label": "34 확장형",
+"weak": false,
+"keys": [
+"마에스트로"
+]
+},
+{
+"page": 43,
+"side": 0,
+"type": "43",
+"label": "43",
+"weak": false,
+"keys": []
+},
+{
+"page": 49,
+"side": 0,
+"type": "14",
+"label": "14",
+"weak": false,
+"keys": [
+"모아엘가"
+]
+},
+{
+"page": 55,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"센텀힐스"
+]
+},
+{
+"page": 60,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"스타타워"
+]
+},
+{
+"page": 66,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"어바니엘"
+]
+},
+{
+"page": 67,
+"side": 0,
+"type": "35",
+"label": "35A 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 68,
+"side": 0,
+"type": "35",
+"label": "35B 확장형",
+"weak": false,
+"keys": [
+"어바니엘"
+]
+},
+{
+"page": 73,
+"side": 0,
+"type": "15",
+"label": "15 확장형",
+"weak": false,
+"keys": [
+"엘크루"
+]
+},
+{
+"page": 79,
+"side": 0,
+"type": "29",
+"label": "29 확장형",
+"weak": false,
+"keys": [
+"원효루미니"
+]
+},
+{
+"page": 80,
+"side": 0,
+"type": "29",
+"label": "29B",
+"weak": false,
+"keys": []
+},
+{
+"page": 82,
+"side": 0,
+"type": "82",
+"label": "82",
+"weak": false,
+"keys": []
+},
+{
+"page": 86,
+"side": 0,
+"type": "39",
+"label": "39B",
+"weak": false,
+"keys": [
+"용산베르디움"
+]
+},
+{
+"page": 87,
+"side": 0,
+"type": "87",
+"label": "87",
+"weak": false,
+"keys": []
+},
+{
+"page": 88,
+"side": 0,
+"type": "88",
+"label": "88",
+"weak": false,
+"keys": [
+"용산베르디움"
+]
+},
+{
+"page": 92,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"우장산역해링턴"
+]
+},
+{
+"page": 98,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"인히어쌍문"
+]
+},
+{
+"page": 104,
+"side": 0,
+"type": "35",
+"label": "35 확장형",
+"weak": false,
+"keys": [
+"잠실센트럴"
+]
+},
+{
+"page": 109,
+"side": 0,
+"type": "19",
+"label": "19 확장형",
+"weak": false,
+"keys": [
+"준타워"
+]
+},
+{
+"page": 110,
+"side": 0,
+"type": "34",
+"label": "34 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 111,
+"side": 0,
+"type": "111",
+"label": "111",
+"weak": false,
+"keys": [
+"준타워"
+]
+},
+{
+"page": 115,
+"side": 0,
+"type": "18",
+"label": "18 확장형",
+"weak": false,
+"keys": [
+"166tower"
+]
+},
+{
+"page": 116,
+"side": 0,
+"type": "18",
+"label": "18 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 122,
+"side": 0,
+"type": "33",
+"label": "33 확장형",
+"weak": false,
+"keys": [
+"천호역효성해링턴"
+]
+},
+{
+"page": 128,
+"side": 0,
+"type": "14",
+"label": "14 확장형",
+"weak": false,
+"keys": [
+"한강리슈빌"
+]
+},
+{
+"page": 134,
+"side": 0,
+"type": "35",
+"label": "35 확장형",
+"weak": false,
+"keys": [
+"청계로벤하임"
+]
+},
+{
+"page": 135,
+"side": 0,
+"type": "39",
+"label": "39B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 141,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"최강타워"
+]
+},
+{
+"page": 142,
+"side": 0,
+"type": "39",
+"label": "39A 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 143,
+"side": 0,
+"type": "39",
+"label": "39B 확장형",
+"weak": false,
+"keys": [
+"최강타워"
+],
+"url": "plans/sh-b19ece4ebbde-p143.webp"
+},
+{
+"page": 144,
+"side": 0,
+"type": "42",
+"label": "42B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 150,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"칼튼테라스"
+],
+"url": "plans/sh-b19ece4ebbde-p150.webp"
+},
+{
+"page": 156,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"코네스트"
+],
+"url": "plans/sh-b19ece4ebbde-p156.webp"
+},
+{
+"page": 161,
+"side": 0,
+"type": "24",
+"label": "24",
+"weak": false,
+"keys": []
+},
+{
+"page": 162,
+"side": 0,
+"type": "24",
+"label": "24 확장형",
+"weak": false,
+"keys": [
+"호반베르디움"
+]
+},
+{
+"page": 163,
+"side": 0,
+"type": "163",
+"label": "163",
+"weak": false,
+"keys": []
+},
+{
+"page": 164,
+"side": 0,
+"type": "164",
+"label": "164",
+"weak": false,
+"keys": [
+"호반베르디움"
+]
+},
+{
+"page": 165,
+"side": 0,
+"type": "165",
+"label": "165",
+"weak": false,
+"keys": [
+"호반베르디움"
+]
+},
+{
+"page": 170,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"홍대크리원"
+],
+"url": "plans/sh-b19ece4ebbde-p170.webp"
+},
+{
+"page": 176,
+"side": 0,
+"type": "14",
+"label": "14 확장형",
+"weak": false,
+"keys": [
+"힐데스"
+]
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=267270&fileTp=&fileSeq=3": {
+"v": 3,
+"title": "2023년 3차 청년안심주택(공공임대) 전자팸플릿(문정역 마에스트로, 루체스테이션, 사당동 1044-1, 골든노블레스, 어바니엘, 서교동 효성해링턴, 더클래식, 센터스퀘어, 서초꽃마을, 용산베르디, 우장산역 해링턴, 엘크루, 비바힐스, 인히어쌍문, 와이엔타워, 리스트강남, 모아엘가, 하트리움, 더원역삼, 최강타워, 잠실센트럴, 천호역 효성해링턴, 청계로벤하임, 광희동1가 166, 호반베르디움)",
+"checked": "2026-12-28",
+"asked": {
+"골든노블레스": [
+"36"
+],
+"더원역삼": [
+"17",
+"18",
+"30"
+],
+"리스트강남": [
+"14",
+"17"
+],
+"2023년3차청년안심주택": [
+"16",
+"20",
+"34",
+"35"
+],
+"문정동행복주택": [
+"16",
+"20",
+"34",
+"35"
+],
+"문정역마에스트로": [
+"16",
+"20",
+"34",
+"35"
+],
+"서초꽃마을": [
+"16"
+],
+"서초동행복주택": [
+"16"
+],
+"인히어쌍문": [
+"16",
+"19"
+],
+"최강타워": [
+"18",
+"39",
+"42"
+],
+"하트리움": [
+"33"
+]
+},
+"views": [
+{
+"page": 5,
+"side": 0,
+"type": "16",
+"label": "16A 확장형",
+"weak": false,
+"keys": [
+"문정역마에스트로"
+],
+"url": "plans/sh-3855e3539b30-p5.webp"
+},
+{
+"page": 6,
+"side": 0,
+"type": "20",
+"label": "20 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 7,
+"side": 0,
+"type": "26",
+"label": "26A 확장형",
+"weak": false,
+"keys": [
+"문정역마에스트로"
+]
+},
+{
+"page": 8,
+"side": 0,
+"type": "26",
+"label": "26B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 9,
+"side": 0,
+"type": "29",
+"label": "29 확장형",
+"weak": false,
+"keys": [
+"문정역마에스트로"
+]
+},
+{
+"page": 10,
+"side": 0,
+"type": "30",
+"label": "30 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 11,
+"side": 0,
+"type": "31",
+"label": "31 확장형",
+"weak": false,
+"keys": [
+"문정역마에스트로"
+]
+},
+{
+"page": 12,
+"side": 0,
+"type": "33",
+"label": "33 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 13,
+"side": 0,
+"type": "34",
+"label": "34 확장형",
+"weak": false,
+"keys": [
+"문정역마에스트로"
+],
+"url": "plans/sh-3855e3539b30-p13.webp"
+},
+{
+"page": 14,
+"side": 0,
+"type": "35",
+"label": "35 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 15,
+"side": 0,
+"type": "15",
+"label": "15",
+"weak": false,
+"keys": [
+"문정역마에스트로"
+]
+},
+{
+"page": 21,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"루체스테이션"
+]
+},
+{
+"page": 22,
+"side": 0,
+"type": "35",
+"label": "35 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 23,
+"side": 0,
+"type": "23",
+"label": "23",
+"weak": false,
+"keys": [
+"루체스테이션"
+]
+},
+{
+"page": 24,
+"side": 0,
+"type": "24",
+"label": "24",
+"weak": false,
+"keys": []
+},
+{
+"page": 29,
+"side": 0,
+"type": "18",
+"label": "18A 확장형",
+"weak": false,
+"keys": [
+"사당동10441"
+]
+},
+{
+"page": 30,
+"side": 0,
+"type": "18",
+"label": "18B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 31,
+"side": 0,
+"type": "18",
+"label": "18C 확장형",
+"weak": false,
+"keys": [
+"사당동10441"
+]
+},
+{
+"page": 32,
+"side": 0,
+"type": "21",
+"label": "21 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 33,
+"side": 0,
+"type": "36",
+"label": "36 확장형",
+"weak": false,
+"keys": [
+"사당동10441"
+]
+},
+{
+"page": 34,
+"side": 0,
+"type": "36",
+"label": "36 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 35,
+"side": 0,
+"type": "37",
+"label": "37 확장형",
+"weak": false,
+"keys": [
+"사당동10441"
+]
+},
+{
+"page": 40,
+"side": 0,
+"type": "18",
+"label": "18 확장형",
+"weak": false,
+"keys": [
+"골든노블레스"
+]
+},
+{
+"page": 45,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"어바니엘"
+]
+},
+{
+"page": 50,
+"side": 0,
+"type": "37",
+"label": "37A 확장형",
+"weak": false,
+"keys": [
+"서교동효성해링턴"
+]
+},
+{
+"page": 51,
+"side": 0,
+"type": "37",
+"label": "37B",
+"weak": false,
+"keys": []
+},
+{
+"page": 56,
+"side": 0,
+"type": "16",
+"label": "16A 확장형",
+"weak": false,
+"keys": [
+"더클래식"
+]
+},
+{
+"page": 62,
+"side": 0,
+"type": "18",
+"label": "18AA 확장형",
+"weak": false,
+"keys": [
+"센터스퀘어"
+]
+},
+{
+"page": 63,
+"side": 0,
+"type": "18",
+"label": "18AB 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 64,
+"side": 0,
+"type": "64",
+"label": "64",
+"weak": false,
+"keys": [
+"센터스퀘어"
+]
+},
+{
+"page": 65,
+"side": 0,
+"type": "65",
+"label": "65",
+"weak": false,
+"keys": []
+},
+{
+"page": 69,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"서초꽃마을"
+],
+"url": "plans/sh-3855e3539b30-p69.webp"
+},
+{
+"page": 75,
+"side": 0,
+"type": "19",
+"label": "19 확장형",
+"weak": false,
+"keys": [
+"용산베르디"
+]
+},
+{
+"page": 76,
+"side": 0,
+"type": "39",
+"label": "39B",
+"weak": false,
+"keys": []
+},
+{
+"page": 77,
+"side": 0,
+"type": "77",
+"label": "77",
+"weak": false,
+"keys": [
+"용산베르디"
+]
+},
+{
+"page": 78,
+"side": 0,
+"type": "78",
+"label": "78",
+"weak": false,
+"keys": []
+},
+{
+"page": 82,
+"side": 0,
+"type": "23",
+"label": "23 확장형",
+"weak": false,
+"keys": [
+"우장산역해링턴"
+]
+},
+{
+"page": 88,
+"side": 0,
+"type": "30",
+"label": "30 확장형",
+"weak": false,
+"keys": [
+"엘크루"
+]
+},
+{
+"page": 94,
+"side": 0,
+"type": "32",
+"label": "32 확장형",
+"weak": false,
+"keys": [
+"비바힐스"
+]
+},
+{
+"page": 100,
+"side": 0,
+"type": "19",
+"label": "19 확장형",
+"weak": false,
+"keys": [
+"인히어쌍문"
+],
+"url": "plans/sh-3855e3539b30-p100.webp"
+},
+{
+"page": 106,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"와이엔타워"
+]
+},
+{
+"page": 108,
+"side": 0,
+"type": "108",
+"label": "108",
+"weak": false,
+"keys": [
+"와이엔타워"
+]
+},
+{
+"page": 112,
+"side": 0,
+"type": "14",
+"label": "14 확장형",
+"weak": false,
+"keys": [
+"리스트강남"
+],
+"url": "plans/sh-3855e3539b30-p112.webp"
+},
+{
+"page": 113,
+"side": 0,
+"type": "14",
+"label": "14 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 118,
+"side": 0,
+"type": "20",
+"label": "20",
+"weak": false,
+"keys": [
+"모아엘가"
+]
+},
+{
+"page": 124,
+"side": 0,
+"type": "15",
+"label": "15 확장형",
+"weak": false,
+"keys": [
+"하트리움"
+]
+},
+{
+"page": 130,
+"side": 0,
+"type": "30",
+"label": "30A 확장형",
+"weak": false,
+"keys": [
+"더원역삼"
+],
+"url": "plans/sh-3855e3539b30-p130.webp"
+},
+{
+"page": 136,
+"side": 0,
+"type": "18",
+"label": "18A 확장형",
+"weak": false,
+"keys": [
+"최강타워"
+],
+"url": "plans/sh-3855e3539b30-p136.webp"
+},
+{
+"page": 142,
+"side": 0,
+"type": "43",
+"label": "43 확장형",
+"weak": false,
+"keys": [
+"잠실센트럴"
+]
+},
+{
+"page": 147,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"천호역효성해링턴"
+]
+},
+{
+"page": 148,
+"side": 0,
+"type": "33",
+"label": "33 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 149,
+"side": 0,
+"type": "35",
+"label": "35A 확장형",
+"weak": false,
+"keys": [
+"천호역효성해링턴"
+]
+},
+{
+"page": 155,
+"side": 0,
+"type": "29",
+"label": "29 확장형",
+"weak": false,
+"keys": [
+"청계로벤하임"
+]
+},
+{
+"page": 156,
+"side": 0,
+"type": "30",
+"label": "30 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 157,
+"side": 0,
+"type": "34",
+"label": "34 확장형",
+"weak": false,
+"keys": [
+"청계로벤하임"
+]
+},
+{
+"page": 158,
+"side": 0,
+"type": "35",
+"label": "35 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 159,
+"side": 0,
+"type": "39",
+"label": "39A 확장형",
+"weak": false,
+"keys": [
+"청계로벤하임"
+]
+},
+{
+"page": 165,
+"side": 0,
+"type": "15",
+"label": "15 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 171,
+"side": 0,
+"type": "36",
+"label": "36A 확장형",
+"weak": false,
+"keys": [
+"호반베르디움"
+]
+},
+{
+"page": 172,
+"side": 0,
+"type": "36",
+"label": "36B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 173,
+"side": 0,
+"type": "173",
+"label": "173",
+"weak": false,
+"keys": [
+"호반베르디움"
+]
+},
+{
+"page": 174,
+"side": 0,
+"type": "174",
+"label": "174",
+"weak": false,
+"keys": []
+},
+{
+"page": 175,
+"side": 0,
+"type": "175",
+"label": "175",
+"weak": false,
+"keys": [
+"호반베르디움"
+]
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=265186&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "2023년 2차 청년안심주택(공공임대) 전자팸플릿(어바니엘, 서교동 효성해링턴, 힐데스하임, 서초꽃마을, 휘경제이스카이시티, 용산베르디움, 도림브라보, 우장산역해링턴타워, 천호역 한강리슈빌, 엘크루, 와이엔타워, 제이스타상봉, 리스트강남, 원효루미니, 모아엘가, 하트리움, 포레나, 스타타워, 센텀힐스, 최강타워, 잠실센트럴, 준타워, 호반베르디움)",
+"checked": "2026-12-28",
+"asked": {
+"서초꽃마을": [
+"16"
+],
+"서초동행복주택": [
+"16"
+],
+"스타타워": [
+"18"
+],
+"제이스타상봉": [
+"17"
+],
+"준타워": [
+"31"
+],
+"천호동행복주택": [
+"14",
+"32"
+],
+"천호역한강리슈빌": [
+"14",
+"32"
+],
+"휘경제이스카이시티": [
+"26"
+],
+"휘경동행복주택": [
+"26"
+],
+"힐데스하임": [
+"14"
+]
+},
+"views": [
+{
+"page": 5,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"어바니엘"
+]
+},
+{
+"page": 6,
+"side": 0,
+"type": "35",
+"label": "35B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 10,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"서교동효성해링턴"
+]
+},
+{
+"page": 11,
+"side": 0,
+"type": "37",
+"label": "37A 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 12,
+"side": 0,
+"type": "37",
+"label": "37B",
+"weak": false,
+"keys": [
+"서교동효성해링턴"
+]
+},
+{
+"page": 16,
+"side": 0,
+"type": "14",
+"label": "14 확장형",
+"weak": false,
+"keys": [
+"힐데스하임"
+],
+"url": "plans/sh-d1dc8e318261-p16.webp"
+},
+{
+"page": 20,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"서초꽃마을"
+],
+"url": "plans/sh-d1dc8e318261-p20.webp"
+},
+{
+"page": 24,
+"side": 0,
+"type": "26",
+"label": "26 확장형",
+"weak": false,
+"keys": [
+"휘경제이스카이시티"
+],
+"url": "plans/sh-d1dc8e318261-p24.webp"
+},
+{
+"page": 28,
+"side": 0,
+"type": "19",
+"label": "19 확장형",
+"weak": false,
+"keys": [
+"용산베르디움"
+]
+},
+{
+"page": 29,
+"side": 0,
+"type": "39",
+"label": "39A 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 30,
+"side": 0,
+"type": "39",
+"label": "39B",
+"weak": false,
+"keys": [
+"용산베르디움"
+]
+},
+{
+"page": 34,
+"side": 0,
+"type": "32",
+"label": "32 확장형",
+"weak": false,
+"keys": [
+"도림브라보"
+]
+},
+{
+"page": 35,
+"side": 0,
+"type": "35",
+"label": "35 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 39,
+"side": 0,
+"type": "23",
+"label": "23",
+"weak": false,
+"keys": [
+"우장산역해링턴타워"
+]
+},
+{
+"page": 43,
+"side": 0,
+"type": "14",
+"label": "14",
+"weak": false,
+"keys": [
+"천호역한강리슈빌"
+],
+"url": "plans/sh-d1dc8e318261-p43.webp"
+},
+{
+"page": 44,
+"side": 0,
+"type": "19",
+"label": "19 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 45,
+"side": 0,
+"type": "32",
+"label": "32 확장형",
+"weak": false,
+"keys": [
+"천호역한강리슈빌"
+],
+"url": "plans/sh-d1dc8e318261-p45.webp"
+},
+{
+"page": 49,
+"side": 0,
+"type": "30",
+"label": "30 확장형",
+"weak": false,
+"keys": [
+"엘크루"
+]
+},
+{
+"page": 53,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"와이엔타워"
+]
+},
+{
+"page": 54,
+"side": 0,
+"type": "35",
+"label": "35 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 58,
+"side": 0,
+"type": "31",
+"label": "31A 확장형",
+"weak": false,
+"keys": [
+"제이스타상봉"
+]
+},
+{
+"page": 62,
+"side": 0,
+"type": "14",
+"label": "14A 확장형",
+"weak": false,
+"keys": [
+"리스트강남"
+]
+},
+{
+"page": 63,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 67,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"원효루미니"
+]
+},
+{
+"page": 68,
+"side": 0,
+"type": "29",
+"label": "29B",
+"weak": false,
+"keys": []
+},
+{
+"page": 72,
+"side": 0,
+"type": "14",
+"label": "14",
+"weak": false,
+"keys": [
+"모아엘가"
+]
+},
+{
+"page": 73,
+"side": 0,
+"type": "18",
+"label": "18",
+"weak": false,
+"keys": []
+},
+{
+"page": 74,
+"side": 0,
+"type": "22",
+"label": "22",
+"weak": false,
+"keys": [
+"모아엘가"
+]
+},
+{
+"page": 78,
+"side": 0,
+"type": "33",
+"label": "33 확장형",
+"weak": false,
+"keys": [
+"하트리움"
+]
+},
+{
+"page": 82,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"포레나"
+]
+},
+{
+"page": 83,
+"side": 0,
+"type": "26",
+"label": "26 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 85,
+"side": 0,
+"type": "36",
+"label": "36 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 89,
+"side": 0,
+"type": "18",
+"label": "18 확장형",
+"weak": false,
+"keys": [
+"스타타워"
+],
+"url": "plans/sh-d1dc8e318261-p89.webp"
+},
+{
+"page": 90,
+"side": 0,
+"type": "30",
+"label": "30 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 94,
+"side": 0,
+"type": "30",
+"label": "30 확장형",
+"weak": false,
+"keys": [
+"센텀힐스"
+]
+},
+{
+"page": 95,
+"side": 0,
+"type": "31",
+"label": "31 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 96,
+"side": 0,
+"type": "32",
+"label": "32 확장형",
+"weak": false,
+"keys": [
+"센텀힐스"
+]
+},
+{
+"page": 100,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"최강타워"
+]
+},
+{
+"page": 101,
+"side": 0,
+"type": "18",
+"label": "18 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 102,
+"side": 0,
+"type": "39",
+"label": "39A 확장형",
+"weak": false,
+"keys": [
+"최강타워"
+]
+},
+{
+"page": 103,
+"side": 0,
+"type": "39",
+"label": "39B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 104,
+"side": 0,
+"type": "42",
+"label": "42A 확장형",
+"weak": false,
+"keys": [
+"최강타워"
+]
+},
+{
+"page": 108,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"잠실센트럴"
+]
+},
+{
+"page": 109,
+"side": 0,
+"type": "21",
+"label": "21 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 110,
+"side": 0,
+"type": "34",
+"label": "34 확장형",
+"weak": false,
+"keys": [
+"잠실센트럴"
+]
+},
+{
+"page": 111,
+"side": 0,
+"type": "35",
+"label": "35 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 112,
+"side": 0,
+"type": "43",
+"label": "43 확장형",
+"weak": false,
+"keys": [
+"잠실센트럴"
+]
+},
+{
+"page": 116,
+"side": 0,
+"type": "15",
+"label": "15A 확장형",
+"weak": false,
+"keys": [
+"준타워"
+]
+},
+{
+"page": 117,
+"side": 0,
+"type": "15",
+"label": "15B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 118,
+"side": 0,
+"type": "31",
+"label": "31 확장형",
+"weak": false,
+"keys": [
+"준타워"
+],
+"url": "plans/sh-d1dc8e318261-p118.webp"
+},
+{
+"page": 119,
+"side": 0,
+"type": "32",
+"label": "32 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 120,
+"side": 0,
+"type": "34",
+"label": "34 확장형",
+"weak": false,
+"keys": [
+"준타워"
+]
+},
+{
+"page": 123,
+"side": 0,
+"type": "123",
+"label": "123",
+"weak": false,
+"keys": []
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=286815&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "2025년 1차 청년안심주택(공공임대) 신규공급 단지(도곡 더써밋타워, 광운대역 다움하우스, 용산 남영역 롯데캐슬 해리티지, 어반허브 서울 스테이션, 메트로움 지밸리 퍼스트, 세이지움 상봉, 에드가 개봉, 에드가 휘경, 에드가 상계, 동대문구 장안동 418-1, 중랑구 상봉동 100, 라봄 성동, 도무스 서초, 백악관타워)",
+"checked": "2026-12-28",
+"asked": {
+"2025년1차청년안심주택": [
+"18"
+],
+"도곡동행복주택": [
+"18"
+],
+"도곡더써밋타워": [
+"18"
+],
+"동대문구장안동4181": [
+"18",
+"22",
+"37"
+],
+"백악관타워": [
+"23"
+],
+"세이지움상봉": [
+"23",
+"39"
+],
+"어반허브서울스테이션": [
+"21",
+"26"
+],
+"에드가개봉": [
+"35"
+],
+"에드가상계": [
+"18"
+]
+},
+"views": [
+{
+"page": 5,
+"side": 0,
+"type": "18",
+"label": "18A 확장형",
+"weak": false,
+"keys": [
+"도곡더써밋타워"
+],
+"url": "plans/sh-0b0d3fa72139-p5.webp"
+},
+{
+"page": 6,
+"side": 0,
+"type": "18",
+"label": "18B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 7,
+"side": 0,
+"type": "36",
+"label": "36A 확장형",
+"weak": false,
+"keys": [
+"도곡더써밋타워"
+]
+},
+{
+"page": 8,
+"side": 0,
+"type": "36",
+"label": "36B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 9,
+"side": 0,
+"type": "37",
+"label": "37 확장형",
+"weak": false,
+"keys": [
+"도곡더써밋타워"
+]
+},
+{
+"page": 14,
+"side": 0,
+"type": "18",
+"label": "18A 확장형",
+"weak": false,
+"keys": [
+"광운대역다움하우스"
+]
+},
+{
+"page": 15,
+"side": 0,
+"type": "18",
+"label": "18B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 16,
+"side": 0,
+"type": "18",
+"label": "18C 확장형",
+"weak": false,
+"keys": [
+"광운대역다움하우스"
+]
+},
+{
+"page": 17,
+"side": 0,
+"type": "36",
+"label": "36 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 18,
+"side": 0,
+"type": "38",
+"label": "38 확장형",
+"weak": false,
+"keys": [
+"광운대역다움하우스"
+]
+},
+{
+"page": 23,
+"side": 0,
+"type": "23",
+"label": "23 확장형",
+"weak": false,
+"keys": [
+"용산남영역롯데캐슬해리티지"
+]
+},
+{
+"page": 24,
+"side": 0,
+"type": "39",
+"label": "39 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 25,
+"side": 0,
+"type": "49",
+"label": "49 확장형",
+"weak": false,
+"keys": [
+"용산남영역롯데캐슬해리티지"
+]
+},
+{
+"page": 30,
+"side": 0,
+"type": "18",
+"label": "18 확장형",
+"weak": false,
+"keys": [
+"어반허브서울스테이션"
+]
+},
+{
+"page": 31,
+"side": 0,
+"type": "19",
+"label": "19A 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 32,
+"side": 0,
+"type": "19",
+"label": "19B 확장형",
+"weak": false,
+"keys": [
+"어반허브서울스테이션"
+]
+},
+{
+"page": 33,
+"side": 0,
+"type": "19",
+"label": "19C 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 34,
+"side": 0,
+"type": "20",
+"label": "20A 확장형",
+"weak": false,
+"keys": [
+"어반허브서울스테이션"
+]
+},
+{
+"page": 35,
+"side": 0,
+"type": "20",
+"label": "20B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 36,
+"side": 0,
+"type": "20",
+"label": "20C 확장형",
+"weak": false,
+"keys": [
+"어반허브서울스테이션"
+]
+},
+{
+"page": 37,
+"side": 0,
+"type": "21",
+"label": "21A 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 38,
+"side": 0,
+"type": "21",
+"label": "21B 확장형",
+"weak": false,
+"keys": [
+"어반허브서울스테이션"
+],
+"url": "plans/sh-0b0d3fa72139-p38.webp"
+},
+{
+"page": 39,
+"side": 0,
+"type": "22",
+"label": "22 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 40,
+"side": 0,
+"type": "26",
+"label": "26 확장형",
+"weak": false,
+"keys": [
+"어반허브서울스테이션"
+],
+"url": "plans/sh-0b0d3fa72139-p40.webp"
+},
+{
+"page": 41,
+"side": 0,
+"type": "35",
+"label": "35 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 42,
+"side": 0,
+"type": "37",
+"label": "37 확장형",
+"weak": false,
+"keys": [
+"어반허브서울스테이션"
+]
+},
+{
+"page": 43,
+"side": 0,
+"type": "258",
+"label": "258L",
+"weak": false,
+"keys": []
+},
+{
+"page": 45,
+"side": 0,
+"type": "45",
+"label": "45",
+"weak": false,
+"keys": []
+},
+{
+"page": 50,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"메트로움지밸리퍼스트"
+]
+},
+{
+"page": 51,
+"side": 0,
+"type": "32",
+"label": "32 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 56,
+"side": 0,
+"type": "23",
+"label": "23 확장형",
+"weak": false,
+"keys": [
+"세이지움상봉"
+],
+"url": "plans/sh-0b0d3fa72139-p56.webp"
+},
+{
+"page": 57,
+"side": 0,
+"type": "39",
+"label": "39 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 58,
+"side": 0,
+"type": "48",
+"label": "48 확장형",
+"weak": false,
+"keys": [
+"세이지움상봉"
+]
+},
+{
+"page": 63,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"에드가개봉"
+]
+},
+{
+"page": 64,
+"side": 0,
+"type": "18",
+"label": "18 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 65,
+"side": 0,
+"type": "35",
+"label": "35 확장형",
+"weak": false,
+"keys": [
+"에드가개봉"
+],
+"url": "plans/sh-0b0d3fa72139-p65.webp"
+},
+{
+"page": 66,
+"side": 0,
+"type": "36",
+"label": "36 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 67,
+"side": 0,
+"type": "67",
+"label": "67",
+"weak": false,
+"keys": [
+"에드가개봉"
+]
+},
+{
+"page": 73,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"에드가휘경"
+]
+},
+{
+"page": 74,
+"side": 0,
+"type": "18",
+"label": "18 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 75,
+"side": 0,
+"type": "33",
+"label": "33 확장형",
+"weak": false,
+"keys": [
+"에드가휘경"
+]
+},
+{
+"page": 76,
+"side": 0,
+"type": "36",
+"label": "36 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 77,
+"side": 0,
+"type": "77",
+"label": "77",
+"weak": false,
+"keys": [
+"에드가휘경"
+]
+},
+{
+"page": 83,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"에드가상계"
+]
+},
+{
+"page": 84,
+"side": 0,
+"type": "18",
+"label": "18 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 85,
+"side": 0,
+"type": "33",
+"label": "33 확장형",
+"weak": false,
+"keys": [
+"에드가상계"
+]
+},
+{
+"page": 86,
+"side": 0,
+"type": "36",
+"label": "36 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 87,
+"side": 0,
+"type": "87",
+"label": "87",
+"weak": false,
+"keys": [
+"에드가상계"
+]
+},
+{
+"page": 88,
+"side": 0,
+"type": "88",
+"label": "88",
+"weak": false,
+"keys": []
+},
+{
+"page": 93,
+"side": 0,
+"type": "18",
+"label": "18A 확장형",
+"weak": false,
+"keys": [
+"동대문구장안동4181"
+],
+"url": "plans/sh-0b0d3fa72139-p93.webp"
+},
+{
+"page": 94,
+"side": 0,
+"type": "18",
+"label": "18B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 95,
+"side": 0,
+"type": "22",
+"label": "22 확장형",
+"weak": false,
+"keys": [
+"동대문구장안동4181"
+],
+"url": "plans/sh-0b0d3fa72139-p95.webp"
+},
+{
+"page": 96,
+"side": 0,
+"type": "37",
+"label": "37 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 101,
+"side": 0,
+"type": "20",
+"label": "20 확장형",
+"weak": false,
+"keys": [
+"중랑구상봉동100"
+]
+},
+{
+"page": 102,
+"side": 0,
+"type": "30",
+"label": "30 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 103,
+"side": 0,
+"type": "34",
+"label": "34 확장형",
+"weak": false,
+"keys": [
+"중랑구상봉동100"
+]
+},
+{
+"page": 104,
+"side": 0,
+"type": "36",
+"label": "36 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 115,
+"side": 0,
+"type": "18",
+"label": "18A 확장형",
+"weak": false,
+"keys": [
+"라봄성동"
+]
+},
+{
+"page": 116,
+"side": 0,
+"type": "18",
+"label": "18B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 117,
+"side": 0,
+"type": "19",
+"label": "19A 확장형",
+"weak": false,
+"keys": [
+"라봄성동"
+]
+},
+{
+"page": 118,
+"side": 0,
+"type": "19",
+"label": "19B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 119,
+"side": 0,
+"type": "20",
+"label": "20 확장형",
+"weak": false,
+"keys": [
+"라봄성동"
+]
+},
+{
+"page": 120,
+"side": 0,
+"type": "25",
+"label": "25A 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 121,
+"side": 0,
+"type": "25",
+"label": "25B 확장형",
+"weak": false,
+"keys": [
+"라봄성동"
+]
+},
+{
+"page": 122,
+"side": 0,
+"type": "39",
+"label": "39A 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 123,
+"side": 0,
+"type": "39",
+"label": "39B 확장형",
+"weak": false,
+"keys": [
+"라봄성동"
+]
+},
+{
+"page": 128,
+"side": 0,
+"type": "19",
+"label": "19A 확장형",
+"weak": false,
+"keys": [
+"도무스서초"
+]
+},
+{
+"page": 129,
+"side": 0,
+"type": "19",
+"label": "19B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 130,
+"side": 0,
+"type": "39",
+"label": "39A 확장형",
+"weak": false,
+"keys": [
+"도무스서초"
+]
+},
+{
+"page": 131,
+"side": 0,
+"type": "39",
+"label": "39B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 137,
+"side": 0,
+"type": "18",
+"label": "18A 확장형",
+"weak": false,
+"keys": [
+"백악관타워"
+]
+},
+{
+"page": 138,
+"side": 0,
+"type": "18",
+"label": "18B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 139,
+"side": 0,
+"type": "19",
+"label": "19 확장형",
+"weak": false,
+"keys": [
+"백악관타워"
+]
+},
+{
+"page": 140,
+"side": 0,
+"type": "23",
+"label": "23A 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 141,
+"side": 0,
+"type": "23",
+"label": "23B 확장형",
+"weak": false,
+"keys": [
+"백악관타워"
+],
+"url": "plans/sh-0b0d3fa72139-p141.webp"
+},
+{
+"page": 142,
+"side": 0,
+"type": "33",
+"label": "33 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 143,
+"side": 0,
+"type": "44",
+"label": "44 확장형",
+"weak": false,
+"keys": [
+"백악관타워"
+]
+},
+{
+"page": 144,
+"side": 0,
+"type": "292",
+"label": "292 (23)",
+"weak": false,
+"keys": []
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=272561&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "2024년 1차 청년안심주택(공공임대) 신규 공급 단지 (더써밋타워, 상봉동양엔파트, 비스타에코, 리스트안암, 관악구 신림동 240-3, THE STUDIO 163)",
+"checked": "2026-12-28",
+"asked": {
+"thestudio163": [
+"17"
+],
+"더써밋타워": [
+"18",
+"34"
+],
+"2024년1차청년안심주택": [
+"18",
+"34"
+],
+"리스트안암": [
+"17",
+"40"
+],
+"상봉동행복주택": [
+"18"
+],
+"상봉동양엔파트": [
+"18"
+]
+},
+"views": [
+{
+"page": 5,
+"side": 0,
+"type": "18",
+"label": "18A",
+"weak": false,
+"keys": [
+"더써밋타워"
+],
+"url": "plans/sh-18cf1b7b8cc5-p5.webp"
+},
+{
+"page": 6,
+"side": 0,
+"type": "34",
+"label": "34A 확장형",
+"weak": false,
+"keys": [
+"더써밋타워"
+],
+"url": "plans/sh-18cf1b7b8cc5-p6.webp"
+},
+{
+"page": 7,
+"side": 0,
+"type": "34",
+"label": "34B 확장형",
+"weak": false,
+"keys": [
+"더써밋타워"
+],
+"url": "plans/sh-18cf1b7b8cc5-p7.webp"
+},
+{
+"page": 13,
+"side": 0,
+"type": "18",
+"label": "18A 확장형",
+"weak": false,
+"keys": [
+"상봉동양엔파트"
+],
+"url": "plans/sh-18cf1b7b8cc5-p13.webp"
+},
+{
+"page": 14,
+"side": 0,
+"type": "18",
+"label": "18B 확장형",
+"weak": false,
+"keys": [
+"상봉동양엔파트"
+],
+"url": "plans/sh-18cf1b7b8cc5-p14.webp"
+},
+{
+"page": 15,
+"side": 0,
+"type": "18",
+"label": "18C 확장형",
+"weak": false,
+"keys": [
+"상봉동양엔파트"
+],
+"url": "plans/sh-18cf1b7b8cc5-p15.webp"
+},
+{
+"page": 16,
+"side": 0,
+"type": "38",
+"label": "38A 확장형",
+"weak": false,
+"keys": [
+"상봉동양엔파트"
+]
+},
+{
+"page": 17,
+"side": 0,
+"type": "38",
+"label": "38B 확장형",
+"weak": false,
+"keys": [
+"상봉동양엔파트"
+]
+},
+{
+"page": 18,
+"side": 0,
+"type": "38",
+"label": "38C 확장형",
+"weak": false,
+"keys": [
+"상봉동양엔파트"
+]
+},
+{
+"page": 19,
+"side": 0,
+"type": "38",
+"label": "38D 확장형",
+"weak": false,
+"keys": [
+"상봉동양엔파트"
+]
+},
+{
+"page": 22,
+"side": 0,
+"type": "022",
+"label": "022",
+"weak": false,
+"keys": [
+"상봉동양엔파트"
+]
+},
+{
+"page": 27,
+"side": 0,
+"type": "15",
+"label": "15 확장형",
+"weak": false,
+"keys": [
+"비스타에코"
+]
+},
+{
+"page": 28,
+"side": 0,
+"type": "29",
+"label": "29 확장형",
+"weak": false,
+"keys": [
+"비스타에코"
+]
+},
+{
+"page": 29,
+"side": 0,
+"type": "029",
+"label": "029",
+"weak": false,
+"keys": [
+"비스타에코"
+]
+},
+{
+"page": 30,
+"side": 0,
+"type": "030",
+"label": "030",
+"weak": false,
+"keys": [
+"비스타에코"
+]
+},
+{
+"page": 35,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"리스트안암"
+],
+"url": "plans/sh-18cf1b7b8cc5-p35.webp"
+},
+{
+"page": 36,
+"side": 0,
+"type": "20",
+"label": "20 확장형",
+"weak": false,
+"keys": [
+"리스트안암"
+]
+},
+{
+"page": 37,
+"side": 0,
+"type": "40",
+"label": "40A 확장형",
+"weak": false,
+"keys": [
+"리스트안암"
+],
+"url": "plans/sh-18cf1b7b8cc5-p37.webp"
+},
+{
+"page": 38,
+"side": 0,
+"type": "40",
+"label": "40B 확장형",
+"weak": false,
+"keys": [
+"리스트안암"
+],
+"url": "plans/sh-18cf1b7b8cc5-p38.webp"
+},
+{
+"page": 43,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"관악구신림동2403"
+]
+},
+{
+"page": 44,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"관악구신림동2403"
+]
+},
+{
+"page": 45,
+"side": 0,
+"type": "22",
+"label": "22 확장형",
+"weak": false,
+"keys": [
+"관악구신림동2403"
+]
+},
+{
+"page": 46,
+"side": 0,
+"type": "22",
+"label": "22 확장형",
+"weak": false,
+"keys": [
+"관악구신림동2403"
+]
+},
+{
+"page": 47,
+"side": 0,
+"type": "44",
+"label": "44A 확장형",
+"weak": false,
+"keys": [
+"관악구신림동2403"
+]
+},
+{
+"page": 48,
+"side": 0,
+"type": "44",
+"label": "44B 확장형",
+"weak": false,
+"keys": [
+"관악구신림동2403"
+]
+},
+{
+"page": 49,
+"side": 0,
+"type": "44",
+"label": "44C 확장형",
+"weak": false,
+"keys": [
+"관악구신림동2403"
+]
+},
+{
+"page": 55,
+"side": 0,
+"type": "17",
+"label": "17A 확장형",
+"weak": false,
+"keys": [
+"thestudio163"
+],
+"url": "plans/sh-18cf1b7b8cc5-p55.webp"
+},
+{
+"page": 56,
+"side": 0,
+"type": "39",
+"label": "39A 확장형",
+"weak": false,
+"keys": [
+"thestudio163"
+]
+},
+{
+"page": 58,
+"side": 0,
+"type": "058",
+"label": "058",
+"weak": false,
+"keys": [
+"thestudio163"
+]
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=282516&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "2024년 3차 청년안심주택(공공임대) 신규공급 단지(종암 라온 프라이빗, 골드타워, 성북 펠릭스, 한영 스테이, 장안동 하트리움, 세이지움, 아르체움, 센터스퀘어 발산)",
+"checked": "2026-12-28",
+"asked": {
+"성북동행복주택": [
+"38",
+"39"
+],
+"성북펠릭스": [
+"38",
+"39"
+],
+"센터스퀘어발산": [
+"36"
+],
+"하트리움": [
+"33"
+],
+"장안동하트리움": [
+"33"
+],
+"장안동행복주택": [
+"33"
+]
+},
+"views": [
+{
+"page": 5,
+"side": 0,
+"type": "21",
+"label": "21 확장형",
+"weak": false,
+"keys": [
+"종암라온프라이빗"
+]
+},
+{
+"page": 6,
+"side": 0,
+"type": "23",
+"label": "23A 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 7,
+"side": 0,
+"type": "23",
+"label": "23B 확장형",
+"weak": false,
+"keys": [
+"종암라온프라이빗"
+]
+},
+{
+"page": 8,
+"side": 0,
+"type": "29",
+"label": "29 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 9,
+"side": 0,
+"type": "36",
+"label": "36 확장형",
+"weak": false,
+"keys": [
+"종암라온프라이빗"
+]
+},
+{
+"page": 10,
+"side": 0,
+"type": "45",
+"label": "45 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 12,
+"side": 0,
+"type": "12",
+"label": "12",
+"weak": false,
+"keys": []
+},
+{
+"page": 16,
+"side": 0,
+"type": "19",
+"label": "19 확장형",
+"weak": false,
+"keys": [
+"골드타워"
+]
+},
+{
+"page": 17,
+"side": 0,
+"type": "27",
+"label": "27 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 18,
+"side": 0,
+"type": "36",
+"label": "36A 확장형",
+"weak": false,
+"keys": [
+"골드타워"
+]
+},
+{
+"page": 19,
+"side": 0,
+"type": "36",
+"label": "36B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 20,
+"side": 0,
+"type": "40",
+"label": "40E",
+"weak": false,
+"keys": [
+"골드타워"
+]
+},
+{
+"page": 21,
+"side": 0,
+"type": "21",
+"label": "21",
+"weak": false,
+"keys": []
+},
+{
+"page": 22,
+"side": 0,
+"type": "22",
+"label": "22",
+"weak": false,
+"keys": [
+"골드타워"
+]
+},
+{
+"page": 23,
+"side": 0,
+"type": "23",
+"label": "23",
+"weak": false,
+"keys": []
+},
+{
+"page": 28,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"성북펠릭스"
+]
+},
+{
+"page": 29,
+"side": 0,
+"type": "20",
+"label": "20 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 30,
+"side": 0,
+"type": "37",
+"label": "37 확장형",
+"weak": false,
+"keys": [
+"성북펠릭스"
+]
+},
+{
+"page": 31,
+"side": 0,
+"type": "38",
+"label": "38 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 32,
+"side": 0,
+"type": "39",
+"label": "39 확장형",
+"weak": false,
+"keys": [
+"성북펠릭스"
+],
+"url": "plans/sh-d4a926bb93e0-p32.webp"
+},
+{
+"page": 34,
+"side": 0,
+"type": "34",
+"label": "34",
+"weak": false,
+"keys": [
+"성북펠릭스"
+]
+},
+{
+"page": 35,
+"side": 0,
+"type": "35",
+"label": "35",
+"weak": false,
+"keys": []
+},
+{
+"page": 39,
+"side": 0,
+"type": "18",
+"label": "18A 확장형",
+"weak": false,
+"keys": [
+"한영스테이"
+]
+},
+{
+"page": 40,
+"side": 0,
+"type": "18",
+"label": "18B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 41,
+"side": 0,
+"type": "18",
+"label": "18C 확장형",
+"weak": false,
+"keys": [
+"한영스테이"
+]
+},
+{
+"page": 42,
+"side": 0,
+"type": "18",
+"label": "18D 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 43,
+"side": 0,
+"type": "22",
+"label": "22 확장형",
+"weak": false,
+"keys": [
+"한영스테이"
+]
+},
+{
+"page": 44,
+"side": 0,
+"type": "45",
+"label": "45 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 45,
+"side": 0,
+"type": "45",
+"label": "45",
+"weak": false,
+"keys": [
+"한영스테이"
+]
+},
+{
+"page": 46,
+"side": 0,
+"type": "46",
+"label": "46",
+"weak": false,
+"keys": []
+},
+{
+"page": 51,
+"side": 0,
+"type": "18",
+"label": "18A 확장형",
+"weak": false,
+"keys": [
+"장안동하트리움"
+]
+},
+{
+"page": 52,
+"side": 0,
+"type": "18",
+"label": "18B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 53,
+"side": 0,
+"type": "18",
+"label": "18D 확장형",
+"weak": false,
+"keys": [
+"장안동하트리움"
+]
+},
+{
+"page": 54,
+"side": 0,
+"type": "20",
+"label": "20 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 55,
+"side": 0,
+"type": "36",
+"label": "36E 확장형",
+"weak": false,
+"keys": [
+"장안동하트리움"
+]
+},
+{
+"page": 56,
+"side": 0,
+"type": "36",
+"label": "36F 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 57,
+"side": 0,
+"type": "57",
+"label": "57",
+"weak": false,
+"keys": [
+"장안동하트리움"
+]
+},
+{
+"page": 58,
+"side": 0,
+"type": "58",
+"label": "58",
+"weak": false,
+"keys": []
+},
+{
+"page": 64,
+"side": 0,
+"type": "18",
+"label": "18A 확장형",
+"weak": false,
+"keys": [
+"세이지움"
+]
+},
+{
+"page": 65,
+"side": 0,
+"type": "18",
+"label": "18B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 66,
+"side": 0,
+"type": "36",
+"label": "36 확장형",
+"weak": false,
+"keys": [
+"세이지움"
+]
+},
+{
+"page": 67,
+"side": 0,
+"type": "39",
+"label": "39 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 72,
+"side": 0,
+"type": "20",
+"label": "20A 확장형",
+"weak": false,
+"keys": [
+"아르체움"
+]
+},
+{
+"page": 73,
+"side": 0,
+"type": "20",
+"label": "20B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 74,
+"side": 0,
+"type": "20",
+"label": "20C 확장형",
+"weak": false,
+"keys": [
+"아르체움"
+]
+},
+{
+"page": 75,
+"side": 0,
+"type": "20",
+"label": "20D 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 76,
+"side": 0,
+"type": "20",
+"label": "20E 확장형",
+"weak": false,
+"keys": [
+"아르체움"
+]
+},
+{
+"page": 77,
+"side": 0,
+"type": "25",
+"label": "25 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 78,
+"side": 0,
+"type": "40",
+"label": "40 확장형",
+"weak": false,
+"keys": [
+"아르체움"
+]
+},
+{
+"page": 79,
+"side": 0,
+"type": "79",
+"label": "79",
+"weak": false,
+"keys": []
+},
+{
+"page": 80,
+"side": 0,
+"type": "80",
+"label": "80",
+"weak": false,
+"keys": [
+"아르체움"
+]
+},
+{
+"page": 84,
+"side": 0,
+"type": "19",
+"label": "19 확장형",
+"weak": false,
+"keys": [
+"센터스퀘어발산"
+]
+},
+{
+"page": 85,
+"side": 0,
+"type": "22",
+"label": "22 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 86,
+"side": 0,
+"type": "32",
+"label": "32 확장형",
+"weak": false,
+"keys": [
+"센터스퀘어발산"
+]
+},
+{
+"page": 87,
+"side": 0,
+"type": "36",
+"label": "36 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 88,
+"side": 0,
+"type": "39",
+"label": "39 확장형",
+"weak": false,
+"keys": [
+"센터스퀘어발산"
+]
+},
+{
+"page": 89,
+"side": 0,
+"type": "41",
+"label": "41 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 90,
+"side": 0,
+"type": "43",
+"label": "43 확장형",
+"weak": false,
+"keys": [
+"센터스퀘어발산"
+]
+},
+{
+"page": 91,
+"side": 0,
+"type": "48",
+"label": "48 확장형",
+"weak": false,
+"keys": []
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=276929&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "2024년 2차 청년안심주택(공공임대) 공급 단지(Lumino, 이니티움, 길동생활, 더포디엄, 골든노블레스, 옥산, 효성해링턴, 더클래식, 서초꽃마을, 용산베르디, 브라보, 우장산역해링턴, 한강리슈빌, 비바힐스, 와이엔타워, 원효루미니, 포르투나, 모아엘가, 리마크빌, 잠실센트럴, 청계로벤하임, 166 tower, 루체스테이션, 마에스트로, 사당역 코브)",
+"checked": "2026-12-28",
+"asked": {
+"골든노블레스": [
+"36"
+],
+"사당역코브": [
+"18",
+"36"
+],
+"사당동행복주택": [
+"18",
+"36"
+],
+"서초꽃마을": [
+"16"
+],
+"서초동행복주택": [
+"16"
+]
+},
+"views": [
+{
+"page": 5,
+"side": 0,
+"type": "17",
+"label": "17A 확장형",
+"weak": false,
+"keys": [
+"lumino"
+]
+},
+{
+"page": 6,
+"side": 0,
+"type": "17",
+"label": "17D 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 7,
+"side": 0,
+"type": "17",
+"label": "17E 확장형",
+"weak": false,
+"keys": [
+"lumino"
+]
+},
+{
+"page": 8,
+"side": 0,
+"type": "34",
+"label": "34 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 9,
+"side": 0,
+"type": "35",
+"label": "35B 확장형",
+"weak": false,
+"keys": [
+"lumino"
+]
+},
+{
+"page": 10,
+"side": 0,
+"type": "35",
+"label": "35C 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 16,
+"side": 0,
+"type": "20",
+"label": "20 확장형",
+"weak": false,
+"keys": [
+"이니티움"
+]
+},
+{
+"page": 17,
+"side": 0,
+"type": "23",
+"label": "23 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 18,
+"side": 0,
+"type": "41",
+"label": "41 확장형",
+"weak": false,
+"keys": [
+"이니티움"
+]
+},
+{
+"page": 19,
+"side": 0,
+"type": "44",
+"label": "44 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 20,
+"side": 0,
+"type": "47",
+"label": "47 확장형",
+"weak": false,
+"keys": [
+"이니티움"
+]
+},
+{
+"page": 22,
+"side": 0,
+"type": "22",
+"label": "22",
+"weak": false,
+"keys": [
+"이니티움"
+]
+},
+{
+"page": 26,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"길동생활"
+]
+},
+{
+"page": 27,
+"side": 0,
+"type": "32",
+"label": "32 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 28,
+"side": 0,
+"type": "34",
+"label": "34 확장형",
+"weak": false,
+"keys": [
+"길동생활"
+]
+},
+{
+"page": 29,
+"side": 0,
+"type": "36",
+"label": "36 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 33,
+"side": 0,
+"type": "17",
+"label": "17A 확장형",
+"weak": false,
+"keys": [
+"길동생활"
+]
+},
+{
+"page": 34,
+"side": 0,
+"type": "17",
+"label": "17B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 35,
+"side": 0,
+"type": "31",
+"label": "31 확장형",
+"weak": false,
+"keys": [
+"길동생활"
+]
+},
+{
+"page": 36,
+"side": 0,
+"type": "33",
+"label": "33 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 37,
+"side": 0,
+"type": "36",
+"label": "36A 확장형",
+"weak": false,
+"keys": [
+"길동생활"
+]
+},
+{
+"page": 38,
+"side": 0,
+"type": "36",
+"label": "36B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 39,
+"side": 0,
+"type": "39",
+"label": "39",
+"weak": false,
+"keys": [
+"길동생활"
+]
+},
+{
+"page": 45,
+"side": 0,
+"type": "20",
+"label": "20B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 46,
+"side": 0,
+"type": "41",
+"label": "41 확장형",
+"weak": false,
+"keys": [
+"더포디엄"
+]
+},
+{
+"page": 47,
+"side": 0,
+"type": "42",
+"label": "42 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 48,
+"side": 0,
+"type": "48",
+"label": "48",
+"weak": false,
+"keys": [
+"더포디엄"
+]
+},
+{
+"page": 49,
+"side": 0,
+"type": "49",
+"label": "49",
+"weak": false,
+"keys": []
+},
+{
+"page": 54,
+"side": 0,
+"type": "18",
+"label": "18 확장형",
+"weak": false,
+"keys": [
+"골든노블레스"
+]
+},
+{
+"page": 59,
+"side": 0,
+"type": "16",
+"label": "16A 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 60,
+"side": 0,
+"type": "16",
+"label": "16C 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 61,
+"side": 0,
+"type": "32",
+"label": "32A 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 62,
+"side": 0,
+"type": "32",
+"label": "32E",
+"weak": false,
+"keys": []
+},
+{
+"page": 67,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"효성해링턴"
+]
+},
+{
+"page": 68,
+"side": 0,
+"type": "37",
+"label": "37A 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 69,
+"side": 0,
+"type": "37",
+"label": "37B",
+"weak": false,
+"keys": [
+"효성해링턴"
+]
+},
+{
+"page": 74,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"더클래식"
+]
+},
+{
+"page": 80,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"서초꽃마을"
+],
+"url": "plans/sh-de23d9897f35-p80.webp"
+},
+{
+"page": 86,
+"side": 0,
+"type": "39",
+"label": "39B",
+"weak": false,
+"keys": [
+"용산베르디"
+]
+},
+{
+"page": 87,
+"side": 0,
+"type": "87",
+"label": "87",
+"weak": false,
+"keys": []
+},
+{
+"page": 88,
+"side": 0,
+"type": "88",
+"label": "88",
+"weak": false,
+"keys": [
+"용산베르디"
+]
+},
+{
+"page": 92,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"브라보"
+]
+},
+{
+"page": 98,
+"side": 0,
+"type": "23",
+"label": "23 확장형",
+"weak": false,
+"keys": [
+"우장산역해링턴"
+]
+},
+{
+"page": 104,
+"side": 0,
+"type": "32",
+"label": "32 확장형",
+"weak": false,
+"keys": [
+"한강리슈빌"
+]
+},
+{
+"page": 105,
+"side": 0,
+"type": "33",
+"label": "33 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 111,
+"side": 0,
+"type": "15",
+"label": "15 확장형",
+"weak": false,
+"keys": [
+"비바힐스"
+]
+},
+{
+"page": 112,
+"side": 0,
+"type": "31",
+"label": "31 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 117,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"와이엔타워"
+]
+},
+{
+"page": 118,
+"side": 0,
+"type": "30",
+"label": "30 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 120,
+"side": 0,
+"type": "120",
+"label": "120",
+"weak": false,
+"keys": []
+},
+{
+"page": 124,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"원효루미니"
+]
+},
+{
+"page": 126,
+"side": 0,
+"type": "126",
+"label": "126",
+"weak": false,
+"keys": [
+"원효루미니"
+]
+},
+{
+"page": 130,
+"side": 0,
+"type": "20",
+"label": "20 확장형",
+"weak": false,
+"keys": [
+"포르투나"
+]
+},
+{
+"page": 136,
+"side": 0,
+"type": "18",
+"label": "18",
+"weak": false,
+"keys": [
+"모아엘가"
+]
+},
+{
+"page": 142,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"리마크빌"
+]
+},
+{
+"page": 148,
+"side": 0,
+"type": "43",
+"label": "43 확장형",
+"weak": false,
+"keys": [
+"잠실센트럴"
+]
+},
+{
+"page": 153,
+"side": 0,
+"type": "34",
+"label": "34 확장형",
+"weak": false,
+"keys": [
+"청계로벤하임"
+]
+},
+{
+"page": 154,
+"side": 0,
+"type": "35",
+"label": "35 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 160,
+"side": 0,
+"type": "14",
+"label": "14 확장형",
+"weak": false,
+"keys": [
+"166tower"
+]
+},
+{
+"page": 166,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"루체스테이션"
+]
+},
+{
+"page": 167,
+"side": 0,
+"type": "35",
+"label": "35 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 168,
+"side": 0,
+"type": "20",
+"label": "20L",
+"weak": false,
+"keys": [
+"루체스테이션"
+]
+},
+{
+"page": 169,
+"side": 0,
+"type": "169",
+"label": "169",
+"weak": false,
+"keys": []
+},
+{
+"page": 174,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"마에스트로"
+]
+},
+{
+"page": 175,
+"side": 0,
+"type": "175",
+"label": "175",
+"weak": false,
+"keys": []
+},
+{
+"page": 181,
+"side": 0,
+"type": "18",
+"label": "18A 확장형",
+"weak": false,
+"keys": [
+"사당역코브"
+],
+"url": "plans/sh-de23d9897f35-p181.webp"
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=210017&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "역세권 청년주택(공공지원 민간임대) 전자팜플랫(서교동 효성해링턴 타워)",
+"checked": "2026-12-28",
+"asked": {
+"공공지원민간임대": [
+"17",
+"37"
+],
+"역세권청년주택": [
+"17",
+"37"
+],
+"전자팜플랫": [
+"17",
+"37"
+],
+"서교동효성해링턴타워": [
+"17",
+"37"
+],
+"서교동행복주택": [
+"17",
+"37"
+]
+},
+"views": [
+{
+"page": 3,
+"side": 1,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"공공지원민간임대",
+"서교동효성해링턴타워"
+],
+"url": "plans/sh-b15681977e12-p3b.webp"
+},
+{
+"page": 4,
+"side": 0,
+"type": "37",
+"label": "37A 확장형",
+"weak": false,
+"keys": [
+"공공지원민간임대",
+"서교동효성해링턴타워",
+"역세권청년주택"
+],
+"url": "plans/sh-b15681977e12-p4a.webp"
+},
+{
+"page": 4,
+"side": 1,
+"type": "37",
+"label": "37B 확장형",
+"weak": false,
+"keys": [
+"공공지원민간임대",
+"서교동효성해링턴타워"
+],
+"url": "plans/sh-b15681977e12-p4b.webp"
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=286759&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 구산주택",
+"checked": "2026-12-28",
+"asked": {
+"구산주택": [
+"33"
+],
+"구산동행복주택": [
+"33"
+],
+"청년안심주택": [
+"33"
+]
+},
+"views": [
+{
+"page": 3,
+"side": 1,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"구산동행복주택",
+"구산주택",
+"청년안심주택"
+]
+},
+{
+"page": 4,
+"side": 0,
+"type": "33",
+"label": "33B 확장형",
+"weak": false,
+"keys": [
+"구산주택"
+],
+"url": "plans/sh-c9b188b2a0a9-p4.webp"
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=286760&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 길동생활 A동",
+"checked": "2026-12-28",
+"asked": {
+"길동행복주택": [
+"17",
+"36"
+],
+"길동생활a동": [
+"17",
+"36"
+],
+"청년안심주택": [
+"17",
+"36"
+]
+},
+"views": [
+{
+"page": 4,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"길동생활a동"
+],
+"url": "plans/sh-96cd60429d9f-p4.webp"
+},
+{
+"page": 5,
+"side": 0,
+"type": "32",
+"label": "32 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+]
+},
+{
+"page": 6,
+"side": 0,
+"type": "34",
+"label": "34 확장형",
+"weak": false,
+"keys": [
+"길동생활a동"
+]
+},
+{
+"page": 7,
+"side": 0,
+"type": "36",
+"label": "36 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+],
+"url": "plans/sh-96cd60429d9f-p7.webp"
+},
+{
+"page": 11,
+"side": 0,
+"type": "17",
+"label": "17A 확장형",
+"weak": false,
+"keys": [
+"길동생활a동"
+],
+"url": "plans/sh-96cd60429d9f-p11.webp"
+},
+{
+"page": 12,
+"side": 0,
+"type": "17",
+"label": "17B 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+],
+"url": "plans/sh-96cd60429d9f-p12.webp"
+},
+{
+"page": 13,
+"side": 0,
+"type": "31",
+"label": "31 확장형",
+"weak": false,
+"keys": [
+"길동생활a동"
+]
+},
+{
+"page": 14,
+"side": 0,
+"type": "33",
+"label": "33 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+]
+},
+{
+"page": 15,
+"side": 0,
+"type": "36",
+"label": "36A 확장형",
+"weak": false,
+"keys": [
+"길동생활a동"
+],
+"url": "plans/sh-96cd60429d9f-p15.webp"
+},
+{
+"page": 16,
+"side": 0,
+"type": "36",
+"label": "36B 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+],
+"url": "plans/sh-96cd60429d9f-p16.webp"
+},
+{
+"page": 17,
+"side": 0,
+"type": "39",
+"label": "39",
+"weak": false,
+"keys": [
+"길동생활a동"
+]
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=286761&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 길동생활 B동",
+"checked": "2026-12-28",
+"asked": {
+"길동행복주택": [
+"17",
+"36"
+],
+"청년안심주택": [
+"17",
+"36"
+],
+"길동생활b동": [
+"17",
+"36"
+]
+},
+"views": [
+{
+"page": 4,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"길동생활b동"
+],
+"url": "plans/sh-5e96b10e43b9-p4.webp"
+},
+{
+"page": 5,
+"side": 0,
+"type": "32",
+"label": "32 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+]
+},
+{
+"page": 6,
+"side": 0,
+"type": "34",
+"label": "34 확장형",
+"weak": false,
+"keys": [
+"길동생활b동"
+]
+},
+{
+"page": 7,
+"side": 0,
+"type": "36",
+"label": "36 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+],
+"url": "plans/sh-5e96b10e43b9-p7.webp"
+},
+{
+"page": 11,
+"side": 0,
+"type": "17",
+"label": "17A 확장형",
+"weak": false,
+"keys": [
+"길동생활b동"
+],
+"url": "plans/sh-5e96b10e43b9-p11.webp"
+},
+{
+"page": 12,
+"side": 0,
+"type": "17",
+"label": "17B 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+],
+"url": "plans/sh-5e96b10e43b9-p12.webp"
+},
+{
+"page": 13,
+"side": 0,
+"type": "31",
+"label": "31 확장형",
+"weak": false,
+"keys": [
+"길동생활b동"
+]
+},
+{
+"page": 14,
+"side": 0,
+"type": "33",
+"label": "33 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+]
+},
+{
+"page": 15,
+"side": 0,
+"type": "36",
+"label": "36A 확장형",
+"weak": false,
+"keys": [
+"길동생활b동"
+],
+"url": "plans/sh-5e96b10e43b9-p15.webp"
+},
+{
+"page": 16,
+"side": 0,
+"type": "36",
+"label": "36B 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+],
+"url": "plans/sh-5e96b10e43b9-p16.webp"
+},
+{
+"page": 17,
+"side": 0,
+"type": "39",
+"label": "39",
+"weak": false,
+"keys": [
+"길동생활b동",
+"길동행복주택",
+"청년안심주택"
+]
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=302417&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "2026년 1차 청년안심주택(공공임대) 입주자 모집공고(리마크빌 구의, 세이지움 태릉입구역)",
+"checked": "2026-12-28",
+"asked": {
+"입주자모집공고": [
+"39"
+],
+"리마크빌구의": [
+"39"
+],
+"2026년1차청년안심주택": [
+"39"
+]
+},
+"views": [
+{
+"page": 5,
+"side": 0,
+"type": "19",
+"label": "19 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 6,
+"side": 0,
+"type": "39",
+"label": "39A 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 7,
+"side": 0,
+"type": "39",
+"label": "39B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 13,
+"side": 0,
+"type": "18",
+"label": "18A 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 14,
+"side": 0,
+"type": "36",
+"label": "36 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 15,
+"side": 0,
+"type": "38",
+"label": "38 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 16,
+"side": 0,
+"type": "59",
+"label": "59 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 17,
+"side": 0,
+"type": "17",
+"label": "17",
+"weak": false,
+"keys": [
+"세이지움태릉입구역"
+]
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=286773&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 문정역 마에스트로",
+"checked": "2026-12-28",
+"asked": {
+"문정동행복주택": [
+"16",
+"20",
+"34",
+"35"
+],
+"문정역마에스트로": [
+"16",
+"20",
+"34",
+"35"
+],
+"청년안심주택": [
+"16",
+"20",
+"34",
+"35"
+]
+},
+"views": [
+{
+"page": 4,
+"side": 0,
+"type": "16",
+"label": "16A 확장형",
+"weak": false,
+"keys": [
+"문정역마에스트로"
+],
+"url": "plans/sh-3a0b3e79f7df-p4.webp"
+},
+{
+"page": 5,
+"side": 0,
+"type": "20",
+"label": "20 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+],
+"url": "plans/sh-3a0b3e79f7df-p5.webp"
+},
+{
+"page": 6,
+"side": 0,
+"type": "26",
+"label": "26A 확장형",
+"weak": false,
+"keys": [
+"문정역마에스트로"
+]
+},
+{
+"page": 7,
+"side": 0,
+"type": "26",
+"label": "26B 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+]
+},
+{
+"page": 8,
+"side": 0,
+"type": "29",
+"label": "29 확장형",
+"weak": false,
+"keys": [
+"문정역마에스트로"
+]
+},
+{
+"page": 9,
+"side": 0,
+"type": "30",
+"label": "30 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+]
+},
+{
+"page": 10,
+"side": 0,
+"type": "31",
+"label": "31 확장형",
+"weak": false,
+"keys": [
+"문정역마에스트로"
+]
+},
+{
+"page": 11,
+"side": 0,
+"type": "33",
+"label": "33 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+]
+},
+{
+"page": 12,
+"side": 0,
+"type": "34",
+"label": "34 확장형",
+"weak": false,
+"keys": [
+"문정역마에스트로"
+],
+"url": "plans/sh-3a0b3e79f7df-p12.webp"
+},
+{
+"page": 13,
+"side": 0,
+"type": "35",
+"label": "35 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+],
+"url": "plans/sh-3a0b3e79f7df-p13.webp"
+},
+{
+"page": 14,
+"side": 0,
+"type": "15",
+"label": "15",
+"weak": false,
+"keys": [
+"문정역마에스트로"
+]
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=282533&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 문정역 마에스트로",
+"checked": "2026-12-28",
+"asked": {
+"문정동행복주택": [
+"16",
+"20",
+"34",
+"35"
+],
+"문정역마에스트로": [
+"16",
+"20",
+"34",
+"35"
+],
+"청년안심주택": [
+"16",
+"20",
+"34",
+"35"
+]
+},
+"views": [
+{
+"page": 4,
+"side": 0,
+"type": "16",
+"label": "16A 확장형",
+"weak": false,
+"keys": [
+"문정역마에스트로"
+],
+"url": "plans/sh-b4c738b218e4-p4.webp"
+},
+{
+"page": 5,
+"side": 0,
+"type": "20",
+"label": "20 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+],
+"url": "plans/sh-b4c738b218e4-p5.webp"
+},
+{
+"page": 6,
+"side": 0,
+"type": "26",
+"label": "26A 확장형",
+"weak": false,
+"keys": [
+"문정역마에스트로"
+]
+},
+{
+"page": 7,
+"side": 0,
+"type": "26",
+"label": "26B 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+]
+},
+{
+"page": 8,
+"side": 0,
+"type": "29",
+"label": "29 확장형",
+"weak": false,
+"keys": [
+"문정역마에스트로"
+]
+},
+{
+"page": 9,
+"side": 0,
+"type": "30",
+"label": "30 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+]
+},
+{
+"page": 10,
+"side": 0,
+"type": "31",
+"label": "31 확장형",
+"weak": false,
+"keys": [
+"문정역마에스트로"
+]
+},
+{
+"page": 11,
+"side": 0,
+"type": "33",
+"label": "33 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+]
+},
+{
+"page": 12,
+"side": 0,
+"type": "34",
+"label": "34 확장형",
+"weak": false,
+"keys": [
+"문정역마에스트로"
+],
+"url": "plans/sh-b4c738b218e4-p12.webp"
+},
+{
+"page": 13,
+"side": 0,
+"type": "35",
+"label": "35 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+],
+"url": "plans/sh-b4c738b218e4-p13.webp"
+},
+{
+"page": 14,
+"side": 0,
+"type": "15",
+"label": "15",
+"weak": false,
+"keys": [
+"문정역마에스트로"
+]
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=286762&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 더써밋타워",
+"checked": "2026-12-28",
+"asked": {
+"더써밋타워": [
+"18",
+"34"
+],
+"청년안심주택": [
+"18",
+"34"
+]
+},
+"views": [
+{
+"page": 4,
+"side": 0,
+"type": "18",
+"label": "18A",
+"weak": false,
+"keys": [
+"더써밋타워",
+"청년안심주택"
+],
+"url": "plans/sh-774355938da7-p4.webp"
+},
+{
+"page": 5,
+"side": 0,
+"type": "34",
+"label": "34A 확장형",
+"weak": false,
+"keys": [
+"더써밋타워",
+"청년안심주택"
+],
+"url": "plans/sh-774355938da7-p5.webp"
+},
+{
+"page": 6,
+"side": 0,
+"type": "34",
+"label": "34B 확장형",
+"weak": false,
+"keys": [
+"더써밋타워",
+"청년안심주택"
+],
+"url": "plans/sh-774355938da7-p6.webp"
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=286763&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 더클래식동작",
+"checked": "2026-12-28",
+"asked": {
+"더클래식동작": [
+"16"
+],
+"청년안심주택": [
+"16"
+]
+},
+"views": [
+{
+"page": 2,
+"side": 1,
+"type": "16",
+"label": "16A",
+"weak": false,
+"keys": [
+"더클래식동작"
+],
+"url": "plans/sh-35af50d126a7-p2b.webp"
+},
+{
+"page": 3,
+"side": 0,
+"type": "16",
+"label": "16B",
+"weak": false,
+"keys": [
+"더클래식동작"
+],
+"url": "plans/sh-35af50d126a7-p3a.webp"
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=286765&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 리마크빌 군자",
+"checked": "2026-12-28",
+"asked": {
+"리마크빌군자": [
+"16"
+],
+"청년안심주택": [
+"16"
+]
+},
+"views": [
+{
+"page": 2,
+"side": 1,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"리마크빌군자"
+],
+"url": "plans/sh-cb5c2df22aad-p2b.webp"
+},
+{
+"page": 3,
+"side": 0,
+"type": "30",
+"label": "30A 확장형",
+"weak": false,
+"keys": [
+"리마크빌군자"
+]
+},
+{
+"page": 3,
+"side": 1,
+"type": "30",
+"label": "30B 확장형",
+"weak": false,
+"keys": [
+"리마크빌군자"
+]
+},
+{
+"page": 4,
+"side": 0,
+"type": "30",
+"label": "30C 확장형",
+"weak": false,
+"keys": [
+"리마크빌군자"
+]
+},
+{
+"page": 4,
+"side": 1,
+"type": "32",
+"label": "32A 확장형",
+"weak": false,
+"keys": [
+"리마크빌군자"
+]
+},
+{
+"page": 5,
+"side": 0,
+"type": "32",
+"label": "32B 확장형",
+"weak": false,
+"keys": [
+"리마크빌군자"
+]
+},
+{
+"page": 5,
+"side": 1,
+"type": "32",
+"label": "32C 확장형",
+"weak": false,
+"keys": [
+"리마크빌군자"
+]
+},
+{
+"page": 6,
+"side": 0,
+"type": "30",
+"label": "30 확장형",
+"weak": false,
+"keys": [
+"리마크빌군자"
+]
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=286767&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 리스트강남",
+"checked": "2026-12-28",
+"asked": {
+"청년안심주택": [
+"14",
+"17"
+],
+"리스트강남": [
+"14",
+"17"
+]
+},
+"views": [
+{
+"page": 2,
+"side": 1,
+"type": "14",
+"label": "14A 확장형",
+"weak": false,
+"keys": [
+"리스트강남"
+],
+"url": "plans/sh-64fb88f63211-p2b.webp"
+},
+{
+"page": 3,
+"side": 0,
+"type": "14",
+"label": "14B 확장형",
+"weak": false,
+"keys": [
+"리스트강남"
+],
+"url": "plans/sh-64fb88f63211-p3a.webp"
+},
+{
+"page": 3,
+"side": 1,
+"type": "14",
+"label": "14C 확장형",
+"weak": false,
+"keys": [
+"리스트강남"
+],
+"url": "plans/sh-64fb88f63211-p3b.webp"
+},
+{
+"page": 4,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"리스트강남"
+],
+"url": "plans/sh-64fb88f63211-p4a.webp"
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=282528&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 리스트강남",
+"checked": "2026-12-28",
+"asked": {
+"청년안심주택": [
+"14",
+"17"
+],
+"리스트강남": [
+"14",
+"17"
+]
+},
+"views": [
+{
+"page": 2,
+"side": 1,
+"type": "14",
+"label": "14A 확장형",
+"weak": false,
+"keys": [
+"리스트강남"
+],
+"url": "plans/sh-f687668dcc7e-p2b.webp"
+},
+{
+"page": 3,
+"side": 0,
+"type": "14",
+"label": "14B 확장형",
+"weak": false,
+"keys": [
+"리스트강남"
+],
+"url": "plans/sh-f687668dcc7e-p3a.webp"
+},
+{
+"page": 3,
+"side": 1,
+"type": "14",
+"label": "14C 확장형",
+"weak": false,
+"keys": [
+"리스트강남"
+],
+"url": "plans/sh-f687668dcc7e-p3b.webp"
+},
+{
+"page": 4,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"리스트강남"
+],
+"url": "plans/sh-f687668dcc7e-p4a.webp"
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=286748&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 보눔하우스 화곡",
+"checked": "2026-12-28",
+"asked": {
+"보눔하우스화곡": [
+"15"
+],
+"청년안심주택": [
+"15"
+]
+},
+"views": [
+{
+"page": 2,
+"side": 1,
+"type": "14",
+"label": "14 (09A1)",
+"weak": false,
+"keys": []
+},
+{
+"page": 5,
+"side": 1,
+"type": "18",
+"label": "18A",
+"weak": false,
+"keys": []
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=282521&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 보눔하우스 화곡",
+"checked": "2026-12-28",
+"asked": {
+"보눔하우스화곡": [
+"15"
+],
+"청년안심주택": [
+"15"
+]
+},
+"views": [
+{
+"page": 2,
+"side": 1,
+"type": "14",
+"label": "14 (09A1)",
+"weak": false,
+"keys": []
+},
+{
+"page": 5,
+"side": 1,
+"type": "18",
+"label": "18A",
+"weak": false,
+"keys": []
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=286766&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 선릉역 마에스트로",
+"checked": "2026-12-28",
+"asked": {
+"선릉역마에스트로": [
+"22"
+],
+"청년안심주택": [
+"22"
+]
+},
+"views": [
+{
+"page": 2,
+"side": 1,
+"type": "20",
+"label": "20 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 3,
+"side": 0,
+"type": "22",
+"label": "22 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 3,
+"side": 1,
+"type": "27",
+"label": "27 확장형",
+"weak": false,
+"keys": []
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=286749&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 선정릉역 모아엘가 퍼스트홈",
+"checked": "2026-12-28",
+"asked": {
+"선정릉역모아엘가퍼스트홈": [
+"14",
+"18",
+"20",
+"22"
+],
+"청년안심주택": [
+"14",
+"18",
+"20",
+"22"
+]
+},
+"views": [
+{
+"page": 4,
+"side": 0,
+"type": "14",
+"label": "14",
+"weak": false,
+"keys": [
+"선정릉역모아엘가퍼스트홈"
+],
+"url": "plans/sh-cce8ed1b40b0-p4.webp"
+},
+{
+"page": 5,
+"side": 0,
+"type": "18",
+"label": "18",
+"weak": false,
+"keys": [
+"선정릉역모아엘가퍼스트홈",
+"청년안심주택"
+],
+"url": "plans/sh-cce8ed1b40b0-p5.webp"
+},
+{
+"page": 6,
+"side": 0,
+"type": "20",
+"label": "20",
+"weak": false,
+"keys": [
+"선정릉역모아엘가퍼스트홈"
+],
+"url": "plans/sh-cce8ed1b40b0-p6.webp"
+},
+{
+"page": 7,
+"side": 0,
+"type": "22",
+"label": "22",
+"weak": false,
+"keys": [
+"선정릉역모아엘가퍼스트홈",
+"청년안심주택"
+],
+"url": "plans/sh-cce8ed1b40b0-p7.webp"
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=286756&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 센터스퀘어 서울대점",
+"checked": "2026-12-28",
+"asked": {
+"센터스퀘어서울대점": [
+"16",
+"44"
+],
+"청년안심주택": [
+"16",
+"44"
+]
+},
+"views": [
+{
+"page": 4,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+],
+"url": "plans/sh-c6008bf33630-p4.webp"
+},
+{
+"page": 5,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+],
+"url": "plans/sh-c6008bf33630-p5.webp"
+},
+{
+"page": 6,
+"side": 0,
+"type": "22",
+"label": "22 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+]
+},
+{
+"page": 7,
+"side": 0,
+"type": "22",
+"label": "22 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+]
+},
+{
+"page": 8,
+"side": 0,
+"type": "44",
+"label": "44A 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+],
+"url": "plans/sh-c6008bf33630-p8.webp"
+},
+{
+"page": 9,
+"side": 0,
+"type": "44",
+"label": "44B 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+],
+"url": "plans/sh-c6008bf33630-p9.webp"
+},
+{
+"page": 10,
+"side": 0,
+"type": "44",
+"label": "44C 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+],
+"url": "plans/sh-c6008bf33630-p10.webp"
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=286770&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 센텀힐스 한강",
+"checked": "2026-12-28",
+"asked": {
+"청년안심주택": [
+"16",
+"18"
+],
+"센텀힐스한강": [
+"16",
+"18"
+]
+},
+"views": [
+{
+"page": 2,
+"side": 1,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 3,
+"side": 0,
+"type": "18",
+"label": "18 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 3,
+"side": 1,
+"type": "30",
+"label": "30 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 4,
+"side": 0,
+"type": "31",
+"label": "31 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 4,
+"side": 1,
+"type": "32",
+"label": "32 확장형",
+"weak": false,
+"keys": []
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=286769&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 스타타워",
+"checked": "2026-12-28",
+"asked": {
+"스타타워": [
+"18"
+],
+"청년안심주택": [
+"18"
+]
+},
+"views": [
+{
+"page": 4,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"스타타워"
+]
+},
+{
+"page": 5,
+"side": 0,
+"type": "18",
+"label": "18 확장형",
+"weak": false,
+"keys": [
+"스타타워",
+"청년안심주택"
+],
+"url": "plans/sh-0591d332940f-p5.webp"
+},
+{
+"page": 6,
+"side": 0,
+"type": "22",
+"label": "22 확장형",
+"weak": false,
+"keys": [
+"스타타워"
+]
+},
+{
+"page": 7,
+"side": 0,
+"type": "30",
+"label": "30 확장형",
+"weak": false,
+"keys": [
+"스타타워",
+"청년안심주택"
+]
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=286744&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 어바니엘 위드 더 스타일 충정로",
+"checked": "2026-12-28",
+"asked": {
+"어바니엘위드더스타일충정로": [
+"17"
+],
+"청년안심주택": [
+"17"
+]
+},
+"views": [
+{
+"page": 5,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"어바니엘위드더스타일충정로"
+]
+},
+{
+"page": 6,
+"side": 0,
+"type": "17",
+"label": "17",
+"weak": false,
+"keys": [
+"어바니엘위드더스타일충정로"
+],
+"url": "plans/sh-33add8cf1bb2-p6.webp"
+},
+{
+"page": 7,
+"side": 0,
+"type": "35",
+"label": "35A",
+"weak": false,
+"keys": [
+"청년안심주택"
+]
+},
+{
+"page": 8,
+"side": 0,
+"type": "35",
+"label": "35B",
+"weak": false,
+"keys": [
+"어바니엘위드더스타일충정로"
+]
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=282518&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 어바니엘 위드 더 스타일 충정로",
+"checked": "2026-12-28",
+"asked": {
+"어바니엘위드더스타일충정로": [
+"17"
+],
+"청년안심주택": [
+"17"
+]
+},
+"views": [
+{
+"page": 5,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"어바니엘위드더스타일충정로"
+]
+},
+{
+"page": 6,
+"side": 0,
+"type": "17",
+"label": "17",
+"weak": false,
+"keys": [
+"어바니엘위드더스타일충정로"
+],
+"url": "plans/sh-9dc7cc18e439-p6.webp"
+},
+{
+"page": 7,
+"side": 0,
+"type": "35",
+"label": "35A",
+"weak": false,
+"keys": [
+"청년안심주택"
+]
+},
+{
+"page": 8,
+"side": 0,
+"type": "35",
+"label": "35B",
+"weak": false,
+"keys": [
+"어바니엘위드더스타일충정로"
+]
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=286768&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 용산 원효 루미니",
+"checked": "2026-12-28",
+"asked": {
+"용산원효루미니": [
+"29"
+],
+"청년안심주택": [
+"29"
+]
+},
+"views": [
+{
+"page": 2,
+"side": 1,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"용산원효루미니",
+"청년안심주택"
+]
+},
+{
+"page": 3,
+"side": 0,
+"type": "17",
+"label": "17 비확장형",
+"weak": false,
+"keys": [
+"용산원효루미니",
+"청년안심주택"
+]
+},
+{
+"page": 3,
+"side": 1,
+"type": "29",
+"label": "29 확장형",
+"weak": false,
+"keys": [
+"용산원효루미니",
+"청년안심주택"
+],
+"url": "plans/sh-8763df472d58-p3b.webp"
+},
+{
+"page": 4,
+"side": 0,
+"type": "29",
+"label": "29B",
+"weak": false,
+"keys": [
+"용산원효루미니",
+"청년안심주택"
+],
+"url": "plans/sh-8763df472d58-p4a.webp"
+},
+{
+"page": 6,
+"side": 0,
+"type": "82",
+"label": "82",
+"weak": false,
+"keys": [
+"청년안심주택"
+]
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=282529&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 용산 원효 루미니",
+"checked": "2026-12-28",
+"asked": {
+"용산원효루미니": [
+"29"
+],
+"청년안심주택": [
+"29"
+]
+},
+"views": [
+{
+"page": 2,
+"side": 1,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 3,
+"side": 0,
+"type": "17",
+"label": "17 비확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 3,
+"side": 1,
+"type": "29",
+"label": "29 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 4,
+"side": 0,
+"type": "29",
+"label": "29B",
+"weak": false,
+"keys": []
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=282523&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 용산베르디움프렌즈",
+"checked": "2026-12-28",
+"asked": {
+"용산베르디움프렌즈": [
+"39"
+],
+"청년안심주택": [
+"39"
+]
+},
+"views": [
+{
+"page": 2,
+"side": 1,
+"type": "19",
+"label": "19",
+"weak": false,
+"keys": [
+"용산베르디움프렌즈"
+]
+},
+{
+"page": 3,
+"side": 0,
+"type": "39",
+"label": "39A",
+"weak": false,
+"keys": [
+"용산베르디움프렌즈"
+],
+"url": "plans/sh-871b2e61121b-p3a.webp"
+},
+{
+"page": 3,
+"side": 1,
+"type": "39",
+"label": "39B",
+"weak": false,
+"keys": [
+"용산베르디움프렌즈"
+],
+"url": "plans/sh-871b2e61121b-p3b.webp"
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=282524&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 인히어 쌍문",
+"checked": "2026-12-28",
+"asked": {
+"인히어쌍문": [
+"16",
+"19"
+],
+"청년안심주택": [
+"16",
+"19"
+]
+},
+"views": [
+{
+"page": 2,
+"side": 1,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"인히어쌍문"
+],
+"url": "plans/sh-d4b1f2f37089-p2b.webp"
+},
+{
+"page": 3,
+"side": 0,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"인히어쌍문"
+],
+"url": "plans/sh-d4b1f2f37089-p3a.webp"
+},
+{
+"page": 3,
+"side": 1,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"인히어쌍문"
+]
+},
+{
+"page": 4,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"인히어쌍문"
+]
+},
+{
+"page": 4,
+"side": 1,
+"type": "19",
+"label": "19 확장형",
+"weak": false,
+"keys": [
+"인히어쌍문"
+],
+"url": "plans/sh-d4b1f2f37089-p4b.webp"
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=282527&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 제이스타상봉",
+"checked": "2026-12-28",
+"asked": {
+"제이스타상봉": [
+"17"
+],
+"청년안심주택": [
+"17"
+]
+},
+"views": [
+{
+"page": 2,
+"side": 1,
+"type": "17",
+"label": "17A",
+"weak": false,
+"keys": [
+"제이스타상봉"
+],
+"url": "plans/sh-cd1f590c8ab5-p2b.webp"
+},
+{
+"page": 3,
+"side": 0,
+"type": "17",
+"label": "17B",
+"weak": false,
+"keys": [
+"제이스타상봉"
+],
+"url": "plans/sh-cd1f590c8ab5-p3a.webp"
+},
+{
+"page": 3,
+"side": 1,
+"type": "31",
+"label": "31A",
+"weak": false,
+"keys": [
+"제이스타상봉"
+]
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=286747&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 준타워",
+"checked": "2026-12-28",
+"asked": {
+"준타워": [
+"31"
+],
+"청년안심주택": [
+"31"
+]
+},
+"views": [
+{
+"page": 4,
+"side": 0,
+"type": "15",
+"label": "15A 확장형",
+"weak": false,
+"keys": [
+"준타워",
+"청년안심주택"
+]
+},
+{
+"page": 5,
+"side": 0,
+"type": "15",
+"label": "15B 확장형",
+"weak": false,
+"keys": [
+"준타워",
+"청년안심주택"
+]
+},
+{
+"page": 6,
+"side": 0,
+"type": "19",
+"label": "19 확장형",
+"weak": false,
+"keys": [
+"준타워",
+"청년안심주택"
+]
+},
+{
+"page": 7,
+"side": 0,
+"type": "31",
+"label": "31 확장형",
+"weak": false,
+"keys": [
+"준타워",
+"청년안심주택"
+],
+"url": "plans/sh-cf2f966aa82d-p7.webp"
+},
+{
+"page": 8,
+"side": 0,
+"type": "32",
+"label": "32 확장형",
+"weak": false,
+"keys": [
+"준타워",
+"청년안심주택"
+]
+},
+{
+"page": 9,
+"side": 0,
+"type": "34",
+"label": "34 확장형",
+"weak": false,
+"keys": [
+"준타워",
+"청년안심주택"
+]
+},
+{
+"page": 10,
+"side": 0,
+"type": "111",
+"label": "111",
+"weak": false,
+"keys": [
+"준타워"
+]
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=282531&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 최강타워",
+"checked": "2026-12-28",
+"asked": {
+"최강타워": [
+"18",
+"39",
+"42"
+],
+"청년안심주택": [
+"18",
+"39",
+"42"
+]
+},
+"views": [
+{
+"page": 4,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"최강타워"
+]
+},
+{
+"page": 5,
+"side": 0,
+"type": "18",
+"label": "18 확장형",
+"weak": false,
+"keys": [
+"청년안심주택",
+"최강타워"
+],
+"url": "plans/sh-5f38f5cb9a89-p5.webp"
+},
+{
+"page": 6,
+"side": 0,
+"type": "39",
+"label": "39A 확장형",
+"weak": false,
+"keys": [
+"최강타워"
+],
+"url": "plans/sh-5f38f5cb9a89-p6.webp"
+},
+{
+"page": 7,
+"side": 0,
+"type": "39",
+"label": "39B 확장형",
+"weak": false,
+"keys": [
+"청년안심주택",
+"최강타워"
+],
+"url": "plans/sh-5f38f5cb9a89-p7.webp"
+},
+{
+"page": 8,
+"side": 0,
+"type": "42",
+"label": "42A 확장형",
+"weak": false,
+"keys": [
+"최강타워"
+],
+"url": "plans/sh-5f38f5cb9a89-p8.webp"
+},
+{
+"page": 9,
+"side": 0,
+"type": "42",
+"label": "42B 확장형",
+"weak": false,
+"keys": [
+"청년안심주택",
+"최강타워"
+],
+"url": "plans/sh-5f38f5cb9a89-p9.webp"
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=282522&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 칼튼테라스",
+"checked": "2026-12-28",
+"asked": {
+"칼튼테라스": [
+"16"
+],
+"청년안심주택": [
+"16"
+]
+},
+"views": [
+{
+"page": 2,
+"side": 1,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"칼튼테라스"
+],
+"url": "plans/sh-6edf019d33f7-p2b.webp"
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=291791&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "2025년 2차 청년안심주택(공공임대) 신규공급 단지(퀸즈W 청량리역,노원역 해링턴타워,에드가 수유,에드가 미아,에스앤디)",
+"checked": "2026-12-28",
+"asked": {
+"2025년2차청년안심주택": [
+"20",
+"41"
+],
+"퀸즈w청량리역": [
+"20",
+"41"
+]
+},
+"views": [
+{
+"page": 3,
+"side": 1,
+"type": "20",
+"label": "20A 확장형",
+"weak": false,
+"keys": [
+"퀸즈w청량리역"
+],
+"url": "plans/sh-01a84b5fe5e5-p3b.webp"
+},
+{
+"page": 4,
+"side": 0,
+"type": "20",
+"label": "20B 확장형",
+"weak": false,
+"keys": [
+"퀸즈w청량리역"
+],
+"url": "plans/sh-01a84b5fe5e5-p4a.webp"
+},
+{
+"page": 4,
+"side": 1,
+"type": "20",
+"label": "20C 확장형",
+"weak": false,
+"keys": [
+"퀸즈w청량리역"
+],
+"url": "plans/sh-01a84b5fe5e5-p4b.webp"
+},
+{
+"page": 5,
+"side": 0,
+"type": "41",
+"label": "41A 확장형",
+"weak": false,
+"keys": [
+"퀸즈w청량리역"
+],
+"url": "plans/sh-01a84b5fe5e5-p5a.webp"
+},
+{
+"page": 5,
+"side": 1,
+"type": "41",
+"label": "41B 확장형",
+"weak": false,
+"keys": [
+"퀸즈w청량리역"
+],
+"url": "plans/sh-01a84b5fe5e5-p5b.webp"
+},
+{
+"page": 6,
+"side": 0,
+"type": "41",
+"label": "41C 확장형",
+"weak": false,
+"keys": [
+"퀸즈w청량리역"
+],
+"url": "plans/sh-01a84b5fe5e5-p6a.webp"
+},
+{
+"page": 6,
+"side": 1,
+"type": "41",
+"label": "41D 확장형",
+"weak": false,
+"keys": [
+"퀸즈w청량리역"
+],
+"url": "plans/sh-01a84b5fe5e5-p6b.webp"
+},
+{
+"page": 7,
+"side": 0,
+"type": "41",
+"label": "41E 확장형",
+"weak": false,
+"keys": [
+"퀸즈w청량리역"
+],
+"url": "plans/sh-01a84b5fe5e5-p7a.webp"
+},
+{
+"page": 7,
+"side": 1,
+"type": "13",
+"label": "13",
+"weak": false,
+"keys": [
+"퀸즈w청량리역"
+]
+},
+{
+"page": 8,
+"side": 0,
+"type": "14",
+"label": "14",
+"weak": false,
+"keys": [
+"퀸즈w청량리역"
+]
+},
+{
+"page": 10,
+"side": 1,
+"type": "22",
+"label": "22 확장형",
+"weak": false,
+"keys": [
+"노원역해링턴타워"
+]
+},
+{
+"page": 11,
+"side": 0,
+"type": "23",
+"label": "23 확장형",
+"weak": false,
+"keys": [
+"노원역해링턴타워"
+]
+},
+{
+"page": 14,
+"side": 1,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"에드가수유"
+]
+},
+{
+"page": 15,
+"side": 0,
+"type": "35",
+"label": "35A 확장형",
+"weak": false,
+"keys": [
+"에드가수유"
+]
+},
+{
+"page": 15,
+"side": 1,
+"type": "35",
+"label": "35B 확장형",
+"weak": false,
+"keys": [
+"에드가수유"
+]
+},
+{
+"page": 16,
+"side": 0,
+"type": "29",
+"label": "29 확장형",
+"weak": false,
+"keys": [
+"에드가수유"
+]
+},
+{
+"page": 17,
+"side": 0,
+"type": "31",
+"label": "31",
+"weak": false,
+"keys": []
+},
+{
+"page": 19,
+"side": 1,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"에드가미아"
+]
+},
+{
+"page": 20,
+"side": 0,
+"type": "18",
+"label": "18 확장형",
+"weak": false,
+"keys": [
+"에드가미아"
+]
+},
+{
+"page": 20,
+"side": 1,
+"type": "33",
+"label": "33 확장형",
+"weak": false,
+"keys": [
+"에드가미아"
+]
+},
+{
+"page": 21,
+"side": 0,
+"type": "36",
+"label": "36 확장형",
+"weak": false,
+"keys": [
+"에드가미아"
+]
+},
+{
+"page": 22,
+"side": 1,
+"type": "41",
+"label": "41",
+"weak": false,
+"keys": [
+"에드가미아"
+]
+},
+{
+"page": 24,
+"side": 1,
+"type": "16",
+"label": "16 확장형",
+"weak": false,
+"keys": [
+"에스앤디"
+]
+},
+{
+"page": 25,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"에스앤디"
+]
+},
+{
+"page": 25,
+"side": 1,
+"type": "18",
+"label": "18 확장형",
+"weak": false,
+"keys": [
+"에스앤디"
+]
+},
+{
+"page": 26,
+"side": 0,
+"type": "25",
+"label": "25 확장형",
+"weak": false,
+"keys": [
+"에스앤디"
+]
+},
+{
+"page": 26,
+"side": 1,
+"type": "30",
+"label": "30 확장형",
+"weak": false,
+"keys": [
+"에스앤디"
+]
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=286751&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 태릉입구역 이니티움",
+"checked": "2026-12-28",
+"asked": {
+"청년안심주택": [
+"20"
+],
+"태릉입구역이니티움": [
+"20"
+]
+},
+"views": [
+{
+"page": 4,
+"side": 0,
+"type": "20",
+"label": "20 확장형",
+"weak": false,
+"keys": [
+"태릉입구역이니티움"
+],
+"url": "plans/sh-1fc53cff362b-p4.webp"
+},
+{
+"page": 5,
+"side": 0,
+"type": "23",
+"label": "23 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+]
+},
+{
+"page": 6,
+"side": 0,
+"type": "41",
+"label": "41 확장형",
+"weak": false,
+"keys": [
+"태릉입구역이니티움"
+]
+},
+{
+"page": 7,
+"side": 0,
+"type": "44",
+"label": "44 확장형",
+"weak": false,
+"keys": [
+"청년안심주택"
+]
+},
+{
+"page": 8,
+"side": 0,
+"type": "47",
+"label": "47 확장형",
+"weak": false,
+"keys": [
+"태릉입구역이니티움"
+]
+},
+{
+"page": 10,
+"side": 0,
+"type": "22",
+"label": "22",
+"weak": false,
+"keys": [
+"태릉입구역이니티움"
+]
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=286752&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 하트리움",
+"checked": "2026-12-28",
+"asked": {
+"하트리움": [
+"33"
+],
+"청년안심주택": [
+"33"
+]
+},
+"views": [
+{
+"page": 5,
+"side": 0,
+"type": "15",
+"label": "15 확장형",
+"weak": false,
+"keys": [
+"하트리움"
+]
+},
+{
+"page": 6,
+"side": 0,
+"type": "33",
+"label": "33 확장형",
+"weak": false,
+"keys": [
+"하트리움"
+],
+"url": "plans/sh-3a63b4236002-p6.webp"
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=286753&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 한화포레나 당산",
+"checked": "2026-12-28",
+"asked": {
+"한화포레나당산": [
+"26",
+"36"
+],
+"청년안심주택": [
+"26",
+"36"
+]
+},
+"views": [
+{
+"page": 4,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 5,
+"side": 0,
+"type": "26",
+"label": "26 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 6,
+"side": 0,
+"type": "33",
+"label": "33 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 7,
+"side": 0,
+"type": "36",
+"label": "36 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 8,
+"side": 0,
+"type": "41",
+"label": "41 확장형",
+"weak": false,
+"keys": []
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=282530&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 한화포레나 당산",
+"checked": "2026-12-28",
+"asked": {
+"한화포레나당산": [
+"26",
+"36"
+],
+"청년안심주택": [
+"26",
+"36"
+]
+},
+"views": [
+{
+"page": 4,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 5,
+"side": 0,
+"type": "26",
+"label": "26 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 6,
+"side": 0,
+"type": "33",
+"label": "33 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 7,
+"side": 0,
+"type": "36",
+"label": "36 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 8,
+"side": 0,
+"type": "41",
+"label": "41 확장형",
+"weak": false,
+"keys": []
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=286772&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 호반베르디움 스테이원",
+"checked": "2026-12-28",
+"asked": {
+"호반베르디움스테이원": [
+"17",
+"20",
+"21",
+"36"
+],
+"청년안심주택": [
+"17",
+"20",
+"21",
+"36"
+]
+},
+"views": [
+{
+"page": 3,
+"side": 0,
+"type": "59",
+"label": "59",
+"weak": false,
+"keys": [
+"청년안심주택",
+"호반베르디움스테이원"
+]
+},
+{
+"page": 4,
+"side": 0,
+"type": "13",
+"label": "13",
+"weak": false,
+"keys": [
+"청년안심주택",
+"호반베르디움스테이원"
+]
+},
+{
+"page": 5,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"호반베르디움스테이원"
+],
+"url": "plans/sh-86a18097f130-p5.webp"
+},
+{
+"page": 6,
+"side": 0,
+"type": "20",
+"label": "20 확장형",
+"weak": false,
+"keys": [
+"청년안심주택",
+"호반베르디움스테이원"
+],
+"url": "plans/sh-86a18097f130-p6.webp"
+},
+{
+"page": 7,
+"side": 0,
+"type": "21",
+"label": "21 확장형",
+"weak": false,
+"keys": [
+"호반베르디움스테이원"
+],
+"url": "plans/sh-86a18097f130-p7.webp"
+},
+{
+"page": 8,
+"side": 0,
+"type": "24",
+"label": "24 확장형",
+"weak": false,
+"keys": [
+"청년안심주택",
+"호반베르디움스테이원"
+]
+},
+{
+"page": 9,
+"side": 0,
+"type": "36",
+"label": "36A 확장형",
+"weak": false,
+"keys": [
+"호반베르디움스테이원"
+],
+"url": "plans/sh-86a18097f130-p9.webp"
+},
+{
+"page": 10,
+"side": 0,
+"type": "36",
+"label": "36B 확장형",
+"weak": false,
+"keys": [
+"청년안심주택",
+"호반베르디움스테이원"
+],
+"url": "plans/sh-86a18097f130-p10.webp"
+},
+{
+"page": 11,
+"side": 0,
+"type": "16",
+"label": "16",
+"weak": false,
+"keys": [
+"호반베르디움스테이원"
+]
+},
+{
+"page": 12,
+"side": 0,
+"type": "17",
+"label": "17",
+"weak": false,
+"keys": [
+"청년안심주택",
+"호반베르디움스테이원"
+],
+"url": "plans/sh-86a18097f130-p12.webp"
+},
+{
+"page": 13,
+"side": 0,
+"type": "18",
+"label": "18",
+"weak": false,
+"keys": [
+"호반베르디움스테이원"
+]
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=282532&fileTp=&fileSeq=2": {
+"v": 3,
+"title": "청년안심주택(공공임대) 호반베르디움 스테이원",
+"checked": "2026-12-28",
+"asked": {
+"호반베르디움스테이원": [
+"17",
+"20",
+"21",
+"36"
+],
+"청년안심주택": [
+"17",
+"20",
+"21",
+"36"
+]
+},
+"views": [
+{
+"page": 3,
+"side": 0,
+"type": "59",
+"label": "59",
+"weak": false,
+"keys": [
+"청년안심주택",
+"호반베르디움스테이원"
+]
+},
+{
+"page": 4,
+"side": 0,
+"type": "13",
+"label": "13",
+"weak": false,
+"keys": [
+"청년안심주택",
+"호반베르디움스테이원"
+]
+},
+{
+"page": 5,
+"side": 0,
+"type": "17",
+"label": "17 확장형",
+"weak": false,
+"keys": [
+"호반베르디움스테이원"
+],
+"url": "plans/sh-548cbf2f4d1e-p5.webp"
+},
+{
+"page": 6,
+"side": 0,
+"type": "20",
+"label": "20 확장형",
+"weak": false,
+"keys": [
+"청년안심주택",
+"호반베르디움스테이원"
+],
+"url": "plans/sh-548cbf2f4d1e-p6.webp"
+},
+{
+"page": 7,
+"side": 0,
+"type": "21",
+"label": "21 확장형",
+"weak": false,
+"keys": [
+"호반베르디움스테이원"
+],
+"url": "plans/sh-548cbf2f4d1e-p7.webp"
+},
+{
+"page": 8,
+"side": 0,
+"type": "24",
+"label": "24 확장형",
+"weak": false,
+"keys": [
+"청년안심주택",
+"호반베르디움스테이원"
+]
+},
+{
+"page": 9,
+"side": 0,
+"type": "36",
+"label": "36A 확장형",
+"weak": false,
+"keys": [
+"호반베르디움스테이원"
+],
+"url": "plans/sh-548cbf2f4d1e-p9.webp"
+},
+{
+"page": 10,
+"side": 0,
+"type": "36",
+"label": "36B 확장형",
+"weak": false,
+"keys": [
+"청년안심주택",
+"호반베르디움스테이원"
+],
+"url": "plans/sh-548cbf2f4d1e-p10.webp"
+},
+{
+"page": 11,
+"side": 0,
+"type": "16",
+"label": "16",
+"weak": false,
+"keys": [
+"호반베르디움스테이원"
+]
+},
+{
+"page": 12,
+"side": 0,
+"type": "17",
+"label": "17",
+"weak": false,
+"keys": [
+"청년안심주택",
+"호반베르디움스테이원"
+],
+"url": "plans/sh-548cbf2f4d1e-p12.webp"
+},
+{
+"page": 13,
+"side": 0,
+"type": "18",
+"label": "18",
+"weak": false,
+"keys": [
+"호반베르디움스테이원"
+]
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=286754&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 홍대크리원",
+"checked": "2026-12-28",
+"asked": {
+"홍대크리원": [
+"16"
+],
+"청년안심주택": [
+"16"
+]
+},
+"views": [
+{
+"page": 2,
+"side": 1,
+"type": "16",
+"label": "16",
+"weak": false,
+"keys": [
+"홍대크리원"
+],
+"url": "plans/sh-4dfc7eea364f-p2b.webp"
+},
+{
+"page": 3,
+"side": 1,
+"type": "30",
+"label": "30A",
+"weak": false,
+"keys": [
+"홍대크리원"
+]
+},
+{
+"page": 4,
+"side": 0,
+"type": "30",
+"label": "30B",
+"weak": false,
+"keys": [
+"홍대크리원"
+]
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=282520&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 홍대크리원",
+"checked": "2026-12-28",
+"asked": {
+"홍대크리원": [
+"16"
+],
+"청년안심주택": [
+"16"
+]
+},
+"views": [
+{
+"page": 2,
+"side": 1,
+"type": "16",
+"label": "16",
+"weak": false,
+"keys": [
+"홍대크리원"
+],
+"url": "plans/sh-fbfdb0f07b29-p2b.webp"
+},
+{
+"page": 3,
+"side": 1,
+"type": "30",
+"label": "30A",
+"weak": false,
+"keys": [
+"홍대크리원"
+]
+},
+{
+"page": 4,
+"side": 0,
+"type": "30",
+"label": "30B",
+"weak": false,
+"keys": [
+"홍대크리원"
+]
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=286755&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "청년안심주택(공공임대) 힐데스하임",
+"checked": "2026-12-28",
+"asked": {
+"청년안심주택": [
+"14"
+],
+"힐데스하임": [
+"14"
+]
+},
+"views": [
+{
+"page": 4,
+"side": 0,
+"type": "14",
+"label": "14 확장형",
+"weak": false,
+"keys": [
+"힐데스하임"
+],
+"url": "plans/sh-3d1acb330ffa-p4.webp"
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=307843&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "2026년 2차 청년안심주택(공공임대) 입주자 모집공고(스타팰리스 이수, 에이트플레이스, 호반써밋 양재)",
+"checked": "2026-12-28",
+"asked": {
+"에이트플레이스": [
+"39"
+]
+},
+"views": [
+{
+"page": 9,
+"side": 0,
+"type": "09",
+"label": "09",
+"weak": false,
+"keys": [
+"스타팰리스이수"
+]
+},
+{
+"page": 11,
+"side": 0,
+"type": "11",
+"label": "11",
+"weak": false,
+"keys": []
+},
+{
+"page": 16,
+"side": 0,
+"type": "18",
+"label": "18 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 17,
+"side": 0,
+"type": "20",
+"label": "20 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 18,
+"side": 0,
+"type": "39",
+"label": "39A 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 19,
+"side": 0,
+"type": "39",
+"label": "39B 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 20,
+"side": 0,
+"type": "39",
+"label": "39C 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 21,
+"side": 0,
+"type": "39",
+"label": "39D 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 22,
+"side": 0,
+"type": "39",
+"label": "39S 확장형",
+"weak": true,
+"keys": []
+},
+{
+"page": 24,
+"side": 0,
+"type": "24",
+"label": "24",
+"weak": false,
+"keys": []
+},
+{
+"page": 29,
+"side": 0,
+"type": "23",
+"label": "23 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 30,
+"side": 0,
+"type": "40",
+"label": "40 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 31,
+"side": 0,
+"type": "45",
+"label": "45 확장형",
+"weak": false,
+"keys": []
+},
+{
+"page": 33,
+"side": 0,
+"type": "33",
+"label": "33",
+"weak": false,
+"keys": []
+}
+]
+},
+"https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=JI1901&seq=298586&fileTp=&fileSeq=1": {
+"v": 3,
+"title": "해링턴플레이스 노원 센트럴",
+"checked": "2026-12-28",
+"asked": {
+"해링턴플레이스노원센트럴": [
+"23"
+]
+},
+"views": [
+{
+"page": 5,
+"side": 0,
+"type": "26",
+"label": "26 확장형",
+"weak": false,
+"keys": []
+}
+]
 }
 }
