@@ -4,13 +4,13 @@
 1. 첫 화면에서 '평면안내·타입안내' 같은 메뉴를 찾아 들어간다 (스크립트로만 움직이는 메뉴는 눌러 본다).
 2. 끝까지 스크롤해서 늦게 뜨는 그림까지 모으고, '84A' 같은 타입 탭을 하나씩 눌러 그때 보이는 그림을 그 타입으로 적는다.
 3. 그래도 타입을 모르는 그림은 그림 속 글자(면적·타입)를 읽는다. 끝내 확인이 안 되면 평면도로 보이는 것만 '타입 미확인'으로 남긴다.
-4. 방문자 화면에서 그림이 안 열리는 곳(http 전용, 외부 링크 차단)은 줄인 사본을 docs/plans/home-*.webp 로 둔다.
+4. 파일 이름이나 설명이 이 공고에 없는 타입을 가리키는 그림, 사진·배너·배치도는 뺀다.
+5. 찾은 그림은 줄인 사본을 docs/plans/home-*.webp 로 둔다 (원본은 한 장에 몇 MB 이고, 외부 링크를 막거나 http 로만 여는 곳이 많다).
 같은 홈페이지는 일주일에 한 번만 다시 연다 (docs/plans/homepages.json). 서로 다른 홈페이지라 몇 곳씩 나란히 연다.
 """
 from __future__ import annotations
 
 import hashlib
-import io
 import json
 import os
 import re
@@ -19,16 +19,15 @@ from datetime import date, timedelta
 from pathlib import Path
 from urllib.parse import unquote, urldefrag, urlparse
 
-import requests
-
 from . import plans
 from .common import kst_today, last_day, log
 
-VERSION = 2
+VERSION = 3
 RECHECK_DAYS = 7
 MAX_MENU_PAGES = 5
 MAX_PLANS = 40            # 홈페이지 하나에서 남길 그림 수
-MAX_READ = 14             # 홈페이지 하나에서 글자를 읽어 볼 그림 수
+MAX_PER_TYPE = 5          # 그중 한 타입에 남길 그림 수
+MAX_READ = 16             # 홈페이지 하나에서 글자를 읽어 볼 그림 수
 SITE_SECONDS = 150        # 홈페이지 하나를 돌아다니는 최대 시간
 READ_SECONDS = 120        # 그다음 그림을 받아 확인하는 최대 시간
 HARD_SECONDS = 420        # 이만큼 지나도 안 끝나면 강제로 끊는다
@@ -45,7 +44,8 @@ MENU_SKIP = re.compile(r"배치|site_?plan|master_?plan|조경|커뮤니티|인�
 PLAN_NAME = re.compile(r"평면|floor|(?<![a-z])plan(?!et|t)|unit|type|타입", re.I)
 PLAN_SURE = re.compile(r"평면|floor_?plan|unit_?plan|(?<![a-z])plan(?!et|t|ning)", re.I)
 IMG_SKIP = re.compile(
-    r"site_?plan|master_?plan|배치도|조감|투시|logo|icon|ico_|btn|button|bullet|arrow|banner|popup|location|community|"
+    r"site[_\-]?plan|master[_\-]?plan|com[_\-]plan|배치도|조감|투시|커뮤니티|logo|icon|ico_|btn|button|bullet|arrow|banner|popup|location|community|"
+    r"poster|(?<![a-z])vr[_\-]?\d|maxresdefault|hqdefault|"
     r"premium|map|sns|kakao|qr|key_?(?:plan|map|g)?_?\d|keyg|_key|thumb_?nav|(?<![a-z])bg|_bg|_tit|title|_txt|_more|slide_?btn", re.I)
 SOLID = re.compile(r"(?<![a-z])iso(?![a-z])|(?<![0-9a-z])3d(?![a-z0-9])|입체|아이소|isometric|투시", re.I)
 EXTRA = re.compile(r"option|옵션|kitchen|주방|storage|수납|interior|마감|거실|furniture|가구|magam|마감임박|soldout", re.I)
@@ -136,6 +136,24 @@ def _file(url: str) -> str:
     return _path(url).rstrip("/").rsplit("/", 1)[-1]
 
 
+# 파일 이름·설명에 적힌 주택형: 'unit_plan_105oa', '84a', '52㎡ A TYPE'. 앞뒤가 끊긴 것만 본다 ('img_unit012' 의 012 는 순번이다)
+_NAMED = re.compile(r"(?:^|[\s_\-(/]|type|unit|plan|타입|평면)(\d{2,3})\s?(㎡|m²|m2|형|타입|type)?(?:([a-z]{1,3}\d?)|[\s_\-]+([a-h]\d?))?(?=$|[\s_\-.)/,]|type|타입|형)", re.I)
+
+
+def names_other(img: dict, types: list[str]) -> bool:
+    """이 그림의 이름이 이 공고에 없는 주택형을 가리키는지. 홈페이지에는 단지의 모든 타입이 있고, 공고에는 그중 일부만 나오는 일이 많다."""
+    have = [k for k in map(plans.split_type, types) if k]
+    for text in (img.get("alt") or "", re.sub(r"\.\w{3,4}$", "", _file(img["url"]))):
+        if plans.types_in(text, types):
+            return False
+        named = {(m.group(1).lstrip("0"), (m.group(3) or m.group(4) or "").upper()) for m in _NAMED.finditer(text)
+                 if 20 <= int(m.group(1)) <= 300 and (m.group(2) or m.group(3) or m.group(4))}
+        named = {(n, x) for n, x in named if x not in ("PC", "MO", "M", "ON", "OFF", "BIG", "IMG", "X", "X2")}
+        if named:  # '59㎡' 로만 적혔으면 59A 일 수도 있다. 공고가 '72' 로만 부르면 72a 도, '84A' 면 84a1(첫째 그림)도 그 타입이다
+            return not any(n == number and (not x or not suffix or x.rstrip("0123456789") == suffix) for n, x in named for number, suffix in have)
+    return False
+
+
 def is_solid(img: dict) -> bool:
     return bool(SOLID.search(_file(img["url"])) or SOLID.search(img.get("alt") or "") or re.search(r"/(?:iso|3d)/", _path(img["url"]), re.I)
                 and not re.search(r"plan|평면", _file(img["url"]), re.I))
@@ -165,8 +183,8 @@ def score(img: dict, types: list[str], *, plan_page: bool) -> int:
     return point
 
 
-def types_of(img: dict, types: list[str]) -> list[str]:
-    """그림의 주택형: 파일 이름 → 설명(alt) → 눌렀던 탭 → 바로 옆 글(한 타입만 적힌 경우) → 읽은 글자."""
+def types_of(img: dict, types: list[str], models: list[dict] = ()) -> list[str]:
+    """그림의 주택형: 파일 이름 → 설명(alt) → 눌렀던 탭 → 바로 옆 글(한 타입만 적히거나 전용면적이 맞는 경우) → 읽은 글자."""
     for found in (plans.types_in_url(img["url"], types), plans.types_in(img.get("alt"), types)):
         if found:
             return found[:4]
@@ -175,7 +193,7 @@ def types_of(img: dict, types: list[str]) -> list[str]:
     near = plans.types_in(img.get("near"), types)
     if len(near) == 1:
         return near
-    return [t for t in img.get("readTypes") or [] if t in types]
+    return plans.types_by_excl(img.get("near") or "", models) or [t for t in img.get("readTypes") or [] if t in types]
 
 
 def _menu(page, homepage: str) -> tuple[list[str], list[int]]:
@@ -204,11 +222,13 @@ def _menu(page, homepage: str) -> tuple[list[str], list[int]]:
 class Crawl:
     """홈페이지 하나를 여는 동안의 상태."""
 
-    def __init__(self, ctx, types: list[str]):
-        self.ctx, self.types = ctx, types
+    def __init__(self, ctx, types: list[str], blocks: list[str] = ()):
+        self.ctx, self.types, self.blocks = ctx, types, list(blocks)
         self.page = ctx.new_page()
         self.found: dict[str, dict] = {}
         self.visited: list[str] = []
+        self.seen_menu: list[str] = []  # 못 찾았을 때 기록에 남길 메뉴 이름과 타입 탭
+        self.seen_tabs: list[str] = []
         self.until = time.monotonic() + SITE_SECONDS
 
     def late(self) -> bool:
@@ -256,7 +276,22 @@ class Crawl:
                 self.found[img["url"]] = {**img, "plan_page": plan_page}
 
     def tabs(self) -> None:
+        """타입 탭을 누른다. 여러 블록이 함께 쓰는 홈페이지면 'A31BL' 탭을 먼저 누르고 그 안의 타입 탭을 누른다."""
+        for block in self.blocks if len(self.blocks) > 1 else []:
+            try:
+                hit = next((x for x in self.page.evaluate(TABS) if block in re.sub(r"[\s_\-]", "", x["text"]).upper()), None)
+                if not hit or self.late():
+                    continue
+                self.page.evaluate(CLICK_TAB, hit["i"])
+                self.page.wait_for_timeout(1200)
+                self.type_tabs(block)
+            except Exception as e:
+                log.debug("블록 탭 누르기 실패(%s): %s", block, e)
+        self.type_tabs()
+
+    def type_tabs(self, block: str | None = None) -> None:
         """'84A' 탭을 하나씩 눌러 그때 새로 보이는 그림을 그 타입으로 적는다."""
+        self.seen_tabs += [x["text"] for x in self.page.evaluate(TABS)][:12] if len(self.seen_tabs) < 24 else []
         seen_by_tab: dict[str, set[str]] = {}
         for t in self.types[:14]:
             if self.late():
@@ -281,10 +316,13 @@ class Crawl:
             for url in urls - others:
                 if url in self.found and len(seen_by_tab) > 1:
                     self.found[url].setdefault("tab", t)
+                    if block:
+                        self.found[url].setdefault("blocks", set()).add(block)
 
     def run(self, homepage: str) -> None:
         self.open(homepage)
         urls, clicks = _menu(self.page, homepage)
+        self.seen_menu = list(dict.fromkeys(x["text"] for x in self.page.evaluate(LINKS) if 2 <= len(x["text"]) <= 12))[:30]
         self.take(bool(MENU_PATH.search(_path(homepage))))
         self.tabs()
         for url in urls:
@@ -319,45 +357,16 @@ def _fetch(ctx, url: str, referer: str | None = None) -> bytes | None:
         return None
 
 
-def _opens_for_visitors(url: str) -> bool:
-    """우리 사이트에 온 사람의 브라우저에서도 열리는지: 인증서가 정상이고, 출처 표시 없이도 그림을 주는 곳."""
-    if not url.startswith("https://"):
-        return False
-    try:
-        with requests.get(url, timeout=15, stream=True, headers={"User-Agent": BROWSER_UA}) as resp:
-            return resp.status_code == 200 and "image" in resp.headers.get("Content-Type", "image")
-    except requests.RequestException:
-        return False
-
-
-def _picture(data: bytes | None):
-    from PIL import Image
-    try:
-        image = Image.open(io.BytesIO(data))
-        image.load()
-        if image.mode in ("RGBA", "LA", "P"):  # 투명 배경 그림은 흰 바탕에 올린다
-            rgba = image.convert("RGBA")
-            image = Image.new("RGB", rgba.size, (255, 255, 255))
-            image.paste(rgba, mask=rgba.split()[-1])
-        return image.convert("RGB")
-    except Exception:
-        return None
-
-
-def _read(image, models: list[dict]) -> tuple[list[str], int]:
-    """(그림에서 읽은 주택형, 읽힌 방 이름 수)."""
+def _read(image) -> str:
+    """그림 속 글자."""
     if image.width < 1100:
         image = image.resize((image.width * 2, image.height * 2))
     image.thumbnail((2600, 5000))
-    text = plans.ocr(image, lang="kor+eng")
-    return plans.types_for_page(text, models, read=True), len({re.sub(r"\s", "", m) for m in plans.ROOMS.findall(text)})
+    return plans.ocr(image, lang="kor+eng")
 
 
-def _public_url(url: str, image, plans_dir: Path) -> str:
-    """방문자의 화면에서 열리는 주소. 그대로는 안 열리는 곳이면 줄인 사본을 만들어 그 주소를 준다."""
-    for candidate in (url, "https://" + url.split("://", 1)[1]):
-        if _opens_for_visitors(candidate):
-            return candidate
+def _keep(url: str, image, plans_dir: Path) -> str:
+    """줄인 사본을 저장하고 우리 사이트에서의 주소를 준다."""
     name = f"home-{hashlib.sha1(url.encode()).hexdigest()[:14]}.webp"
     plans.save_webp(image, plans_dir / name)
     return f"plans/{name}"
@@ -368,57 +377,68 @@ def _same_picture_key(url: str) -> str:
     return re.sub(r"(?:^|[_\-/])(?:m|mo|mobile)(?=[_\-/])|[_\-](?:m|mo|mobile)(?=\.)", "", _path(url).lower())
 
 
-def pick(ctx, homepage: str, found: list[dict], models: list[dict], plans_dir: Path) -> list[dict]:
+def pick(ctx, homepage: str, found: list[dict], models: list[dict], plans_dir: Path, blocks: list[str] = ()) -> list[dict]:
     """모은 그림에서 평면도만 고르고 주택형을 붙인다."""
     types = list(dict.fromkeys(m["type"] for m in models if m.get("type")))
     ranked = []
     for img in found:
         img["score"] = score(img, types, plan_page=img["plan_page"])
-        if img["score"] >= 4:
+        if img["score"] >= 4 and not names_other(img, types):
             ranked.append(img)
     ranked.sort(key=lambda i: (is_solid(i), -i["score"], -i["w"] * i["h"]))
-    until, out, reads, seen = time.monotonic() + READ_SECONDS, [], 0, set()
+    until, picked, reads, seen = time.monotonic() + READ_SECONDS, [], 0, set()
     for img in ranked:
-        if len(out) >= MAX_PLANS or time.monotonic() > until:
+        if len(picked) >= MAX_PLANS or time.monotonic() > until:
             break
         key = _same_picture_key(img["url"])
         if key in seen:
             continue
-        image = _picture(_fetch(ctx, img["url"]) or _fetch(ctx, img["url"], homepage))
+        image = plans.open_picture(_fetch(ctx, img["url"]) or _fetch(ctx, img["url"], homepage))
         if image is None or image.width < 260 or image.height < 200:
             continue
-        mine = types_of(img, types)
-        read = False
-        if not mine:
-            if reads >= MAX_READ:
+        mine, text = types_of(img, types, models), ""
+        if mine and all(sum(t in r["types"] for _, _, r in picked) >= MAX_PER_TYPE for t in mine):
+            continue
+        photo = plans.background_share(image) < 0.2  # 도면은 바탕이 넓고 한 가지 색이다. 사진이나 사진 위에 타입 이름만 적은 배너는 아니다
+        unsure = not mine or photo
+        if unsure and reads >= MAX_READ:
+            continue
+        if (unsure or len(blocks) > 1) and reads < MAX_READ:  # 여러 블록이 쓰는 홈페이지는 그림에 적힌 블록 이름도 본다
+            reads, text = reads + 1, _read(image)
+        if unsure:
+            rooms = len({re.sub(r"\s", "", m) for m in plans.ROOMS.findall(text)})
+            if photo and rooms < 3:
                 continue
-            reads, read = reads + 1, True
-            img["readTypes"], rooms = _read(image, models)
-            mine = types_of(img, types)
+            img["readTypes"] = plans.types_for_page(text, models, read=True)
+            mine = mine or types_of(img, types, models)
             if not mine and rooms < 2 and not (PLAN_SURE.search(_file(img["url"])) or "평면" in (img.get("alt") or "")):
                 continue  # 타입도 방 이름도 없으면 평면도가 아니다 (소파 사진, 배경 등)
         seen.add(key)
-        row = {"url": _public_url(img["url"], image, plans_dir), "types": mine, "kind": "입체" if is_solid(img) else "평면",
-               "alt": img.get("alt"), "file": _file(img["url"])[-60:], "near": (img.get("near") or "")[:80], "score": img["score"]}
-        out.append({k: v for k, v in {**row, "read": read or None}.items() if v not in (None, "")})
-    return out
+        flat = re.sub(r"[\s_\-]", "", text).upper()
+        written = [b for b in blocks if re.search(rf"{b}(?!\d)", flat)] or sorted(img.get("blocks") or [])
+        row = {"types": mine, "kind": "입체" if is_solid(img) else "평면", "block": written[0] if len(written) == 1 else None,
+               "alt": img.get("alt"), "file": _file(img["url"])[-60:], "near": (img.get("near") or "")[:80], "score": img["score"], "read": bool(text) or None}
+        picked.append((img["url"], image, {k: v for k, v in row.items() if v not in (None, "")}))
+    if all(any(t in r["types"] for _, _, r in picked) for t in types):  # 모든 타입을 찾았으면 타입을 모르는 그림은 필요 없다
+        picked = [x for x in picked if x[2]["types"]]
+    return [{"url": _keep(url, image, plans_dir), **row, "from": url} for url, image, row in picked]
 
 
-def crawl(browser, homepage: str, models: list[dict], plans_dir: Path) -> dict:
+def crawl(browser, homepage: str, models: list[dict], plans_dir: Path, blocks: list[str] = ()) -> dict:
     """{plans: [{url, types, kind, alt, file, near}] 좋은 것부터, trail: 어디를 봤는지 한 줄, failed: 열다가 오류가 났는지}."""
     types = list(dict.fromkeys(m["type"] for m in models if m.get("type")))
     ctx = browser.new_context(ignore_https_errors=True, locale="ko-KR", viewport={"width": 1440, "height": 1000}, user_agent=BROWSER_UA)
     ctx.set_default_timeout(15000)
     try:
-        job, error = Crawl(ctx, types), ""
+        job, error = Crawl(ctx, types, blocks), ""
         try:
             job.run(homepage)
         except Exception as e:
             error = " 오류: " + str(e).splitlines()[0][:140]
-        out = pick(ctx, homepage, list(job.found.values()), models, plans_dir)
+        out = pick(ctx, homepage, list(job.found.values()), models, plans_dir, blocks)
         near_miss = sorted((i for i in job.found.values() if i.get("score", 0) >= 2), key=lambda i: -i["score"])
         trail = f"본 곳 {[_path(u) + ('#' + urlparse(u).fragment if urlparse(u).fragment else '') for u in job.visited][:7]}, 그림 {len(job.found)}장" \
-                f", 후보 {[_file(i['url'])[-28:] for i in near_miss[:6]]}{error}"
+                f", 후보 {[_file(i['url'])[-28:] for i in near_miss[:6]]}, 메뉴 {job.seen_menu}, 탭 {list(dict.fromkeys(job.seen_tabs))[:12]}{error}"
         return {"plans": out, "trail": trail, "failed": bool(error)}
     finally:
         ctx.close()
@@ -482,28 +502,29 @@ def attach(notices: list[dict], docs_dir: Path) -> None:
     index_path.write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
 
     for home, group in by_home.items():
-        entry = index.get(home) or {}
-        if entry.get("v") != VERSION:
-            continue
+        entry = index.get(home) or {}  # 옛 방식으로 찾아 둔 것은 다시 열어 볼 때까지 그대로 쓴다
         shared = len(_blocks(group)) > 1
         for n in group:
             mine = {m.get("type") for m in n.get("models") or []}
             block = next(iter(_blocks([n])), None)
             rows = []
-            for p in entry["plans"]:
+            for p in entry.get("plans") or []:
                 types = [t for t in p.get("types") or [] if t in mine]
                 if p.get("types") and not types:
                     continue  # 이 공고에는 없는 타입
                 if shared and block and types:  # 블록마다 84A 평면이 다르다 → 블록 이름이 적힌 그림만 짝짓는다
                     words = re.sub(r"[\s_\-]", "", f"{p.get('file', '')} {p.get('alt', '')} {p.get('near', '')}").upper()
-                    if block not in words:
+                    if p.get("block") and p["block"] != block:
+                        continue  # 다른 블록의 평면도
+                    if not p.get("block") and block not in words:
                         types = []
                 rows.append({"url": p["url"], "types": types, "src": "분양 홈페이지", **({"kind": "입체"} if p.get("kind") == "입체" else {})})
             plans.add(n, rows)
 
 
 def _crawl_all(todo: list[str], by_home: dict, index: dict, plans_dir: Path, today: date) -> None:
-    jobs = [{"home": home, "models": [m for x in by_home[home] for m in x.get("models") or []], "dir": str(plans_dir.resolve())} for home in todo]
+    jobs = [{"home": home, "models": [m for x in by_home[home] for m in x.get("models") or []], "blocks": sorted(_blocks(by_home[home])),
+             "dir": str(plans_dir.resolve())} for home in todo]
     left = 0
     for job, got, error in plans.run_jobs("collector.homeplans", jobs, workers=WORKERS, each=HARD_SECONDS, total=RUN_SECONDS):
         home = job["home"]
@@ -513,7 +534,7 @@ def _crawl_all(todo: list[str], by_home: dict, index: dict, plans_dir: Path, tod
                 log.warning("분양 홈페이지를 열지 못함: %s — %s", home, error)
             continue
         found, old = got["plans"], index.get(home) or {}
-        if not found and old.get("v") == VERSION and old.get("plans"):
+        if not found and old.get("plans") and (got["failed"] or old.get("v") == VERSION):
             found = old["plans"]  # 잠깐 안 열린 것일 수 있으니 전에 찾은 것을 지우지 않는다
         # 열다가 오류가 난 곳은 일주일이 아니라 이틀 뒤에 다시
         checked = today - timedelta(days=RECHECK_DAYS - 2) if got["failed"] else today
@@ -531,7 +552,7 @@ def _job(job: dict) -> dict:
     with sync_playwright() as p:
         browser = p.chromium.launch(executable_path=os.environ.get("CHROMIUM_PATH") or None)
         try:
-            return crawl(browser, job["home"], job["models"], Path(job["dir"]))
+            return crawl(browser, job["home"], job["models"], Path(job["dir"]), job.get("blocks") or [])
         finally:
             browser.close()
 

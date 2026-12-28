@@ -198,15 +198,18 @@ def apply_detail(item: dict, body) -> None:
     if files:
         item["files"] = files
 
-    # 단지 이미지(조감도·배치도·평면도 등). lhImageView 주소는 뷰어 페이지라 나중에 실제 이미지로 바꾼다
-    images = []
+    # 단지 이미지(조감도·배치도·평면도 등). lhImageView 는 그림을 스크립트로 띄우는 쪽이라, 같은 번호의 파일 주소로 바꾼다
+    images, labels = [], next(iter(_ds(body, "dsSbdAhflNm")), {})
     for a in _ds(body, "dsSbdAhfl"):
+        _log_fields_once("LH 단지 첨부 dsSbdAhfl", a)
         url, name = str(a.get("AHFL_URL") or ""), clean(a.get("CMN_AHFL_NM")) or ""
         if url.startswith("http") and name.lower().endswith(IMG_EXT):
             label = clean(a.get("SL_PAN_AHFL_DS_CD_NM")) or re.sub(r"\.\w+$", "", name)  # 구분이 없으면 파일 이름('단지배치도')
-            images.append({"label": label, "name": name, "url": url})
+            site = clean(_named_field(a, labels, r"단지명?$", "LCC_NT_NM", "SBD_LGO_NM", "BZDT_NM"))
+            images.append({"label": label, "name": name, "url": re.sub(r"lhImageView\d*\.do", "lhFile.do", url),
+                           **({"site": site} if site in [x["name"] for x in item.get("sites") or []] else {})})
     if images:
-        item["images"] = images[:16]
+        item["images"] = images[:40]
     _log_fields_once("LH 상세 dsSbd", sbd)
 
 
@@ -247,7 +250,7 @@ def apply_supply(item: dict, body) -> None:
         now = to_int(_named_field(r, labels, r"금회|모집(?:호수|세대)", "NOW_HSH_CNT"))
         m = {
             "type": re.sub(r"^0*(\d+)(?:\.\d+)?", r"\1", ty),
-            "site": clean(_named_field(r, labels, r"단지명?$", "SBD_LGO_NM", "LCC_NT_NM")) if rental else None,
+            "site": clean(_named_field(r, labels, r"단지명?$", "SBD_LGO_NM", "BZDT_NM", "LCC_NT_NM")),
             "area": to_float(r.get("SPL_AR")),
             "excl": to_float(r.get("DDO_AR") or r.get("RSDN_DDO_AR"))
             or to_float(re.match(r"0*(\d+(?:\.\d+)?)", ty).group(1) if re.match(r"0*\d", ty) else None),
@@ -277,32 +280,6 @@ def apply_supply(item: dict, body) -> None:
     for t in targets_of(" ".join(m["type"] for m in models)):  # '16형(대학생/청년)'
         if t not in item["targets"]:
             item["targets"].append(t)
-
-
-_IMG_SRC = re.compile(r"<img[^>]+src=[\"']([^\"']+)", re.I)
-
-
-def resolve_images(session, item: dict) -> None:
-    """LH 이미지 뷰어(lhImageView) 주소를 실제 이미지 파일 주소로 바꾼다.
-
-    뷰어 페이지에는 '이미지 없음' 같은 장식 그림도 섞여 있어서 그런 건 건너뛴다.
-    실제 그림을 못 찾으면 뷰어 주소를 그대로 둔다 (화면에서는 썸네일 대신 링크로 보여준다).
-    """
-    from urllib.parse import urljoin
-    for im in item.get("images", []):
-        if "ImageView" not in im["url"]:
-            continue
-        try:
-            resp = get(session, im["url"], attempts=1, timeout=15)
-        except Exception:
-            continue
-        srcs = [urljoin(im["url"], m) for m in _IMG_SRC.findall(resp.text)]
-        real = [u for u in srcs if not re.search(r"noImg|/images/co/|logo|icon|btn|blank", u, re.I)]
-        if "viewer" not in _logged_fields:
-            _logged_fields.add("viewer")
-            log.info("LH 이미지 뷰어 그림 후보: %s", srcs[:8])
-        if real:
-            im["url"] = real[0]
 
 
 def _fetch_list(session, key: str, url: str, what: str) -> tuple[list[tuple[dict, str]], list[str]]:
@@ -382,7 +359,6 @@ def _collect(session, key: str | None, *, list_url: str, dtl_url: str, spl_url: 
         if detail_on:
             try:
                 apply_detail(item, _json(get(session, dtl_url, params=params, attempts=2, timeout=15), what + " 상세정보"))
-                resolve_images(session, item)
             except SourceError as e:  # 상세정보 서비스 미신청: 이번 실행에선 목록만
                 log.warning("%s — 목록 정보만 씁니다", e)
                 failed.append("상세")

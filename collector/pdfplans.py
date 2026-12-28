@@ -16,7 +16,7 @@ from pathlib import Path
 from . import planpage, plans, schedule, sh, shhouse, shpdf
 from .common import get, kst_today, log, make_session, seoul_gu
 
-VERSION = 5
+VERSION = 6
 PAMPHLET = re.compile(r"팸플릿|팜플릿|팜플렛|팸플렛|카다로그|카탈로그|카달로그|브로슈어|브로셔|리플릿|리플렛|책자")
 DRAWING = re.compile(r"평면|도면|단위\s*세대|타입별|주택형별|주택\s*사진")
 NOTICE = re.compile(r"공고")
@@ -107,8 +107,30 @@ def is_plan_page(text: str, image_share: float, strokes: int, *, names: bool = F
     return names and bool(PLAN_WORD.search(text) or re.search(r"전용\s*면적|주거\s*전용", text)) and (image_share >= 0.1 or strokes >= 400)
 
 
+_BLOCK = r"([A-Z]{1,2})(?:\s?-\s?(\d{1,2})(?![\d-])|(\d{1,2})(?=\s?(?:BL|블록|블럭|,\s?[A-Z]{1,2}\d)))"
+
+
+def blocks_in(text: str | None) -> list[str]:
+    """이름에 적힌 블록: '고양장항A-4,A-5블록' → ['A4', 'A5']."""
+    return list(dict.fromkeys(a.upper() + (b or c) for a, b, c in re.findall(r"(?<![A-Za-z])" + _BLOCK, text or "", re.I)))
+
+
+def block_of_pages(texts: list[str], blocks: list[str]) -> list[str | None]:
+    """여러 블록을 묶은 팸플릿에서 쪽마다 어느 블록인지. 블록 소개 쪽 다음에 그 블록의 평면도 쪽들이 이어진다."""
+    out, now = [], None
+    for text in texts:
+        here = {a + (b or c) for a, b, c in re.findall(r"(?<![A-Za-z0-9])" + _BLOCK, text)} & set(blocks)  # '59A-1' 은 블록이 아니라 타입
+        now = here.pop() if len(here) == 1 else None if here else now
+        out.append(now)
+    return out
+
+
 def _models_for(name: str, models: list[dict]) -> list[dict]:
-    """단지가 여러 개인 공고에서 '서울공릉 팸플릿'은 공릉 주택형하고만 짝짓는다."""
+    """단지가 여러 개인 공고에서 '서울공릉 팸플릿'은 공릉, 'A-2블록 팸플릿'은 A-2 주택형하고만 짝짓는다."""
+    blocks = set(blocks_in(name))
+    if mine := [m for m in models if blocks & set(blocks_in(m.get("site")))]:
+        return mine
+
     def words(site: str) -> list[str]:
         return [w for w in re.findall(r"[가-힣]{2,}", re.sub(r"서울|경기|인천|행복주택|국민임대|아파트|신혼희망타운|블록|단지", " ", site)) if len(w) >= 2]
     mine = [m for m in models if m.get("site") and any(w in name for w in words(m["site"]))]
@@ -141,7 +163,8 @@ def scan(doc, name: str, models: list[dict], *, small: bool = False) -> list[dic
         if share < 0.08 and hangul <= MAX_HANGUL:
             lines = _strokes(page)  # 그림 대신 선으로 그린 도면
         picture = share >= 0.08 or lines >= 150
-        shown, seen, read = planpage.views(page, rich and picture and reads < MAX_OCR_PAGES) if rich or picture else ([], "", False)
+        # 이름표가 없는 쪽의 글까지 그림에서 읽는 것은 도면 파일뿐 (팸플릿은 평면도마다 이름표가 있다)
+        shown, seen, read = planpage.views(page, rich and picture and reads < MAX_OCR_PAGES, whole=drawing or small) if rich or picture else ([], "", False)
         reads += read
         if shown:
             out += [{"index": i, "side": v["side"], "clip": tuple(v["clip"]), "labels": v["labels"]} for v in shown]
@@ -178,11 +201,12 @@ def types_of(page: dict, models: list[dict], book: list[str] = ()) -> list[str]:
 
 def shots_of(entry: dict, name: str, url: str, models: list[dict]) -> list[dict]:
     """PDF 하나에서 떼어 둔 평면도 가운데 이 공고에 보여 줄 것."""
-    mine = _models_for(name, models)
-    sites = {m.get("site") for m in mine}
-    site = sites.pop() if len(sites) == 1 and len(mine) < len(models) else None  # '서울공릉 팸플릿'은 공릉 단지의 것
+    named = _models_for(name, models)
     out, book = [], [label for p in entry.get("pages") or [] for label in p.get("labels") or []]
     for p in entry.get("pages") or []:
+        mine = [m for m in named if p.get("block") and p["block"] in blocks_in(m.get("site"))] or named
+        sites = {m.get("site") for m in mine}
+        site = sites.pop() if len(sites) == 1 and len(mine) < len(models) else None  # '서울공릉 팸플릿'은 공릉 단지의 것
         types = types_of(p, mine, book)
         if p.get("labels") and not types and any(m.get("type") for m in mine):
             continue  # 이번에 모집하지 않는 타입
@@ -283,11 +307,13 @@ def _job(job: dict) -> dict:
         info = read_info(doc, job["source"], job.get("notice"))
         if info.get("supply"):  # 주택형 이름을 이제야 안 공고
             models = [{"type": t} for t in dict.fromkeys(r["type"] for r in info["supply"]["rows"])]
-    stem, pages = hashlib.sha1(url.encode()).hexdigest()[:12], []
+    stem, pages, blocks = hashlib.sha1(url.encode()).hexdigest()[:12], [], blocks_in(name)
+    owner = block_of_pages([page.get_text() for page in doc], blocks) if len(blocks) > 1 else [None] * doc.page_count
     for hit in scan(doc, name, models, small=job["source"] == "SH" and not models):
         path = plans_dir / f"{stem}-p{hit['index'] + 1}{hit['side']}.webp"
         plans.save_webp(planpage.render(doc[hit["index"]], DPI, pymupdf.Rect(hit["clip"]) if hit["side"] else None), path)
-        pages.append({"page": hit["index"] + 1, "url": f"plans/{path.name}", **{k: hit[k] for k in ("labels", "title", "text", "seen") if k in hit and (hit[k] or k == "title")}})
+        pages.append({"page": hit["index"] + 1, "url": f"plans/{path.name}", **{k: hit[k] for k in ("labels", "title", "text", "seen") if k in hit and (hit[k] or k == "title")},
+                      **({"block": owner[hit["index"]]} if owner[hit["index"]] else {})})
     made = re.sub(r"\D", "", (doc.metadata or {}).get("modDate") or (doc.metadata or {}).get("creationDate") or "")[:14]
     return {"pages": pages, "info": info, "made": made, "note": f"{doc.page_count}쪽"}
 
@@ -306,7 +332,6 @@ def attach(notices: list[dict], docs_dir: Path) -> None:
         index: dict = json.loads(index_path.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         index = {}
-    index = {url: e for url, e in index.items() if e.get("v") == VERSION}
 
     # 아직 안 열어 본 PDF: 평면도가 있을 만한 것(도면·팸플릿)부터, 그중에서도 마감이 안 지난 공고부터
     today = kst_today().isoformat()
@@ -315,7 +340,7 @@ def attach(notices: list[dict], docs_dir: Path) -> None:
         for file in pdf_files(item):
             url = file["url"]
             live.add(url)
-            if url in index or url in todo:
+            if (index.get(url) or {}).get("v") == VERSION or url in todo:  # 옛 방식으로 읽어 둔 것은 다시 읽을 때까지 그대로 쓴다
                 continue
             name = file.get("name") or ""
             todo[url] = ((label_of(name) == "공고문", (item["dates"].get("end") or "9999") < today),
@@ -347,7 +372,7 @@ def attach(notices: list[dict], docs_dir: Path) -> None:
     index = {url: e for url, e in index.items() if url in live}
     used = {Path(p["url"]).name for e in index.values() for p in e["pages"]}
     for path in plans_dir.iterdir():
-        if path.suffix in (".jpg", ".webp") and path.name not in used and not path.name.startswith(("home-", "sh-")):
+        if path.suffix in (".jpg", ".webp") and path.name not in used and not path.name.startswith(("home-", "sh-", "pic-")):
             path.unlink()
     index_path.write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
 

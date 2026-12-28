@@ -398,9 +398,9 @@ function modelsHTML(n, site) {
   const hasTarget = some("target"), hasExcl = some("excl"), hasUnits = ms.some((m) => m.units != null);
   const cols = ["타입", ...(hasTarget ? ["대상"] : []), ...(hasExcl ? ["전용"] : []), ...(hasSpecial ? ["특공", "일반"] : hasUnits ? [n.unitsBasis === "모집" ? "모집" : "세대"] : []),
     ...(hasPrice ? ["최고가", "평당"] : []), ...(hasRent ? ["보증금", ...(some("monthly") ? ["월 임대료"] : [])] : [])];
-  const typeCell = (m) => m.plan
+  const typeCell = (m) => (m.plan
     ? `<button class="plan" data-plan="${esc(m.plan)}" aria-label="${esc(m.type || "")} 평면도 보기">${esc(m.type || "-")} <span aria-hidden="true">📐</span></button>`
-    : esc(m.type || "-");
+    : esc(m.type || "-")) + (m.covers ? `<small class="covers">${esc(m.covers.join("·"))} 묶음</small>` : "");
   let last = null, head = null;
   const rows = ms.map((m) => {
     const title = !site && m.site && m.site !== head ? `<tr class="site"><th colspan="${cols.length}">${esc(m.site)}</th></tr>` : "";
@@ -484,19 +484,24 @@ function planLinksHTML(n, site) {
     ${links.length ? `<div class="plan-links">${links.join("")}</div>` : ""}`;
 }
 
-const extraImages = (n) => { const used = new Set(plansOf(n).map((p) => p.url)); return (n.images || []).filter((im) => safeUrl(im.url) && !used.has(im.url)); };
+// 평면도로 쓰지 않은 단지 이미지. 단지를 골랐으면 그 단지 것만 (어느 단지인지 모르는 그림은 늘 보여 준다)
+const extraImages = (n, site) => {
+  const used = new Set(plansOf(n).map((p) => p.url));
+  return (n.images || []).filter((im) => safeUrl(im.url) && !used.has(im.url) && (!site || !im.site || im.site === site));
+};
+const thumbOf = (im) => /^plans\/[\w.-]+\.webp$/.test(im.thumb || "") ? im.thumb : im.url;
 function hideThumb(img) { // 열리지 않는 그림은 숨기고, 하나도 안 열리면 제목까지 숨긴다
   const gallery = img.closest(".gallery");
   img.closest(".thumb").hidden = true;
   if (![...gallery.children].some((x) => !x.hidden)) gallery.closest(".section").hidden = true;
 }
-function imagesHTML(n) {
-  const ims = extraImages(n);
+function imagesHTML(n, site) {
+  const ims = extraImages(n, site);
   if (!ims.length) return "";
   const isImage = (u) => /\.(jpe?g|png|gif|webp)(\?|$)/i.test(u) || !/ImageView/i.test(u);
-  return `<div class="gallery">${ims.map((im) => isImage(im.url)
+  return `<h4>단지 이미지</h4><div class="gallery">${ims.map((im) => isImage(im.url)
     ? `<button class="thumb" data-plan="${esc(im.url)}">
-      <img src="${esc(im.url)}" alt="${esc(im.label)}" loading="lazy" referrerpolicy="no-referrer" onerror="hideThumb(this)">
+      <img src="${esc(thumbOf(im))}" alt="${esc(im.label)}" loading="lazy" referrerpolicy="no-referrer" onerror="hideThumb(this)">
       <span>${esc(im.label)}</span></button>`
     : `<a class="thumb thumb-link" href="${esc(im.url)}" target="_blank" rel="noopener"><span class="ph" aria-hidden="true">🖼</span><span>${esc(im.label)} ↗</span></a>`).join("")}</div>`;
 }
@@ -520,7 +525,7 @@ function sitePickerHTML(n, site) {
   const option = (x) => `<option value="${esc(x.name)}"${x.name === site ? " selected" : ""}>${esc(x.name)}${withPlan.has(x.name) ? " 📐" : ""}</option>`;
   const x = siteByName(n, site);
   const units = siteUnits(n, x);
-  const facts = [x.address || x.gu, units ? `${n.unitsBasis === "단지" ? "단지" : "모집"} ${units.toLocaleString()}세대` : "", x.built ? `${fmtMonth(x.built)} 준공` : ""].filter(Boolean);
+  const facts = [x.address || x.gu, units ? `${n.unitsBasis === "단지" ? "단지" : "모집"} ${units.toLocaleString()}세대` : "", x.unitsAll ? `단지 전체 ${x.unitsAll.toLocaleString()}세대` : "", x.built ? `${fmtMonth(x.built)} 준공` : ""].filter(Boolean);
   return `<h4>단지 고르기 · ${sites.length}곳</h4>
     <div class="site-pick">
       <button class="btn" data-site-step="-1" aria-label="이전 단지">‹</button>
@@ -628,7 +633,7 @@ async function drawMap(n) {
     maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
   }).addTo(mapObj);
   if (pins.length) {
-    mapObj.fitBounds(pins.map((x) => x.geo), { padding: [24, 24], maxZoom: 15 });
+    mapObj.fitBounds(pins.map((x) => x.geo), { padding: [24, 24], maxZoom: 15, animate: false });
     for (const x of pins) {
       const pin = L.circleMarker(x.geo, PIN).addTo(mapObj).bindTooltip(esc(x.name), { direction: "top" });
       pin.on("click", () => chooseSite(x.name, { move: false }));
@@ -642,10 +647,11 @@ async function drawMap(n) {
     L.circle(at, { radius, color: "#d6336c", weight: 2, fillOpacity: 0.12 }).addTo(mapObj);
     if (n.geo.precision === "주소") L.circleMarker(at, { radius: 6, color: "#d6336c", fillOpacity: 1 }).addTo(mapObj);
   }
+  const map = mapObj;
   setTimeout(() => {
-    if (!mapObj) return;
-    mapObj.invalidateSize();
-    if (pins.length) mapObj.fitBounds(pins.map((x) => x.geo), { padding: [24, 24], maxZoom: 15 });
+    if (mapObj !== map) return; // 그 사이 다른 공고를 열었다
+    map.invalidateSize();
+    if (pins.length) map.fitBounds(pins.map((x) => x.geo), { padding: [24, 24], maxZoom: 15, animate: false });
   }, 60);
 }
 
@@ -653,7 +659,7 @@ async function drawMap(n) {
 let shots = [], shotAt = 0, turn = 0;
 function shotsOf(n, site) {
   const plans = planGroups(n, site).flatMap(([t, list]) => list.map((p) => ({ url: p.url, title: planTitle(n, t, p) })));
-  const images = extraImages(n).map((im) => ({ url: im.url, title: [im.label, im.name].filter(Boolean).join(" · ") }));
+  const images = extraImages(n, site).map((im) => ({ url: im.url, small: thumbOf(im), title: im.label || im.name || "" }));
   return [...plans, ...images].filter((x, i, all) => all.findIndex((y) => y.url === x.url) === i);
 }
 function openViewer(url) {
@@ -666,10 +672,16 @@ function openViewer(url) {
 function showShot(step = 0) {
   if (!shots.length) return;
   shotAt = (shotAt + step + shots.length) % shots.length;
-  const { url, title } = shots[shotAt];
+  const { url, small, title } = shots[shotAt], at = shotAt;
   turn = 0;
   $("#viewer").classList.remove("zoom");
-  $("#viewerImg").src = url;
+  $("#viewerImg").src = small || url;
+  if (small && small !== url) { // 원본은 몇 MB 라서, 다 받을 때까지 작은 그림을 먼저 보여 준다 (원본이 안 열리면 작은 그림 그대로)
+    const full = new Image();
+    full.referrerPolicy = "no-referrer";
+    full.onload = () => { if (shotAt === at && shots[at]?.url === url) $("#viewerImg").src = url; };
+    full.src = url;
+  }
   $("#viewerImg").alt = title;
   $("#viewerTitle").textContent = title;
   $("#viewerCount").textContent = shots.length > 1 ? `${shotAt + 1}/${shots.length}` : "";
@@ -708,6 +720,7 @@ function chooseSite(name, { move = true, scroll = false } = {}) {
   $("#sitePick").innerHTML = sitePickerHTML(n, name);
   $("#planBox").innerHTML = planSection(n, name);
   $("#modelBox").innerHTML = modelsHTML(n, name);
+  if ($("#imageBox")) { $("#imageBox").hidden = false; $("#imageBox").innerHTML = imagesHTML(n, name); }
   if ($("#mapLinks")) $("#mapLinks").innerHTML = mapLinksHTML(n, name);
   for (const tr of document.querySelectorAll(".compare tr[data-site]")) tr.classList.toggle("on", tr.dataset.site === name);
   shots = shotsOf(n, name);
@@ -724,7 +737,7 @@ function openDetail(id, { push = true, site = null } = {}) {
   const st = statusOf(n);
   const kv = [];
   if (n.units) kv.push([{ "단지": "단지 전체 (모집 인원 아님)", "모집": `모집 세대${(n.models || []).some((m) => m.reserve) ? " (예비 포함)" : ""}` }[n.unitsBasis] || "공급 세대",
-    `${n.units.toLocaleString()}세대`]);
+    `${n.units.toLocaleString()}세대${n.unitsAll ? ` (전체 ${n.unitsAll.toLocaleString()})` : ""}`]);
   if (rentText(n)) kv.push(["임대 조건(최소)", rentText(n)]);
   if (n.complexes?.length) kv.push(["단지", n.complexes.join(", ")]);
   if (n.priceMin) kv.push(["분양가", n.priceMin === n.priceMax ? money(n.priceMin) : `${moneyShort(n.priceMin)} ~ ${moneyShort(n.priceMax)}`]);
@@ -762,7 +775,7 @@ function openDetail(id, { push = true, site = null } = {}) {
     ${state.site ? `<div class="section" id="sitePick">${sitePickerHTML(n, state.site)}</div>` : ""}
     <div class="section plan-box" id="planBox">${planSection(n, state.site)}</div>
     ${n.models?.length ? `<div class="section"><h4>주택형별 공급</h4><div id="modelBox">${modelsHTML(n, state.site)}</div></div>` : ""}
-    ${extraImages(n).length ? `<div class="section"><h4>단지 이미지</h4>${imagesHTML(n)}</div>` : ""}
+    ${extraImages(n).length ? `<div class="section" id="imageBox">${imagesHTML(n, state.site)}</div>` : ""}
     ${state.site ? `<div class="section" id="compareBox">${compareHTML(n, state.site)}</div>` : ""}
     ${mapHTML(n, state.site)}
     ${tags.length ? `<div class="section"><h4>대상·특징</h4><div class="tags-row">${tags.map((t) => `<span>${esc(t)}</span>`).join("")}</div></div>` : ""}

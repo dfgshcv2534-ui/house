@@ -3,6 +3,7 @@
 보기로 쓴 글·이름은 실제 공고와 게시판에서 틀리기 쉬웠던 것들이다.
 """
 import json
+import re
 from datetime import date
 
 import pytest
@@ -397,3 +398,103 @@ def test_pamphlet_reader_saves_only_used(tmp_path):
     reader.save()
     assert sorted(p.name for p in tmp_path.iterdir()) == ["lh-keep.webp", "sh-a-p3.webp", "sh_index.json"]
     assert date.fromisoformat(reader.index[url]["checked"])
+
+
+def test_combined_type_shows_every_member_plan():
+    """LH 잔여세대 공고의 '55O' 는 55A·55B·55C 를 묶은 이름이다. 실제로 있는 '74O' 타입과는 구별한다."""
+    book = ["55A", "55AL", "55B", "46A"]
+    assert plans.types_by_label(["55A", "55AL"], [{"type": "46O"}, {"type": "55O"}], book) == ["55O"]
+    assert plans.types_by_label(["74A"], [{"type": "74O"}], ["74A", "74O"]) == []
+    assert plans.types_by_label(["74A"], [{"type": "74A"}, {"type": "74O"}], ["74A"]) == ["74A"]
+    n = {"models": [{"type": "55O"}], "plans": [{"url": "plans/a.webp", "types": ["55O"], "src": "팸플릿", "label": "55A·55AL"}, {"url": "plans/b.webp", "types": ["55O"], "src": "팸플릿", "label": "55B"}]}
+    plans.finish(n)
+    assert n["models"][0] == {"type": "55O", "plan": "plans/a.webp", "covers": ["55A", "55AL", "55B"]}
+
+
+def test_big_pictures_get_copies(tmp_path):
+    """GH·LH 그림: 평면도는 줄인 사본, 단지 이미지는 작은 썸네일(누르면 원본). 못 받은 것은 원본 주소 그대로."""
+    import io
+    from PIL import Image
+    buf = io.BytesIO()
+    Image.new("RGB", (3000, 2000), (90, 120, 90)).save(buf, "PNG")
+    ok, gone, other = "https://apply-cdn.gh.or.kr/a.png", "https://apply-cdn.gh.or.kr/b.png", "https://www.i-sh.co.kr/c.jpg"
+    bird = "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=7"
+    n = {"plans": [{"url": u, "types": []} for u in (ok, gone, other)],
+         "images": [{"label": "평면도", "url": ok}, {"label": "조감도", "url": bird}, {"label": "위치도", "url": gone.replace("b.png", "c.png")}]}
+    (tmp_path / "plans").mkdir()
+    (tmp_path / "plans" / "pic-old.webp").write_bytes(b"x")
+    asked = []
+    fetch = lambda url: asked.append(url) or (buf.getvalue() if url in (ok, bird) else b"<html>")
+    plans.keep_copies([n], tmp_path, fetch)
+    urls = [p["url"] for p in n["plans"]]
+    assert re.fullmatch(r"plans/pic-\w{14}\.webp", urls[0]) and urls[1:] == [gone, other]
+    assert [im["label"] for im in n["images"]] == ["조감도", "위치도"] and n["images"][0]["url"] == bird and "thumb" not in n["images"][1]
+    assert Image.open(tmp_path / n["images"][0]["thumb"]).size == (480, 320) and Image.open(tmp_path / urls[0]).size == (1500, 1000)
+    assert sorted(f"plans/{f.name}" for f in (tmp_path / "plans").iterdir()) == sorted([urls[0], n["images"][0]["thumb"]])
+    n["images"][0].pop("thumb"), asked.clear()
+    plans.keep_copies([n], tmp_path, fetch)  # 받아 둔 사본은 다시 받지 않는다
+    assert bird not in asked and n["images"][0]["thumb"]
+
+
+def test_big_labels_on_scanned_pages():
+    """글자가 그림으로만 든 팸플릿: 색 상자 속 흰 글씨 이름표도 읽고, 면적표가 없는 실내 사진 쪽은 평면도로 보지 않는다."""
+    import shutil
+    import subprocess
+    import pymupdf
+    import pytest
+    from PIL import Image, ImageDraw, ImageFont
+    from collector import planpage
+    korean = subprocess.run(["fc-match", "-f", "%{file}", ":lang=ko"], capture_output=True, text=True).stdout if shutil.which("fc-match") else ""
+    if not shutil.which("tesseract") or not korean or "kor" not in subprocess.run(["tesseract", "--list-langs"], capture_output=True, text=True).stdout:
+        pytest.skip("글자 읽기 도구나 한글 글꼴이 없음")
+
+    def page_of(label: str, lines: list[str]):
+        im = Image.new("RGB", (2700, 1800), "white")
+        d = ImageDraw.Draw(im)
+        d.rectangle([110, 190, 370, 360], fill=(135, 205, 185))
+        d.text((165, 215), label, fill="white", font=ImageFont.truetype(korean, 90))
+        for i, line in enumerate(lines):
+            d.text((120, 480 + 60 * i), line, fill="black", font=ImageFont.truetype(korean, 34))
+        doc = pymupdf.open()
+        page = doc.new_page(width=1361, height=907)
+        page.insert_image(page.rect, pixmap=pymupdf.Pixmap(pymupdf.csRGB, im.width, im.height, im.tobytes(), False))
+        return doc, page
+    doc, page = page_of("63A", ["주거전용면적 63.8300", "주거공용면적 24.6152", "침실 거실 주방 욕실 현관 발코니"])
+    shown, _, read = planpage.views(page, True)
+    assert read and [v["labels"] for v in shown] == [["63A"]]
+    doc, page = page_of("63A", ["침실 거실 주방 욕실 현관", "편안하고 여유로운 공간"])
+    assert planpage.views(page, True)[0] == []
+
+
+def test_block_names():
+    assert pdfplans.blocks_in("(201229-최초공고)고양장항A-4,A-5블록신혼희망타운(공공분양)_팜플렛.pdf") == ["A4", "A5"]
+    assert pdfplans.blocks_in("서울양원S1BL행복주택팸플릿.pdf") == ["S1"] and pdfplans.blocks_in("인천가정2A-2블록") == ["A2"]
+    assert pdfplans.blocks_in("서울공릉행복주택팸플릿.pdf") == [] and pdfplans.blocks_in(None) == []
+    texts = ["A-4블록 A-5블록 소개", "GOYANG A-4BL", "단위세대 59A-1 평면도", "고양장항 A-5 블록", "평면도", "A-4 · A-5 오시는 길"]
+    assert pdfplans.block_of_pages(texts, ["A4", "A5"]) == [None, "A4", "A4", "A5", "A5", None]
+    # 두 블록에 같은 이름의 타입이 있으면 쪽에 적어 둔 블록으로 가른다
+    models = [{"type": "56A", "site": "고양장항 A-4"}, {"type": "56A", "site": "고양장항 A-5"}, {"type": "55A", "site": "고양장항 A-2"}]
+    entry = {"pages": [{"page": 11, "url": "plans/a.webp", "labels": ["56A"], "block": "A4"}, {"page": 19, "url": "plans/b.webp", "labels": ["56A"], "block": "A5"}]}
+    shots = pdfplans.shots_of(entry, "고양장항A-4,A-5블록_팜플렛.pdf", "u", models)
+    assert [(s["url"], s["site"]) for s in shots] == [("plans/a.webp", "고양장항 A-4"), ("plans/b.webp", "고양장항 A-5")]
+
+
+def test_units_mean_homes_offered_now():
+    """단지 전체 세대수가 아니라 이번에 모집하는 수를 보여 준다."""
+    left = {"units": 801, "models": [{"type": "55O", "units": 9}]}  # 801세대 단지의 잔여세대 9세대
+    common.tidy_units(left)
+    assert (left["units"], left["unitsAll"], left["unitsBasis"]) == (9, 801, "모집")
+    common.tidy_units(left)  # 저장해 둔 공고를 다시 다듬어도 그대로
+    assert (left["units"], left["unitsAll"]) == (9, 801)
+    late = {"units": 301, "models": [{"type": "51A", "units": 3, "special": 14}, {"type": "59A", "units": 12, "special": 36}]}  # 사전청약 몫이 빠진 본청약
+    common.tidy_units(late)
+    assert (late["units"], late["unitsAll"]) == (65, 301)
+    many = {"units": 2240, "unitsBasis": "단지", "sites": [{"name": "가야", "units": 900}, {"name": "매화", "units": 1340}],
+            "models": [{"type": "42", "site": "가야", "units": 60}, {"type": "51", "site": "가야", "units": 20}, {"type": "41", "site": "매화", "units": 90}]}
+    common.tidy_units(many)
+    assert many["units"] == 170 and many["sites"] == [{"name": "가야", "units": 80, "unitsAll": 900}, {"name": "매화", "units": 90, "unitsAll": 1340}]
+    for same in ({"units": 100, "models": [{"type": "59A", "units": 60, "special": 40}]}, {"units": 1422, "unitsBasis": "단지"},
+                 {"units": 50, "models": [{"type": "59A", "units": 10}, {"type": "84A"}]}):  # 84A 가 몇 세대인지 모르면 손대지 않는다
+        before = json.loads(json.dumps(same))
+        common.tidy_units(same)
+        assert same == before

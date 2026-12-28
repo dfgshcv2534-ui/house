@@ -471,6 +471,27 @@ def tidy_contract(item: dict) -> None:
             item["onCall"] = True
 
 
+def tidy_units(item: dict) -> None:
+    """세대수를 '이번에 모집하는 수'로 맞춘다. 단지 전체 수는 unitsAll 로 따로 둔다.
+
+    예비입주자·잔여세대 모집이나, 사전청약 몫이 빠진 본청약에서는 출처가 단지 전체 세대수를 준다 (801세대 단지에서 9세대 모집).
+    """
+    models, whole = item.get("models") or [], item.get("units")
+    known = {(m.get("site"), m["type"]) for m in models if m.get("type") and m.get("units") is not None}
+    if not whole or item.get("unitsBasis") == "모집" or any((m.get("site"), m.get("type")) not in known for m in models):
+        return
+
+    def count(rows: list[dict]) -> int:
+        return sum((m.get("units") or 0) + (m.get("special") or 0) for m in rows)
+    now = count(models)
+    if not 0 < now < whole:
+        return
+    item.update(units=now, unitsAll=whole, unitsBasis="모집")
+    for s in item.get("sites") or []:
+        total, mine = s.pop("units", None), count([m for m in models if m.get("site") == s["name"]])
+        s.update({k: v for k, v in (("units", mine), ("unitsAll", total)) if v})
+
+
 def last_day(dates: dict) -> str | None:
     """공고가 실제로 끝나는 날: 접수 마감·발표·계약 중 가장 늦은 날.
 

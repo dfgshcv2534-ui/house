@@ -5,6 +5,7 @@
 """
 from __future__ import annotations
 
+import hashlib
 import io
 import json
 import os
@@ -14,6 +15,7 @@ import signal
 import subprocess
 import sys
 import time
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Iterator
@@ -85,6 +87,22 @@ def types_by_area(text: str, models: list[dict]) -> list[str]:
     return out
 
 
+def types_by_excl(text: str, models: list[dict]) -> list[str]:
+    """'전용면적 49.37㎡' 처럼 이름을 붙여 적은 전용면적이 딱 한 주택형과 맞을 때 그 주택형."""
+    sizes = {float(v) for v in re.findall(r"전\s*용\s*(?:면\s*적)?\s*:?\s*(\d{2,3}\.\d{2,4})", text or "")}
+    found = {m["type"] for m in models if m.get("type") and m.get("excl") and any(abs(float(m["excl"]) - v) <= 0.006 for v in sizes)}
+    return list(found) if len(sizes) == 1 and len(found) == 1 else []
+
+
+def covers_all(model: dict, models: list[dict], book: list[str]) -> bool:
+    """'55O' 처럼 55㎡ 타입 전부를 묶어 부르는 이름인지: LH 잔여세대 공고는 '055.0000O' 하나로 신청받고 55A·55B·55C 가운데 추첨으로 정해 준다."""
+    key = split_type(model.get("type"))
+    if not key or key[1] != "O" or sum(1 for m in models if (split_type(m.get("type")) or ("",))[0] == key[0]) > 1:
+        return False
+    same = {k[1] for k in map(split_type, book) if k and k[0] == key[0]}
+    return bool(same) and "O" not in same
+
+
 def types_by_label(labels: list[str], models: list[dict], book: list[str] = ()) -> list[str]:
     """쪽의 큰 이름표('46A', '46AS') → 공고의 주택형. 공고가 '16형'처럼 숫자로만 부르면 그 숫자의 이름표(16A·16B)가 모두 해당한다.
 
@@ -92,7 +110,8 @@ def types_by_label(labels: list[str], models: list[dict], book: list[str] = ()) 
     """
     keys = {k for k in map(split_type, labels) if k}
     numbers = {number for number, _ in keys}
-    found = [m["type"] for m in models if (key := split_type(m.get("type"))) and (key in keys or not key[1] and key[0] in numbers)]
+    found = [m["type"] for m in models if (key := split_type(m.get("type")))
+             and (key in keys or key[0] in numbers and (not key[1] or covers_all(m, models, book or labels)))]
     if not found and book:
         def stems(names) -> set:
             return {(k[0], re.sub(r"(?<=[A-Z])\d$", "", k[1])) for k in map(split_type, names) if k}
@@ -133,6 +152,30 @@ def types_for_page(text: str, models: list[dict], *, read: bool = False) -> list
 
 # ---- 그림 다듬기·저장 ------------------------------------------------------
 
+def background_share(image) -> float:
+    """그림에서 가장 넓은 한 가지 색의 비율. 도면은 바탕색이 절반을 넘고, 사진은 20%가 안 된다."""
+    small = image.convert("RGB")
+    small.thumbnail((200, 200))
+    data = small.tobytes()
+    colors = Counter((data[i] >> 4, data[i + 1] >> 4, data[i + 2] >> 4) for i in range(0, len(data), 3))
+    return max(colors.values()) / (small.width * small.height)
+
+
+def open_picture(data: bytes | None):
+    """받은 그림을 연다. 투명한 바탕은 흰색으로. 그림이 아니면 None."""
+    from PIL import Image
+    try:
+        image = Image.open(io.BytesIO(data))
+        image.load()
+        if image.mode in ("RGBA", "LA", "P"):
+            rgba = image.convert("RGBA")
+            image = Image.new("RGB", rgba.size, (255, 255, 255))
+            image.paste(rgba, mask=rgba.split()[-1])
+        return image.convert("RGB")
+    except Exception:
+        return None
+
+
 MAX_SIDE = 1500
 
 
@@ -151,9 +194,9 @@ def trim(image):
     return rgb.crop(box)
 
 
-def save_webp(image, path: Path) -> None:
+def save_webp(image, path: Path, side: int = MAX_SIDE) -> None:
     image = trim(image)
-    image.thumbnail((MAX_SIDE, MAX_SIDE))
+    image.thumbnail((side, side))
     path.parent.mkdir(parents=True, exist_ok=True)
     image.save(path, "WEBP", quality=76, method=5)
 
@@ -243,6 +286,7 @@ def reset(item: dict) -> None:
         item.pop(key, None)
     for m in item.get("models") or []:
         m.pop("plan", None)
+        m.pop("covers", None)
 
 
 def add(item: dict, plans: list[dict]) -> None:
@@ -259,11 +303,64 @@ def add(item: dict, plans: list[dict]) -> None:
 
 def from_images(item: dict) -> None:
     """공고에 딸린 단지 이미지 중 평면도(이름에 '평면'이 있거나, 수집기가 주택형을 이미 맞춰 둔 것)를 옮긴다."""
-    names = [m["type"] for m in item.get("models") or [] if m.get("type")]
-    found = [im for im in item.get("images") or [] if "ImageView" not in im["url"]
-             and (im.get("types") or "평면" in f"{im.get('label')} {im.get('name')}")]
-    add(item, [{"url": im["url"], "types": im.get("types") or types_in(im.get("name"), names), "src": f"{item.get('source')} 공고",
-                **{k: im[k] for k in ("site", "label") if im.get(k)}} for im in found])
+    models, found = [m for m in item.get("models") or [] if m.get("type")], []
+    for im in item.get("images") or []:
+        if "ImageView" in im["url"] or not (im.get("types") or "평면" in f"{im.get('label')} {im.get('name')}"):
+            continue
+        site = im.get("site")
+        mine = [m for m in models if not site or not m.get("site") or m["site"] == site]
+        types = im.get("types") or types_in(im.get("name"), list(dict.fromkeys(m["type"] for m in mine)))
+        homes = {m.get("site") for m in mine if m["type"] in types}
+        if not site and len(homes) > 1:  # 같은 이름의 주택형이 여러 단지에 있는데 어느 단지 그림인지 모른다
+            types = []
+        found.append({"url": im["url"], "types": types, "src": f"{item.get('source')} 공고", **({"site": site} if site else {}),
+                      **({"label": im["label"]} if im.get("label") and (im.get("types") or not types) else {})})
+    add(item, found)
+
+
+COPIED_HOSTS = ("apply-cdn.gh.or.kr", "apply.lh.or.kr")  # 원본이 한 장에 몇 MB 이거나, 다른 사이트에서 열어 줄지 알 수 없는 그림 서버
+THUMB_SIDE, COPY_SECONDS = 480, 300
+
+
+def keep_copies(notices: list[dict], docs_dir: Path, fetch) -> None:
+    """COPIED_HOSTS 의 평면도는 줄인 사본을, 조감도 같은 단지 이미지는 작은 썸네일을 docs/plans/pic-*.webp 로 둔다.
+
+    썸네일을 누르면 원본을 연다 (동호배치도처럼 글자가 작은 그림이 많다). fetch(주소) → 그림 파일 내용.
+    """
+    folder, used, stop = docs_dir / "plans", set(), time.monotonic() + COPY_SECONDS
+    folder.mkdir(parents=True, exist_ok=True)
+
+    def copy(url: str, side: int) -> str | None:
+        path = folder / f"pic-{hashlib.sha1(url.encode()).hexdigest()[:14]}{'' if side == MAX_SIDE else 's'}.webp"
+        if not path.exists():
+            if time.monotonic() > stop:  # 나머지는 다음 실행에
+                return None
+            try:
+                image = open_picture(fetch(url))
+            except Exception as e:
+                log.info("그림을 받지 못함(%s): %s", url[-60:], str(e)[:120])
+                image = None
+            if image is None:
+                return None  # 원본 주소를 그대로 쓴다
+            save_webp(image, path, side)
+        used.add(path.name)
+        return f"plans/{path.name}"
+
+    def ours(rows: list[dict]) -> list[dict]:
+        return [r for r in rows if urlparse(r["url"]).hostname in COPIED_HOSTS and "ImageView" not in r["url"]]
+    for n in notices:
+        for p in ours(n.get("plans") or []):
+            p["url"] = copy(from_url := p["url"], MAX_SIDE) or from_url
+            n["images"] = [im for im in n.get("images") or [] if im["url"] != from_url]  # 평면도로 옮긴 그림은 단지 이미지에서 뺀다
+    for n in notices:
+        for im in ours(n.get("images") or []):
+            if small := copy(im["url"], THUMB_SIDE):
+                im["thumb"] = small
+        if not n.get("images"):
+            n.pop("images", None)
+    for path in folder.glob("pic-*.webp"):
+        if path.name not in used:
+            path.unlink()
 
 
 def fits(plan: dict, model: dict) -> bool:
@@ -278,4 +375,9 @@ def finish(item: dict) -> None:
         mine = [p for p in plans if fits(p, m)]
         if mine:
             m["plan"] = min(mine, key=lambda p: (p.get("kind") == "입체", len(p["types"]), plans.index(p)))["url"]
+            names = list(dict.fromkeys(x for p in mine for x in (p.get("label") or "").split("·") if x))
+            if (split_type(m["type"]) or ("", ""))[1] == "O" and names and m["type"] not in names:
+                m["covers"] = names  # '55O' = 55A·55B·55C 를 묶은 이름 (covers_all)
+    if models and all(m.get("plan") for m in models):  # 모든 타입의 평면도를 찾았으면 어느 타입인지 모르는 그림은 뺀다
+        plans[:] = [p for p in plans if p["types"] or p.get("kind") == "도면"]
     plans.sort(key=lambda p: next((i for i, m in enumerate(models) if fits(p, m)), 1000))

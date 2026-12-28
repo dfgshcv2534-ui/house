@@ -370,28 +370,25 @@ def test_applyhome_notice_files():
         "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=1&pblancNo=1&atchmnflSeqNo=9&atchmnflSn=4"}]
 
 
-def test_lh_image_resolver_skips_placeholder():
-    from collector import lh
-
-    class Resp:
-        status_code = 200
-        text = '<img src="/images/co/na/noImg.gif"><img src="/lhFile/2026/plan_26A.png">'
-    class Session:
-        def get(self, url, params=None, timeout=None):
-            return Resp()
-    item = {"images": [{"label": "단지배치도", "name": "단지배치도.png", "url": "https://apply.lh.or.kr/lhImageView2.do?id=1"}]}
-    lh.resolve_images(Session(), item)
-    assert item["images"][0]["url"] == "https://apply.lh.or.kr/lhFile/2026/plan_26A.png"
-
-    class OnlyPlaceholder:
-        def get(self, url, params=None, timeout=None):
-            class R:
-                status_code = 200
-                text = '<img src="/images/co/na/noImg.gif">'
-            return R()
-    item = {"images": [{"label": "위치도", "name": "위치도.jpg", "url": "https://apply.lh.or.kr/lhImageView2.do?id=2"}]}
-    lh.resolve_images(OnlyPlaceholder(), item)
-    assert item["images"][0]["url"] == "https://apply.lh.or.kr/lhImageView2.do?id=2"
+def test_lh_pictures_open_directly_and_know_their_complex():
+    """LH 는 그림을 띄우는 쪽(lhImageView) 주소를 준다. 같은 번호의 파일 주소는 <img> 로 바로 열린다."""
+    from collector import lh, plans
+    item = lh.normalize({"PAN_ID": "6", "PAN_NM": "부천시 행복주택 예비입주자 모집공고", "AIS_TP_CD_NM": "행복주택", "PAN_NT_ST_DT": "2026.12.07"}, "임대")
+    view = "https://apply.lh.or.kr/lhapply/lhImageView2.do?fileid="
+    lh.apply_detail(item, [
+        {"dsSbd": [{"LCC_NT_NM": "부천상동", "LCT_ARA_ADR": "경기도 부천시 상동 1", "SUM_TOT_HSH_CNT": "400"},
+                   {"LCC_NT_NM": "부천도당", "LCT_ARA_ADR": "경기도 부천시 도당동 2", "SUM_TOT_HSH_CNT": "136"}]},
+        {"dsSbdAhfl": [{"LCC_NT_NM": "부천상동", "CMN_AHFL_NM": "단지조감도.JPG", "AHFL_URL": view + "1"},
+                       {"LCC_NT_NM": "부천도당", "CMN_AHFL_NM": "44평면.jpg", "AHFL_URL": view + "2"},
+                       {"CMN_AHFL_NM": "36평면.jpg", "AHFL_URL": view + "3"}]}])
+    assert [(im["url"].rsplit("/", 1)[1], im.get("site")) for im in item["images"]] == [
+        ("lhFile.do?fileid=1", "부천상동"), ("lhFile.do?fileid=2", "부천도당"), ("lhFile.do?fileid=3", None)]
+    item["models"] = [{"type": "44", "site": "부천상동"}, {"type": "36", "site": "부천상동"}, {"type": "44", "site": "부천도당"}, {"type": "36", "site": "부천도당"}]
+    plans.from_images(item)
+    plans.finish(item)
+    # 44평면은 부천도당 것. 36평면은 어느 단지 것인지 몰라서 타입에 붙이지 않는다
+    assert [bool(m.get("plan")) for m in item["models"]] == [False, False, True, False]
+    assert [(p["types"], p.get("site"), p.get("label")) for p in item["plans"]] == [(["44"], "부천도당", None), ([], None, "36평면")]
 
 
 def _plan_pdf() -> bytes:
@@ -511,6 +508,8 @@ def test_homepage_plans_attach_from_cache(tmp_path):
         "http://a.com": {"v": hp.VERSION, "checked": today, "plans": cached}, "http://b.com": {"v": hp.VERSION, "checked": today, "plans": shared}}), encoding="utf-8")
     n = {"source": "청약홈", "name": "단지", "homepage": "a.com", "dates": {"end": today}, "models": [{"type": "81A"}, {"type": "81B"}, {"type": "76"}]}
     twins = [{"source": "청약홈", "name": f"남양주왕숙 {b}블록", "homepage": "b.com", "dates": {"end": today}, "models": [{"type": "84A"}]} for b in ("A-14", "A-20")]
+    assert hp.names_other({"url": "https://a.com/unit03.png", "alt": "52㎡ A TYPE"}, ["39", "59B"]) and hp.names_other({"url": "https://a.com/84a.jpg"}, ["49"])
+    assert not hp.names_other({"url": "https://a.com/72a.jpg"}, ["72", "81"]) and not hp.names_other({"url": "https://a.com/img_unit022.jpg"}, ["84A"])
     hp.attach([n, *twins], tmp_path)
     for x in (n, *twins):
         plans.finish(x)
@@ -534,8 +533,15 @@ def test_homepage_crawl_end_to_end(tmp_path):
     site.mkdir()
     for i, name in enumerate(["unit_84a.jpg", "unit_84b.jpg", "unit_tit.png", "siteplan.jpg", "s01.jpg", "s02.jpg"]):
         Image.new("RGB", (900, 700), (200, 200, 30 * i)).save(site / name)
+    Image.new("RGB", (900, 700), (90, 90, 90)).save(site / "unit_101c.jpg")            # 이 공고에 없는 타입
+    Image.linear_gradient("L").resize((900, 700)).convert("RGB").save(site / "unit_84a_photo.jpg")  # 사진: 바탕이라고 할 색이 없다
     (site / "index.html").write_text("<a href='/site.html'>단지배치도</a><a href='/unit.html'>평면안내</a><a href='/type.html'>타입안내</a>", encoding="utf-8")
-    (site / "unit.html").write_text("<img src=unit_tit.png><img src=unit_84a.jpg><img src=siteplan.jpg><img data-src=unit_84b.jpg>", encoding="utf-8")
+    (site / "unit.html").write_text("<img src=unit_tit.png><img src=unit_84a.jpg><img src=siteplan.jpg><img data-src=unit_84b.jpg><img src=unit_101c.jpg><img src=unit_84a_photo.jpg>", encoding="utf-8")
+    # 두 블록이 함께 쓰는 홈페이지: 블록 탭을 누르면 그 블록의 타입 탭이 나온다
+    for i, name in enumerate(["a31.jpg", "b31.jpg", "a34.jpg", "b34.jpg"]):
+        Image.new("RGB", (900, 700), (40 * i, 200, 220)).save(site / name)
+    (site / "blocks.html").write_text("""<button onclick="b('31')">A31BL</button><button onclick="b('34')">A34BL</button><div id=t></div><div id=v></div>
+      <script>function b(k){t.innerHTML=['a','b'].map(x=>`<button onclick="v.innerHTML='<img src=${x}${k}.jpg>'">84${x.toUpperCase()}</button>`).join('');v.innerHTML=''} b('31')</script>""", encoding="utf-8")
     (site / "type.html").write_text("""<style>.t{display:none}.on{display:block}</style><a href=# onclick="s(1);return false">59A</a><a href=# onclick="s(2);return false">59B</a>
       <div class='t on' id=p1><img src=s01.jpg></div><div class=t id=p2><img src=s02.jpg></div>
       <script>function s(i){document.querySelectorAll('.t').forEach(e=>e.classList.remove('on'));document.getElementById('p'+i).classList.add('on')}</script>""", encoding="utf-8")
@@ -552,11 +558,13 @@ def test_homepage_crawl_end_to_end(tmp_path):
             except Exception:
                 pytest.skip("브라우저가 설치돼 있지 않음")
             got = hp.crawl(browser, f"http://127.0.0.1:{server.server_port}/index.html", [{"type": t} for t in ("84A", "84B", "59A", "59B")], tmp_path / "plans")
+            shared = hp.crawl(browser, f"http://127.0.0.1:{server.server_port}/blocks.html", [{"type": "84A"}, {"type": "84B"}], tmp_path / "shared", ["A31", "A34"])
             browser.close()
     finally:
         server.shutdown()
     assert sorted((f["file"], f["types"]) for f in got["plans"]) == [("s01.jpg", ["59A"]), ("s02.jpg", ["59B"]), ("unit_84a.jpg", ["84A"]), ("unit_84b.jpg", ["84B"])]
-    assert all(f["url"].startswith("plans/home-") for f in got["plans"])  # http 전용이라 사본을 둔다
+    assert all(f["url"].startswith("plans/home-") for f in got["plans"])  # 줄인 사본을 둔다
+    assert sorted((f["file"], f["types"][0], f["block"]) for f in shared["plans"]) == [("a31.jpg", "84A", "A31"), ("a34.jpg", "84A", "A34"), ("b31.jpg", "84B", "A31"), ("b34.jpg", "84B", "A34")]
     assert len(list((tmp_path / "plans").glob("home-*.webp"))) == 4
 
 

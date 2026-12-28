@@ -17,7 +17,7 @@ from pathlib import Path
 
 from . import applyhome, gh, homeplans, ih, lh, myhome, pdfplans, plans, sh, shhouse, shpamphlet
 from .geo import Geocoder
-from .common import SPECIAL, SourceError, api_key, kst_now, kst_today, last_day, log, make_session, tidy_contract
+from .common import SPECIAL, SourceError, api_key, get, kst_now, kst_today, last_day, log, make_session, tidy_contract, tidy_units
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "docs" / "data"
 KEEP_AFTER_END_DAYS = 14
@@ -246,12 +246,14 @@ def main(argv=None) -> int:
     attempt("SH 전자팸플릿", lambda: shpamphlet.attach(missing, args.out.parent))
     for n in notices:
         tidy_contract(n)
+        tidy_units(n)
     notices = [n for n in notices if keep(n, today)]  # 접수일을 이제야 알게 된 지난 공고
     geocoder = Geocoder(session, args.out / "geocode.json")
     for n in notices:
         geocoder.locate(n)
     geocoder.save()
     attempt("분양 홈페이지", lambda: homeplans.attach(notices, args.out.parent))
+    attempt("그림 사본", lambda: plans.keep_copies(notices, args.out.parent, lambda url: get(session, url, attempts=2).content))
     for n in notices:
         plans.finish(n)
     log.info("평면도: 공고 %d건 중 %d건, 주택형 %d개 중 %d개", len(notices), sum(1 for n in notices if n.get("plans")),
