@@ -76,6 +76,95 @@ def test_sh_supply_table():
     assert shpdf._read_supply([["구분", "단지명", "배점"], ["1", "신정 파크샤인", "3"], ["2", "숲에리움", "2"]]) == []
 
 
+def test_sh_supply_with_rent_grades():
+    """청년안심주택: 같은 집이라도 순위·소득에 따라 임대료가 다르고, 단지 이름 칸에 주소를 함께 적는다."""
+    grades = shpdf._read_grades([["임대료 구분", "임대료 수준", "청년계층", "신혼부부 계층"], ["A", "시중시세 30%", "1순위", "소득50%이내, 수급계층 (수급자 포함)"],
+                                 ["B", "시중시세 50%", "2,3순위", "소득 70%이내 (배우자 소득있는 경우 90% 이하)"], ["C", "시중시세 60%", "-", "소득 80%이내, 수급계층"]])
+    assert grades == {"A": {"청년": "1순위", "신혼": "소득 50% 이내"}, "B": {"청년": "2·3순위", "신혼": "소득 70% 이내"}, "C": {"신혼": "소득 80% 이내"}}
+    head = [["단지명", "공급 유형 (㎡)", "평면 유형 (㎡)", "신청 자격", "공급 호수 (실)", "임 대 료 구 분", "임대조건", "", "", ""],
+            ["", "", "", "", "", "", "임대보증금(천원)", "", "", "월임대료 (원)"], ["", "", "", "", "", "", "계", "계약금 (20%)", "잔금 (80%)", ""]]
+    rows = head + [["강변스카이타워 광진구 구의동 587-6", "18A", "18.95", "청년", "78", "A", "32,850", "6,570", "26,280", "145,000"], ["", "", "", "", "", "B", "54,750", "10,950", "43,800", "242,000"],
+                   ["더원역삼 (강남구 역삼동 738-29)", "30.19", "30.19", "신혼I", "1", "A", "72,270", "14,454", "57,816", "252,000"], ["", "30.4", "30.40A 30.40B", "신혼II", "1", "C", "72,720", "14,544", "58,176", "254,000"]]
+    out = shpdf._read_supply(rows, grades)
+    assert [(r["type"], r["target"], r.get("units"), r["excl"], r["deposit"], r["monthly"]) for r in out] == [
+        ("18A", "청년 1순위", 78, 18.95, 3285, 145000), ("18A", "청년 2·3순위", None, 18.95, 5475, 242000),
+        ("30.19", "신혼부부Ⅰ 소득 50% 이내", 1, 30.19, 7227, 252000), ("30.4", "신혼부부Ⅱ 소득 80% 이내", 1, 30.4, 7272, 254000)]
+    item = {"targets": []}
+    shhouse.apply_supply(item, {"rows": out})
+    assert [(s["name"], s["gu"], s["address"], s["units"]) for s in item["sites"]] == [
+        ("강변스카이타워", "광진구", "서울특별시 광진구 구의동 587-6", 78), ("더원역삼", "강남구", "서울특별시 강남구 역삼동 738-29", 2)]
+    assert item["units"] == 80 and item["targets"] == ["청년", "신혼·신생아"]
+    assert common.road_address("용산구 한강로 2가 2-350") == "서울특별시 용산구 한강로2가 2-350" and common.road_address("서대문구 충정로3가 72-1") == "서울특별시 서대문구 충정로3가 72-1"
+    assert shhouse._gu_of("동대문구 장안동 418-1 (동대문구 장안동 418-1)")[0] == "동대문구 장안동 418-1" and shhouse._gu_of("세곡2지구3단지(래미안포레)") == ("세곡2지구3단지(래미안포레)", None, None)
+
+
+def test_youth_housing_pamphlets():
+    """청년안심주택: 제목에는 이름을 줄여 적고, 쪽에는 지번이 첫 쪽에만 확실히 적혀 있다."""
+    rows = [["9", "1", "2026-12-28", "2026년 3차 청년안심주택(공공임대)_E.SEO(이.서)(이서)"], ["8", "1", "2026-01-06", "해링턴플레이스 노원 센트럴"],
+            ["7", "1", "2025-04-09", "2025년 1차 청년안심주택(공공임대) 신규공급 단지(도곡 더써밋타워, 광운대역 다움하우스)"], ["6", "1", "2025-04-08", "청년안심주택(공공임대) 하트리움"],
+            ["5", "1", "2024-07-26", "2024년 2차 청년안심주택(공공임대) 공급 단지(Lumino, 이니티움, 옥산, 마에스트로, 사당동 1044-1)"],
+            ["4", "1", "2023-03-31", "2023년 1차 역세권청년주택(공공임대) 전자팸플릿"], ["3", "1", "2024-08-29", "제45차 장기전세주택 (호반써밋 개봉)"]]
+    files = lambda key, place, gu: [(row[0], single) for row, single in shpamphlet.youth_files(rows, key, place, gu)]  # noqa: E731
+    assert files("이서", "마포구염리동172-10", "마포구") == [("9", True), ("7", False), ("5", False), ("4", False)]
+    assert files("태릉입구역이니티움", "노원구공릉동684-41", "노원구") == files("사당역코브", "동작구사당동1044-1", "동작구") == [("5", False), ("7", False), ("4", False)]
+    assert files("해링턴플레이스노원센트럴", "노원구상계동690", "노원구")[0] == ("8", True) and files("하트리움", "", None)[0] == ("6", True)
+    assert files("광운대역현대프라힐스", "노원구월계동410-3", "노원구") == [("7", False), ("5", False), ("4", False)]   # 이름이 바뀌었을 수 있다 → 묶음들을 열어 지번으로 찾는다
+    assert files("더써밋타워", "동작구노량진동54-1", "동작구")[0] == ("7", False) and not shpamphlet.is_alias("도곡더써밋타워", "더써밋타워", "동작구")
+    assert shpamphlet.places_in("용산구 한강로 2가 426 용산베르디움, 은평구 불광동 302-13 / 전용 17.65㎡") == {"용산구한강로2가426", "은평구불광동302-13"}
+
+    page = lambda n, text, view=False, keys=(): {"page": n, "text": text, "keys": list(keys), "view": {"type": "17", "keys": list(keys)} if view else None}  # noqa: E731
+    flow = [page(1, "청년안심주택 Lumino816 이니티움"), page(2, "지역조감도 은평구 불광동 302-13", keys=["lumino816"]), page(3, "17A", True), page(4, "17D", True),
+            page(5, "지역조감도 중랑구 묵동 165 세이지움"), page(6, "18A 은평구 불광동 302-13", True, ["lumino816"]),   # 머리글에 앞 단지의 지번이 잘못 남은 쪽
+            page(7, "상기 단지조감도는 개략도", keys=["태릉입구역이니티움"]), page(8, "19A", True),
+            page(9, "지역조감도 강남구 도곡동 954-17 도곡 더써밋타워", keys=["더써밋타워"]), page(10, "18", True),                 # 이름이 들어 있어도 다른 동
+            page(11, "지역조감도 동작구 대방동 403-14 골든노블레스", keys=["골든노블레스"]), page(12, "18", True)]               # 번지만 다른 같은 단지
+    shpamphlet.by_place(flow, {"lumino816": "은평구불광동302-13", "태릉입구역이니티움": "노원구공릉동684-41", "더써밋타워": "동작구노량진동54-1", "골든노블레스": "동작구대방동403-16"})
+    assert [x["view"]["keys"] for x in flow if x["view"]] == [["lumino816"], ["lumino816"], [], ["태릉입구역이니티움"], [], ["골든노블레스"]]
+    book = lambda: [page(1, "단지조감도"), page(2, "BONUM HAUS 15.91A", True), page(3, "BONUM HAUS 화곡(강서구 화곡동 401-1)")]  # noqa: E731
+    for alone, keys in ((True, ["보눔하우스화곡"]), (False, [])):   # 이름은 영어로만, 지번은 맨 뒤에만 적힌 팸플릿
+        shpamphlet.by_place(flow := book(), {"보눔하우스화곡": "강서구화곡동401-1"}, alone)
+        assert flow[1]["view"]["keys"] == keys
+
+
+def test_one_pamphlet_per_type():
+    """같은 집이 여러 팸플릿에 있으면 하나만: 전용면적까지 같은 그림이 있는 것, 그다음 앞 차례의 것."""
+    view = lambda url, area: {"page": 1, "type": "17", "label": "17", "weak": False, "keys": ["하트리움"], "areas": [area], "url": url}  # noqa: E731
+    shown = {"a": [view("plans/a.webp", 17.2)], "b": [view("plans/b.webp", 17.51)], "c": [view("plans/c.webp", 17.51)]}
+    reader = type("R", (), {"views": lambda self, url, names: shown[url]})()
+    m = {"names": ["하트리움"], "site": "하트리움", "lacking": [("17", False, "17.51")], "pages": {"c": (2, {"하트리움"}), "a": (0, {"하트리움"}), "b": (1, {"하트리움"})}}
+    shots, sure = shpamphlet._shots(m, reader)
+    assert [(s["url"], s["types"]) for s in shots] == [("plans/b.webp", ["17"])] and sure
+    m["lacking"] = [("17", False, "17.99")]
+    assert [s["url"] for s in shpamphlet._shots(m, reader)[0]] == ["plans/a.webp"] and not shpamphlet._shots(m, reader)[1]
+    named = [{"label": x} for x in ("23A 확장형", "23B 확장형")]
+    assert shpamphlet._named(named, "23B") == shpamphlet._named(named, "23B-2") == named[1:] and shpamphlet._named(named, "23") == named
+
+
+def test_sh_house_pictures_match_type():
+    shots = [("집", "14A", "https://x/1_2_14A.jpg"), ("집", "", "https://x/20221019_168_16.27%ED%83%80%EC%9E%85.JPG"), ("집", "", "https://x/20221019_171_16.48.JPG")]
+    assert shhouse.exact_shots({"type": "14B", "excl": 14.1}, shots[:1]) == [] and shhouse.exact_shots({"type": "14", "excl": 14.1}, shots[:1]) == shots[:1]
+    assert shhouse.exact_shots({"type": "16", "excl": 16.27}, shots[1:]) == shots[1:2] and shhouse.exact_shots({"type": "16", "excl": 16.9}, shots[1:]) == shots[1:]
+    assert shhouse.supply_types({"type": "32", "excl": 32.34}, ["16.32", "32.34", "32.93"]) == ["32.34"]
+    houses = [{"name": "더써밋타워", "address": "서울특별시 동작구 장승배기로 174"}, {"name": "서해그랑블", "aka": "구산주택(은평구 구산동 198-3)", "address": "서울특별시 은평구 서오릉로 165"}]
+    store = type("S", (), {"find": lambda self, address: []})()
+    match = lambda name, gu: [h["name"] for h in shhouse.match_houses({"name": name, "gu": gu, "address": f"서울특별시 {gu} 가나동 1-2"}, houses, store)]  # noqa: E731
+    assert match("도곡 더써밋타워", "강남구") == [] and match("더써밋 타워", "동작구") == ["더써밋타워"] and match("구산주택", "은평구") == ["서해그랑블"]
+
+
+def test_sh_sizes_from_supply_table():
+    """임대 조건 표의 면적 오타(25형 23.35㎡)는 앞쪽 공급 현황 표의 값으로 바로잡는다."""
+    head = [["단지명", "공급 유형 (㎡)", "공급 호수 (실)", "면적(㎡)", "", "", "", "난방 방식"], ["", "", "", "공급면적", "", "기타 공용", "합계", ""], ["", "", "", "주거전용", "주거공용", "", "", ""]]
+    sizes = shpdf._read_sizes(head + [["리마크빌 마포 마포구 염리동 85-2", "25", "54", "25.35", "12.99", "18.13", "56.48", "개별"], ["", "45", "20", "45.09", "21.98", "32.25", "99.33", ""],
+                                      ["미아 헤리츠타워 성북구 하월곡동 80-55", "19", "73", "19.86", "14.02", "12.83", "46.72", ""], ["리스트강남 (강남구 논현동 202-7)", "14 (14A-1)", "2", "14.29", "1", "2", "3", ""]])
+    assert [(s["type"], s["excl"]) for s in sizes] == [("25", 25.35), ("45", 45.09), ("19", 19.86), ("14", 14.29), ("14A", 14.29), ("14A-1", 14.29)]
+    assert shpdf._detail("14A-1 14A-2") == "14A" and shpdf._detail("14B-1") == "14B-1" and shpdf._detail("18.24") is None and shpdf._detail("22.65, 22.65B") is None
+    row = lambda site, typ, excl: {"site": site, "type": typ, "excl": excl, "units": 1, "deposit": 100}  # noqa: E731
+    item = {}
+    shhouse.apply_supply(item, {"sizes": sizes, "rows": [row("리마크빌 마포 마포구 염리동 85-2", "25", 23.35), row("하월곡동역세권청년주택 성북구 하월곡동 80-55", "19", 19.8),
+                                                         row("리스트강남 (강남구 논현동 202-7)", "14", 14.0), row("옥산 그린타워 (광진구 구의동 587-64)", "32M", 15.96)]})
+    assert [m["excl"] for m in item["models"]] == [25.35, 19.86, 14.29, 15.96]
+
+
 def test_sh_places_and_site_info():
     places = shpdf._read_places([["단지명", "자치구", "소재지"], ["디에이치 포레센트", "강남구", "개포로109길 69"], ["신정 파크샤인", "양천구", "신정중앙로 86"]])
     assert places == [{"name": "디에이치 포레센트", "address": "서울특별시 강남구 개포로109길 69"}, {"name": "신정 파크샤인", "address": "서울특별시 양천구 신정중앙로 86"}]
@@ -189,7 +278,7 @@ def test_pamphlet_title_matching(title, key, gu, score, alone):
 
 def test_pamphlet_names_to_look_for():
     def names(site, title, gu):
-        return shpamphlet._wish({"keys": shpamphlet.site_keys([site]), "types": ["26"]}, title, gu)
+        return shpamphlet._wish({"keys": shpamphlet.site_keys([site]), "sizes": {"26"}}, title, gu)
     assert names("신정 파크샤인", COMBINED, "양천구")["names"] == {"신정파크샤인", "신정동행복주택"}      # 쪽에는 '신정동 행복주택' 으로만 적혀 있다
     assert names("초행지붕-미아(미아동 159-29)", COMBINED, "강북구")["names"] == {"미아동15929"}
     lone = names("신내데시앙", "신내2지구(신내데시앙(장기전세))", "중랑구")
@@ -226,6 +315,57 @@ def test_pamphlet_sections():
             page(14, "내곡 도시형 생활주택 29㎡", ["내곡도시형생활주택"]), page(18, "천왕지구 단지배치도 29㎡"), page(19, kind="29")]
     shpamphlet.by_section(flow, title)
     assert [x["view"]["keys"] for x in flow if x["view"]] == [["내곡도시형생활주택"], ["내곡도시형생활주택"], [], []]
+
+
+@pytest.mark.parametrize("name,lot", [
+    ("마곡엠밸리 2단지", "마곡지구2"), ("마곡엠밸리10단지", "마곡지구10"), ("서초더샵포레", "내곡지구1"), ("세곡2-4", "세곡2지구4"),
+    ("세곡2지구3단지(래미안포레)", "세곡2지구3"), ("신내데시앙포레", "신내3지구2"), ("박석고개 1-1단지", "은평2지구12"), ("신내데시앙", None), ("역삼자이", None)])
+def test_old_district_names(name, lot):
+    assert shpamphlet.lot_of(name) == lot
+
+
+@pytest.mark.parametrize("title,lots", [
+    ("마곡지구1.2.3단지(장기전세)", {"마곡지구": {"1", "2", "3"}}),
+    ("마곡지구 8, 10-1, 11, 12단지 장기전세주택", {"마곡지구": {"8", "10", "11", "12"}}),
+    ("마곡지구 1~7.14.15단지", {"마곡지구": {"1", "2", "3", "4", "5", "6", "7", "14", "15"}}),
+    ("내곡지구 1단지,세곡2지구 1단지", {"내곡지구": {"1"}, "세곡2지구": {"1"}}),
+    ("신내3-1단지(국민임대)2013.09.16 입주자 모집공고용", {"신내3지구": {"1"}}),
+    ("천왕2지구 (장기전세)", {"천왕2지구": set()}),                                             # 번호가 없으면 지구 전체
+    ("은평뉴타운 마고정(2지구 3단지 동부센트레빌)3단지(2_11BL)", {"은평2지구": {"11"}}),
+    ("마곡엠밸리 17단지(제5차 장기전세주택2)", {}), ("신내3지구 1단지 상가", {}), ("신내2지구(신내데시앙(장기전세))", {})])
+def test_districts_in_pamphlet_titles(title, lots):
+    assert shpamphlet.lots_in(title) == lots
+
+
+def test_which_complex_a_page_belongs_to():
+    """번호는 한 번 나오면 다음 번호가 나올 때까지 이어진다. 머리글에 늘어놓은 번호('마곡지구 4,5,6단지')는 팸플릿 전체를 가리킨다."""
+    assert shpamphlet.lot_on("마곡지구 4,5,6,7,15단지 ● 9") == ("마곡지구", None)
+    assert shpamphlet.lot_on("13 내곡지구 2·6단지 2단지 공공분양주택") == ("내곡지구", "2") and shpamphlet.lot_on("1단지 2단지") == (None, "?")
+    page = lambda n, text, plan=False: {"page": n, "text": text, "view": {"type": "59"} if plan else None}  # noqa: E731
+    flow = [page(1, "마곡지구 4,5단지"), page(2, "4단지 단지배치도"), page(3, "59A", True), page(4, "마곡지구 4,5단지 84B", True),
+            page(5, "", True), page(5, "5단지 59A", True), page(6, "4단지 5단지 청약 안내"), page(7, "59A", True)]
+    assert shpamphlet.by_lot(flow, "마곡지구4.5단지(장기전세)") == [None, "마곡지구4", "마곡지구4", "마곡지구4", "마곡지구5", "마곡지구5", None, None]
+    assert shpamphlet.by_lot([page(1, "단위세대 평면도 59A", True)], "마곡지구14단지(장기전세)") == ["마곡지구14"]
+
+
+def test_exact_area_wins():
+    """같은 59㎡ 라도 59.79㎡ 를 모집하면 59.79㎡ 의 평면도만. 여러 단지를 한 줄로 모집하면 면적이 같은 것만 믿는다."""
+    view = lambda label, *areas, **more: {"type": label[:2], "label": label, "areas": list(areas), **more}  # noqa: E731
+    views = [view("59A", 59.7922), view("59B3", 59.83), view("84C", 84.92), view("84", 84.5, guess=84.5)]
+    pick = lambda size: [v["label"] for v in shpamphlet.closest(views, size)]  # noqa: E731
+    assert pick("59.79") == ["59A"] and pick("59") == ["59A", "59B3"] and pick("59.60") == ["59A", "59B3"] and pick("59.60!") == []
+    assert pick("84.50") == ["84"] and pick("84") == ["84C"]
+    assert shpamphlet.same_size(59.9876, 59.98) and shpamphlet.same_size(59.9876, 59.99) and not shpamphlet.same_size(59.9876, 59.97)
+
+
+def test_pages_without_a_readable_label():
+    """이름표나 방 이름이 그림이라 안 읽혀도, 찾는 전용면적의 면적표가 있으면 그 집의 평면도다. 여러 집을 늘어놓은 표는 아니다."""
+    assert shpamphlet.one_home("80 65.7595 용 14.8331 적 80.5926 기타 27.2443 계약 107.8369", 65.76)          # 전용 + 공용 = 공급
+    assert shpamphlet.one_home("전 용 면적 84,9907 공용면적 109.747", 84.99)                                      # 점이 쉼표로 읽혔다
+    assert shpamphlet.one_home("주 거 전 음 면 적 4499 ㅠ 15.91 39.90 계약면적 100.80", 44.99)                    # 점이 안 읽혔고 공급면적이 없다
+    assert not shpamphlet.one_home("65.7595 14.8331 80.5926", 65.70) and not shpamphlet.one_home("침실 주방 59.98", 59.98)
+    table = " ".join(f"{59 + i / 10:.2f} {20 + i / 10:.2f} {79 + i / 5:.2f}" for i in range(9))
+    assert not shpamphlet.one_home(table, 59.10)
 
 
 # ---- 평면도 쪽 판별 -------------------------------------------------------------
@@ -392,7 +532,7 @@ def test_pamphlet_reader_saves_only_used(tmp_path):
     for name in ("sh-a-p3.webp", "sh-b-p1.webp", "lh-keep.webp"):
         (tmp_path / name).write_bytes(b"x")
     reader = shpamphlet.Reader(tmp_path, rows)
-    assert reader.ask(rows[0], {"title_names": ["잠실르엘"], "names": {"잠실르엘"}, "numbers": {"59"}, "single": True}) == url
+    assert reader.ask(rows[0], {"title_names": ["잠실르엘"], "names": {"잠실르엘"}, "sizes": {"59"}, "single": True}) == url
     reader.run()  # 새로 물을 것이 없으니 파일을 열지 않는다
     assert [v["label"] for v in reader.views(url, {"잠실르엘"})] == ["59A"] and reader.views(url, {"반포르엘"}) == []
     reader.save()
@@ -428,12 +568,41 @@ def test_big_pictures_get_copies(tmp_path):
     plans.keep_copies([n], tmp_path, fetch)
     urls = [p["url"] for p in n["plans"]]
     assert re.fullmatch(r"plans/pic-\w{14}\.webp", urls[0]) and urls[1:] == [gone, other]
-    assert [im["label"] for im in n["images"]] == ["조감도", "위치도"] and n["images"][0]["url"] == bird and "thumb" not in n["images"][1]
-    assert Image.open(tmp_path / n["images"][0]["thumb"]).size == (480, 320) and Image.open(tmp_path / urls[0]).size == (1500, 1000)
-    assert sorted(f"plans/{f.name}" for f in (tmp_path / "plans").iterdir()) == sorted([urls[0], n["images"][0]["thumb"]])
-    n["images"][0].pop("thumb"), asked.clear()
-    plans.keep_copies([n], tmp_path, fetch)  # 받아 둔 사본은 다시 받지 않는다
-    assert bird not in asked and n["images"][0]["thumb"]
+    assert [(im["label"], im.get("moved"), im["url"]) for im in n["images"][:2]] == [("평면도", True, ok), ("조감도", None, bird)] and "thumb" not in n["images"][2]
+    assert Image.open(tmp_path / n["images"][1]["thumb"]).size == (480, 320) and Image.open(tmp_path / urls[0]).size == (1500, 1000)
+    assert sorted(f"plans/{f.name}" for f in (tmp_path / "plans").iterdir()) == sorted([urls[0], n["images"][1]["thumb"]])
+    n["images"][1].pop("thumb"), asked.clear()
+    plans.reset(n)  # 출처가 응답하지 않는 날에는 지난 데이터로 다시 붙인다 → 평면도로 옮겼던 그림도 돌아와야 한다
+    plans.from_images(n)
+    plans.keep_copies([n], tmp_path, fetch)
+    assert [p["url"] for p in n["plans"]] == urls[:1] and bird not in asked and n["images"][1]["thumb"]  # 받아 둔 사본은 다시 받지 않는다
+
+
+def test_silent_server_is_asked_briefly(monkeypatch):
+    """연결조차 안 되는 서버를 세 번씩 30초 기다리다 보면 실행 시간이 모자란다."""
+    import pytest
+    import requests
+    monkeypatch.setattr(common.time, "sleep", lambda s: None)
+    monkeypatch.setattr(common, "_SILENT", {})
+    asked = []
+
+    class Session:
+        def get(self, url, params=None, timeout=None):
+            asked.append(timeout)
+            if "silent" in url:
+                raise requests.ConnectTimeout("no answer")
+            if "loop" in url:
+                raise requests.TooManyRedirects("again")
+            return type("R", (), {"status_code": 200})()
+    for _ in range(3):
+        with pytest.raises(RuntimeError):
+            common.get(Session(), "https://silent.example/a")
+    assert asked == [30] * 6 + [10]
+    asked.clear()
+    for _ in range(3):  # 연결은 되는데 돌려보내는 서버(SH)는 늘 쉬었다 다시 한다
+        with pytest.raises(RuntimeError):
+            common.get(Session(), "https://loop.example/a")
+    assert asked == [30] * 9 and common.get(Session(), "https://ok.example/").status_code == 200
 
 
 def test_big_labels_on_scanned_pages():

@@ -13,6 +13,7 @@ READ_DPI = 170  # 글자를 읽을 그림
 
 _LABEL = re.compile(r"(\d{2,3})(?:\.\d{1,4})?\s*(?:㎡|m²|m2)?\s*([A-Z]{0,3}\d?[A-Z]?(?:-\d)?)\s*(?:㎡|m²)?\s*(?:타입|형|TYPE|Type)?")
 _AREA = re.compile(r"전\s*용\s*면\D{0,14}?(\d{2,3}\.\d{1,4})")
+WEAK = re.compile(r"주\s*거\s*약\s*자|고\s*령\s*자\s*형")  # 주거약자용 (욕실·문턱 등이 다른 집)
 
 
 def sides(page) -> list:
@@ -68,7 +69,7 @@ def judge(label: tuple[str, str] | None, text: str) -> dict | None:
         return None
     shape = set(re.findall(r"비확장형|기본형|확장형", re.sub(r"\s", "", text)))
     return {"type": number, "label": name + (f" {shape.pop()}" if len(shape) == 1 else ""),
-            "weak": bool(label and label[1].endswith("S") or re.search(r"주\s*거\s*약\s*자|고\s*령\s*자\s*형", text))}
+            "weak": bool(label and label[1].endswith("S") or WEAK.search(text))}
 
 
 def render(page, dpi: int, clip=None):
@@ -110,18 +111,23 @@ def letters_after(image, digits: int) -> str:
     return "" if "?" in out else out
 
 
+def read_dpi(clip) -> int:
+    """글자를 읽을 해상도. 손바닥만 한 판면(고척마젤란 전단은 한 변이 11cm)은 글자도 작아서 더 크게 그린다."""
+    return 300 if max(clip.width, clip.height) < 360 else READ_DPI
+
+
 def seen_label(page, clip, image, seen: list[dict], text: str) -> tuple[str, str] | None:
     """그림뿐인 쪽의 타입 이름표. 글자가 아주 커서 한 번에는 자주 놓친다 → 그림을 줄여 가며 다시 읽고, 면적과 맞거나 두 번 이상 같게 읽힌 것만 믿는다."""
     area = _AREA.search(text)
     size, numbers = float(area.group(1)) if area else None, plans.numbers_in(text)
-    votes, spots = {}, {}
+    votes, spots, full = {}, {}, read_dpi(clip)
 
     def sure(n: str) -> bool:  # 이름표 59 는 전용면적 58.9~59.99㎡ 를 가리킨다
         return int(n) in (int(size), round(size)) if size is not None else any(int(v) == int(n) for v in numbers)
 
-    for dpi in (READ_DPI, 96, 72, 50):
-        k = READ_DPI / dpi
-        for w in seen if dpi == READ_DPI else plans.ocr_words(render(page, dpi, clip)):
+    for dpi in (full, 96, 72, 50):
+        k = full / dpi
+        for w in seen if dpi == full else plans.ocr_words(render(page, dpi, clip)):
             m = re.fullmatch(r"(\d{2,3})[A-Za-z0-9]{0,2}", w["text"])  # 뒤의 영문자는 숫자로 잘못 읽히기도 한다 ('594')
             for n in {m.group(1)[:2], m.group(1)} if m and w["h"] >= dpi * 0.4 else ():
                 if len(n) == 2 or 100 <= int(n) < 150:
@@ -146,11 +152,19 @@ def read_view(page, clip, may_read: bool) -> tuple[dict | None, str, bool]:
         return judge(label_of(words), text), text, False
     if not may_read:
         return None, "", False
-    image = render(page, READ_DPI, clip)
+    image = render(page, read_dpi(clip), clip)
     seen = plans.ocr_words(image, lang="kor+eng")
     text = " ".join(w["text"] for w in seen)
-    rooms = len({re.sub(r"\s", "", m) for m in plans.ROOMS.findall(text)})
-    return judge(seen_label(page, clip, image, seen, text), text) if rooms >= 2 else None, text, True
+    if len({re.sub(r"\s", "", m) for m in plans.ROOMS.findall(text)}) < 2:
+        return None, text, True
+    return judge(seen_label(page, clip, image, seen, text) or top_label(page, clip, text), text), text, True
+
+
+def top_label(page, clip, text: str) -> tuple[str, str] | None:
+    """색 상자에 적힌 가장 큰 이름표 → ('84', 'A')."""
+    labels, _ = big_labels(page, clip, lambda: text)
+    best = max(labels, key=lambda x: x["size"], default=None)
+    return (best["number"], best["suffix"]) if best else None
 
 
 # ---- 이름표가 여럿인 쪽 (LH 팸플릿) --------------------------------------------

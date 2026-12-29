@@ -287,6 +287,8 @@ def reset(item: dict) -> None:
     for m in item.get("models") or []:
         m.pop("plan", None)
         m.pop("covers", None)
+    for im in item.get("images") or []:
+        im.pop("moved", None)
 
 
 def add(item: dict, plans: list[dict]) -> None:
@@ -351,13 +353,14 @@ def keep_copies(notices: list[dict], docs_dir: Path, fetch) -> None:
     for n in notices:
         for p in ours(n.get("plans") or []):
             p["url"] = copy(from_url := p["url"], MAX_SIDE) or from_url
-            n["images"] = [im for im in n.get("images") or [] if im["url"] != from_url]  # 평면도로 옮긴 그림은 단지 이미지에서 뺀다
+            for im in n.get("images") or []:
+                if im["url"] == from_url:  # 화면의 단지 이미지에서는 빠지지만, 출처가 응답하지 않는 날 지난 데이터에서 다시 평면도로 옮길 수 있게 남긴다
+                    im["moved"] = True
+                    im.pop("thumb", None)
     for n in notices:
         for im in ours(n.get("images") or []):
-            if small := copy(im["url"], THUMB_SIDE):
+            if not im.get("moved") and (small := copy(im["url"], THUMB_SIDE)):
                 im["thumb"] = small
-        if not n.get("images"):
-            n.pop("images", None)
     for path in folder.glob("pic-*.webp"):
         if path.name not in used:
             path.unlink()

@@ -13,7 +13,7 @@ from datetime import timedelta
 from pathlib import Path
 from urllib.parse import quote, unquote
 
-from .common import SEOUL_GU, address_key, addresses_in, kst_today, log, road_address, targets_of
+from .common import SEOUL_GU, address_key, addresses_in, kst_today, log, road_address, seoul_gu, targets_of
 
 BASE = "https://www.i-sh.co.kr/houseinfo"
 KEEP_DAYS = 30      # 이만큼 지나면 단지 정보를 다시 확인한다
@@ -21,6 +21,7 @@ KEEP_NONE_DAYS = 7  # 아직 등록되지 않은 단지는 더 자주 다시 본
 RUN_SECONDS = 6 * 60
 PAUSE = 0.35
 MAX_SHOTS = 12      # 여러 단지를 한 줄로 모집하는 공고에서 주택형 하나에 붙이는 평면도 수
+YOUTH_FROM = 74001  # 청년안심주택(옛 역세권청년주택)은 이 번호부터 차례로 등록돼 있다
 
 
 # ---- 이름·주소로 같은 단지 찾기 ---------------------------------------------
@@ -75,24 +76,40 @@ def _near(name: str, places: list[tuple[str, dict]]) -> list[dict]:
     return out
 
 
-def _gu_of(name: str) -> tuple[str | None, str | None]:
-    """'올림픽파크 서한포레스트 (강동구 둔촌동)' → ('강동구', '서울특별시 강동구 둔촌동')."""
-    m = re.search(r"\(\s*([가-힣]+구)\s+([가-힣]+\d*가?동[^)]*)\)", name)
-    return (m.group(1), road_address(f"{m.group(1)} {m.group(2)}")) if m and m.group(1) in SEOUL_GU else (None, None)
+def _gu_of(name: str) -> tuple[str, str | None, str | None]:
+    """단지 이름 뒤에 적힌 주소를 떼어 낸다: '올림픽파크 서한포레스트 (강동구 둔촌동)' → ('올림픽파크 서한포레스트', '강동구', '서울특별시 강동구 둔촌동').
+
+    '강변스카이타워 광진구 구의동 587-6' 처럼 괄호 없이 줄만 바꿔 적기도 한다.
+    """
+    m = re.search(r"\s*\(\s*([가-힣]+구)\s+([가-힣]+\d*가?동[^)]*|[가-힣]+(?:로)?\s?\d가[^)]*)\)\s*$", name) or re.search(r"\s+([가-힣]+구)\s+([가-힣]+\d*(?:동|\s?\d?가)\s*\d[\d-]*)\s*$", name)
+    if not m or m.group(1) not in SEOUL_GU or not name[:m.start()].strip():
+        return name, None, None
+    return name[:m.start()].strip(), m.group(1), road_address(f"{m.group(1)} {m.group(2)}")
+
+
+def _sizes(supply: dict) -> dict[tuple[str, str], float | None]:
+    """공급 현황 표의 전용면적: {(단지 이름 또는 주소, 유형): 면적}. 한 이름에 크기가 다른 집이 있으면('30.19'·'30.4' → '30') None."""
+    out: dict[tuple[str, str], float | None] = {}
+    for one in supply.get("sizes") or []:
+        name, _, address = _gu_of(one["site"])
+        for key in filter(None, (name_key(name), address)):
+            had = out.get((key, one["type"]), one["excl"])
+            out[key, one["type"]] = had if had is not None and abs(had - one["excl"]) < 0.1 else None
+    return out
 
 
 def apply_supply(item: dict, supply: dict) -> None:
     """공고문 공급표로 단지(sites)와 주택형(models)을 채운다."""
-    places = [(name_key(p["name"]), p) for p in supply.get("places") or []]
+    places, sizes = [(name_key(p["name"]), p) for p in supply.get("places") or []], _sizes(supply)
     sites: dict[str, dict] = {}
     models = []
     for row in supply["rows"]:
         raw = row["site"]
         if raw not in sites:
-            gu, rough = _gu_of(raw)
+            bare, gu, rough = _gu_of(raw)
             near = _near(raw, places)
             address = road_address(row.get("place")) or (near[0]["address"] if near else rough)
-            shown = next((p["name"] for p in near if re.sub(r"\W", "", p["name"]) == re.sub(r"\W", "", raw)), raw)  # 줄바꿈으로 벌어진 이름 바로잡기
+            shown = next((p["name"] for p in near if re.sub(r"\W", "", p["name"]) == re.sub(r"\W", "", raw)), bare)  # 줄바꿈으로 벌어진 이름 바로잡기
             if gu:
                 shown = re.sub(r"\s*\([^)]*\)\s*$", "", shown)
             shown = re.sub(r"_\s*서울리츠\s*\d+호$|^\[신규\]\s*", "", re.sub(r"\s+", " ", shown)).replace("_", " ").strip()
@@ -100,6 +117,9 @@ def apply_supply(item: dict, supply: dict) -> None:
                           "_near": [(p["name"], p["address"]) for p in near]}
         site = sites[raw]
         site["units"] += row.get("units") or 0
+        told = sizes.get((site["address"], row["type"])) or sizes.get((name_key(site["name"]), row["type"]))
+        if told and (not row.get("excl") or int(told) == int(re.match(r"\d+", row["type"]).group(0))):  # 임대 조건 표에는 '25형 23.35㎡' 같은 오타나 반올림한 값이 있다
+            row = {**row, "excl": told}
         models.append({k: v for k, v in {"type": row["type"], "site": site["name"], "target": row.get("target"), "units": row.get("units"),
                                          "reserve": row.get("reserve"), "excl": row.get("excl"), "deposit": row.get("deposit"),
                                          "monthly": row.get("monthly")}.items() if v not in (None, "")})
@@ -221,12 +241,30 @@ class Houses:
             one = self.found[key] = {"codes": codes, "checked": kst_today().isoformat()}
         return self._known(one["codes"])
 
+    def youth(self) -> list[dict]:
+        """등록된 청년안심주택 전부. 이 공고에는 단지 코드가 딸려 있지 않고 주소도 지번으로만 적혀 있어서, 번호를 차례로 훑어 이름으로 찾는다."""
+        one = self.found.get("청년안심주택")
+        if not self._fresh(one, False):
+            codes, at, empty = [], YOUTH_FROM, 0
+            while empty < 3:
+                resp = self._call("/map/selectHouseRentWithFilter.do", pageNum=1, biznsCds=",".join(map(str, range(at, at + 5))), sortGubun="hoCntSort")
+                if resp is None:
+                    return self._known(one["codes"]) if one else []
+                rows = [r for r in resp.get("result") or [] if r.get("biznsCd")]
+                for row in rows:
+                    codes.append(str(row["biznsCd"]))
+                    self._store(codes[-1], row)
+                at, empty = at + 5, 0 if rows else empty + 1
+            one = self.found["청년안심주택"] = {"codes": codes, "checked": kst_today().isoformat()}
+        return self._known(one["codes"])
+
     @staticmethod
     def _tidy(row: dict) -> dict:
         found = addresses_in(row.get("addr"))
         types = [t.strip().upper() for t in re.split(r"[|,]", row.get("hsTyLst") or "") if re.match(r"\s*\d{2}", t)]
         built = re.match(r"((?:19|20)\d\d)\D?(\d\d)", row.get("cocwDt") or "")
-        one = {"name": re.sub(r"\s+", " ", row.get("biznsViewNm") or row.get("bizns1Nm") or "").strip(),
+        name, other = (re.sub(r"\s+", " ", row.get(k) or "").strip() for k in ("biznsViewNm", "bizns1Nm"))
+        one = {"name": name or other, "aka": other if name and name_key(other) != name_key(name) else None,  # '서해그랑블' 의 다른 이름은 '구산주택(은평구 구산동 198-3)'
                "address": found[0][2] if found else None, "types": types, "built": f"{built.group(1)}-{built.group(2)}" if built else None}
         try:
             lat, lng = float(row["posX"]), float(row["posY"])
@@ -261,8 +299,10 @@ def match_houses(site: dict, houses: list[dict], store: Houses) -> list[dict]:
     wanted = site.get("_near") or [(m, site.get("address")) for m in members(site["name"])]
     out = []
     for name, address in wanted:
-        key = address_key(address)
-        found = [h for h in houses if key and address_key(h.get("address")) == key] or [h for h in houses if same_name(name, h.get("name"))] or store.find(address)
+        key, gu = address_key(address), seoul_gu(address) or site.get("gu")
+        found = ([h for h in houses if key and address_key(h.get("address")) == key]
+                 or [h for h in houses if (same_name(name, h.get("name")) or same_name(name, h.get("aka"))) and gu in (None, seoul_gu(h.get("address")) or gu)]  # 도곡 더써밋타워(강남구) ≠ 더써밋 타워(동작구)
+                 or store.find(address))
         out += [h for h in found if h not in out]
     return out
 
@@ -300,7 +340,16 @@ def supply_types(model: dict, types: list[str]) -> list[str]:
     number, weak = re.match(r"\d+", model["type"]).group(0), is_weak(model)
     if not weak and model["type"] in types:
         return [model["type"]]
-    return [t for t in types if re.match(r"\d+", t).group(0) == number and t.endswith("S") == weak]
+    same = [t for t in types if re.match(r"\d+", t).group(0) == number and t.endswith("S") == weak]
+    return [t for t in same if re.fullmatch(r"\d+\.\d+", t) and float(t) == model.get("excl")] or same
+
+
+def exact_shots(model: dict, shots: list[tuple]) -> list[tuple]:
+    """[(단지, 이름표, 주소)] 가운데 이 주택형의 것: 그림 이름에 전용면적이 적혀 있으면('16.27타입.JPG') 면적이 같은 것만, 14B 에 14A 그림은 빼고."""
+    letter = re.fullmatch(r"\d{2,3}([A-L])\d*", model["type"])
+    if letter:
+        shots = [s for s in shots if not (seen := re.match(r"\d{2,3}([A-Z])", s[1])) or seen.group(1) == letter.group(1)]
+    return [s for s in shots if str(model.get("excl")) in re.findall(r"\d+\.\d+", re.sub(r"^\d+_\d+_", "", unquote(s[2]).rsplit("/", 1)[-1]))] or shots
 
 
 def attach(notices: list[dict], session, data_dir: Path) -> list[dict]:
@@ -320,6 +369,8 @@ def attach(notices: list[dict], session, data_dir: Path) -> list[dict]:
             if gus:
                 item["gu"] = gus[0]
                 item.update({"gus": gus} if len(gus) > 1 else {})
+        if item.get("kind") == "청년안심주택" and item.get("sites"):
+            houses = houses + [h for h in store.youth() if h not in houses]
         for site in item.get("sites") or []:
             mine = match_houses(site, houses, store)
             first = next((h for h in mine if h.get("lat")), None)
@@ -333,7 +384,8 @@ def attach(notices: list[dict], session, data_dir: Path) -> list[dict]:
             for model in [m for m in item.get("models") or [] if m.get("site") == site["name"]]:
                 number = re.match(r"\d+", model["type"]).group(0)
                 shots = [(h, label, url) for h in mine for t in supply_types(model, h["types"]) for name, url in store.pictures(h["code"], t)
-                         if (label := picture_label(name, url, number)) is not None][:MAX_SHOTS]
+                         if (label := picture_label(name, url, number)) is not None]
+                shots = exact_shots(model, shots)[:MAX_SHOTS]
                 if not shots:
                     lacking.add(model["type"])
                     continue

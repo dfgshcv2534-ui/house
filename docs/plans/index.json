@@ -606,6 +606,7 @@
       "type": "22",
       "deposit": 8024,
       "monthly": 320000,
+      "excl": 22.64,
       "target": "청년(소득없음)"
      },
      {
@@ -636,6 +637,7 @@
       "type": "36",
       "deposit": 9656,
       "monthly": 386000,
+      "excl": 36.22,
       "target": "청년(소득없음)"
      },
      {
@@ -655,6 +657,7 @@
       "type": "17",
       "deposit": 4760,
       "monthly": 190000,
+      "excl": 17.81,
       "target": "청년(소득없음)"
      },
      {
@@ -685,6 +688,7 @@
       "type": "24",
       "deposit": 2992,
       "monthly": 124000,
+      "excl": 26.87,
       "target": "청년(소득없음)"
      },
      {
@@ -704,6 +708,7 @@
       "type": "29",
       "deposit": 4080,
       "monthly": 170000,
+      "excl": 29.96,
       "target": "청년(소득없음)"
      },
      {
@@ -822,6 +827,7 @@
       "type": "28",
       "deposit": 6120,
       "monthly": 230000,
+      "excl": 28.81,
       "target": "청년(소득없음)"
      },
      {
@@ -852,6 +858,7 @@
       "type": "25",
       "deposit": 11356,
       "monthly": 435000,
+      "excl": 25.08,
       "target": "청년(소득없음)"
      },
      {
@@ -871,6 +878,7 @@
       "type": "25",
       "deposit": 6188,
       "monthly": 243000,
+      "excl": 25.74,
       "target": "청년(소득없음)"
      },
      {
@@ -934,6 +942,7 @@
       "type": "18",
       "deposit": 6460,
       "monthly": 253000,
+      "excl": 18.6,
       "target": "청년(소득없음)"
      },
      {
@@ -975,6 +984,7 @@
       "type": "39",
       "deposit": 10689,
       "monthly": 373000,
+      "excl": 39.38,
       "target": "청년(소득없음)"
      },
      {
@@ -1049,6 +1059,7 @@
       "type": "15",
       "deposit": 2856,
       "monthly": 119000,
+      "excl": 18.0,
       "target": "청년(소득없음)"
      },
      {
@@ -1068,6 +1079,7 @@
       "type": "29",
       "deposit": 5168,
       "monthly": 216000,
+      "excl": 29.47,
       "target": "청년(소득없음)"
      },
      {
@@ -1087,6 +1099,7 @@
       "type": "21",
       "deposit": 6460,
       "monthly": 220000,
+      "excl": 21.43,
       "target": "청년(소득없음)"
      },
      {
@@ -1139,6 +1152,7 @@
       "type": "29",
       "deposit": 5644,
       "monthly": 245000,
+      "excl": 29.18,
       "target": "청년(소득없음)"
      },
      {
@@ -1180,6 +1194,7 @@
       "type": "39",
       "deposit": 7072,
       "monthly": 277000,
+      "excl": 39.48,
       "target": "청년(소득없음)"
      },
      {
@@ -1210,6 +1225,7 @@
       "type": "14",
       "deposit": 3196,
       "monthly": 137000,
+      "excl": 14.31,
       "target": "청년(소득없음)"
      },
      {
@@ -1240,6 +1256,7 @@
       "type": "23",
       "deposit": 5304,
       "monthly": 230000,
+      "excl": 23.95,
       "target": "청년(소득없음)"
      },
      {
@@ -9840,2096 +9857,3645 @@
       "type": "18A",
       "units": 78,
       "deposit": 3285,
-      "monthly": 145000
+      "monthly": 145000,
+      "excl": 18.95,
+      "target": "청년 1순위"
      },
      {
       "site": "강변스카이타워 광진구 구의동 587-6",
       "type": "18A",
       "deposit": 5475,
-      "monthly": 242000
+      "monthly": 242000,
+      "excl": 18.95,
+      "target": "청년 2·3순위"
      },
      {
       "site": "강변스카이타워 광진구 구의동 587-6",
       "type": "36A",
       "units": 9,
       "deposit": 5820,
-      "monthly": 257000
+      "monthly": 257000,
+      "excl": 36.76,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "강변스카이타워 광진구 구의동 587-6",
       "type": "36A",
       "deposit": 9700,
-      "monthly": 428000
+      "monthly": 428000,
+      "excl": 36.76,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "이.서 마포구 염리동 172-10",
       "type": "18A",
       "units": 33,
       "deposit": 3675,
-      "monthly": 162000
+      "monthly": 162000,
+      "excl": 18.13,
+      "target": "청년 1순위"
      },
      {
       "site": "이.서 마포구 염리동 172-10",
       "type": "18A",
       "deposit": 6125,
-      "monthly": 271000
+      "monthly": 271000,
+      "excl": 18.13,
+      "target": "청년 2·3순위"
      },
      {
       "site": "이.서 마포구 염리동 172-10",
       "type": "18B",
       "units": 10,
       "deposit": 3855,
-      "monthly": 170000
+      "monthly": 170000,
+      "excl": 18.97,
+      "target": "청년 1순위"
      },
      {
       "site": "이.서 마포구 염리동 172-10",
       "type": "18B",
       "deposit": 6425,
-      "monthly": 284000
+      "monthly": 284000,
+      "excl": 18.97,
+      "target": "청년 2·3순위"
      },
      {
       "site": "이.서 마포구 염리동 172-10",
       "type": "19",
       "units": 32,
       "deposit": 3885,
-      "monthly": 172000
+      "monthly": 172000,
+      "excl": 19.12,
+      "target": "청년 1순위"
      },
      {
       "site": "이.서 마포구 염리동 172-10",
       "type": "19",
       "deposit": 6475,
-      "monthly": 286000
+      "monthly": 286000,
+      "excl": 19.12,
+      "target": "청년 2·3순위"
      },
      {
       "site": "이.서 마포구 염리동 172-10",
       "type": "42",
       "units": 44,
       "deposit": 8010,
-      "monthly": 354000
+      "monthly": 354000,
+      "excl": 42.57,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "이.서 마포구 염리동 172-10",
       "type": "42",
       "deposit": 13350,
-      "monthly": 590000
+      "monthly": 590000,
+      "excl": 42.57,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "이.서 마포구 염리동 172-10",
       "type": "49",
       "units": 5,
       "deposit": 9165,
-      "monthly": 405000
+      "monthly": 405000,
+      "excl": 49.72,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "이.서 마포구 염리동 172-10",
       "type": "49",
       "deposit": 15275,
-      "monthly": 675000
+      "monthly": 675000,
+      "excl": 49.72,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "센트레빌 웨스트온 금천구 독산동 292-6",
       "type": "19A",
       "units": 54,
       "deposit": 2955,
-      "monthly": 131000
+      "monthly": 131000,
+      "excl": 19.33,
+      "target": "청년 1순위"
      },
      {
       "site": "센트레빌 웨스트온 금천구 독산동 292-6",
       "type": "19A",
       "deposit": 4925,
-      "monthly": 218000
+      "monthly": 218000,
+      "excl": 19.33,
+      "target": "청년 2·3순위"
      },
      {
       "site": "센트레빌 웨스트온 금천구 독산동 292-6",
       "type": "19B",
       "units": 7,
       "deposit": 3030,
-      "monthly": 134000
+      "monthly": 134000,
+      "excl": 19.78,
+      "target": "청년 1순위"
      },
      {
       "site": "센트레빌 웨스트온 금천구 독산동 292-6",
       "type": "19B",
       "deposit": 5050,
-      "monthly": 223000
+      "monthly": 223000,
+      "excl": 19.78,
+      "target": "청년 2·3순위"
      },
      {
       "site": "센트레빌 웨스트온 금천구 독산동 292-6",
       "type": "21",
       "units": 12,
       "deposit": 3285,
-      "monthly": 145000
+      "monthly": 145000,
+      "excl": 21.21,
+      "target": "청년 1순위"
      },
      {
       "site": "센트레빌 웨스트온 금천구 독산동 292-6",
       "type": "21",
       "deposit": 5475,
-      "monthly": 242000
+      "monthly": 242000,
+      "excl": 21.21,
+      "target": "청년 2·3순위"
      },
      {
       "site": "센트레빌 웨스트온 금천구 독산동 292-6",
       "type": "41A",
       "units": 35,
       "deposit": 5790,
-      "monthly": 256000
+      "monthly": 256000,
+      "excl": 41.21,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "센트레빌 웨스트온 금천구 독산동 292-6",
       "type": "41A",
       "deposit": 9650,
-      "monthly": 426000
+      "monthly": 426000,
+      "excl": 41.21,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "센트레빌 웨스트온 금천구 독산동 292-6",
       "type": "41B",
       "units": 3,
       "deposit": 5865,
-      "monthly": 259000
+      "monthly": 259000,
+      "excl": 41.79,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "센트레빌 웨스트온 금천구 독산동 292-6",
       "type": "41B",
       "deposit": 9775,
-      "monthly": 432000
+      "monthly": 432000,
+      "excl": 41.79,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "센트레빌 웨스트온 금천구 독산동 292-6",
       "type": "43",
       "units": 6,
       "deposit": 5970,
-      "monthly": 264000
+      "monthly": 264000,
+      "excl": 43.46,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "센트레빌 웨스트온 금천구 독산동 292-6",
       "type": "43",
       "deposit": 9950,
-      "monthly": 439000
+      "monthly": 439000,
+      "excl": 43.46,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "센트레빌 웨스트온 금천구 독산동 292-6",
       "type": "59",
       "units": 3,
       "deposit": 15540,
-      "monthly": 686000
+      "monthly": 686000,
+      "excl": 59.02,
+      "target": "신혼부부Ⅱ 소득 80% 이내"
      },
      {
       "site": "센트레빌 웨스트온 금천구 독산동 292-6",
       "type": "59",
       "deposit": 18130,
-      "monthly": 801000
+      "monthly": 801000,
+      "excl": 59.02,
+      "target": "신혼부부Ⅱ 소득 130% 이내"
      },
      {
       "site": "더청아진 성동구 홍익동 150",
       "type": "18",
       "units": 57,
       "deposit": 3480,
-      "monthly": 154000
+      "monthly": 154000,
+      "excl": 18.22,
+      "target": "청년 1순위"
      },
      {
       "site": "더청아진 성동구 홍익동 150",
       "type": "18",
       "deposit": 5800,
-      "monthly": 256000
+      "monthly": 256000,
+      "excl": 18.22,
+      "target": "청년 2·3순위"
      },
      {
       "site": "더청아진 성동구 홍익동 150",
       "type": "18A",
       "units": 2,
       "deposit": 3480,
-      "monthly": 154000
+      "monthly": 154000,
+      "excl": 18.22,
+      "target": "청년 1순위"
      },
      {
       "site": "더청아진 성동구 홍익동 150",
       "type": "18A",
       "deposit": 5800,
-      "monthly": 256000
+      "monthly": 256000,
+      "excl": 18.22,
+      "target": "청년 2·3순위"
      },
      {
       "site": "더청아진 성동구 홍익동 150",
       "type": "36",
       "units": 11,
       "deposit": 6270,
-      "monthly": 277000
+      "monthly": 277000,
+      "excl": 36.42,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "더청아진 성동구 홍익동 150",
       "type": "36",
       "deposit": 10450,
-      "monthly": 462000
+      "monthly": 462000,
+      "excl": 36.42,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "상봉생활 중랑구 상봉동 116-49",
       "type": "20",
       "units": 81,
       "deposit": 3345,
-      "monthly": 148000
+      "monthly": 148000,
+      "excl": 20.2,
+      "target": "청년 1순위"
      },
      {
       "site": "상봉생활 중랑구 상봉동 116-49",
       "type": "20",
       "deposit": 5575,
-      "monthly": 246000
+      "monthly": 246000,
+      "excl": 20.2,
+      "target": "청년 2·3순위"
      },
      {
       "site": "상봉생활 중랑구 상봉동 116-49",
       "type": "39",
       "units": 5,
       "deposit": 6180,
-      "monthly": 273000
+      "monthly": 273000,
+      "excl": 39.67,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "상봉생활 중랑구 상봉동 116-49",
       "type": "39",
       "deposit": 10300,
-      "monthly": 455000
+      "monthly": 455000,
+      "excl": 39.67,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "상봉생활 중랑구 상봉동 116-49",
       "type": "43",
       "units": 23,
       "deposit": 6510,
-      "monthly": 288000
+      "monthly": 288000,
+      "excl": 43.61,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "상봉생활 중랑구 상봉동 116-49",
       "type": "43",
       "deposit": 10850,
-      "monthly": 479000
+      "monthly": 479000,
+      "excl": 43.61,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "상봉생활 중랑구 상봉동 116-49",
       "type": "44",
       "units": 4,
       "deposit": 6780,
-      "monthly": 299000
+      "monthly": 299000,
+      "excl": 44.46,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "상봉생활 중랑구 상봉동 116-49",
       "type": "44",
       "deposit": 11300,
-      "monthly": 499000
+      "monthly": 499000,
+      "excl": 44.46,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "상봉생활 중랑구 상봉동 116-49",
       "type": "59A",
       "units": 4,
       "deposit": 8370,
-      "monthly": 370000
+      "monthly": 370000,
+      "excl": 59.97,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "상봉생활 중랑구 상봉동 116-49",
       "type": "59A",
       "deposit": 13950,
-      "monthly": 616000
+      "monthly": 616000,
+      "excl": 59.97,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "상봉생활 중랑구 상봉동 116-49",
       "type": "59B",
       "units": 4,
       "deposit": 8340,
-      "monthly": 368000
+      "monthly": 368000,
+      "excl": 59.77,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "상봉생활 중랑구 상봉동 116-49",
       "type": "59B",
       "deposit": 13900,
-      "monthly": 614000
+      "monthly": 614000,
+      "excl": 59.77,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "한강더퍼스트타워 동작구 노량진동 39-20",
       "type": "18",
       "units": 48,
       "deposit": 3615,
-      "monthly": 160000
+      "monthly": 160000,
+      "excl": 18.01,
+      "target": "청년 1순위"
      },
      {
       "site": "한강더퍼스트타워 동작구 노량진동 39-20",
       "type": "18",
       "deposit": 6025,
-      "monthly": 266000
+      "monthly": 266000,
+      "excl": 18.01,
+      "target": "청년 2·3순위"
      },
      {
       "site": "한강더퍼스트타워 동작구 노량진동 39-20",
       "type": "36",
       "units": 4,
       "deposit": 6615,
-      "monthly": 292000
+      "monthly": 292000,
+      "excl": 36.62,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "한강더퍼스트타워 동작구 노량진동 39-20",
       "type": "36",
       "deposit": 11025,
-      "monthly": 487000
+      "monthly": 487000,
+      "excl": 36.62,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "송파해링턴타워 송파구 장지동 842-1",
       "type": "18A",
       "units": 219,
       "deposit": 4290,
-      "monthly": 189000
+      "monthly": 189000,
+      "excl": 18.01,
+      "target": "청년 1순위"
      },
      {
       "site": "송파해링턴타워 송파구 장지동 842-1",
       "type": "18A",
       "deposit": 7150,
-      "monthly": 316000
+      "monthly": 316000,
+      "excl": 18.01,
+      "target": "청년 2·3순위"
      },
      {
       "site": "송파해링턴타워 송파구 장지동 842-1",
       "type": "36A",
       "units": 20,
       "deposit": 8055,
-      "monthly": 356000
+      "monthly": 356000,
+      "excl": 36.05,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "송파해링턴타워 송파구 장지동 842-1",
       "type": "36A",
       "deposit": 13425,
-      "monthly": 593000
+      "monthly": 593000,
+      "excl": 36.05,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "맹그로브 창천 서대문구 창천동 502-11",
       "type": "23A",
       "units": 49,
       "deposit": 4740,
-      "monthly": 209000
+      "monthly": 209000,
+      "excl": 23.2,
+      "target": "청년 1순위"
      },
      {
       "site": "맹그로브 창천 서대문구 창천동 502-11",
       "type": "23A",
       "deposit": 7900,
-      "monthly": 349000
+      "monthly": 349000,
+      "excl": 23.2,
+      "target": "청년 2·3순위"
      },
      {
       "site": "맹그로브 창천 서대문구 창천동 502-11",
       "type": "23B",
       "units": 6,
       "deposit": 4740,
-      "monthly": 209000
+      "monthly": 209000,
+      "excl": 23.2,
+      "target": "청년 1순위"
      },
      {
       "site": "맹그로브 창천 서대문구 창천동 502-11",
       "type": "23B",
       "deposit": 7900,
-      "monthly": 349000
+      "monthly": 349000,
+      "excl": 23.2,
+      "target": "청년 2·3순위"
      },
      {
       "site": "맹그로브 창천 서대문구 창천동 502-11",
       "type": "23C",
       "units": 4,
       "deposit": 4740,
-      "monthly": 209000
+      "monthly": 209000,
+      "excl": 23.2,
+      "target": "청년 1순위"
      },
      {
       "site": "맹그로브 창천 서대문구 창천동 502-11",
       "type": "23C",
       "deposit": 7900,
-      "monthly": 349000
+      "monthly": 349000,
+      "excl": 23.2,
+      "target": "청년 2·3순위"
      },
      {
       "site": "맹그로브 창천 서대문구 창천동 502-11",
       "type": "26A",
       "units": 3,
       "deposit": 5520,
-      "monthly": 244000
+      "monthly": 244000,
+      "excl": 26.43,
+      "target": "청년 1순위"
      },
      {
       "site": "맹그로브 창천 서대문구 창천동 502-11",
       "type": "26A",
       "deposit": 9200,
-      "monthly": 406000
+      "monthly": 406000,
+      "excl": 26.43,
+      "target": "청년 2·3순위"
      },
      {
       "site": "맹그로브 창천 서대문구 창천동 502-11",
       "type": "26B",
       "units": 3,
       "deposit": 5475,
-      "monthly": 242000
+      "monthly": 242000,
+      "excl": 26.21,
+      "target": "청년 1순위"
      },
      {
       "site": "맹그로브 창천 서대문구 창천동 502-11",
       "type": "26B",
       "deposit": 9125,
-      "monthly": 403000
+      "monthly": 403000,
+      "excl": 26.21,
+      "target": "청년 2·3순위"
      },
      {
       "site": "맹그로브 창천 서대문구 창천동 502-11",
       "type": "29",
       "units": 27,
       "deposit": 5970,
-      "monthly": 264000
+      "monthly": 264000,
+      "excl": 29.9,
+      "target": "청년 1순위"
      },
      {
       "site": "맹그로브 창천 서대문구 창천동 502-11",
       "type": "29",
       "deposit": 9950,
-      "monthly": 439000
+      "monthly": 439000,
+      "excl": 29.9,
+      "target": "청년 2·3순위"
      },
      {
       "site": "리마크빌 마포 마포구 염리동 85-2",
       "type": "25",
       "units": 54,
       "deposit": 5145,
-      "monthly": 227000
+      "monthly": 227000,
+      "excl": 23.35,
+      "target": "청년 1순위"
      },
      {
       "site": "리마크빌 마포 마포구 염리동 85-2",
       "type": "25",
       "deposit": 8575,
-      "monthly": 379000
+      "monthly": 379000,
+      "excl": 23.35,
+      "target": "청년 2·3순위"
      },
      {
       "site": "리마크빌 마포 마포구 염리동 85-2",
       "type": "45",
       "units": 20,
       "deposit": 17100,
-      "monthly": 755000
+      "monthly": 755000,
+      "excl": 45.09,
+      "target": "신혼부부Ⅱ 소득 80% 이내"
      },
      {
       "site": "리마크빌 마포 마포구 염리동 85-2",
       "type": "45",
       "deposit": 19950,
-      "monthly": 881000
+      "monthly": 881000,
+      "excl": 45.09,
+      "target": "신혼부부Ⅱ 소득 130% 이내"
      },
      {
       "site": "하월곡동역세권청년주택 성북구 하월곡동 80-55",
       "type": "19",
       "units": 73,
       "deposit": 3350,
-      "monthly": 148000
+      "monthly": 148000,
+      "excl": 19.86,
+      "target": "청년 1순위"
      },
      {
       "site": "하월곡동역세권청년주택 성북구 하월곡동 80-55",
       "type": "19",
       "deposit": 5580,
-      "monthly": 246000
+      "monthly": 246000,
+      "excl": 19.86,
+      "target": "청년 2·3순위"
      },
      {
       "site": "하월곡동역세권청년주택 성북구 하월곡동 80-55",
       "type": "36",
       "units": 29,
       "deposit": 5820,
-      "monthly": 257000
+      "monthly": 257000,
+      "excl": 36.93,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "하월곡동역세권청년주택 성북구 하월곡동 80-55",
       "type": "36",
       "deposit": 9700,
-      "monthly": 428000
+      "monthly": 428000,
+      "excl": 36.93,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "하월곡동역세권청년주택 성북구 하월곡동 80-55",
       "type": "59",
       "units": 16,
       "deposit": 8490,
-      "monthly": 375000
+      "monthly": 375000,
+      "excl": 59.87,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "하월곡동역세권청년주택 성북구 하월곡동 80-55",
       "type": "59",
       "deposit": 14150,
-      "monthly": 625000
+      "monthly": 625000,
+      "excl": 59.87,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "이랜드 PEER DMC 서대문구 북가좌동 333-1",
       "type": "20",
       "units": 86,
       "deposit": 3630,
-      "monthly": 160000
+      "monthly": 160000,
+      "excl": 20.5,
+      "target": "청년 1순위"
      },
      {
       "site": "이랜드 PEER DMC 서대문구 북가좌동 333-1",
       "type": "20",
       "deposit": 6050,
-      "monthly": 267000
+      "monthly": 267000,
+      "excl": 20.5,
+      "target": "청년 2·3순위"
      },
      {
       "site": "이랜드 PEER DMC 서대문구 북가좌동 333-1",
       "type": "46",
       "units": 25,
       "deposit": 14700,
-      "monthly": 649000
+      "monthly": 649000,
+      "excl": 46.38,
+      "target": "신혼부부Ⅱ 소득 80% 이내"
      },
      {
       "site": "이랜드 PEER DMC 서대문구 북가좌동 333-1",
       "type": "46",
       "deposit": 17150,
-      "monthly": 757000
+      "monthly": 757000,
+      "excl": 46.38,
+      "target": "신혼부부Ⅱ 소득 130% 이내"
      },
      {
       "site": "도무스 서초 서초구 서초동 1673-3",
       "type": "19A",
       "units": 11,
       "deposit": 4305,
-      "monthly": 190000
+      "monthly": 190000,
+      "excl": 19.13,
+      "target": "청년 1순위"
      },
      {
       "site": "도무스 서초 서초구 서초동 1673-3",
       "type": "19A",
       "deposit": 7175,
-      "monthly": 317000
+      "monthly": 317000,
+      "excl": 19.13,
+      "target": "청년 2·3순위"
      },
      {
       "site": "도무스 서초 서초구 서초동 1673-3",
       "type": "19E",
       "units": 11,
       "deposit": 4320,
-      "monthly": 191000
+      "monthly": 191000,
+      "excl": 19.19,
+      "target": "청년 1순위"
      },
      {
       "site": "도무스 서초 서초구 서초동 1673-3",
       "type": "19E",
       "deposit": 7200,
-      "monthly": 318000
+      "monthly": 318000,
+      "excl": 19.19,
+      "target": "청년 2·3순위"
      },
      {
       "site": "BX201 (관악구 봉천동 854-3)",
       "type": "15",
       "units": 2,
       "deposit": 2691,
-      "monthly": 95000
+      "monthly": 95000,
+      "excl": 15.75,
+      "target": "청년 1순위"
      },
      {
       "site": "BX201 (관악구 봉천동 854-3)",
       "type": "15",
       "deposit": 4485,
-      "monthly": 158000
+      "monthly": 158000,
+      "excl": 15.75,
+      "target": "청년 2·3순위"
      },
      {
       "site": "BX201 (관악구 봉천동 854-3)",
       "type": "31",
       "units": 2,
       "deposit": 5155,
-      "monthly": 184000
+      "monthly": 184000,
+      "excl": 31.5,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "BX201 (관악구 봉천동 854-3)",
       "type": "31",
       "deposit": 8592,
-      "monthly": 307000
+      "monthly": 307000,
+      "excl": 31.5,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "Lumino 816 (은평구 불광동 302-13)",
       "type": "17E",
       "units": 1,
       "deposit": 2460,
-      "monthly": 109000
+      "monthly": 109000,
+      "excl": 17.54,
+      "target": "청년 1순위"
      },
      {
       "site": "Lumino 816 (은평구 불광동 302-13)",
       "type": "17E",
       "deposit": 4100,
-      "monthly": 181000
+      "monthly": 181000,
+      "excl": 17.54,
+      "target": "청년 2·3순위"
      },
      {
       "site": "THE STUDIO 163 (은평구 갈현동 456-25)",
       "type": "17A",
       "units": 3,
       "deposit": 2610,
-      "monthly": 115000
+      "monthly": 115000,
+      "excl": 17.89,
+      "target": "청년 1순위"
      },
      {
       "site": "THE STUDIO 163 (은평구 갈현동 456-25)",
       "type": "17A",
       "deposit": 4350,
-      "monthly": 192000
+      "monthly": 192000,
+      "excl": 17.89,
+      "target": "청년 2·3순위"
      },
      {
       "site": "건대입구역 더포디엄 830 (광진구 자양동 8-8)",
       "type": "42",
       "units": 4,
       "deposit": 7125,
-      "monthly": 315000
+      "monthly": 315000,
+      "excl": 42.16,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "건대입구역 더포디엄 830 (광진구 자양동 8-8)",
       "type": "42",
       "deposit": 11875,
-      "monthly": 524000
+      "monthly": 524000,
+      "excl": 42.16,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "골든노블레스 (동작구 대방동 403-16)",
       "type": "36",
       "units": 2,
       "deposit": 4998,
-      "monthly": 220000
+      "monthly": 220000,
+      "excl": 36.06,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "골든노블레스 (동작구 대방동 403-16)",
       "type": "36",
       "deposit": 8326,
-      "monthly": 367000
+      "monthly": 367000,
+      "excl": 36.06,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "광운대역 현대프라힐스 (노원구 월계동 410-3)",
       "type": "18B",
       "units": 2,
       "deposit": 2400,
-      "monthly": 106000
+      "monthly": 106000,
+      "excl": 18.53,
+      "target": "청년 1순위"
      },
      {
       "site": "광운대역 현대프라힐스 (노원구 월계동 410-3)",
       "type": "18B",
       "deposit": 4000,
-      "monthly": 177000
+      "monthly": 177000,
+      "excl": 18.53,
+      "target": "청년 2·3순위"
      },
      {
       "site": "광운대역 현대프라힐스 (노원구 월계동 410-3)",
       "type": "18C",
       "units": 2,
       "deposit": 2355,
-      "monthly": 104000
+      "monthly": 104000,
+      "excl": 18.16,
+      "target": "청년 1순위"
      },
      {
       "site": "광운대역 현대프라힐스 (노원구 월계동 410-3)",
       "type": "18C",
       "deposit": 3925,
-      "monthly": 173000
+      "monthly": 173000,
+      "excl": 18.16,
+      "target": "청년 2·3순위"
      },
      {
       "site": "구산주택 (은평구 구산동 198-3)",
       "type": "33B",
       "units": 3,
       "deposit": 4641,
-      "monthly": 170000
+      "monthly": 170000,
+      "target": "청년 1순위"
      },
      {
       "site": "구산주택 (은평구 구산동 198-3)",
       "type": "33B",
       "deposit": 7734,
-      "monthly": 283000
+      "monthly": 283000,
+      "target": "청년 2·3순위"
      },
      {
       "site": "길동생활A동 (강동구 길동 367-1)",
       "type": "17",
       "units": 17,
       "deposit": 3195,
-      "monthly": 141000
+      "monthly": 141000,
+      "excl": 17.11,
+      "target": "청년 1순위"
      },
      {
       "site": "길동생활A동 (강동구 길동 367-1)",
       "type": "17",
       "deposit": 5325,
-      "monthly": 235000
+      "monthly": 235000,
+      "excl": 17.11,
+      "target": "청년 2·3순위"
      },
      {
       "site": "길동생활A동 (강동구 길동 367-1)",
       "type": "36",
       "units": 2,
       "deposit": 6285,
-      "monthly": 278000
+      "monthly": 278000,
+      "excl": 36.49,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "길동생활A동 (강동구 길동 367-1)",
       "type": "36",
       "deposit": 10475,
-      "monthly": 463000
+      "monthly": 463000,
+      "excl": 36.49,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "길동생활B동 (강동구 길동 368-7)",
       "type": "17B",
       "units": 1,
       "deposit": 3180,
-      "monthly": 140000
+      "monthly": 140000,
+      "excl": 17.01,
+      "target": "청년 1순위"
      },
      {
       "site": "길동생활B동 (강동구 길동 368-7)",
       "type": "17B",
       "deposit": 5300,
-      "monthly": 234000
+      "monthly": 234000,
+      "excl": 17.01,
+      "target": "청년 2·3순위"
      },
      {
       "site": "길동생활B동 (강동구 길동 368-7)",
       "type": "36A",
       "units": 1,
       "deposit": 6285,
-      "monthly": 278000
+      "monthly": 278000,
+      "excl": 36.49,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "길동생활B동 (강동구 길동 368-7)",
       "type": "36A",
       "deposit": 10475,
-      "monthly": 463000
+      "monthly": 463000,
+      "excl": 36.49,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "길동생활B동 (강동구 길동 368-7)",
       "type": "36B",
       "units": 1,
       "deposit": 6285,
-      "monthly": 278000
+      "monthly": 278000,
+      "excl": 36.49,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "길동생활B동 (강동구 길동 368-7)",
       "type": "36B",
       "deposit": 10475,
-      "monthly": 463000
+      "monthly": 463000,
+      "excl": 36.49,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "더써밋 타워 (동작구 노량진동 54-1)",
       "type": "18A",
       "units": 1,
       "deposit": 3165,
-      "monthly": 140000
+      "monthly": 140000,
+      "excl": 18.3,
+      "target": "청년 1순위"
      },
      {
       "site": "더써밋 타워 (동작구 노량진동 54-1)",
       "type": "18A",
       "deposit": 5275,
-      "monthly": 233000
+      "monthly": 233000,
+      "excl": 18.3,
+      "target": "청년 2·3순위"
      },
      {
       "site": "더써밋 타워 (동작구 노량진동 54-1)",
       "type": "34B",
       "units": 2,
       "deposit": 5490,
-      "monthly": 242000
+      "monthly": 242000,
+      "excl": 34.46,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "더써밋 타워 (동작구 노량진동 54-1)",
       "type": "34B",
       "deposit": 9150,
-      "monthly": 404000
+      "monthly": 404000,
+      "excl": 34.46,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "더원역삼 (강남구 역삼동 738-29)",
       "type": "17",
       "units": 1,
       "deposit": 4399,
-      "monthly": 153000
+      "monthly": 153000,
+      "excl": 17.66,
+      "target": "청년 1순위"
      },
      {
       "site": "더원역삼 (강남구 역삼동 738-29)",
       "type": "17",
       "deposit": 7332,
-      "monthly": 255000
+      "monthly": 255000,
+      "excl": 17.66,
+      "target": "청년 2·3순위"
      },
      {
       "site": "더원역삼 (강남구 역삼동 738-29)",
       "type": "18",
       "units": 1,
       "deposit": 4505,
-      "monthly": 157000
+      "monthly": 157000,
+      "excl": 18.08,
+      "target": "청년 1순위"
      },
      {
       "site": "더원역삼 (강남구 역삼동 738-29)",
       "type": "18",
       "deposit": 7509,
-      "monthly": 262000
+      "monthly": 262000,
+      "excl": 18.08,
+      "target": "청년 2·3순위"
      },
      {
       "site": "더원역삼 (강남구 역삼동 738-29)",
-      "type": "30",
+      "type": "30.19",
       "units": 1,
       "deposit": 7227,
-      "monthly": 252000
+      "monthly": 252000,
+      "excl": 30.19,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "더원역삼 (강남구 역삼동 738-29)",
-      "type": "30",
+      "type": "30.19",
       "deposit": 12045,
-      "monthly": 420000
+      "monthly": 420000,
+      "excl": 30.19,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "더원역삼 (강남구 역삼동 738-29)",
-      "type": "30",
+      "type": "30.4",
       "units": 1,
       "deposit": 7272,
-      "monthly": 254000
+      "monthly": 254000,
+      "excl": 30.4,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "더원역삼 (강남구 역삼동 738-29)",
-      "type": "30",
+      "type": "30.4",
       "deposit": 12120,
-      "monthly": 423000
+      "monthly": 423000,
+      "excl": 30.4,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "더클래식동작 (동작구 노량진동 37-1)",
       "type": "16",
       "units": 3,
       "deposit": 3456,
-      "monthly": 112000
+      "monthly": 112000,
+      "excl": 16.25,
+      "target": "청년 1순위"
      },
      {
       "site": "더클래식동작 (동작구 노량진동 37-1)",
       "type": "16",
       "deposit": 5760,
-      "monthly": 186000
+      "monthly": 186000,
+      "excl": 16.25,
+      "target": "청년 2·3순위"
      },
      {
       "site": "도곡 더써밋타워 (강남구 도곡동 954-17)",
       "type": "18A",
       "units": 1,
       "deposit": 4215,
-      "monthly": 186000
+      "monthly": 186000,
+      "excl": 18.34,
+      "target": "청년 1순위"
      },
      {
       "site": "도곡 더써밋타워 (강남구 도곡동 954-17)",
       "type": "18A",
       "deposit": 7025,
-      "monthly": 310000
+      "monthly": 310000,
+      "excl": 18.34,
+      "target": "청년 2·3순위"
      },
      {
       "site": "도무스 서초 서초구 서초동 1673-3",
       "type": "19A",
       "units": 4,
       "deposit": 4305,
-      "monthly": 190000
+      "monthly": 190000,
+      "excl": 19.13,
+      "target": "청년 1순위"
      },
      {
       "site": "도무스 서초 서초구 서초동 1673-3",
       "type": "19A",
       "deposit": 7175,
-      "monthly": 317000
+      "monthly": 317000,
+      "excl": 19.13,
+      "target": "청년 2·3순위"
      },
      {
       "site": "도무스 서초 서초구 서초동 1673-3",
       "type": "19B",
       "units": 3,
       "deposit": 4335,
-      "monthly": 191000
+      "monthly": 191000,
+      "excl": 19.31,
+      "target": "청년 1순위"
      },
      {
       "site": "도무스 서초 서초구 서초동 1673-3",
       "type": "19B",
       "deposit": 7225,
-      "monthly": 319000
+      "monthly": 319000,
+      "excl": 19.31,
+      "target": "청년 2·3순위"
      },
      {
       "site": "도무스 서초 서초구 서초동 1673-3",
       "type": "39A",
       "units": 1,
       "deposit": 7710,
-      "monthly": 341000
+      "monthly": 341000,
+      "excl": 39.31,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "도무스 서초 서초구 서초동 1673-3",
       "type": "39A",
       "deposit": 12850,
-      "monthly": 568000
+      "monthly": 568000,
+      "excl": 39.31,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "도무스 서초 서초구 서초동 1673-3",
       "type": "39B",
       "units": 1,
       "deposit": 7845,
-      "monthly": 346000
+      "monthly": 346000,
+      "excl": 39.98,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "도무스 서초 서초구 서초동 1673-3",
       "type": "39B",
       "deposit": 13075,
-      "monthly": 577000
+      "monthly": 577000,
+      "excl": 39.98,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "동대문구 장안동 418-1 (동대문구 장안동 418-1)",
       "type": "18A",
       "units": 1,
       "deposit": 2520,
-      "monthly": 111000
+      "monthly": 111000,
+      "excl": 18.03,
+      "target": "청년 1순위"
      },
      {
       "site": "동대문구 장안동 418-1 (동대문구 장안동 418-1)",
       "type": "18A",
       "deposit": 4200,
-      "monthly": 186000
+      "monthly": 186000,
+      "excl": 18.03,
+      "target": "청년 2·3순위"
      },
      {
       "site": "동대문구 장안동 418-1 (동대문구 장안동 418-1)",
       "type": "22",
       "units": 1,
       "deposit": 3090,
-      "monthly": 136000
+      "monthly": 136000,
+      "excl": 22.01,
+      "target": "청년 1순위"
      },
      {
       "site": "동대문구 장안동 418-1 (동대문구 장안동 418-1)",
       "type": "22",
       "deposit": 5150,
-      "monthly": 227000
+      "monthly": 227000,
+      "excl": 22.01,
+      "target": "청년 2·3순위"
      },
      {
       "site": "동대문구 장안동 418-1 (동대문구 장안동 418-1)",
       "type": "37",
       "units": 1,
       "deposit": 4995,
-      "monthly": 221000
+      "monthly": 221000,
+      "excl": 37.88,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "동대문구 장안동 418-1 (동대문구 장안동 418-1)",
       "type": "37",
       "deposit": 8325,
-      "monthly": 368000
+      "monthly": 368000,
+      "excl": 37.88,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "동대문역사문화공원역 166 TOWER (중구 광희동1가 166)",
       "type": "14",
       "units": 1,
       "deposit": 3024,
-      "monthly": 133000
+      "monthly": 133000,
+      "excl": 14.17,
+      "target": "청년 1순위"
      },
      {
       "site": "동대문역사문화공원역 166 TOWER (중구 광희동1가 166)",
       "type": "14",
       "deposit": 5040,
-      "monthly": 222000
+      "monthly": 222000,
+      "excl": 14.17,
+      "target": "청년 2·3순위"
      },
      {
       "site": "동대문역사문화공원역 166 TOWER (중구 광희동1가 166)",
       "type": "18",
       "units": 1,
       "deposit": 3832,
-      "monthly": 169000
+      "monthly": 169000,
+      "excl": 18.48,
+      "target": "청년 1순위"
      },
      {
       "site": "동대문역사문화공원역 166 TOWER (중구 광희동1가 166)",
       "type": "18",
       "deposit": 6384,
-      "monthly": 282000
+      "monthly": 282000,
+      "excl": 18.48,
+      "target": "청년 2·3순위"
      },
      {
       "site": "리마크빌 구의 (광진구 구의동 683)",
       "type": "39B",
       "units": 2,
       "deposit": 6195,
-      "monthly": 274000
+      "monthly": 274000,
+      "excl": 39.48,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "리마크빌 구의 (광진구 구의동 683)",
       "type": "39B",
       "deposit": 10325,
-      "monthly": 456000
+      "monthly": 456000,
+      "excl": 39.48,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "리마크빌 군자 (광진구 중곡동 637-5)",
       "type": "16",
       "units": 6,
       "deposit": 2599,
-      "monthly": 93000
+      "monthly": 93000,
+      "excl": 16.32,
+      "target": "청년 1순위"
      },
      {
       "site": "리마크빌 군자 (광진구 중곡동 637-5)",
       "type": "16",
       "deposit": 4332,
-      "monthly": 155000
+      "monthly": 155000,
+      "excl": 16.32,
+      "target": "청년 2·3순위"
      },
      {
       "site": "리스트강남 (강남구 논현동 202-7)",
-      "type": "14",
+      "type": "14A",
       "units": 6,
       "deposit": 3189,
-      "monthly": 112000
+      "monthly": 112000,
+      "target": "청년 1순위"
      },
      {
       "site": "리스트강남 (강남구 논현동 202-7)",
-      "type": "14",
+      "type": "14A",
       "deposit": 5316,
-      "monthly": 186000
+      "monthly": 186000,
+      "target": "청년 2·3순위"
      },
      {
       "site": "리스트강남 (강남구 논현동 202-7)",
-      "type": "14",
+      "type": "14B-1",
       "units": 1,
       "deposit": 3204,
-      "monthly": 112000
+      "monthly": 112000,
+      "target": "청년 1순위"
      },
      {
       "site": "리스트강남 (강남구 논현동 202-7)",
-      "type": "14",
+      "type": "14B-1",
       "deposit": 5340,
-      "monthly": 186000
+      "monthly": 186000,
+      "target": "청년 2·3순위"
      },
      {
       "site": "리스트강남 (강남구 논현동 202-7)",
-      "type": "14",
+      "type": "14B-2",
       "units": 1,
       "deposit": 3189,
-      "monthly": 112000
+      "monthly": 112000,
+      "target": "청년 1순위"
      },
      {
       "site": "리스트강남 (강남구 논현동 202-7)",
-      "type": "14",
+      "type": "14B-2",
       "deposit": 5316,
-      "monthly": 186000
+      "monthly": 186000,
+      "target": "청년 2·3순위"
      },
      {
       "site": "리스트강남 (강남구 논현동 202-7)",
-      "type": "14",
+      "type": "14C",
       "units": 6,
       "deposit": 3295,
-      "monthly": 115000
+      "monthly": 115000,
+      "target": "청년 1순위"
      },
      {
       "site": "리스트강남 (강남구 논현동 202-7)",
-      "type": "14",
+      "type": "14C",
       "deposit": 5493,
-      "monthly": 192000
+      "monthly": 192000,
+      "target": "청년 2·3순위"
      },
      {
       "site": "리스트강남 (강남구 논현동 202-7)",
       "type": "17",
       "units": 1,
       "deposit": 3915,
-      "monthly": 136000
+      "monthly": 136000,
+      "excl": 17.37,
+      "target": "청년 1순위"
      },
      {
       "site": "리스트강남 (강남구 논현동 202-7)",
       "type": "17",
       "deposit": 6525,
-      "monthly": 226000
+      "monthly": 226000,
+      "excl": 17.37,
+      "target": "청년 2·3순위"
      },
      {
       "site": "리스트안암 (동대문구 제기동 136-3)",
       "type": "17",
       "units": 11,
       "deposit": 2610,
-      "monthly": 115000
+      "monthly": 115000,
+      "excl": 17.72,
+      "target": "청년 1순위"
      },
      {
       "site": "리스트안암 (동대문구 제기동 136-3)",
       "type": "17",
       "deposit": 4350,
-      "monthly": 192000
+      "monthly": 192000,
+      "excl": 17.72,
+      "target": "청년 2·3순위"
      },
      {
       "site": "리스트안암 (동대문구 제기동 136-3)",
       "type": "40A",
       "units": 2,
       "deposit": 5445,
-      "monthly": 240000
+      "monthly": 240000,
+      "excl": 40.22,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "리스트안암 (동대문구 제기동 136-3)",
       "type": "40A",
       "deposit": 9075,
-      "monthly": 401000
+      "monthly": 401000,
+      "excl": 40.22,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "리스트안암 (동대문구 제기동 136-3)",
       "type": "40B",
       "units": 2,
       "deposit": 5490,
-      "monthly": 242000
+      "monthly": 242000,
+      "excl": 40.58,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "리스트안암 (동대문구 제기동 136-3)",
       "type": "40B",
       "deposit": 9150,
-      "monthly": 404000
+      "monthly": 404000,
+      "excl": 40.58,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "문정역 마에스트로 (송파구 문정동 55-6)",
       "type": "16",
       "units": 13,
       "deposit": 3354,
-      "monthly": 148000
+      "monthly": 148000,
+      "excl": 16.42,
+      "target": "청년 1순위"
      },
      {
       "site": "문정역 마에스트로 (송파구 문정동 55-6)",
       "type": "16",
       "deposit": 5591,
-      "monthly": 246000
+      "monthly": 246000,
+      "excl": 16.42,
+      "target": "청년 2·3순위"
      },
      {
       "site": "문정역 마에스트로 (송파구 문정동 55-6)",
       "type": "20",
       "units": 2,
       "deposit": 4079,
-      "monthly": 180000
+      "monthly": 180000,
+      "excl": 20.34,
+      "target": "청년 1순위"
      },
      {
       "site": "문정역 마에스트로 (송파구 문정동 55-6)",
       "type": "20",
       "deposit": 6798,
-      "monthly": 300000
+      "monthly": 300000,
+      "excl": 20.34,
+      "target": "청년 2·3순위"
      },
      {
       "site": "문정역 마에스트로 (송파구 문정동 55-6)",
       "type": "34",
       "units": 5,
       "deposit": 6489,
-      "monthly": 286000
+      "monthly": 286000,
+      "excl": 34.87,
+      "target": "청년 1순위"
      },
      {
       "site": "문정역 마에스트로 (송파구 문정동 55-6)",
       "type": "34",
       "deposit": 10815,
-      "monthly": 477000
+      "monthly": 477000,
+      "excl": 34.87,
+      "target": "청년 2·3순위"
      },
      {
       "site": "문정역 마에스트로 (송파구 문정동 55-6)",
       "type": "35",
       "units": 2,
       "deposit": 6599,
-      "monthly": 291000
+      "monthly": 291000,
+      "excl": 35.46,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "문정역 마에스트로 (송파구 문정동 55-6)",
       "type": "35",
       "deposit": 10998,
-      "monthly": 486000
+      "monthly": 486000,
+      "excl": 35.46,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "백악관타워 (광진구 중곡동 93-13)",
       "type": "23A",
       "units": 1,
       "deposit": 3810,
-      "monthly": 168000
+      "monthly": 168000,
+      "excl": 23.42,
+      "target": "청년 1순위"
      },
      {
       "site": "백악관타워 (광진구 중곡동 93-13)",
       "type": "23A",
       "deposit": 6350,
-      "monthly": 280000
+      "monthly": 280000,
+      "excl": 23.42,
+      "target": "청년 2·3순위"
      },
      {
       "site": "보눔하우스 화곡 (강서구 화곡동 401-1)",
       "type": "15",
       "units": 1,
       "deposit": 1714,
-      "monthly": 56000
+      "monthly": 56000,
+      "excl": 15.91,
+      "target": "청년 1순위"
      },
      {
       "site": "보눔하우스 화곡 (강서구 화곡동 401-1)",
       "type": "15",
       "deposit": 2857,
-      "monthly": 93000
+      "monthly": 93000,
+      "excl": 15.91,
+      "target": "청년 2·3순위"
      },
      {
       "site": "사당역 코브 (동작구 사당동 1044-1)",
       "type": "18A",
       "units": 1,
       "deposit": 3307,
-      "monthly": 145000
+      "monthly": 145000,
+      "excl": 18.25,
+      "target": "청년 1순위"
      },
      {
       "site": "사당역 코브 (동작구 사당동 1044-1)",
       "type": "18A",
       "deposit": 5512,
-      "monthly": 243000
+      "monthly": 243000,
+      "excl": 18.25,
+      "target": "청년 2·3순위"
      },
      {
       "site": "사당역 코브 (동작구 사당동 1044-1)",
       "type": "18C",
       "units": 1,
       "deposit": 3417,
-      "monthly": 151000
+      "monthly": 151000,
+      "excl": 18.83,
+      "target": "청년 1순위"
      },
      {
       "site": "사당역 코브 (동작구 사당동 1044-1)",
       "type": "18C",
       "deposit": 5696,
-      "monthly": 252000
+      "monthly": 252000,
+      "excl": 18.83,
+      "target": "청년 2·3순위"
      },
      {
       "site": "사당역 코브 (동작구 사당동 1044-1)",
       "type": "36",
       "units": 1,
       "deposit": 6079,
-      "monthly": 268000
+      "monthly": 268000,
+      "excl": 36.11,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "사당역 코브 (동작구 사당동 1044-1)",
       "type": "36",
       "deposit": 10132,
-      "monthly": 447000
+      "monthly": 447000,
+      "excl": 36.11,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "상봉동양엔파트 (중랑구 상봉동 118-8)",
       "type": "18A",
       "units": 1,
       "deposit": 2355,
-      "monthly": 104000
+      "monthly": 104000,
+      "excl": 18.03,
+      "target": "청년 1순위"
      },
      {
       "site": "상봉동양엔파트 (중랑구 상봉동 118-8)",
       "type": "18A",
       "deposit": 3925,
-      "monthly": 173000
+      "monthly": 173000,
+      "excl": 18.03,
+      "target": "청년 2·3순위"
      },
      {
       "site": "서교동 효성해링턴 타워 (마포구 서교동 395-43)",
       "type": "17",
       "units": 16,
       "deposit": 4115,
-      "monthly": 133000
+      "monthly": 133000,
+      "excl": 17.0,
+      "target": "청년 1순위"
      },
      {
       "site": "서교동 효성해링턴 타워 (마포구 서교동 395-43)",
       "type": "17",
       "deposit": 6859,
-      "monthly": 221000
+      "monthly": 221000,
+      "excl": 17.0,
+      "target": "청년 2·3순위"
      },
      {
       "site": "서교동 효성해링턴 타워 (마포구 서교동 395-43)",
       "type": "37A",
       "units": 8,
       "deposit": 8536,
-      "monthly": 276000
+      "monthly": 276000,
+      "excl": 37.17,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "서교동 효성해링턴 타워 (마포구 서교동 395-43)",
       "type": "37A",
       "deposit": 14227,
-      "monthly": 460000
+      "monthly": 460000,
+      "excl": 37.17,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "서교동 효성해링턴 타워 (마포구 서교동 395-43)",
       "type": "37W",
       "units": 4,
       "deposit": 3840,
-      "monthly": 123000
+      "monthly": 123000,
+      "excl": 37.17,
+      "target": "셰어형(여) 1순위"
      },
      {
       "site": "서교동 효성해링턴 타워 (마포구 서교동 395-43)",
       "type": "37W",
       "deposit": 6401,
-      "monthly": 205000
+      "monthly": 205000,
+      "excl": 37.17,
+      "target": "셰어형(여) 2·3순위"
      },
      {
       "site": "서초꽃마을 (서초구 서초동 1502-12)",
       "type": "16",
       "units": 6,
       "deposit": 2751,
-      "monthly": 87000
+      "monthly": 87000,
+      "excl": 16.63,
+      "target": "청년 1순위"
      },
      {
       "site": "서초꽃마을 (서초구 서초동 1502-12)",
       "type": "16",
       "deposit": 4585,
-      "monthly": 145000
+      "monthly": 145000,
+      "excl": 16.63,
+      "target": "청년 2·3순위"
      },
      {
       "site": "선릉역 마에스트로 (강남구 삼성동 140-32)",
       "type": "22A",
       "units": 11,
       "deposit": 5821,
-      "monthly": 203000
+      "monthly": 203000,
+      "excl": 22.03,
+      "target": "청년 1순위"
      },
      {
       "site": "선릉역 마에스트로 (강남구 삼성동 140-32)",
       "type": "22A",
       "deposit": 9702,
-      "monthly": 339000
+      "monthly": 339000,
+      "excl": 22.03,
+      "target": "청년 2·3순위"
      },
      {
       "site": "선정릉역 모아엘가 퍼스트홈 (강남구 논현동 278-4)",
       "type": "14",
       "units": 2,
       "deposit": 3958,
-      "monthly": 175000
+      "monthly": 175000,
+      "excl": 14.16,
+      "target": "청년 1순위"
      },
      {
       "site": "선정릉역 모아엘가 퍼스트홈 (강남구 논현동 278-4)",
       "type": "14",
       "deposit": 6594,
-      "monthly": 290000
+      "monthly": 290000,
+      "excl": 14.16,
+      "target": "청년 2·3순위"
      },
      {
       "site": "선정릉역 모아엘가 퍼스트홈 (강남구 논현동 278-4)",
       "type": "18",
       "units": 1,
       "deposit": 5250,
-      "monthly": 232000
+      "monthly": 232000,
+      "excl": 18.94,
+      "target": "청년 1순위"
      },
      {
       "site": "선정릉역 모아엘가 퍼스트홈 (강남구 논현동 278-4)",
       "type": "18",
       "deposit": 8746,
-      "monthly": 386000
+      "monthly": 386000,
+      "excl": 18.94,
+      "target": "청년 2·3순위"
      },
      {
       "site": "선정릉역 모아엘가 퍼스트홈 (강남구 논현동 278-4)",
       "type": "20",
       "units": 1,
       "deposit": 5544,
-      "monthly": 244000
+      "monthly": 244000,
+      "excl": 20.06,
+      "target": "청년 1순위"
      },
      {
       "site": "선정릉역 모아엘가 퍼스트홈 (강남구 논현동 278-4)",
       "type": "20",
       "deposit": 9240,
-      "monthly": 407000
+      "monthly": 407000,
+      "excl": 20.06,
+      "target": "청년 2·3순위"
      },
      {
       "site": "선정릉역 모아엘가 퍼스트홈 (강남구 논현동 278-4)",
       "type": "22",
       "units": 2,
       "deposit": 6268,
-      "monthly": 277000
+      "monthly": 277000,
+      "excl": 22.65,
+      "target": "청년 1순위"
      },
      {
       "site": "선정릉역 모아엘가 퍼스트홈 (강남구 논현동 278-4)",
       "type": "22",
       "deposit": 10447,
-      "monthly": 460000
+      "monthly": 460000,
+      "excl": 22.65,
+      "target": "청년 2·3순위"
      },
      {
       "site": "성북 펠릭스 (성북구 하월곡동 88-222)",
       "type": "38",
       "units": 1,
       "deposit": 4050,
-      "monthly": 179000
+      "monthly": 179000,
+      "excl": 38.39,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "성북 펠릭스 (성북구 하월곡동 88-222)",
       "type": "38",
       "deposit": 6750,
-      "monthly": 298000
+      "monthly": 298000,
+      "excl": 38.39,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "성북 펠릭스 (성북구 하월곡동 88-222)",
       "type": "39",
       "units": 1,
       "deposit": 4245,
-      "monthly": 187000
+      "monthly": 187000,
+      "excl": 39.14,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "성북 펠릭스 (성북구 하월곡동 88-222)",
       "type": "39",
       "deposit": 7075,
-      "monthly": 312000
+      "monthly": 312000,
+      "excl": 39.14,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "세이지움 개봉 (구로구 개봉동 403-29)",
       "type": "18B",
       "units": 4,
       "deposit": 2205,
-      "monthly": 97000
+      "monthly": 97000,
+      "excl": 18.55,
+      "target": "청년 1순위"
      },
      {
       "site": "세이지움 개봉 (구로구 개봉동 403-29)",
       "type": "18B",
       "deposit": 3675,
-      "monthly": 162000
+      "monthly": 162000,
+      "excl": 18.55,
+      "target": "청년 2·3순위"
      },
      {
       "site": "세이지움 개봉 (구로구 개봉동 403-29)",
       "type": "36",
       "units": 1,
       "deposit": 3945,
-      "monthly": 174000
+      "monthly": 174000,
+      "excl": 36.65,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "세이지움 개봉 (구로구 개봉동 403-29)",
       "type": "36",
       "deposit": 6575,
-      "monthly": 290000
+      "monthly": 290000,
+      "excl": 36.65,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "세이지움 상봉 (중랑구 상봉동 109-28)",
       "type": "23",
       "units": 9,
       "deposit": 3105,
-      "monthly": 137000
+      "monthly": 137000,
+      "excl": 23.98,
+      "target": "청년 1순위"
      },
      {
       "site": "세이지움 상봉 (중랑구 상봉동 109-28)",
       "type": "23",
       "deposit": 5175,
-      "monthly": 229000
+      "monthly": 229000,
+      "excl": 23.98,
+      "target": "청년 2·3순위"
      },
      {
       "site": "세이지움 상봉 (중랑구 상봉동 109-28)",
       "type": "39",
       "units": 5,
       "deposit": 9690,
-      "monthly": 428000
+      "monthly": 428000,
+      "excl": 39.91,
+      "target": "신혼부부Ⅱ 소득 80% 이내"
      },
      {
       "site": "세이지움 상봉 (중랑구 상봉동 109-28)",
       "type": "39",
       "deposit": 11305,
-      "monthly": 499000
+      "monthly": 499000,
+      "excl": 39.91,
+      "target": "신혼부부Ⅱ 소득 130% 이내"
      },
      {
       "site": "센터스퀘어 발산 (강서구 내발산동 647-1)",
       "type": "36",
       "units": 2,
       "deposit": 4800,
-      "monthly": 212000
+      "monthly": 212000,
+      "excl": 36.99,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "센터스퀘어 발산 (강서구 내발산동 647-1)",
       "type": "36",
       "deposit": 8000,
-      "monthly": 353000
+      "monthly": 353000,
+      "excl": 36.99,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "센터스퀘어 서울대점 (관악구 신림동 1747)",
       "type": "16",
       "units": 2,
       "deposit": 2520,
-      "monthly": 111000
+      "monthly": 111000,
+      "excl": 16.82,
+      "target": "청년 1순위"
      },
      {
       "site": "센터스퀘어 서울대점 (관악구 신림동 1747)",
       "type": "16",
       "deposit": 4200,
-      "monthly": 186000
+      "monthly": 186000,
+      "excl": 16.82,
+      "target": "청년 2·3순위"
      },
      {
       "site": "센터스퀘어 서울대점 (관악구 신림동 1747)",
       "type": "44A",
       "units": 1,
       "deposit": 5930,
-      "monthly": 260000
+      "monthly": 260000,
+      "excl": 44.62,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "센터스퀘어 서울대점 (관악구 신림동 1747)",
       "type": "44A",
       "deposit": 9880,
-      "monthly": 440000
+      "monthly": 440000,
+      "excl": 44.62,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "센터스퀘어 서울대점 (관악구 신림동 1747)",
       "type": "44C",
       "units": 1,
       "deposit": 11850,
-      "monthly": 520000
+      "monthly": 520000,
+      "excl": 44.62,
+      "target": "신혼부부Ⅱ 소득 80% 이내"
      },
      {
       "site": "센터스퀘어 서울대점 (관악구 신림동 1747)",
       "type": "44C",
       "deposit": 13830,
-      "monthly": 610000
+      "monthly": 610000,
+      "excl": 44.62,
+      "target": "신혼부부Ⅱ 소득 130% 이내"
      },
      {
       "site": "센터스퀘어등촌 (강서구 염창동 274-17)",
       "type": "18",
       "units": 11,
       "deposit": 2794,
-      "monthly": 90000
+      "monthly": 90000,
+      "target": "청년 1순위"
      },
      {
       "site": "센터스퀘어등촌 (강서구 염창동 274-17)",
       "type": "18",
       "deposit": 4657,
-      "monthly": 150000
+      "monthly": 150000,
+      "target": "청년 2·3순위"
      },
      {
       "site": "센텀힐스 한강 (광진구 구의동 587-62)",
       "type": "16",
       "units": 1,
       "deposit": 2736,
-      "monthly": 97000
+      "monthly": 97000,
+      "excl": 16.39,
+      "target": "청년 1순위"
      },
      {
       "site": "센텀힐스 한강 (광진구 구의동 587-62)",
       "type": "16",
       "deposit": 4560,
-      "monthly": 162000
+      "monthly": 162000,
+      "excl": 16.39,
+      "target": "청년 2·3순위"
      },
      {
       "site": "센텀힐스 한강 (광진구 구의동 587-62)",
       "type": "18",
       "units": 1,
       "deposit": 3008,
-      "monthly": 107000
+      "monthly": 107000,
+      "excl": 18.04,
+      "target": "청년 1순위"
      },
      {
       "site": "센텀힐스 한강 (광진구 구의동 587-62)",
       "type": "18",
       "deposit": 5013,
-      "monthly": 178000
+      "monthly": 178000,
+      "excl": 18.04,
+      "target": "청년 2·3순위"
      },
      {
       "site": "스타타워 (서대문구 남가좌동 269-1)",
       "type": "18",
       "units": 1,
       "deposit": 2898,
-      "monthly": 128000
+      "monthly": 128000,
+      "excl": 18.01,
+      "target": "청년 1순위"
      },
      {
       "site": "스타타워 (서대문구 남가좌동 269-1)",
       "type": "18",
       "deposit": 4830,
-      "monthly": 213000
+      "monthly": 213000,
+      "excl": 18.01,
+      "target": "청년 2·3순위"
      },
      {
       "site": "어바니엘 위드 더 스타일 충정로 (서대문구 충정로3가 72-1)",
       "type": "17",
       "units": 1,
       "deposit": 2008,
-      "monthly": 84000
+      "monthly": 84000,
+      "excl": 17.0,
+      "target": "청년 1순위"
      },
      {
       "site": "어바니엘 위드 더 스타일 충정로 (서대문구 충정로3가 72-1)",
       "type": "17",
       "deposit": 3346,
-      "monthly": 140000
+      "monthly": 140000,
+      "excl": 17.0,
+      "target": "청년 2·3순위"
      },
      {
       "site": "어반허브 서울 스테이션 (용산구 서계동 100-1)",
       "type": "21A",
       "units": 5,
       "deposit": 3435,
-      "monthly": 152000
+      "monthly": 152000,
+      "excl": 21.2,
+      "target": "청년 1순위"
      },
      {
       "site": "어반허브 서울 스테이션 (용산구 서계동 100-1)",
       "type": "21A",
       "deposit": 5725,
-      "monthly": 253000
+      "monthly": 253000,
+      "excl": 21.2,
+      "target": "청년 2·3순위"
      },
      {
       "site": "어반허브 서울 스테이션 (용산구 서계동 100-1)",
       "type": "26",
       "units": 1,
       "deposit": 4140,
-      "monthly": 183000
+      "monthly": 183000,
+      "excl": 26.1,
+      "target": "청년 1순위"
      },
      {
       "site": "어반허브 서울 스테이션 (용산구 서계동 100-1)",
       "type": "26",
       "deposit": 6900,
-      "monthly": 305000
+      "monthly": 305000,
+      "excl": 26.1,
+      "target": "청년 2·3순위"
      },
      {
       "site": "에드가 개봉 (구로구 개봉동 179-11)",
       "type": "35",
       "units": 2,
       "deposit": 3945,
-      "monthly": 174000
+      "monthly": 174000,
+      "excl": 35.36,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "에드가 개봉 (구로구 개봉동 179-11)",
       "type": "35",
       "deposit": 6575,
-      "monthly": 290000
+      "monthly": 290000,
+      "excl": 35.36,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "에드가 상계 (노원구 상계동 1049-71)",
       "type": "18",
       "units": 1,
       "deposit": 2340,
-      "monthly": 103000
+      "monthly": 103000,
+      "excl": 18.14,
+      "target": "청년 1순위"
      },
      {
       "site": "에드가 상계 (노원구 상계동 1049-71)",
       "type": "18",
       "deposit": 3900,
-      "monthly": 172000
+      "monthly": 172000,
+      "excl": 18.14,
+      "target": "청년 2·3순위"
      },
      {
       "site": "에이트 플레이스 (중랑구 묵동 8)",
       "type": "39B",
       "units": 3,
       "deposit": 5340,
-      "monthly": 236000
+      "monthly": 236000,
+      "excl": 39.18,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "에이트 플레이스 (중랑구 묵동 8)",
       "type": "39B",
       "deposit": 8900,
-      "monthly": 393000
+      "monthly": 393000,
+      "excl": 39.18,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "엘크루 발산 (강서구 등촌동 671-1)",
       "type": "15",
       "units": 8,
       "deposit": 2993,
-      "monthly": 72000
+      "monthly": 72000,
+      "excl": 15.33,
+      "target": "청년 1순위"
      },
      {
       "site": "엘크루 발산 (강서구 등촌동 671-1)",
       "type": "15",
       "deposit": 4989,
-      "monthly": 120000
+      "monthly": 120000,
+      "excl": 15.33,
+      "target": "청년 2·3순위"
      },
      {
       "site": "옥산 그린타워 (광진구 구의동 587-64)",
       "type": "32M",
       "units": 2,
       "deposit": 1861,
-      "monthly": 73000
+      "monthly": 73000,
+      "excl": 15.96,
+      "target": "셰어형(남) 1순위"
      },
      {
       "site": "옥산 그린타워 (광진구 구의동 587-64)",
       "type": "32M",
       "deposit": 3101,
-      "monthly": 121000
+      "monthly": 121000,
+      "excl": 15.96,
+      "target": "셰어형(남) 2·3순위"
      },
      {
       "site": "옥산 그린타워 (광진구 구의동 587-64)",
       "type": "32W",
       "units": 1,
       "deposit": 1861,
-      "monthly": 73000
+      "monthly": 73000,
+      "excl": 15.96,
+      "target": "셰어형(여) 1순위"
      },
      {
       "site": "옥산 그린타워 (광진구 구의동 587-64)",
       "type": "32W",
       "deposit": 3101,
-      "monthly": 121000
+      "monthly": 121000,
+      "excl": 15.96,
+      "target": "셰어형(여) 2·3순위"
      },
      {
       "site": "와이센트럴시티 상봉 (중랑구 상봉동 100)",
       "type": "20",
       "units": 8,
       "deposit": 2655,
-      "monthly": 117000
+      "monthly": 117000,
+      "excl": 20.08,
+      "target": "청년 1순위"
      },
      {
       "site": "와이센트럴시티 상봉 (중랑구 상봉동 100)",
       "type": "20",
       "deposit": 4425,
-      "monthly": 195000
+      "monthly": 195000,
+      "excl": 20.08,
+      "target": "청년 2·3순위"
      },
      {
       "site": "용산 남영역 롯데캐슬 헤리티지 (용산구 갈월동 98-6)",
       "type": "23",
       "units": 2,
       "deposit": 4260,
-      "monthly": 188000
+      "monthly": 188000,
+      "excl": 23.97,
+      "target": "청년 1순위"
      },
      {
       "site": "용산 남영역 롯데캐슬 헤리티지 (용산구 갈월동 98-6)",
       "type": "23",
       "deposit": 7100,
-      "monthly": 314000
+      "monthly": 314000,
+      "excl": 23.97,
+      "target": "청년 2·3순위"
      },
      {
       "site": "용산 남영역 롯데캐슬 헤리티지 (용산구 갈월동 98-6)",
       "type": "49",
       "units": 2,
       "deposit": 15930,
-      "monthly": 704000
+      "monthly": 704000,
+      "excl": 49.75,
+      "target": "신혼부부Ⅱ 소득 80% 이내"
      },
      {
       "site": "용산 남영역 롯데캐슬 헤리티지 (용산구 갈월동 98-6)",
       "type": "49",
       "deposit": 18585,
-      "monthly": 821000
+      "monthly": 821000,
+      "excl": 49.75,
+      "target": "신혼부부Ⅱ 소득 130% 이내"
      },
      {
       "site": "용산 원효 루미니 (용산구 원효로1가 104)",
       "type": "29",
       "units": 4,
       "deposit": 5245,
-      "monthly": 192000
+      "monthly": 192000,
+      "excl": 29.96,
+      "target": "청년 1순위"
      },
      {
       "site": "용산 원효 루미니 (용산구 원효로1가 104)",
       "type": "29",
       "deposit": 8742,
-      "monthly": 320000
+      "monthly": 320000,
+      "excl": 29.96,
+      "target": "청년 2·3순위"
      },
      {
       "site": "용산 원효 루미니 (용산구 원효로1가 104)",
       "type": "29M",
       "units": 4,
       "deposit": 2622,
-      "monthly": 95000
+      "monthly": 95000,
+      "excl": 29.96,
+      "target": "셰어형(남) 1순위"
      },
      {
       "site": "용산 원효 루미니 (용산구 원효로1가 104)",
       "type": "29M",
       "deposit": 4371,
-      "monthly": 158000
+      "monthly": 158000,
+      "excl": 29.96,
+      "target": "셰어형(남) 2·3순위"
      },
      {
       "site": "용산 원효 루미니 (용산구 원효로1가 104)",
       "type": "29W",
       "units": 1,
       "deposit": 2622,
-      "monthly": 95000
+      "monthly": 95000,
+      "excl": 29.96,
+      "target": "셰어형(여) 1순위"
      },
      {
       "site": "용산 원효 루미니 (용산구 원효로1가 104)",
       "type": "29W",
       "deposit": 4371,
-      "monthly": 158000
+      "monthly": 158000,
+      "excl": 29.96,
+      "target": "셰어형(여) 2·3순위"
      },
      {
       "site": "용산베르디움프렌즈 (용산구 한강로 2가 2-350)",
       "type": "39M",
       "units": 13,
       "deposit": 2671,
-      "monthly": 91000
+      "monthly": 91000,
+      "excl": 39.81,
+      "target": "셰어형(남) 1순위"
      },
      {
       "site": "용산베르디움프렌즈 (용산구 한강로 2가 2-350)",
       "type": "39M",
       "deposit": 4452,
-      "monthly": 151000
+      "monthly": 151000,
+      "excl": 39.81,
+      "target": "셰어형(남) 2·3순위"
      },
      {
       "site": "용산베르디움프렌즈 (용산구 한강로 2가 2-350)",
       "type": "39W",
       "units": 25,
       "deposit": 2671,
-      "monthly": 91000
+      "monthly": 91000,
+      "excl": 39.81,
+      "target": "셰어형(여) 1순위"
      },
      {
       "site": "용산베르디움프렌즈 (용산구 한강로 2가 2-350)",
       "type": "39W",
       "deposit": 4452,
-      "monthly": 151000
+      "monthly": 151000,
+      "excl": 39.81,
+      "target": "셰어형(여) 2·3순위"
      },
      {
       "site": "유벤투스 240 (관악구 신림동 1644-3)",
       "type": "16",
       "units": 12,
       "deposit": 2355,
-      "monthly": 104000
+      "monthly": 104000,
+      "excl": 16.55,
+      "target": "청년 1순위"
      },
      {
       "site": "유벤투스 240 (관악구 신림동 1644-3)",
       "type": "16",
       "deposit": 3925,
-      "monthly": 173000
+      "monthly": 173000,
+      "excl": 16.55,
+      "target": "청년 2·3순위"
      },
      {
       "site": "인히어 쌍문 (도봉구 쌍문동 103-6)",
       "type": "16",
       "units": 1,
       "deposit": 2403,
-      "monthly": 84000
+      "monthly": 84000,
+      "excl": 16.27,
+      "target": "청년 1순위"
      },
      {
       "site": "인히어 쌍문 (도봉구 쌍문동 103-6)",
       "type": "16",
       "deposit": 4005,
-      "monthly": 139000
+      "monthly": 139000,
+      "excl": 16.27,
+      "target": "청년 2·3순위"
      },
      {
       "site": "인히어 쌍문 (도봉구 쌍문동 103-6)",
       "type": "19",
       "units": 8,
       "deposit": 2826,
-      "monthly": 98000
+      "monthly": 98000,
+      "excl": 19.17,
+      "target": "청년 1순위"
      },
      {
       "site": "인히어 쌍문 (도봉구 쌍문동 103-6)",
       "type": "19",
       "deposit": 4710,
-      "monthly": 163000
+      "monthly": 163000,
+      "excl": 19.17,
+      "target": "청년 2·3순위"
      },
      {
       "site": "제이스타상봉 (중랑구 상봉동 109-34)",
       "type": "17",
       "units": 1,
       "deposit": 2635,
-      "monthly": 94000
+      "monthly": 94000,
+      "excl": 17.75,
+      "target": "청년 1순위"
      },
      {
       "site": "제이스타상봉 (중랑구 상봉동 109-34)",
       "type": "17",
       "deposit": 4392,
-      "monthly": 156000
+      "monthly": 156000,
+      "excl": 17.75,
+      "target": "청년 2·3순위"
      },
      {
       "site": "준타워 (영등포구 신길동 173-6)",
       "type": "31",
       "units": 1,
       "deposit": 4998,
-      "monthly": 220000
+      "monthly": 220000,
+      "excl": 31.12,
+      "target": "청년 1순위"
      },
      {
       "site": "준타워 (영등포구 신길동 173-6)",
       "type": "31",
       "deposit": 8326,
-      "monthly": 367000
+      "monthly": 367000,
+      "excl": 31.12,
+      "target": "청년 2·3순위"
      },
      {
       "site": "천호역한강리슈빌 (강동구 천호동 458-3)",
       "type": "14B",
       "units": 1,
       "deposit": 3499,
-      "monthly": 110000
+      "monthly": 110000,
+      "excl": 14.1,
+      "target": "청년 1순위"
      },
      {
       "site": "천호역한강리슈빌 (강동구 천호동 458-3)",
       "type": "14B",
       "deposit": 5832,
-      "monthly": 183000
+      "monthly": 183000,
+      "excl": 14.1,
+      "target": "청년 2·3순위"
      },
      {
       "site": "천호역한강리슈빌 (강동구 천호동 458-3)",
       "type": "32",
       "units": 1,
       "deposit": 8432,
-      "monthly": 267000
+      "monthly": 267000,
+      "excl": 32.72,
+      "target": "청년 1순위"
      },
      {
       "site": "천호역한강리슈빌 (강동구 천호동 458-3)",
       "type": "32",
       "deposit": 14053,
-      "monthly": 445000
+      "monthly": 445000,
+      "excl": 32.72,
+      "target": "청년 2·3순위"
      },
      {
       "site": "최강타워 (관악구 신림동 1745)",
       "type": "18",
       "units": 1,
       "deposit": 3496,
-      "monthly": 154000
+      "monthly": 154000,
+      "excl": 18.89,
+      "target": "청년 1순위"
      },
      {
       "site": "최강타워 (관악구 신림동 1745)",
       "type": "18",
       "deposit": 5827,
-      "monthly": 257000
+      "monthly": 257000,
+      "excl": 18.89,
+      "target": "청년 2·3순위"
      },
      {
       "site": "최강타워 (관악구 신림동 1745)",
       "type": "39A",
       "units": 3,
       "deposit": 6174,
-      "monthly": 273000
+      "monthly": 273000,
+      "excl": 39.66,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "최강타워 (관악구 신림동 1745)",
       "type": "39A",
       "deposit": 10290,
-      "monthly": 454000
+      "monthly": 454000,
+      "excl": 39.66,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "최강타워 (관악구 신림동 1745)",
       "type": "39B",
       "units": 1,
       "deposit": 6226,
-      "monthly": 275000
+      "monthly": 275000,
+      "excl": 39.97,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "최강타워 (관악구 신림동 1745)",
       "type": "39B",
       "deposit": 10374,
-      "monthly": 457000
+      "monthly": 457000,
+      "excl": 39.97,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "최강타워 (관악구 신림동 1745)",
       "type": "42A",
       "units": 2,
       "deposit": 6489,
-      "monthly": 286000
+      "monthly": 286000,
+      "excl": 42.72,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "최강타워 (관악구 신림동 1745)",
       "type": "42A",
       "deposit": 10815,
-      "monthly": 477000
+      "monthly": 477000,
+      "excl": 42.72,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "최강타워 (관악구 신림동 1745)",
       "type": "42B",
       "units": 2,
       "deposit": 6363,
-      "monthly": 281000
+      "monthly": 281000,
+      "excl": 42.86,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "최강타워 (관악구 신림동 1745)",
       "type": "42B",
       "deposit": 10605,
-      "monthly": 468000
+      "monthly": 468000,
+      "excl": 42.86,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "칼튼테라스 (중랑구 묵동 176-39)",
       "type": "16",
       "units": 2,
       "deposit": 2781,
-      "monthly": 95000
+      "monthly": 95000,
+      "excl": 16.81,
+      "target": "청년 1순위"
      },
      {
       "site": "칼튼테라스 (중랑구 묵동 176-39)",
       "type": "16",
       "deposit": 4635,
-      "monthly": 158000
+      "monthly": 158000,
+      "excl": 16.81,
+      "target": "청년 2·3순위"
      },
      {
       "site": "코네스트(CONEST) (서초구 서초동 1365-8)",
       "type": "17A",
       "units": 6,
       "deposit": 4217,
-      "monthly": 143000
+      "monthly": 143000,
+      "excl": 17.9,
+      "target": "청년 1순위"
      },
      {
       "site": "코네스트(CONEST) (서초구 서초동 1365-8)",
       "type": "17A",
       "deposit": 7029,
-      "monthly": 239000
+      "monthly": 239000,
+      "excl": 17.9,
+      "target": "청년 2·3순위"
      },
      {
       "site": "퀸즈W 청량리역 (동대문구 전농동 127-359)",
       "type": "20A",
       "units": 1,
       "deposit": 3225,
-      "monthly": 142000
+      "monthly": 142000,
+      "excl": 20.0,
+      "target": "청년 1순위"
      },
      {
       "site": "퀸즈W 청량리역 (동대문구 전농동 127-359)",
       "type": "20A",
       "deposit": 5375,
-      "monthly": 237000
+      "monthly": 237000,
+      "excl": 20.0,
+      "target": "청년 2·3순위"
      },
      {
       "site": "퀸즈W 청량리역 (동대문구 전농동 127-359)",
       "type": "41B",
       "units": 1,
       "deposit": 6000,
-      "monthly": 265000
+      "monthly": 265000,
+      "excl": 41.4,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "퀸즈W 청량리역 (동대문구 전농동 127-359)",
       "type": "41B",
       "deposit": 10000,
-      "monthly": 442000
+      "monthly": 442000,
+      "excl": 41.4,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "태릉입구역 이니티움 (노원구 공릉동 684-41)",
       "type": "20",
       "units": 2,
       "deposit": 2745,
-      "monthly": 121000
+      "monthly": 121000,
+      "excl": 20.01,
+      "target": "청년 1순위"
      },
      {
       "site": "태릉입구역 이니티움 (노원구 공릉동 684-41)",
       "type": "20",
       "deposit": 4575,
-      "monthly": 202000
+      "monthly": 202000,
+      "excl": 20.01,
+      "target": "청년 2·3순위"
      },
      {
       "site": "하트리움 (동대문구 휘경동 380)",
       "type": "33",
       "units": 1,
       "deposit": 6237,
-      "monthly": 275000
+      "monthly": 275000,
+      "excl": 33.74,
+      "target": "청년 1순위"
      },
      {
       "site": "하트리움 (동대문구 휘경동 380)",
       "type": "33",
       "deposit": 10395,
-      "monthly": 458000
+      "monthly": 458000,
+      "excl": 33.74,
+      "target": "청년 2·3순위"
      },
      {
       "site": "한화포레나 당산 (영등포구 당산동 2가 165)",
       "type": "26",
       "units": 1,
       "deposit": 4179,
-      "monthly": 184000
+      "monthly": 184000,
+      "excl": 26.71,
+      "target": "청년 1순위"
      },
      {
       "site": "한화포레나 당산 (영등포구 당산동 2가 165)",
       "type": "26",
       "deposit": 6961,
-      "monthly": 307000
+      "monthly": 307000,
+      "excl": 26.71,
+      "target": "청년 2·3순위"
      },
      {
       "site": "한화포레나 당산 (영등포구 당산동 2가 165)",
       "type": "36",
       "units": 1,
       "deposit": 5155,
-      "monthly": 227000
+      "monthly": 227000,
+      "excl": 36.71,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "한화포레나 당산 (영등포구 당산동 2가 165)",
       "type": "36",
       "deposit": 8589,
-      "monthly": 379000
+      "monthly": 379000,
+      "excl": 36.71,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "해링턴플레이스 노원 센트럴 (노원구 상계동 690)",
       "type": "23",
       "units": 1,
       "deposit": 3150,
-      "monthly": 139000
+      "monthly": 139000,
+      "excl": 23.57,
+      "target": "청년 1순위"
      },
      {
       "site": "해링턴플레이스 노원 센트럴 (노원구 상계동 690)",
       "type": "23",
       "deposit": 5250,
-      "monthly": 232000
+      "monthly": 232000,
+      "excl": 23.57,
+      "target": "청년 2·3순위"
      },
      {
       "site": "호반베르디움 스테이원 (은평구 대조동 241)",
       "type": "17",
       "units": 1,
       "deposit": 3675,
-      "monthly": 162000
+      "monthly": 162000,
+      "excl": 17.73,
+      "target": "청년 1순위"
      },
      {
       "site": "호반베르디움 스테이원 (은평구 대조동 241)",
       "type": "17",
       "deposit": 6121,
-      "monthly": 269000
+      "monthly": 269000,
+      "excl": 17.73,
+      "target": "청년 2·3순위"
      },
      {
       "site": "호반베르디움 스테이원 (은평구 대조동 241)",
       "type": "20",
       "units": 2,
       "deposit": 4116,
-      "monthly": 181000
+      "monthly": 181000,
+      "excl": 20.23,
+      "target": "청년 1순위"
      },
      {
       "site": "호반베르디움 스테이원 (은평구 대조동 241)",
       "type": "20",
       "deposit": 6856,
-      "monthly": 302000
+      "monthly": 302000,
+      "excl": 20.23,
+      "target": "청년 2·3순위"
      },
      {
       "site": "호반베르디움 스테이원 (은평구 대조동 241)",
       "type": "21",
       "units": 5,
       "deposit": 4378,
-      "monthly": 193000
+      "monthly": 193000,
+      "excl": 21.97,
+      "target": "청년 1순위"
      },
      {
       "site": "호반베르디움 스테이원 (은평구 대조동 241)",
       "type": "21",
       "deposit": 7297,
-      "monthly": 322000
+      "monthly": 322000,
+      "excl": 21.97,
+      "target": "청년 2·3순위"
      },
      {
       "site": "호반베르디움 스테이원 (은평구 대조동 241)",
       "type": "36B",
       "units": 1,
       "deposit": 8032,
-      "monthly": 354000
+      "monthly": 354000,
+      "excl": 36.24,
+      "target": "신혼부부Ⅱ 소득 80% 이내"
      },
      {
       "site": "호반베르디움 스테이원 (은평구 대조동 241)",
       "type": "36B",
       "deposit": 9376,
-      "monthly": 413000
+      "monthly": 413000,
+      "excl": 36.24,
+      "target": "신혼부부Ⅱ 소득 130% 이내"
      },
      {
       "site": "홍대크리원 (마포구 상수동 355-2)",
       "type": "16",
       "units": 2,
       "deposit": 3326,
-      "monthly": 108000
+      "monthly": 108000,
+      "excl": 16.9,
+      "target": "청년 1순위"
      },
      {
       "site": "홍대크리원 (마포구 상수동 355-2)",
       "type": "16",
       "deposit": 5543,
-      "monthly": 180000
+      "monthly": 180000,
+      "excl": 16.9,
+      "target": "청년 2·3순위"
      },
      {
       "site": "휘경제이스카이시티 (동대문구 휘경동 192-1)",
       "type": "26",
       "units": 1,
       "deposit": 3612,
-      "monthly": 124000
+      "monthly": 124000,
+      "excl": 26.32,
+      "target": "신혼부부Ⅰ 소득 50% 이내"
      },
      {
       "site": "휘경제이스카이시티 (동대문구 휘경동 192-1)",
       "type": "26",
       "deposit": 6020,
-      "monthly": 206000
+      "monthly": 206000,
+      "excl": 26.32,
+      "target": "신혼부부Ⅰ 소득 70% 이내"
      },
      {
       "site": "힐데스하임 (성동구 용답동 233-1)",
       "type": "14",
       "units": 8,
       "deposit": 3570,
-      "monthly": 124000
+      "monthly": 124000,
+      "excl": 14.0,
+      "target": "청년 1순위"
      },
      {
       "site": "힐데스하임 (성동구 용답동 233-1)",
       "type": "14",
       "deposit": 5949,
-      "monthly": 207000
+      "monthly": 207000,
+      "excl": 14.0,
+      "target": "청년 2·3순위"
      }
     ],
-    "places": []
+    "places": [],
+    "sizes": [
+     {
+      "site": "강변스카이타워 광진구 구의동 587-6",
+      "type": "18A",
+      "excl": 18.95
+     },
+     {
+      "site": "강변스카이타워 광진구 구의동 587-6",
+      "type": "36A",
+      "excl": 36.76
+     },
+     {
+      "site": "이.서 마포구 염리동 172-10",
+      "type": "18A",
+      "excl": 18.13
+     },
+     {
+      "site": "이.서 마포구 염리동 172-10",
+      "type": "18B",
+      "excl": 18.97
+     },
+     {
+      "site": "이.서 마포구 염리동 172-10",
+      "type": "19",
+      "excl": 19.12
+     },
+     {
+      "site": "이.서 마포구 염리동 172-10",
+      "type": "42",
+      "excl": 42.57
+     },
+     {
+      "site": "이.서 마포구 염리동 172-10",
+      "type": "49",
+      "excl": 49.72
+     },
+     {
+      "site": "센트레빌 웨스트온 금천구 독산동 292-6",
+      "type": "19A",
+      "excl": 19.33
+     },
+     {
+      "site": "센트레빌 웨스트온 금천구 독산동 292-6",
+      "type": "19B",
+      "excl": 19.78
+     },
+     {
+      "site": "센트레빌 웨스트온 금천구 독산동 292-6",
+      "type": "21",
+      "excl": 21.21
+     },
+     {
+      "site": "센트레빌 웨스트온 금천구 독산동 292-6",
+      "type": "41A",
+      "excl": 41.21
+     },
+     {
+      "site": "센트레빌 웨스트온 금천구 독산동 292-6",
+      "type": "41B",
+      "excl": 41.79
+     },
+     {
+      "site": "센트레빌 웨스트온 금천구 독산동 292-6",
+      "type": "43",
+      "excl": 43.46
+     },
+     {
+      "site": "센트레빌 웨스트온 금천구 독산동 292-6",
+      "type": "59",
+      "excl": 59.02
+     },
+     {
+      "site": "더청아진 성동구 홍익동 150",
+      "type": "18",
+      "excl": 18.22
+     },
+     {
+      "site": "더청아진 성동구 홍익동 150",
+      "type": "18A",
+      "excl": 18.22
+     },
+     {
+      "site": "더청아진 성동구 홍익동 150",
+      "type": "36",
+      "excl": 36.42
+     },
+     {
+      "site": "상봉생활 중랑구 상봉동 116-49",
+      "type": "20",
+      "excl": 20.2
+     },
+     {
+      "site": "상봉생활 중랑구 상봉동 116-49",
+      "type": "39",
+      "excl": 39.66
+     },
+     {
+      "site": "상봉생활 중랑구 상봉동 116-49",
+      "type": "43",
+      "excl": 43.61
+     },
+     {
+      "site": "상봉생활 중랑구 상봉동 116-49",
+      "type": "44",
+      "excl": 44.46
+     },
+     {
+      "site": "상봉생활 중랑구 상봉동 116-49",
+      "type": "59A",
+      "excl": 59.97
+     },
+     {
+      "site": "상봉생활 중랑구 상봉동 116-49",
+      "type": "59B",
+      "excl": 59.77
+     },
+     {
+      "site": "한강더퍼스트타워 동작구 노량진동 39-20",
+      "type": "18",
+      "excl": 18.01
+     },
+     {
+      "site": "한강더퍼스트타워 동작구 노량진동 39-20",
+      "type": "36",
+      "excl": 36.62
+     },
+     {
+      "site": "송파해링턴타워 송파구 장지동 842-1",
+      "type": "18A",
+      "excl": 18.01
+     },
+     {
+      "site": "송파해링턴타워 송파구 장지동 842-1",
+      "type": "36A",
+      "excl": 36.05
+     },
+     {
+      "site": "맹그로브 창천 서대문구 창천동 502-11",
+      "type": "23A",
+      "excl": 23.2
+     },
+     {
+      "site": "맹그로브 창천 서대문구 창천동 502-11",
+      "type": "23B",
+      "excl": 23.2
+     },
+     {
+      "site": "맹그로브 창천 서대문구 창천동 502-11",
+      "type": "23C",
+      "excl": 23.2
+     },
+     {
+      "site": "맹그로브 창천 서대문구 창천동 502-11",
+      "type": "26A",
+      "excl": 26.43
+     },
+     {
+      "site": "맹그로브 창천 서대문구 창천동 502-11",
+      "type": "26B",
+      "excl": 26.21
+     },
+     {
+      "site": "맹그로브 창천 서대문구 창천동 502-11",
+      "type": "29",
+      "excl": 29.9
+     },
+     {
+      "site": "리마크빌 마포 마포구 염리동 85-2",
+      "type": "25",
+      "excl": 25.35
+     },
+     {
+      "site": "리마크빌 마포 마포구 염리동 85-2",
+      "type": "45",
+      "excl": 45.09
+     },
+     {
+      "site": "미아 헤리츠타워 성북구 하월곡동 80-55",
+      "type": "19",
+      "excl": 19.86
+     },
+     {
+      "site": "미아 헤리츠타워 성북구 하월곡동 80-55",
+      "type": "36",
+      "excl": 36.93
+     },
+     {
+      "site": "미아 헤리츠타워 성북구 하월곡동 80-55",
+      "type": "59",
+      "excl": 59.87
+     },
+     {
+      "site": "이랜드 PEER DMC 서대문구 북가좌동 333-1",
+      "type": "20",
+      "excl": 20.5
+     },
+     {
+      "site": "이랜드 PEER DMC 서대문구 북가좌동 333-1",
+      "type": "46",
+      "excl": 46.38
+     },
+     {
+      "site": "도무스 서초 서초구 서초동 1673-3",
+      "type": "19A",
+      "excl": 19.13
+     },
+     {
+      "site": "도무스 서초 서초구 서초동 1673-3",
+      "type": "19E",
+      "excl": 19.19
+     },
+     {
+      "site": "BX201 (관악구 봉천동 854-3)",
+      "type": "15",
+      "excl": 15.75
+     },
+     {
+      "site": "BX201 (관악구 봉천동 854-3)",
+      "type": "15.75",
+      "excl": 15.75
+     },
+     {
+      "site": "BX201 (관악구 봉천동 854-3)",
+      "type": "31",
+      "excl": 31.5
+     },
+     {
+      "site": "BX201 (관악구 봉천동 854-3)",
+      "type": "31.50",
+      "excl": 31.5
+     },
+     {
+      "site": "Lumino 816 (은평구 불광동 302-13)",
+      "type": "17E",
+      "excl": 17.54
+     },
+     {
+      "site": "THE STUDIO 163 (은평구 갈현동 456-25)",
+      "type": "17A",
+      "excl": 17.89
+     },
+     {
+      "site": "건대입구역 더포디엄 830 (광진구 자양동 8-8)",
+      "type": "42",
+      "excl": 42.16
+     },
+     {
+      "site": "골든노블레스 (동작구 대방동 403-16)",
+      "type": "36",
+      "excl": 36.06
+     },
+     {
+      "site": "광운대역 현대프라힐스 (노원구 월계동 410-3)",
+      "type": "18B",
+      "excl": 18.53
+     },
+     {
+      "site": "광운대역 현대프라힐스 (노원구 월계동 410-3)",
+      "type": "18C",
+      "excl": 18.16
+     },
+     {
+      "site": "구산주택 (은평구 구산동 198-3)",
+      "type": "33B",
+      "excl": 33.95
+     },
+     {
+      "site": "길동생활A동 (강동구 길동 367-1)",
+      "type": "17",
+      "excl": 17.11
+     },
+     {
+      "site": "길동생활A동 (강동구 길동 367-1)",
+      "type": "36",
+      "excl": 36.49
+     },
+     {
+      "site": "길동생활B동 (강동구 길동 368-7)",
+      "type": "17B",
+      "excl": 17.01
+     },
+     {
+      "site": "길동생활B동 (강동구 길동 368-7)",
+      "type": "36A",
+      "excl": 36.49
+     },
+     {
+      "site": "길동생활B동 (강동구 길동 368-7)",
+      "type": "36B",
+      "excl": 36.49
+     },
+     {
+      "site": "더써밋 타워 (동작구 노량진동 54-1)",
+      "type": "18A",
+      "excl": 18.3
+     },
+     {
+      "site": "더써밋 타워 (동작구 노량진동 54-1)",
+      "type": "34B",
+      "excl": 34.46
+     },
+     {
+      "site": "더원역삼 (강남구 역삼동 738-29)",
+      "type": "17",
+      "excl": 17.66
+     },
+     {
+      "site": "더원역삼 (강남구 역삼동 738-29)",
+      "type": "17.66",
+      "excl": 17.66
+     },
+     {
+      "site": "더원역삼 (강남구 역삼동 738-29)",
+      "type": "18",
+      "excl": 18.08
+     },
+     {
+      "site": "더원역삼 (강남구 역삼동 738-29)",
+      "type": "18.08",
+      "excl": 18.08
+     },
+     {
+      "site": "더원역삼 (강남구 역삼동 738-29)",
+      "type": "30",
+      "excl": 30.19
+     },
+     {
+      "site": "더원역삼 (강남구 역삼동 738-29)",
+      "type": "30.19",
+      "excl": 30.19
+     },
+     {
+      "site": "더원역삼 (강남구 역삼동 738-29)",
+      "type": "30",
+      "excl": 30.4
+     },
+     {
+      "site": "더원역삼 (강남구 역삼동 738-29)",
+      "type": "30.4",
+      "excl": 30.4
+     },
+     {
+      "site": "더클래식동작 (동작구 노량진동 37-1)",
+      "type": "16",
+      "excl": 16.25
+     },
+     {
+      "site": "도곡 더써밋타워 (강남구 도곡동 954-17)",
+      "type": "18A",
+      "excl": 18.34
+     },
+     {
+      "site": "도무스 서초 서초구 서초동 1673-3",
+      "type": "19A",
+      "excl": 19.13
+     },
+     {
+      "site": "도무스 서초 서초구 서초동 1673-3",
+      "type": "19B",
+      "excl": 19.31
+     },
+     {
+      "site": "도무스 서초 서초구 서초동 1673-3",
+      "type": "39A",
+      "excl": 39.31
+     },
+     {
+      "site": "도무스 서초 서초구 서초동 1673-3",
+      "type": "39B",
+      "excl": 39.98
+     },
+     {
+      "site": "동대문구 장안동 418-1 (동대문구 장안동 418-1)",
+      "type": "18A",
+      "excl": 18.03
+     },
+     {
+      "site": "동대문구 장안동 418-1 (동대문구 장안동 418-1)",
+      "type": "22",
+      "excl": 22.01
+     },
+     {
+      "site": "동대문구 장안동 418-1 (동대문구 장안동 418-1)",
+      "type": "37",
+      "excl": 37.88
+     },
+     {
+      "site": "동대문역사문화공원역 166 TOWER (중구 광희동1가 166)",
+      "type": "14",
+      "excl": 14.17
+     },
+     {
+      "site": "동대문역사문화공원역 166 TOWER (중구 광희동1가 166)",
+      "type": "18",
+      "excl": 18.48
+     },
+     {
+      "site": "리마크빌 구의 (광진구 구의동 683)",
+      "type": "39B",
+      "excl": 39.48
+     },
+     {
+      "site": "리마크빌 군자 (광진구 중곡동 637-5)",
+      "type": "16",
+      "excl": 16.32
+     },
+     {
+      "site": "리마크빌 군자 (광진구 중곡동 637-5)",
+      "type": "16.32",
+      "excl": 16.32
+     },
+     {
+      "site": "리스트강남 (강남구 논현동 202-7)",
+      "type": "14",
+      "excl": 14.29
+     },
+     {
+      "site": "리스트강남 (강남구 논현동 202-7)",
+      "type": "14A",
+      "excl": 14.29
+     },
+     {
+      "site": "리스트강남 (강남구 논현동 202-7)",
+      "type": "14A-1",
+      "excl": 14.29
+     },
+     {
+      "site": "리스트강남 (강남구 논현동 202-7)",
+      "type": "14",
+      "excl": 14.29
+     },
+     {
+      "site": "리스트강남 (강남구 논현동 202-7)",
+      "type": "14",
+      "excl": 14.31
+     },
+     {
+      "site": "리스트강남 (강남구 논현동 202-7)",
+      "type": "14",
+      "excl": 14.24
+     },
+     {
+      "site": "리스트강남 (강남구 논현동 202-7)",
+      "type": "14B",
+      "excl": 14.24
+     },
+     {
+      "site": "리스트강남 (강남구 논현동 202-7)",
+      "type": "14B-1",
+      "excl": 14.24
+     },
+     {
+      "site": "리스트강남 (강남구 논현동 202-7)",
+      "type": "14",
+      "excl": 14.19
+     },
+     {
+      "site": "리스트강남 (강남구 논현동 202-7)",
+      "type": "14B",
+      "excl": 14.19
+     },
+     {
+      "site": "리스트강남 (강남구 논현동 202-7)",
+      "type": "14B-2",
+      "excl": 14.19
+     },
+     {
+      "site": "리스트강남 (강남구 논현동 202-7)",
+      "type": "14",
+      "excl": 14.65
+     },
+     {
+      "site": "리스트강남 (강남구 논현동 202-7)",
+      "type": "14C",
+      "excl": 14.65
+     },
+     {
+      "site": "리스트강남 (강남구 논현동 202-7)",
+      "type": "14C-1",
+      "excl": 14.65
+     },
+     {
+      "site": "리스트강남 (강남구 논현동 202-7)",
+      "type": "14",
+      "excl": 14.64
+     },
+     {
+      "site": "리스트강남 (강남구 논현동 202-7)",
+      "type": "14C",
+      "excl": 14.64
+     },
+     {
+      "site": "리스트강남 (강남구 논현동 202-7)",
+      "type": "14C-2",
+      "excl": 14.64
+     },
+     {
+      "site": "리스트강남 (강남구 논현동 202-7)",
+      "type": "17",
+      "excl": 17.37
+     },
+     {
+      "site": "리스트안암 (동대문구 제기동 136-3)",
+      "type": "17",
+      "excl": 17.72
+     },
+     {
+      "site": "리스트안암 (동대문구 제기동 136-3)",
+      "type": "40A",
+      "excl": 40.22
+     },
+     {
+      "site": "리스트안암 (동대문구 제기동 136-3)",
+      "type": "40B",
+      "excl": 40.58
+     },
+     {
+      "site": "문정역 마에스트로 (송파구 문정동 55-6)",
+      "type": "16",
+      "excl": 16.42
+     },
+     {
+      "site": "문정역 마에스트로 (송파구 문정동 55-6)",
+      "type": "20",
+      "excl": 20.34
+     },
+     {
+      "site": "문정역 마에스트로 (송파구 문정동 55-6)",
+      "type": "34",
+      "excl": 34.87
+     },
+     {
+      "site": "문정역 마에스트로 (송파구 문정동 55-6)",
+      "type": "35",
+      "excl": 35.46
+     },
+     {
+      "site": "백악관타워 (광진구 중곡동 93-13)",
+      "type": "23A",
+      "excl": 23.42
+     },
+     {
+      "site": "보눔하우스 화곡 (강서구 화곡동 401-1)",
+      "type": "15",
+      "excl": 15.91
+     },
+     {
+      "site": "사당역 코브 (동작구 사당동 1044-1)",
+      "type": "18A",
+      "excl": 18.25
+     },
+     {
+      "site": "사당역 코브 (동작구 사당동 1044-1)",
+      "type": "18C",
+      "excl": 18.83
+     },
+     {
+      "site": "사당역 코브 (동작구 사당동 1044-1)",
+      "type": "36",
+      "excl": 36.11
+     },
+     {
+      "site": "상봉동양엔파트 (중랑구 상봉동 118-8)",
+      "type": "18A",
+      "excl": 18.03
+     },
+     {
+      "site": "서교동 효성해링턴 타워 (마포구 서교동 395-43)",
+      "type": "17",
+      "excl": 17.93
+     },
+     {
+      "site": "서교동 효성해링턴 타워 (마포구 서교동 395-43)",
+      "type": "37A",
+      "excl": 37.17
+     },
+     {
+      "site": "서교동 효성해링턴 타워 (마포구 서교동 395-43)",
+      "type": "37W",
+      "excl": 37.17
+     },
+     {
+      "site": "서초꽃마을 (서초구 서초동 1502-12)",
+      "type": "16",
+      "excl": 16.63
+     },
+     {
+      "site": "선릉역 마에스트로 (강남구 삼성동 140-32)",
+      "type": "22A",
+      "excl": 22.03
+     },
+     {
+      "site": "선정릉역 모아엘가 퍼스트홈 (강남구 논현동 278-4)",
+      "type": "14",
+      "excl": 14.16
+     },
+     {
+      "site": "선정릉역 모아엘가 퍼스트홈 (강남구 논현동 278-4)",
+      "type": "18",
+      "excl": 18.94
+     },
+     {
+      "site": "선정릉역 모아엘가 퍼스트홈 (강남구 논현동 278-4)",
+      "type": "20",
+      "excl": 20.06
+     },
+     {
+      "site": "선정릉역 모아엘가 퍼스트홈 (강남구 논현동 278-4)",
+      "type": "22",
+      "excl": 22.65
+     },
+     {
+      "site": "성북 펠릭스 (성북구 하월곡동 88-222)",
+      "type": "38",
+      "excl": 38.39
+     },
+     {
+      "site": "성북 펠릭스 (성북구 하월곡동 88-222)",
+      "type": "39",
+      "excl": 39.14
+     },
+     {
+      "site": "세이지움 개봉 (구로구 개봉동 403-29)",
+      "type": "18B",
+      "excl": 18.55
+     },
+     {
+      "site": "세이지움 개봉 (구로구 개봉동 403-29)",
+      "type": "36",
+      "excl": 36.65
+     },
+     {
+      "site": "세이지움 상봉 (중랑구 상봉동 109-28)",
+      "type": "23",
+      "excl": 23.98
+     },
+     {
+      "site": "세이지움 상봉 (중랑구 상봉동 109-28)",
+      "type": "39",
+      "excl": 39.91
+     },
+     {
+      "site": "센터스퀘어 발산 (강서구 내발산동 647-1)",
+      "type": "36",
+      "excl": 36.99
+     },
+     {
+      "site": "센터스퀘어 서울대점 (관악구 신림동 1747)",
+      "type": "16",
+      "excl": 16.82
+     },
+     {
+      "site": "센터스퀘어 서울대점 (관악구 신림동 1747)",
+      "type": "44A",
+      "excl": 44.62
+     },
+     {
+      "site": "센터스퀘어 서울대점 (관악구 신림동 1747)",
+      "type": "44C",
+      "excl": 44.62
+     },
+     {
+      "site": "센터스퀘어등촌 (강서구 염창동 274-17)",
+      "type": "18",
+      "excl": 18.24
+     },
+     {
+      "site": "센텀힐스 한강 (광진구 구의동 587-62)",
+      "type": "16",
+      "excl": 16.39
+     },
+     {
+      "site": "센텀힐스 한강 (광진구 구의동 587-62)",
+      "type": "16.39",
+      "excl": 16.39
+     },
+     {
+      "site": "센텀힐스 한강 (광진구 구의동 587-62)",
+      "type": "18",
+      "excl": 18.04
+     },
+     {
+      "site": "센텀힐스 한강 (광진구 구의동 587-62)",
+      "type": "18.04",
+      "excl": 18.04
+     },
+     {
+      "site": "스타타워 (서대문구 남가좌동 269-1)",
+      "type": "18",
+      "excl": 18.01
+     },
+     {
+      "site": "어바니엘 위드 더 스타일 충정로 (서대문구 충정로3가 72-1)",
+      "type": "17",
+      "excl": 17.66
+     },
+     {
+      "site": "어반허브 서울 스테이션 (용산구 서계동 100-1)",
+      "type": "21A",
+      "excl": 21.2
+     },
+     {
+      "site": "어반허브 서울 스테이션 (용산구 서계동 100-1)",
+      "type": "26",
+      "excl": 26.1
+     },
+     {
+      "site": "에드가 개봉 (구로구 개봉동 179-11)",
+      "type": "35",
+      "excl": 35.36
+     },
+     {
+      "site": "에드가 상계 (노원구 상계동 1049-71)",
+      "type": "18",
+      "excl": 18.14
+     },
+     {
+      "site": "에이트 플레이스 (중랑구 묵동 8)",
+      "type": "39B",
+      "excl": 39.18
+     },
+     {
+      "site": "엘크루 발산 (강서구 등촌동 671-1)",
+      "type": "15",
+      "excl": 15.33
+     },
+     {
+      "site": "옥산 그린타워 (광진구 구의동 587-64)",
+      "type": "32M",
+      "excl": 15.96
+     },
+     {
+      "site": "옥산 그린타워 (광진구 구의동 587-64)",
+      "type": "32W",
+      "excl": 15.96
+     },
+     {
+      "site": "와이센트럴시티 상봉 (중랑구 상봉동 100)",
+      "type": "20",
+      "excl": 20.08
+     },
+     {
+      "site": "용산 남영역 롯데캐슬 헤리티지 (용산구 갈월동 98-6)",
+      "type": "23",
+      "excl": 23.97
+     },
+     {
+      "site": "용산 남영역 롯데캐슬 헤리티지 (용산구 갈월동 98-6)",
+      "type": "49",
+      "excl": 49.75
+     },
+     {
+      "site": "용산 원효 루미니 (용산구 원효로1가 104)",
+      "type": "29",
+      "excl": 29.96
+     },
+     {
+      "site": "용산 원효 루미니 (용산구 원효로1가 104)",
+      "type": "29M",
+      "excl": 29.96
+     },
+     {
+      "site": "용산 원효 루미니 (용산구 원효로1가 104)",
+      "type": "29W",
+      "excl": 29.96
+     },
+     {
+      "site": "용산베르디움프렌즈 (용산구 한강로 2가 2-350)",
+      "type": "39M",
+      "excl": 39.81
+     },
+     {
+      "site": "용산베르디움프렌즈 (용산구 한강로 2가 2-350)",
+      "type": "39W",
+      "excl": 39.81
+     },
+     {
+      "site": "유벤투스 240 (관악구 신림동 1644-3)",
+      "type": "16",
+      "excl": 16.55
+     },
+     {
+      "site": "인히어 쌍문 (도봉구 쌍문동 103-6)",
+      "type": "16",
+      "excl": 16.27
+     },
+     {
+      "site": "인히어 쌍문 (도봉구 쌍문동 103-6)",
+      "type": "19",
+      "excl": 19.17
+     },
+     {
+      "site": "제이스타상봉 (중랑구 상봉동 109-34)",
+      "type": "17",
+      "excl": 17.75
+     },
+     {
+      "site": "준타워 (영등포구 신길동 173-6)",
+      "type": "31",
+      "excl": 31.12
+     },
+     {
+      "site": "천호역한강리슈빌 (강동구 천호동 458-3)",
+      "type": "14B",
+      "excl": 14.1
+     },
+     {
+      "site": "천호역한강리슈빌 (강동구 천호동 458-3)",
+      "type": "32",
+      "excl": 32.72
+     },
+     {
+      "site": "최강타워 (관악구 신림동 1745)",
+      "type": "18",
+      "excl": 18.89
+     },
+     {
+      "site": "최강타워 (관악구 신림동 1745)",
+      "type": "39A",
+      "excl": 39.66
+     },
+     {
+      "site": "최강타워 (관악구 신림동 1745)",
+      "type": "39B",
+      "excl": 39.97
+     },
+     {
+      "site": "최강타워 (관악구 신림동 1745)",
+      "type": "42A",
+      "excl": 42.72
+     },
+     {
+      "site": "최강타워 (관악구 신림동 1745)",
+      "type": "42B",
+      "excl": 42.86
+     },
+     {
+      "site": "칼튼테라스 (중랑구 묵동 176-39)",
+      "type": "16",
+      "excl": 16.81
+     },
+     {
+      "site": "코네스트(CONEST) (서초구 서초동 1365-8)",
+      "type": "17A",
+      "excl": 17.9
+     },
+     {
+      "site": "퀸즈W 청량리역 (동대문구 전농동 127-359)",
+      "type": "20A",
+      "excl": 20.0
+     },
+     {
+      "site": "퀸즈W 청량리역 (동대문구 전농동 127-359)",
+      "type": "41B",
+      "excl": 41.4
+     },
+     {
+      "site": "태릉입구역 이니티움 (노원구 공릉동 684-41)",
+      "type": "20",
+      "excl": 20.01
+     },
+     {
+      "site": "하트리움 (동대문구 휘경동 380)",
+      "type": "33",
+      "excl": 33.74
+     },
+     {
+      "site": "한화포레나 당산 (영등포구 당산동 2가 165)",
+      "type": "26",
+      "excl": 26.71
+     },
+     {
+      "site": "한화포레나 당산 (영등포구 당산동 2가 165)",
+      "type": "36",
+      "excl": 36.71
+     },
+     {
+      "site": "해링턴플레이스 노원 센트럴 (노원구 상계동 690)",
+      "type": "23",
+      "excl": 23.57
+     },
+     {
+      "site": "호반베르디움 스테이원 (은평구 대조동 241)",
+      "type": "17",
+      "excl": 17.73
+     },
+     {
+      "site": "호반베르디움 스테이원 (은평구 대조동 241)",
+      "type": "20",
+      "excl": 20.23
+     },
+     {
+      "site": "호반베르디움 스테이원 (은평구 대조동 241)",
+      "type": "21",
+      "excl": 21.97
+     },
+     {
+      "site": "호반베르디움 스테이원 (은평구 대조동 241)",
+      "type": "36B",
+      "excl": 36.24
+     },
+     {
+      "site": "홍대크리원 (마포구 상수동 355-2)",
+      "type": "16",
+      "excl": 16.9
+     },
+     {
+      "site": "휘경제이스카이시티 (동대문구 휘경동 192-1)",
+      "type": "26",
+      "excl": 26.32
+     },
+     {
+      "site": "힐데스하임 (성동구 용답동 233-1)",
+      "type": "14",
+      "excl": 14.56
+     }
+    ]
    }
   }
  },

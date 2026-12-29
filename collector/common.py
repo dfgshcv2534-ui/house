@@ -6,7 +6,7 @@ import os
 import re
 import time
 from datetime import date, datetime, timedelta, timezone
-from urllib.parse import unquote
+from urllib.parse import unquote, urlparse
 
 import requests
 
@@ -48,12 +48,19 @@ def redact(text) -> str:
     return re.sub(r"(serviceKey=)[^&\s'\")]+", r"\1***", str(text))
 
 
+_SILENT: dict[str, int] = {}  # 연결조차 안 되는 서버: 이어서 실패한 요청 수
+
+
 def get(session: requests.Session, url: str, *, params=None, attempts: int = 3, timeout: int = 30) -> requests.Response:
-    """일시 오류(네트워크, 5xx)는 재시도하고 4xx는 바로 돌려준다."""
+    """일시 오류(네트워크, 5xx)는 재시도하고 4xx는 바로 돌려준다. 두 번 이어서 연결되지 않은 서버는 짧게 한 번씩만 두드려 본다."""
     last: Exception | None = None
+    host = urlparse(url).hostname or ""
+    if _SILENT.get(host, 0) >= 2:
+        attempts, timeout = 1, min(timeout, 10)
     for i in range(attempts):
         try:
             resp = session.get(url, params=params, timeout=timeout)
+            _SILENT.pop(host, None)
             if resp.status_code < 500:
                 return resp
             last = RuntimeError(f"HTTP {resp.status_code}")
@@ -61,6 +68,8 @@ def get(session: requests.Session, url: str, *, params=None, attempts: int = 3, 
             last = e
         if i < attempts - 1:
             time.sleep(2 * (i + 1))
+    if isinstance(last, requests.ConnectTimeout):
+        _SILENT[host] = _SILENT.get(host, 0) + 1
     raise RuntimeError(f"{url} 요청 실패: {redact(last)}")
 
 
@@ -364,8 +373,9 @@ def sigungu(address: str | None) -> str | None:
 
 # ---- 글에서 주소 찾기 ---------------------------------------------------------
 
-# 도로명('강남대로2길 79', '개포로 109길5', '노해로 281', '진관3로 67') 또는 지번('강일동 174', '동소문동7가 2-26')
-_STREET = (r"[가-힣]+\d*(?:대로|로)\s*\d+\s*[가-힣]{0,2}길\s*\d+(?:-\d+)?"
+# 도로명('강남대로2길 79', '개포로 109길5', '노해로 281', '진관3로 67') 또는 지번('강일동 174', '동소문동7가 2-26', '한강로 2가 2-350')
+_STREET = (r"[가-힣]+(?:로|동)\s?\d가\s*\d+(?:-\d+)?"
+           r"|[가-힣]+\d*(?:대로|로)\s*\d+\s*[가-힣]{0,2}길\s*\d+(?:-\d+)?"
            r"|[가-힣]+\d*(?:대로|로|길)\s*\d+(?:-\d+)?(?![\d-]|\s*[가-힣]{0,2}길)"
            r"|[가-힣]+\d*(?:동|가|리)(?![가-힣])(?:\s*산?\s*\d+(?:-\d+)?)?")
 _AREA = r"(?!서울|인천|경기도)[가-힣]{1,5}(?:시|군|구)(?:\s*[가-힣]{1,4}구)?\s+(?:[가-힣]+(?:읍|면)\s+)?"

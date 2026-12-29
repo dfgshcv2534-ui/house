@@ -405,9 +405,10 @@ function modelsHTML(n, site) {
   const rows = ms.map((m) => {
     const title = !site && m.site && m.site !== head ? `<tr class="site"><th colspan="${cols.length}">${esc(m.site)}</th></tr>` : "";
     head = m.site || head;
-    const again = last && last.type === m.type && last.site === m.site && m.units == null; // 같은 타입의 다른 대상(소득 구간) 줄
+    const again = last && last.type === m.type && last.site === m.site && m.units == null; // 같은 타입의 다른 대상(순위·소득 구간) 줄
+    const sameExcl = again && (!m.excl || m.excl === last.excl);
     last = m;
-    const cells = [again ? "" : typeCell(m), ...(hasTarget ? [esc(m.target || "")] : []), ...(hasExcl ? [m.excl ? `${m.excl}㎡` : again ? "" : "-"] : []),
+    const cells = [again ? "" : typeCell(m), ...(hasTarget ? [esc(m.target || "")] : []), ...(hasExcl ? [sameExcl ? "" : m.excl ? `${m.excl}㎡` : "-"] : []),
       ...(hasSpecial ? [m.special ?? "-"] : []), ...(hasSpecial || hasUnits ? [again ? "" : m.units ?? "-"] : []),
       ...(hasPrice ? [m.price ? money(m.price) : "-", perPyeong(m) ? moneyShort(perPyeong(m)) : "-"] : []),
       ...(hasRent ? [m.deposit ? money(m.deposit) : "-", ...(some("monthly") ? [m.monthly ? won(m.monthly) : "-"] : [])] : [])];
@@ -487,7 +488,7 @@ function planLinksHTML(n, site) {
 // 평면도로 쓰지 않은 단지 이미지. 단지를 골랐으면 그 단지 것만 (어느 단지인지 모르는 그림은 늘 보여 준다)
 const extraImages = (n, site) => {
   const used = new Set(plansOf(n).map((p) => p.url));
-  return (n.images || []).filter((im) => safeUrl(im.url) && !used.has(im.url) && (!site || !im.site || im.site === site));
+  return (n.images || []).filter((im) => !im.moved && safeUrl(im.url) && !used.has(im.url) && (!site || !im.site || im.site === site));
 };
 const thumbOf = (im) => /^plans\/[\w.-]+\.webp$/.test(im.thumb || "") ? im.thumb : im.url;
 function hideThumb(img) { // 열리지 않는 그림은 숨기고, 하나도 안 열리면 제목까지 숨긴다
