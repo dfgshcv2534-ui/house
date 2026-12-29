@@ -71,6 +71,85 @@
   }
  },
  {
+  "id": "lh:2015122300021232",
+  "source": "LH",
+  "sector": "공공",
+  "region": "경기",
+  "cat": "임대",
+  "kind": "공공임대",
+  "name": "문산당동1_(공임50년)예비입주자모집",
+  "address": "경기도 파주시 문산읍 방촌로 1660(주공아파트)",
+  "gu": "파주시",
+  "units": 30,
+  "dates": {
+   "notice": "2026-12-29",
+   "end": "2027-01-14",
+   "start": "2027-01-13",
+   "winner": "2027-03-15"
+  },
+  "dateBasis": "api",
+  "moveIn": null,
+  "models": [
+   {
+    "type": "39",
+    "area": 53.6664,
+    "excl": 39.64,
+    "units": 30,
+    "plan": "plans/9db95cd0f07c-p19.webp"
+   }
+  ],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [
+   "개별가스난방"
+  ],
+  "targets": [],
+  "builder": null,
+  "supplier": "LH",
+  "tel": null,
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021232&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
+  "homepage": null,
+  "unitsBasis": "모집",
+  "area": "39.64~49.86㎡",
+  "files": [
+   {
+    "name": "2026000663문산당동1단지50년공공임대주택예비입주자모집입주자모집공고문.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70188773"
+   },
+   {
+    "name": "2026000663문산당동1단지50년공공임대주택예비입주자모집입주자모집공고문.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70188775"
+   },
+   {
+    "name": "39.64(평면도).pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70054395"
+   },
+   {
+    "name": "39.94(평면도).pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70054396"
+   }
+  ],
+  "firstSeen": "2026-12-29",
+  "plans": [
+   {
+    "url": "plans/9db95cd0f07c-p19.webp",
+    "types": [
+     "39"
+    ],
+    "src": "공고문",
+    "page": 19,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70188775"
+   }
+  ],
+  "onCall": true,
+  "unitsAll": 567,
+  "geo": {
+   "lat": 37.84001,
+   "lng": 126.74779,
+   "precision": "주소"
+  }
+ },
+ {
   "id": "sh:rent:315688",
   "source": "SH",
   "sector": "공공",
@@ -21557,6 +21636,12 @@
   ],
   "area": "59.974㎡",
   "firstSeen": "2026-12-11",
+  "geo": {
+   "lat": 37.33045,
+   "lng": 126.79591,
+   "precision": "동"
+  },
+  "stale": true,
   "plans": [
    {
     "url": "plans/pic-ade95330edfef5.webp",
@@ -21566,12 +21651,7 @@
     "src": "GH 공고",
     "label": "평면도(59형)"
    }
-  ],
-  "geo": {
-   "lat": 37.33045,
-   "lng": 126.79591,
-   "precision": "동"
-  }
+  ]
  },
  {
   "id": "gh:rent:930",
@@ -21654,6 +21734,12 @@
   ],
   "area": "59.81㎡",
   "firstSeen": "2026-12-11",
+  "geo": {
+   "lat": 37.59627,
+   "lng": 127.14198,
+   "precision": "동"
+  },
+  "stale": true,
   "plans": [
    {
     "url": "plans/pic-988e6a471cb785.webp",
@@ -21663,12 +21749,7 @@
     "src": "GH 공고",
     "label": "평면도(59B)"
    }
-  ],
-  "geo": {
-   "lat": 37.59627,
-   "lng": 127.14198,
-   "precision": "동"
-  }
+  ]
  },
  {
   "id": "gh:rent:929",
@@ -21743,6 +21824,12 @@
   ],
   "area": "39.67㎡",
   "firstSeen": "2026-12-11",
+  "geo": {
+   "lat": 37.73935,
+   "lng": 127.04646,
+   "precision": "동"
+  },
+  "stale": true,
   "plans": [
    {
     "url": "plans/pic-1b24f934c2fef3.webp",
@@ -21752,12 +21839,7 @@
     "src": "GH 공고",
     "label": "평면도 39타입"
    }
-  ],
-  "geo": {
-   "lat": 37.73935,
-   "lng": 127.04646,
-   "precision": "동"
-  }
+  ]
  },
  {
   "id": "gh:rent:928",
@@ -21847,6 +21929,12 @@
   ],
   "area": "34.99㎡",
   "firstSeen": "2026-12-11",
+  "geo": {
+   "lat": 37.62397,
+   "lng": 126.81403,
+   "precision": "동"
+  },
+  "stale": true,
   "plans": [
    {
     "url": "plans/pic-39083c8ba60a8a.webp",
@@ -21864,12 +21952,7 @@
     "src": "GH 공고",
     "label": "평면도_2"
    }
-  ],
-  "geo": {
-   "lat": 37.62397,
-   "lng": 126.81403,
-   "precision": "동"
-  }
+  ]
  },
  {
   "id": "ah:apt:2026000644:2026000644",
@@ -23627,6 +23710,12 @@
   ],
   "area": "59.94㎡",
   "firstSeen": "2026-12-04",
+  "geo": {
+   "lat": 37.61226,
+   "lng": 127.15983,
+   "precision": "동"
+  },
+  "stale": true,
   "plans": [
    {
     "url": "plans/pic-ff007e06a53a0e.webp",
@@ -23636,12 +23725,7 @@
     "src": "GH 공고",
     "label": "평면도"
    }
-  ],
-  "geo": {
-   "lat": 37.61226,
-   "lng": 127.15983,
-   "precision": "동"
-  }
+  ]
  },
  {
   "id": "ah:urbty:2026950102:2026950102",
@@ -26324,6 +26408,12 @@
   ],
   "area": "39.7926㎡",
   "firstSeen": "2026-11-26",
+  "geo": {
+   "lat": 37.39769,
+   "lng": 126.92257,
+   "precision": "동"
+  },
+  "stale": true,
   "plans": [
    {
     "url": "plans/pic-ddbdd74832c90a.webp",
@@ -26333,12 +26423,7 @@
     "src": "GH 공고",
     "label": "세대평면도(39)"
    }
-  ],
-  "geo": {
-   "lat": 37.39769,
-   "lng": 126.92257,
-   "precision": "동"
-  }
+  ]
  },
  {
   "id": "ah:apt:2026000591:2026000591",
@@ -27847,6 +27932,12 @@
   ],
   "area": "32.5579~51.8043㎡",
   "firstSeen": "2026-11-14",
+  "geo": {
+   "lat": 37.61226,
+   "lng": 127.15983,
+   "precision": "동"
+  },
+  "stale": true,
   "plans": [
    {
     "url": "plans/pic-2d346c4aef9052.webp",
@@ -27880,12 +27971,7 @@
     "src": "GH 공고",
     "label": "51A 평면도"
    }
-  ],
-  "geo": {
-   "lat": 37.61226,
-   "lng": 127.15983,
-   "precision": "동"
-  }
+  ]
  },
  {
   "id": "ah:apt:2026000560:2026000560",
@@ -28449,7 +28535,8 @@
    "lat": 36.9915,
    "lng": 127.17214,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "gh:rent:845",
@@ -28560,6 +28647,12 @@
   ],
   "area": "49.93㎡",
   "firstSeen": "2026-11-07",
+  "geo": {
+   "lat": 37.73292,
+   "lng": 127.08331,
+   "precision": "동"
+  },
+  "stale": true,
   "plans": [
    {
     "url": "plans/pic-0ed953eb076639.webp",
@@ -28585,12 +28678,7 @@
     "src": "GH 공고",
     "label": "평면도(참고 이미지 49C)"
    }
-  ],
-  "geo": {
-   "lat": 37.73292,
-   "lng": 127.08331,
-   "precision": "동"
-  }
+  ]
  },
  {
   "id": "ah:apt:2026820015:2026820015",
