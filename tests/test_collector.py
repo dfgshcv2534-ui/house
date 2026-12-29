@@ -600,6 +600,12 @@ def test_capital_region_helpers():
     assert place_in_text("광주 송정 행복주택", "경기") is None   # '광주'는 광주광역시와 헷갈려서 줄임말로 안 찾음
 
 
+def test_applyhome_address_typo():
+    """청약홈에는 '장안동 330.-6,10번지' 처럼 잘못 찍힌 주소가 있다 → 지도 검색이 되게 고친다."""
+    item = applyhome.normalize(dict(APT_ROW, HSSPLY_ADRES="서울특별시 동대문구 장안동 330.-6,10번지"), applyhome.SOURCES[0], [])
+    assert item["address"] == "서울특별시 동대문구 장안동 330-6,10번지" and item["gu"] == "동대문구"
+
+
 def test_applyhome_keeps_capital_region():
     row = dict(APT_ROW, SUBSCRPT_AREA_CODE_NM="경기", HSSPLY_ADRES="경기도 하남시 교산동 1")
     n = applyhome.normalize(row, applyhome.SOURCES[0], [])

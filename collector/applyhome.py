@@ -112,7 +112,7 @@ def normalize_model(row: dict) -> dict:
 
 
 def normalize(row: dict, src: dict, models: list[dict]) -> dict:
-    address = clean(row.get("HSSPLY_ADRES"))
+    address = re.sub(r"(?<=\d)\.(?=-\d)", "", clean(row.get("HSSPLY_ADRES")) or "") or None  # '장안동 330.-6,10번지'
     dates = {
         "notice": to_iso(row.get("RCRIT_PBLANC_DE")),
         "start": to_iso(first(row, "RCEPT_BGNDE", "SUBSCRPT_RCEPT_BGNDE", "SPSPLY_RCEPT_BGNDE", "GNRL_RCEPT_BGNDE")),

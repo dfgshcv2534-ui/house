@@ -140,7 +140,7 @@ const inRegion = (n) => !state.region || regionOf(n) === state.region;
 // 한 공고에 단지가 여러 곳이면 시·군·구도 여러 개 (서울공릉 + 서울양원 → 노원구, 중랑구)
 const gusOf = (n) => n.gus?.length ? n.gus : n.gu ? [n.gu] : [];
 const placeKeys = (n) => gusOf(n).map((g) => `${regionOf(n)}|${g}`);
-const guText = (n) => { const g = gusOf(n); return g.length > 3 ? `${g[0]} 외 ${g.length - 1}곳` : g.join("·"); };
+const guText = (n) => { const g = gusOf(n); return g.length > 3 ? `${g[0]} 등 ${g.length}개 ${{ "서울": "구", "인천": "구·군" }[regionOf(n)] || "시·군"}` : g.join("·"); };
 const sectorOf = (n) => n.sector || "공공";
 
 // 단지가 여러 곳인 공고(SH 행복주택 44곳 등)는 단지를 하나 골라 그 단지의 타입·평면도·위치만 본다
@@ -396,7 +396,8 @@ function modelsHTML(n, site) {
   const some = (k) => ms.some((m) => m[k]);
   const hasSpecial = some("special"), hasPrice = some("price"), hasPlan = some("plan"), hasRent = some("deposit") || some("monthly");
   const hasTarget = some("target"), hasExcl = some("excl"), hasUnits = ms.some((m) => m.units != null);
-  const cols = ["타입", ...(hasTarget ? ["대상"] : []), ...(hasExcl ? ["전용"] : []), ...(hasSpecial ? ["특공", "일반"] : hasUnits ? [n.unitsBasis === "모집" ? "모집" : "세대"] : []),
+  const tuck = hasTarget && hasExcl; // 칸이 많은 임대 표는 폰에서 월 임대료가 잘리지 않게 전용면적을 타입 아래에 적는다
+  const cols = [tuck ? "타입·전용" : "타입", ...(hasTarget ? ["대상"] : []), ...(hasExcl && !tuck ? ["전용"] : []), ...(hasSpecial ? ["특공", "일반"] : hasUnits ? [n.unitsBasis === "모집" ? "모집" : "세대"] : []),
     ...(hasPrice ? ["최고가", "평당"] : []), ...(hasRent ? ["보증금", ...(some("monthly") ? ["월 임대료"] : [])] : [])];
   const typeCell = (m) => (m.plan
     ? `<button class="plan" data-plan="${esc(m.plan)}" aria-label="${esc(m.type || "")} 평면도 보기">${esc(m.type || "-")} <span aria-hidden="true">📐</span></button>`
@@ -408,7 +409,9 @@ function modelsHTML(n, site) {
     const again = last && last.type === m.type && last.site === m.site && m.units == null; // 같은 타입의 다른 대상(순위·소득 구간) 줄
     const sameExcl = again && (!m.excl || m.excl === last.excl);
     last = m;
-    const cells = [again ? "" : typeCell(m), ...(hasTarget ? [esc(m.target || "")] : []), ...(hasExcl ? [sameExcl ? "" : m.excl ? `${m.excl}㎡` : "-"] : []),
+    const size = sameExcl ? "" : m.excl ? `${m.excl}㎡` : "-";
+    const cells = [(again ? "" : typeCell(m)) + (tuck && size && size !== "-" ? `<small class="size">${size}</small>` : ""),
+      ...(hasTarget ? [esc(m.target || "")] : []), ...(hasExcl && !tuck ? [size] : []),
       ...(hasSpecial ? [m.special ?? "-"] : []), ...(hasSpecial || hasUnits ? [again ? "" : m.units ?? "-"] : []),
       ...(hasPrice ? [m.price ? money(m.price) : "-", perPyeong(m) ? moneyShort(perPyeong(m)) : "-"] : []),
       ...(hasRent ? [m.deposit ? money(m.deposit) : "-", ...(some("monthly") ? [m.monthly ? won(m.monthly) : "-"] : [])] : [])];
