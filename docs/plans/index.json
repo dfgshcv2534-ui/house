@@ -13519,5 +13519,26 @@
   "checked": "2026-12-29",
   "pages": [],
   "made": "20261228105506"
+ },
+ "https://www.i-sh.co.kr/app/com/file/innoFD.do?brdId=GS0401&seq=315678&fileTp=A&fileSeq=1": {
+  "v": 6,
+  "name": "[유니버설하우징 협동조합]SH특화형 매입임대주택(청년) 입주자 모집 공고문_20261229.pdf",
+  "checked": "2026-12-29",
+  "pages": [],
+  "made": "20261228132348",
+  "info": {
+   "dates": {
+    "start": "2026-12-29",
+    "end": "2027-01-04"
+   },
+   "homes": [
+    "서울특별시 서초구 동광로 47",
+    "서울특별시 강남구 논현로20길 20"
+   ],
+   "rent": {
+    "deposit": 4900,
+    "monthly": 524000
+   }
+  }
  }
 }
