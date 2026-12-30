@@ -579,8 +579,177 @@
  },
  "https://www.소사휴먼빌.com": {
   "v": 3,
-  "checked": "2026-12-23",
-  "plans": []
+  "checked": "2026-12-31",
+  "plans": [
+   {
+    "url": "plans/home-17e3574211788a.webp",
+    "types": [
+     "59A"
+    ],
+    "kind": "평면",
+    "alt": "59A 타입 평면도",
+    "file": "59a.png",
+    "near": "59ATYPE 자세히 보기",
+    "score": 9,
+    "from": "https://www.xn--s22bi8ec7buzab60f.com/common/img/59a.png?v=1798649259534"
+   },
+   {
+    "url": "plans/home-3b035c18157bd2.webp",
+    "types": [
+     "59B"
+    ],
+    "kind": "평면",
+    "alt": "59B 타입 평면도",
+    "file": "59b.png",
+    "near": "59BTYPE 자세히 보기",
+    "score": 9,
+    "from": "https://www.xn--s22bi8ec7buzab60f.com/common/img/59b.png?v=1798649260465"
+   },
+   {
+    "url": "plans/home-d9c322ea042fef.webp",
+    "types": [
+     "59C"
+    ],
+    "kind": "평면",
+    "alt": "59C 타입 평면도",
+    "file": "59c.png",
+    "near": "59CTYPE 자세히 보기",
+    "score": 9,
+    "from": "https://www.xn--s22bi8ec7buzab60f.com/common/img/59c.png?v=1798649261400"
+   },
+   {
+    "url": "plans/home-9f628359e87968.webp",
+    "types": [
+     "59D"
+    ],
+    "kind": "평면",
+    "alt": "59D 타입 평면도",
+    "file": "59d.png",
+    "near": "59DTYPE 자세히 보기",
+    "score": 9,
+    "from": "https://www.xn--s22bi8ec7buzab60f.com/common/img/59d.png?v=1798649262335"
+   },
+   {
+    "url": "plans/home-f221abb5499cb5.webp",
+    "types": [
+     "84A"
+    ],
+    "kind": "평면",
+    "alt": "84A 타입 평면도",
+    "file": "84a.png",
+    "near": "84ATYPE 자세히 보기",
+    "score": 9,
+    "from": "https://www.xn--s22bi8ec7buzab60f.com/common/img/84a.png?v=1798649263267"
+   },
+   {
+    "url": "plans/home-7c0c08679c8a79.webp",
+    "types": [
+     "84B"
+    ],
+    "kind": "평면",
+    "alt": "84B 타입 평면도",
+    "file": "84b.png",
+    "near": "84BTYPE 자세히 보기",
+    "score": 9,
+    "from": "https://www.xn--s22bi8ec7buzab60f.com/common/img/84b.png?v=1798649264188"
+   },
+   {
+    "url": "plans/home-6c5c0459631d25.webp",
+    "types": [
+     "84C"
+    ],
+    "kind": "평면",
+    "alt": "84C 타입 평면도",
+    "file": "84c.png",
+    "near": "84CTYPE 자세히 보기",
+    "score": 9,
+    "from": "https://www.xn--s22bi8ec7buzab60f.com/common/img/84c.png?v=1798649265106"
+   },
+   {
+    "url": "plans/home-2d136f351b4bf0.webp",
+    "types": [
+     "59A"
+    ],
+    "kind": "평면",
+    "alt": "59A 타입 기본형 평면도",
+    "file": "59a_plan.png",
+    "near": "평면도",
+    "score": 9,
+    "from": "https://www.xn--s22bi8ec7buzab60f.com/common/img/59a_plan.png?v=20261124"
+   },
+   {
+    "url": "plans/home-2694011b90f3a1.webp",
+    "types": [
+     "59B"
+    ],
+    "kind": "평면",
+    "alt": "59B 타입 기본형 평면도",
+    "file": "59b_plan.png",
+    "near": "평면도",
+    "score": 9,
+    "from": "https://www.xn--s22bi8ec7buzab60f.com/common/img/59b_plan.png?v=20261124"
+   },
+   {
+    "url": "plans/home-9f4c50b5541d0a.webp",
+    "types": [
+     "59C"
+    ],
+    "kind": "평면",
+    "alt": "59C 타입 기본형 평면도",
+    "file": "59c_plan.png",
+    "near": "평면도",
+    "score": 9,
+    "from": "https://www.xn--s22bi8ec7buzab60f.com/common/img/59c_plan.png?v=20261124"
+   },
+   {
+    "url": "plans/home-111b3b9a614011.webp",
+    "types": [
+     "59D"
+    ],
+    "kind": "평면",
+    "alt": "59D 타입 기본형 평면도",
+    "file": "59d_plan.png",
+    "near": "평면도",
+    "score": 9,
+    "from": "https://www.xn--s22bi8ec7buzab60f.com/common/img/59d_plan.png?v=20261124"
+   },
+   {
+    "url": "plans/home-c31cd71c8f7e41.webp",
+    "types": [
+     "84B"
+    ],
+    "kind": "평면",
+    "alt": "84B 타입 기본형 평면도",
+    "file": "84b_plan.png",
+    "near": "평면도",
+    "score": 9,
+    "from": "https://www.xn--s22bi8ec7buzab60f.com/common/img/84b_plan.png?v=20261124"
+   },
+   {
+    "url": "plans/home-74b41047b55906.webp",
+    "types": [
+     "84C"
+    ],
+    "kind": "평면",
+    "alt": "84C 타입 기본형 평면도",
+    "file": "84c_plan.png",
+    "near": "평면도",
+    "score": 9,
+    "from": "https://www.xn--s22bi8ec7buzab60f.com/common/img/84c_plan.png?v=20261124"
+   },
+   {
+    "url": "plans/home-aa8542cfa7a60c.webp",
+    "types": [
+     "84A"
+    ],
+    "kind": "평면",
+    "alt": "84A 타입 기본형 평면도",
+    "file": "84a_plan.png",
+    "near": "평면도",
+    "score": 9,
+    "from": "https://www.xn--s22bi8ec7buzab60f.com/common/img/84a_plan.png?v=20261124"
+   }
+  ]
  },
  "https://blog.naver.com/kkvista": {
   "v": 3,
@@ -679,34 +848,6 @@
     "near": "84m2A 106세대 전 용 면 적 44.4108㎡ 주 거 공 용 면 적 13.2635㎡ 공 급 면 적 57.6743㎡ 기 타 공 용 면 적 2",
     "score": 9,
     "from": "https://www.xn--o39a6tm6lnwac2o2wd1qixohu5i7fw5cz4o.com/final/assets/images/final/unit_84a.webp?v=20261126"
-   }
-  ]
- },
- "http://개성로니엘.kr": {
-  "v": 3,
-  "checked": "2026-12-28",
-  "plans": [
-   {
-    "url": "plans/home-3c9041ac94e204.webp",
-    "types": [
-     "81"
-    ],
-    "kind": "평면",
-    "file": "81.jpg",
-    "near": "72㎡ 81㎡",
-    "score": 5,
-    "from": "https://xn--h49ao0kn4enskhzf.kr/html/images/sub/81.jpg"
-   },
-   {
-    "url": "plans/home-ac9751bae6afdb.webp",
-    "types": [
-     "72"
-    ],
-    "kind": "평면",
-    "file": "72a.jpg",
-    "near": "72㎡ 81㎡",
-    "score": 4,
-    "from": "https://xn--h49ao0kn4enskhzf.kr/html/images/sub/72a.jpg"
    }
   ]
  },
@@ -2136,6 +2277,11 @@
  "https://starhills-jinwi.com": {
   "v": 3,
   "checked": "2026-12-29",
+  "plans": []
+ },
+ "https://gg1.lynn.co.kr/": {
+  "v": 3,
+  "checked": "2026-12-31",
   "plans": []
  }
 }

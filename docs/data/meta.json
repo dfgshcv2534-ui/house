@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-30T10:53+09:00",
- "baseDate": "2026-12-30",
+ "updatedAt": "2026-12-31T01:48+09:00",
+ "baseDate": "2026-12-31",
  "sources": {
   "청약홈": {
    "ok": true,
-   "count": 63,
+   "count": 65,
    "failedParts": []
   },
   "SH": {
@@ -24,7 +24,7 @@
   },
   "LH": {
    "ok": true,
-   "count": 32,
+   "count": 35,
    "failedParts": []
   },
   "LH 사전청약": {
@@ -38,6 +38,6 @@
    "failedParts": []
   }
  },
- "total": 122,
- "newToday": 1
+ "total": 127,
+ "newToday": 12
 }

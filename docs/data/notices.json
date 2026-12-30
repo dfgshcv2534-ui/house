@@ -1,5 +1,1205 @@
 [
  {
+  "id": "lh:2015122300021260",
+  "source": "LH",
+  "sector": "공공",
+  "region": "경기",
+  "cat": "임대",
+  "kind": "매입임대",
+  "name": "[경기 군포·안산시] 26년 3차 기숙사형 청년주택 예비입주자 모집공고",
+  "address": null,
+  "gu": "안산시",
+  "units": null,
+  "dates": {
+   "notice": "2026-12-30",
+   "end": "2027-01-13",
+   "start": "2027-01-11",
+   "winner": "2027-03-19"
+  },
+  "dateBasis": "api",
+  "moveIn": null,
+  "models": [],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [],
+  "targets": [
+   "청년"
+  ],
+  "builder": null,
+  "supplier": "LH",
+  "tel": null,
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021260&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+  "homepage": null,
+  "files": [
+   {
+    "name": "26년3차경기남부지역본부기숙사형청년주택예비입주자모집공고문.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70209261"
+   },
+   {
+    "name": "26년3차경기남부지역본부기숙사형청년주택예비입주자모집공고문.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70209262"
+   },
+   {
+    "name": "26년3차기숙사형공고주택내역_게시용.xlsx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70209319"
+   },
+   {
+    "name": "기숙사형청년주택_QnA.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70205476"
+   }
+  ],
+  "firstSeen": "2026-12-31",
+  "onCall": true,
+  "geo": {
+   "lat": 37.32172,
+   "lng": 126.83086,
+   "precision": "구"
+  }
+ },
+ {
+  "id": "lh:2015122300021250",
+  "source": "LH",
+  "sector": "공공",
+  "region": "경기",
+  "cat": "임대",
+  "kind": "매입임대",
+  "name": "[경기남부] 수원시 청년 매입임대주택 예비입주자 모집공고",
+  "address": null,
+  "gu": "수원시",
+  "units": null,
+  "dates": {
+   "notice": "2026-12-30",
+   "end": "2027-01-13",
+   "start": "2027-01-11",
+   "winner": "2027-03-31"
+  },
+  "dateBasis": "api",
+  "moveIn": null,
+  "models": [],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [],
+  "targets": [
+   "청년"
+  ],
+  "builder": null,
+  "supplier": "LH",
+  "tel": null,
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021250&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+  "homepage": null,
+  "files": [
+   {
+    "name": "'26년수원시청년매입임대공고주택내역_게시용.xlsx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70209227"
+   },
+   {
+    "name": "경기남부지역본부수원시청년매입임대주택예비입주자모집공고문.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70207829"
+   },
+   {
+    "name": "경기남부지역본부수원시청년매입임대주택예비입주자모집공고문.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70207830"
+   },
+   {
+    "name": "청년매입임대_QnA.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70207831"
+   }
+  ],
+  "firstSeen": "2026-12-31",
+  "onCall": true,
+  "geo": {
+   "lat": 37.26333,
+   "lng": 127.02875,
+   "precision": "구"
+  }
+ },
+ {
+  "id": "lh:2015122300021249",
+  "source": "LH",
+  "sector": "공공",
+  "region": "경기",
+  "cat": "임대",
+  "kind": "통합공공임대",
+  "name": "의왕초평 A-4블록 통합공공임대주택 최초 입주자 모집공고",
+  "address": "경기도 의왕시 초평동 71-3",
+  "gu": "의왕시",
+  "units": 191,
+  "dates": {
+   "notice": "2026-12-30",
+   "end": "2027-01-13",
+   "winner": "2027-05-17",
+   "contract_start": "2027-06-08",
+   "contract_end": "2027-06-10",
+   "start": "2027-01-11"
+  },
+  "dateBasis": "공고문",
+  "statusHint": "공고중",
+  "moveIn": "2028-02",
+  "models": [
+   {
+    "type": "26A",
+    "area": 41.4518,
+    "excl": 26.04,
+    "units": 73,
+    "plan": "plans/8bb74d90c37f-p6.webp"
+   },
+   {
+    "type": "26AS",
+    "area": 41.4518,
+    "excl": 26.04,
+    "units": 15,
+    "plan": "plans/8bb74d90c37f-p7.webp"
+   },
+   {
+    "type": "36A",
+    "area": 57.9622,
+    "excl": 36.19,
+    "units": 44,
+    "plan": "plans/8bb74d90c37f-p8.webp"
+   },
+   {
+    "type": "36B",
+    "area": 57.9035,
+    "excl": 36.07,
+    "units": 10,
+    "plan": "plans/8bb74d90c37f-p9.webp"
+   },
+   {
+    "type": "46A",
+    "area": 73.2917,
+    "excl": 46.44,
+    "units": 32,
+    "plan": "plans/8bb74d90c37f-p10.webp"
+   },
+   {
+    "type": "46B",
+    "area": 73.2329,
+    "excl": 46.32,
+    "units": 8,
+    "plan": "plans/8bb74d90c37f-p11.webp"
+   },
+   {
+    "type": "46C",
+    "area": 73.2329,
+    "excl": 46.32,
+    "units": 9,
+    "plan": "plans/8bb74d90c37f-p12.webp"
+   }
+  ],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [],
+  "targets": [],
+  "builder": null,
+  "supplier": "LH",
+  "tel": null,
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021249&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
+  "homepage": null,
+  "area": "26.04~46.44㎡",
+  "files": [
+   {
+    "name": "[양식1]개인정보수집이용및제3자제공동의서(필수).hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70220462"
+   },
+   {
+    "name": "[양식2]금융정보등제공동의서(필수).hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70220467"
+   },
+   {
+    "name": "[양식3]자산보유사실확인서(필수).hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70220472"
+   },
+   {
+    "name": "[양식4]예비입주자중복선정불가사항확인서(필수).hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70221328"
+   },
+   {
+    "name": "[양식5]예비신혼부부신청확인서및세대구성확인서(해당자).hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70220478"
+   },
+   {
+    "name": "위임장(양식).hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70216080"
+   },
+   {
+    "name": "의왕초평A-4블록통합공공임대입주자모집공고문.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70220790"
+   },
+   {
+    "name": "의왕초평A-4블록통합공공임대입주자모집공고문.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70220793"
+   },
+   {
+    "name": "의왕초평A-4블록통합공공임대팸플릿.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70215608"
+   }
+  ],
+  "images": [
+   {
+    "label": "토지이용계획도_의왕초평A-4블록1221",
+    "name": "토지이용계획도_의왕초평A-4블록1221.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70183006",
+    "thumb": "plans/pic-12b2eb34fe486bs.webp"
+   },
+   {
+    "label": "단지조감도_의왕초평A-4블록수정최종_261228",
+    "name": "단지조감도_의왕초평A-4블록수정최종_261228.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70183004",
+    "thumb": "plans/pic-beb1a23afcc5f5s.webp"
+   },
+   {
+    "label": "단지(조경)배치도_의왕초평A-4블록1221",
+    "name": "단지(조경)배치도_의왕초평A-4블록1221.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70183002",
+    "thumb": "plans/pic-a08b467112d83es.webp"
+   },
+   {
+    "label": "동호배치도_의왕초평A-4블록1221",
+    "name": "동호배치도_의왕초평A-4블록1221.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70183003",
+    "thumb": "plans/pic-896cb2bdc6052ds.webp"
+   },
+   {
+    "label": "이미지투시도_의왕초평A-4블록1221",
+    "name": "이미지투시도_의왕초평A-4블록1221.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70183005",
+    "thumb": "plans/pic-4b735112e4bce3s.webp"
+   },
+   {
+    "label": "교통망도_의왕초평A-4블록1221",
+    "name": "교통망도_의왕초평A-4블록1221.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70183001",
+    "thumb": "plans/pic-eace96b696750fs.webp"
+   }
+  ],
+  "firstSeen": "2026-12-31",
+  "plans": [
+   {
+    "url": "plans/8bb74d90c37f-p6.webp",
+    "types": [
+     "26A"
+    ],
+    "src": "팸플릿",
+    "page": 6,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70215608",
+    "label": "26A"
+   },
+   {
+    "url": "plans/8bb74d90c37f-p7.webp",
+    "types": [
+     "26AS"
+    ],
+    "src": "팸플릿",
+    "page": 7,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70215608",
+    "label": "26AS"
+   },
+   {
+    "url": "plans/8bb74d90c37f-p8.webp",
+    "types": [
+     "36A"
+    ],
+    "src": "팸플릿",
+    "page": 8,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70215608",
+    "label": "36A"
+   },
+   {
+    "url": "plans/8bb74d90c37f-p9.webp",
+    "types": [
+     "36B"
+    ],
+    "src": "팸플릿",
+    "page": 9,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70215608",
+    "label": "36B"
+   },
+   {
+    "url": "plans/8bb74d90c37f-p10.webp",
+    "types": [
+     "46A"
+    ],
+    "src": "팸플릿",
+    "page": 10,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70215608",
+    "label": "46A"
+   },
+   {
+    "url": "plans/8bb74d90c37f-p11.webp",
+    "types": [
+     "46B"
+    ],
+    "src": "팸플릿",
+    "page": 11,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70215608",
+    "label": "46B"
+   },
+   {
+    "url": "plans/8bb74d90c37f-p12.webp",
+    "types": [
+     "46C"
+    ],
+    "src": "팸플릿",
+    "page": 12,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70215608",
+    "label": "46C"
+   }
+  ],
+  "unitsAll": 381,
+  "unitsBasis": "모집",
+  "geo": {
+   "lat": 37.31301,
+   "lng": 126.93941,
+   "precision": "동"
+  }
+ },
+ {
+  "id": "lh:2015122300021248",
+  "source": "LH",
+  "sector": "공공",
+  "region": "서울",
+  "cat": "임대",
+  "kind": "집주인임대",
+  "name": "집주인 임대주택 예비입주자 모집공고(매입형)",
+  "address": null,
+  "gu": null,
+  "units": null,
+  "dates": {
+   "notice": "2026-12-30",
+   "end": "2027-01-13",
+   "start": "2027-01-11",
+   "winner": "2027-03-25"
+  },
+  "dateBasis": "api",
+  "moveIn": null,
+  "models": [],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [],
+  "targets": [],
+  "builder": null,
+  "supplier": "LH",
+  "tel": null,
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021248&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=37&mi=1026",
+  "homepage": null,
+  "files": [
+   {
+    "name": "강서구화곡동_평면도.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70212671"
+   },
+   {
+    "name": "집주인임대주택(매입형)_예비입주자_모집공고문_서울지역본부.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70200164"
+   },
+   {
+    "name": "집주인임대주택(매입형)_예비입주자_모집공고문_서울지역본부.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70200166"
+   }
+  ],
+  "firstSeen": "2026-12-31",
+  "plans": [
+   {
+    "url": "plans/bf5416611588-p1.webp",
+    "types": [],
+    "src": "도면",
+    "page": 1,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70212671"
+   }
+  ]
+ },
+ {
+  "id": "lh:2015122300021247",
+  "source": "LH",
+  "sector": "공공",
+  "region": "서울",
+  "cat": "임대",
+  "kind": "집주인임대",
+  "name": "집주인 임대주택 예비입주자 모집공고(건설개량형)",
+  "address": null,
+  "gu": null,
+  "units": null,
+  "dates": {
+   "notice": "2026-12-30",
+   "end": "2027-01-13",
+   "start": "2027-01-11",
+   "winner": "2027-03-25"
+  },
+  "dateBasis": "api",
+  "moveIn": null,
+  "models": [],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [],
+  "targets": [],
+  "builder": null,
+  "supplier": "LH",
+  "tel": null,
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021247&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=36&mi=1026",
+  "homepage": null,
+  "files": [
+   {
+    "name": "1.강동구암사동_주택사진및위치도.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70205624"
+   },
+   {
+    "name": "2.서대문구홍은동_주택사진및위치도.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70205625"
+   },
+   {
+    "name": "3.서대문구연희동_주택사진및위치도.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70205626"
+   },
+   {
+    "name": "4.은평구대조동_주택사진및위치도.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70205627"
+   },
+   {
+    "name": "5.은평구불광동_주택사진및위치도.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70205628"
+   },
+   {
+    "name": "6.중구예장동_주택사진및위치도.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70205629"
+   },
+   {
+    "name": "집주인임대주택(건설개량형)_공급대상_주택목록_서울지역본부.xlsx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70216986"
+   },
+   {
+    "name": "집주인임대주택(건설개량형)_예비입주자_모집공고문_서울지역본부.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70200187"
+   },
+   {
+    "name": "집주인임대주택(건설개량형)_예비입주자_모집공고문_서울지역본부.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70200188"
+   }
+  ],
+  "firstSeen": "2026-12-31"
+ },
+ {
+  "id": "lh:2015122300021246",
+  "source": "LH",
+  "sector": "공공",
+  "region": "경기",
+  "cat": "임대",
+  "kind": "매입임대",
+  "name": "[경기남부] 신혼·신생아 매입임대주택Ⅱ(전세형) 예비입주자 모집공고",
+  "address": null,
+  "gu": null,
+  "units": null,
+  "dates": {
+   "notice": "2026-12-30",
+   "end": "2027-01-13",
+   "start": "2027-01-11",
+   "winner": "2027-03-31",
+   "contract_start": "2027-04-01",
+   "contract_end": "2027-05-31"
+  },
+  "dateBasis": "api",
+  "moveIn": null,
+  "models": [],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [],
+  "targets": [
+   "신혼·신생아"
+  ],
+  "builder": null,
+  "supplier": "LH",
+  "tel": null,
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021246&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+  "homepage": null,
+  "files": [
+   {
+    "name": "(게시용)신혼·신생아Ⅱ주택목록(2026.12.30.공고).xlsx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70222874"
+   },
+   {
+    "name": "1.신혼·신생아Ⅱ(전세형)입주자모집공고문(2026.12.30공고).hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70222861"
+   },
+   {
+    "name": "2.신혼·신생아Ⅱ(전세형)입주자모집공고문(2026.12.30공고).pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70222865"
+   },
+   {
+    "name": "3.신혼신생아매입임대Ⅱ(전세형)_QnA.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70222867"
+   }
+  ],
+  "firstSeen": "2026-12-31"
+ },
+ {
+  "id": "lh:2015122300021245",
+  "source": "LH",
+  "sector": "공공",
+  "region": "경기",
+  "cat": "임대",
+  "kind": "매입임대",
+  "name": "[경기남부] 신혼·신생아 매입임대주택Ⅰ 예비입주자 모집공고",
+  "address": null,
+  "gu": null,
+  "units": null,
+  "dates": {
+   "notice": "2026-12-30",
+   "end": "2027-01-13",
+   "start": "2027-01-11",
+   "winner": "2027-03-31",
+   "contract_start": "2027-04-01",
+   "contract_end": "2027-05-31"
+  },
+  "dateBasis": "api",
+  "moveIn": null,
+  "models": [],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [],
+  "targets": [
+   "신혼·신생아"
+  ],
+  "builder": null,
+  "supplier": "LH",
+  "tel": null,
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021245&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+  "homepage": null,
+  "files": [
+   {
+    "name": "(게시용)신혼·신생아Ⅰ주택목록(2026.12.30.공고).xlsx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70221995"
+   },
+   {
+    "name": "1.신혼·신생아Ⅰ입주자모집공고문(2026.12.30공고).hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70221982"
+   },
+   {
+    "name": "2.신혼·신생아Ⅰ입주자모집공고문(2026.12.30공고).pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70221985"
+   },
+   {
+    "name": "3.신혼신생아매입임대Ⅰ_QnA.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70222491"
+   }
+  ],
+  "firstSeen": "2026-12-31"
+ },
+ {
+  "id": "lh:2015122300021240",
+  "source": "LH",
+  "sector": "공공",
+  "region": "인천",
+  "cat": "임대",
+  "kind": "매입임대",
+  "name": "26년 8차 청년 매입임대주택 예비입주자 모집공고(인천)",
+  "address": null,
+  "gu": null,
+  "units": null,
+  "dates": {
+   "notice": "2026-12-30",
+   "end": "2027-01-12",
+   "start": "2027-01-11",
+   "winner": "2027-03-18"
+  },
+  "dateBasis": "api",
+  "moveIn": null,
+  "models": [],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [],
+  "targets": [
+   "청년"
+  ],
+  "builder": null,
+  "supplier": "LH",
+  "tel": null,
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021240&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+  "homepage": null,
+  "files": [
+   {
+    "name": "26-8차청년매입임대_공급주택목록_게시용.xlsx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70214786"
+   },
+   {
+    "name": "26-8차청년매입임대예비입주자모집공고문.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70214846"
+   },
+   {
+    "name": "26-8차청년매입임대예비입주자모집공고문.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70214843"
+   },
+   {
+    "name": "청년매입임대_QnA.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70214804"
+   }
+  ],
+  "firstSeen": "2026-12-31"
+ },
+ {
+  "id": "ah:apt:2026820016:2026820016",
+  "source": "청약홈",
+  "sector": "공공",
+  "cat": "분양",
+  "kind": "신혼희망타운",
+  "name": "안산신길2 A-1블록 신혼희망타운(공공분양)(본청약)",
+  "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 A-1블록",
+  "region": "경기",
+  "gu": "안산시",
+  "units": 280,
+  "dates": {
+   "notice": "2026-12-30",
+   "start": "2027-01-11",
+   "end": "2027-01-19",
+   "rank1_start": "2027-01-11",
+   "rank1_end": "2027-01-18",
+   "rank2_start": "2027-01-19",
+   "rank2_end": "2027-01-19",
+   "winner": "2027-01-29",
+   "contract_start": "2027-05-19",
+   "contract_end": "2027-05-21"
+  },
+  "dateBasis": "api",
+  "moveIn": "2030-04",
+  "models": [
+   {
+    "type": "55A",
+    "area": 82.6704,
+    "excl": 55.0,
+    "units": 0,
+    "special": 215,
+    "price": 45914,
+    "plan": "plans/ee9269e29579-p9.webp"
+   },
+   {
+    "type": "55B",
+    "area": 82.4193,
+    "excl": 55.0,
+    "units": 0,
+    "special": 65,
+    "price": 45906,
+    "plan": "plans/ee9269e29579-p13.webp"
+   }
+  ],
+  "priceMin": 45906,
+  "priceMax": 45914,
+  "tags": [
+   "분양가상한제",
+   "공공주택지구",
+   "대규모택지",
+   "공공주택특별법",
+   "지역난방"
+  ],
+  "targets": [],
+  "builder": "지평토건(주), 주식회사 동원개발, 한일이앤씨(주), 티디 주식회사, 토양종합건설 주식회사",
+  "supplier": "한국토지주택공사 경기남부지역본부",
+  "tel": "0312975229",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820016&pblancNo=2026820016",
+  "homepage": "https://apply.lh.or.kr/",
+  "firstSeen": "2026-12-31",
+  "links": [
+   {
+    "label": "LH 공고",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061243&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027"
+   }
+  ],
+  "files": [
+   {
+    "name": "1.위임장.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70156655"
+   },
+   {
+    "name": "2-1.개인정보수집이용및제3자제공동의서(사전청약당첨자용).hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70156656"
+   },
+   {
+    "name": "2-2.개인정보수집이용및제3자제공동의서(본청약자용).hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70156657"
+   },
+   {
+    "name": "3-1.금융정보등(금융·신용·보험정보)제공동의서.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70156662"
+   },
+   {
+    "name": "3-2.금융정보등(금융·신용·보험정보)제공동의서-작성방법.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70156663"
+   },
+   {
+    "name": "4.자산보유사실확인서.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70156664"
+   },
+   {
+    "name": "안산신길2A-1블록신혼희망타운(공공분양)입주자모집공고문(최종).hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70216206"
+   },
+   {
+    "name": "안산신길2A-1블록신혼희망타운(공공분양)입주자모집공고문(최종).pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70216201"
+   },
+   {
+    "name": "안산신길2A-1블록팸플릿(최종).pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70215677"
+   }
+  ],
+  "images": [
+   {
+    "label": "토지이용계획도",
+    "name": "안산신길2A-1토지이용계획도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70156723",
+    "thumb": "plans/pic-35030ef12212b8s.webp"
+   },
+   {
+    "label": "단지배치도",
+    "name": "안산신길2A-1단지배치도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70156724",
+    "thumb": "plans/pic-b03915360a6ea1s.webp"
+   },
+   {
+    "label": "지역위치도",
+    "name": "안산신길2A-1지역조감도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70156725",
+    "thumb": "plans/pic-69399b77387f24s.webp"
+   },
+   {
+    "label": "단지조감도",
+    "name": "안산신길2A-1단지조감도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70156728",
+    "thumb": "plans/pic-1ef7c3bec01e29s.webp"
+   }
+  ],
+  "plans": [
+   {
+    "url": "plans/ee9269e29579-p9.webp",
+    "types": [
+     "55A"
+    ],
+    "src": "팸플릿",
+    "page": 9,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70215677",
+    "label": "55A1·55A3"
+   },
+   {
+    "url": "plans/ee9269e29579-p11.webp",
+    "types": [
+     "55A"
+    ],
+    "src": "팸플릿",
+    "page": 11,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70215677",
+    "label": "55A2"
+   },
+   {
+    "url": "plans/ee9269e29579-p13.webp",
+    "types": [
+     "55B"
+    ],
+    "src": "팸플릿",
+    "page": 13,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70215677",
+    "label": "55B1·55B2"
+   }
+  ],
+  "unitsAll": 357,
+  "unitsBasis": "모집",
+  "geo": {
+   "lat": 37.33352,
+   "lng": 126.77378,
+   "precision": "동"
+  }
+ },
+ {
+  "id": "ah:apt:2026000656:2026000656",
+  "source": "청약홈",
+  "sector": "공공",
+  "cat": "분양",
+  "kind": "아파트",
+  "name": "고양창릉지구 S-2블록 공공분양주택",
+  "address": "경기도 고양시 덕양구 도내동 일원 고양창릉 공공주택지구내 S-2블록",
+  "region": "경기",
+  "gu": "고양시",
+  "units": 773,
+  "dates": {
+   "notice": "2026-12-30",
+   "start": "2027-01-25",
+   "end": "2027-01-27",
+   "rank1_start": "2027-01-25",
+   "rank1_end": "2027-01-25",
+   "rank2_start": "2027-01-26",
+   "rank2_end": "2027-01-27",
+   "winner": "2027-02-17",
+   "contract_start": "2027-05-17",
+   "contract_end": "2027-05-22"
+  },
+  "dateBasis": "api",
+  "moveIn": "2030-01",
+  "models": [
+   {
+    "type": "59D",
+    "area": 84.3541,
+    "excl": 59.93,
+    "units": 98,
+    "special": 326,
+    "price": 60787,
+    "plan": "plans/6fca24466e6c-p12.webp"
+   },
+   {
+    "type": "59E",
+    "area": 83.6644,
+    "excl": 59.44,
+    "units": 25,
+    "special": 77,
+    "price": 60290,
+    "plan": "plans/6fca24466e6c-p14.webp"
+   },
+   {
+    "type": "84B",
+    "area": 118.9516,
+    "excl": 84.51,
+    "units": 27,
+    "special": 68,
+    "price": 84571,
+    "plan": "plans/6fca24466e6c-p20.webp"
+   },
+   {
+    "type": "84C",
+    "area": 119.5709,
+    "excl": 84.95,
+    "units": 13,
+    "special": 22,
+    "price": 86703,
+    "plan": "plans/6fca24466e6c-p22.webp"
+   },
+   {
+    "type": "84D",
+    "area": 119.585,
+    "excl": 84.96,
+    "units": 30,
+    "special": 87,
+    "price": 85022,
+    "plan": "plans/6fca24466e6c-p18.webp"
+   }
+  ],
+  "priceMin": 60290,
+  "priceMax": 86703,
+  "tags": [
+   "분양가상한제",
+   "공공주택지구",
+   "대규모택지",
+   "공공주택특별법",
+   "지역난방"
+  ],
+  "targets": [],
+  "builder": "(주)라인건설, (주)동양건설사업, 남해종합건설(주)",
+  "supplier": "한국토지주택공사 경기북부지역본부",
+  "tel": "0319432230",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000656&pblancNo=2026000656",
+  "homepage": "https://apply.lh.or.kr",
+  "firstSeen": "2026-12-31",
+  "links": [
+   {
+    "label": "LH 공고",
+    "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061244&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+   }
+  ],
+  "files": [
+   {
+    "name": "1.위임장.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70219760"
+   },
+   {
+    "name": "2.개인정보수집이용및제3자제공동의서.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70219804"
+   },
+   {
+    "name": "3.주택취득자금조달및입주계획서.hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70219810"
+   },
+   {
+    "name": "고양창릉S-2블록공공분양주택입주자모집공고문(261230).hwpx",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70220457"
+   },
+   {
+    "name": "고양창릉S-2블록공공분양주택입주자모집공고문(261230).pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70220456"
+   },
+   {
+    "name": "고양창릉S-2블록공공분양주택팸플릿.pdf",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70219723"
+   }
+  ],
+  "images": [
+   {
+    "label": "토지이용계획도",
+    "name": "토지이용계획도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70215109",
+    "thumb": "plans/pic-d98d5d0b07c9bds.webp"
+   },
+   {
+    "label": "단지배치도",
+    "name": "단지배치도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70215118",
+    "thumb": "plans/pic-d7b45b79b199ffs.webp"
+   },
+   {
+    "label": "지역위치도",
+    "name": "지역조감도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70215130",
+    "thumb": "plans/pic-35874a7375202as.webp"
+   },
+   {
+    "label": "단지조감도",
+    "name": "단지조감도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70215132",
+    "thumb": "plans/pic-2f1b1bc31a0117s.webp"
+   },
+   {
+    "label": "동호배치도",
+    "name": "동호배치도.jpg",
+    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70215141",
+    "thumb": "plans/pic-be241e4143890ds.webp"
+   }
+  ],
+  "plans": [
+   {
+    "url": "plans/6fca24466e6c-p12.webp",
+    "types": [
+     "59D"
+    ],
+    "src": "팸플릿",
+    "page": 12,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70219723",
+    "label": "59A·59D"
+   },
+   {
+    "url": "plans/6fca24466e6c-p14.webp",
+    "types": [
+     "59E"
+    ],
+    "src": "팸플릿",
+    "page": 14,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70219723",
+    "label": "59B·59E"
+   },
+   {
+    "url": "plans/6fca24466e6c-p20.webp",
+    "types": [
+     "84B"
+    ],
+    "src": "팸플릿",
+    "page": 20,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70219723",
+    "label": "84B"
+   },
+   {
+    "url": "plans/6fca24466e6c-p22.webp",
+    "types": [
+     "84C"
+    ],
+    "src": "팸플릿",
+    "page": 22,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70219723",
+    "label": "84C"
+   },
+   {
+    "url": "plans/6fca24466e6c-p18.webp",
+    "types": [
+     "84D"
+    ],
+    "src": "팸플릿",
+    "page": 18,
+    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70219723",
+    "label": "84A·84D"
+   }
+  ],
+  "geo": {
+   "lat": 37.62669,
+   "lng": 126.86185,
+   "precision": "동"
+  }
+ },
+ {
+  "id": "ah:apt:2026000655:2026000655",
+  "source": "청약홈",
+  "sector": "공공",
+  "cat": "특수형",
+  "kind": "지분적립형 분양",
+  "name": "고양창릉지구 S-2블록 지분적립형 분양주택",
+  "address": "경기도 고양시 덕양구 도내동 일원 고양창릉 공공주택지구내 S-2블록",
+  "region": "경기",
+  "gu": "고양시",
+  "units": 284,
+  "dates": {
+   "notice": "2026-12-30",
+   "start": "2027-01-25",
+   "end": "2027-01-27",
+   "rank1_start": "2027-01-25",
+   "rank1_end": "2027-01-26",
+   "rank2_start": "2027-01-27",
+   "rank2_end": "2027-01-27",
+   "winner": "2027-02-18",
+   "contract_start": "2027-06-16",
+   "contract_end": "2027-06-18"
+  },
+  "dateBasis": "api",
+  "moveIn": "2030-01",
+  "models": [
+   {
+    "type": "59A",
+    "area": 84.3541,
+    "excl": 59.93,
+    "units": 35,
+    "special": 96,
+    "price": 60191
+   },
+   {
+    "type": "59B",
+    "area": 83.6222,
+    "excl": 59.41,
+    "units": 9,
+    "special": 15,
+    "price": 59668
+   },
+   {
+    "type": "59C",
+    "area": 84.34,
+    "excl": 59.92,
+    "units": 21,
+    "special": 54,
+    "price": 60181
+   },
+   {
+    "type": "84A",
+    "area": 119.6131,
+    "excl": 84.98,
+    "units": 25,
+    "special": 29,
+    "price": 84208
+   }
+  ],
+  "priceMin": 59668,
+  "priceMax": 84208,
+  "tags": [
+   "분양가상한제",
+   "공공주택지구",
+   "대규모택지",
+   "공공주택특별법"
+  ],
+  "targets": [],
+  "builder": "(주)라인건설, (주)동양건설산업, 남해종합건설(주)",
+  "supplier": "한국토지주택공사 경기북부지역본부",
+  "tel": "0319432230",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000655&pblancNo=2026000655",
+  "homepage": "https://apply.lh.or.kr",
+  "firstSeen": "2026-12-31",
+  "geo": {
+   "lat": 37.62669,
+   "lng": 126.86185,
+   "precision": "동"
+  }
+ },
+ {
+  "id": "ah:apt:2026000647:2026000647",
+  "source": "청약홈",
+  "sector": "민간",
+  "cat": "분양",
+  "kind": "아파트",
+  "name": "구리갈매역세권 S-1블록 우미 린 더 시그니처",
+  "address": "경기도 구리시 구리갈매역세권 공공주택지구 S1BL",
+  "region": "경기",
+  "gu": "구리시",
+  "units": 734,
+  "dates": {
+   "notice": "2026-12-30",
+   "start": "2027-01-11",
+   "end": "2027-01-13",
+   "special_start": "2027-01-11",
+   "special_end": "2027-01-11",
+   "rank1_start": "2027-01-12",
+   "rank1_end": "2027-01-12",
+   "rank2_start": "2027-01-13",
+   "rank2_end": "2027-01-13",
+   "winner": "2027-01-19",
+   "contract_start": "2027-02-01",
+   "contract_end": "2027-02-04"
+  },
+  "dateBasis": "api",
+  "moveIn": "2029-11",
+  "models": [
+   {
+    "type": "84A",
+    "area": 109.4078,
+    "excl": 84.9902,
+    "units": 44,
+    "special": 123,
+    "price": 80400
+   },
+   {
+    "type": "84B",
+    "area": 110.601,
+    "excl": 84.994,
+    "units": 37,
+    "special": 108,
+    "price": 80400
+   },
+   {
+    "type": "84C",
+    "area": 111.4005,
+    "excl": 84.9949,
+    "units": 13,
+    "special": 42,
+    "price": 79500
+   },
+   {
+    "type": "101A",
+    "area": 131.5666,
+    "excl": 101.9912,
+    "units": 172,
+    "special": 26,
+    "price": 90500
+   },
+   {
+    "type": "101B",
+    "area": 131.7563,
+    "excl": 101.993,
+    "units": 132,
+    "special": 20,
+    "price": 89500
+   },
+   {
+    "type": "111B",
+    "area": 143.5646,
+    "excl": 111.8262,
+    "units": 14,
+    "special": 3,
+    "price": 91300
+   }
+  ],
+  "priceMin": 79500,
+  "priceMax": 91300,
+  "tags": [
+   "분양가상한제",
+   "투기과열지구",
+   "조정대상지역",
+   "공공주택지구",
+   "대규모택지"
+  ],
+  "targets": [],
+  "builder": "우미건설(주)",
+  "supplier": "구리갈매에스원피에프브이 주식회사",
+  "tel": "0315281007",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000647&pblancNo=2026000647",
+  "homepage": "https://gg1.lynn.co.kr/",
+  "files": [
+   {
+    "name": "모집공고문 보기 (PDF)",
+    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000647&pblancNo=2026000647&atchmnflSeqNo=2080093&atchmnflSn=2"
+   }
+  ],
+  "firstSeen": "2026-12-31",
+  "geo": {
+   "lat": 37.59359,
+   "lng": 127.12979,
+   "precision": "구"
+  }
+ },
+ {
   "id": "sh:rent:315678",
   "source": "SH",
   "sector": "공공",
@@ -23599,6 +24799,20 @@
   "moveIn": "2026-12",
   "models": [
    {
+    "type": "38D",
+    "excl": 38.04,
+    "units": 4,
+    "price": 58999,
+    "plan": "plans/home-9b8ed2a9636f80.webp"
+   },
+   {
+    "type": "37F",
+    "excl": 37.26,
+    "units": 1,
+    "price": 58478,
+    "plan": "plans/home-610dc119043f45.webp"
+   },
+   {
     "type": "32E",
     "excl": 32.84,
     "units": 1,
@@ -23625,20 +24839,6 @@
     "units": 3,
     "price": 59520,
     "plan": "plans/home-0d5e69f94f8df8.webp"
-   },
-   {
-    "type": "37F",
-    "excl": 37.26,
-    "units": 1,
-    "price": 58478,
-    "plan": "plans/home-610dc119043f45.webp"
-   },
-   {
-    "type": "38D",
-    "excl": 38.04,
-    "units": 4,
-    "price": 58999,
-    "plan": "plans/home-9b8ed2a9636f80.webp"
    }
   ],
   "priceMin": 57018,
@@ -23664,6 +24864,20 @@
   },
   "plans": [
    {
+    "url": "plans/home-9b8ed2a9636f80.webp",
+    "types": [
+     "38D"
+    ],
+    "src": "분양 홈페이지"
+   },
+   {
+    "url": "plans/home-610dc119043f45.webp",
+    "types": [
+     "37F"
+    ],
+    "src": "분양 홈페이지"
+   },
+   {
     "url": "plans/home-034781f3b179cf.webp",
     "types": [
      "32E"
@@ -23688,20 +24902,6 @@
     "url": "plans/home-0d5e69f94f8df8.webp",
     "types": [
      "37B"
-    ],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "plans/home-610dc119043f45.webp",
-    "types": [
-     "37F"
-    ],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "plans/home-9b8ed2a9636f80.webp",
-    "types": [
-     "38D"
     ],
     "src": "분양 홈페이지"
    }
@@ -24330,214 +25530,6 @@
   ]
  },
  {
-  "id": "lh:2015122300021163",
-  "source": "LH",
-  "sector": "공공",
-  "region": "서울",
-  "cat": "임대",
-  "kind": "매입임대",
-  "name": "26년 4차 기숙사형 청년주택 예비입주자 모집 공고",
-  "address": null,
-  "gu": null,
-  "units": null,
-  "dates": {
-   "notice": "2026-12-03",
-   "end": "2026-12-16",
-   "start": "2026-12-14",
-   "winner": "2027-02-26"
-  },
-  "dateBasis": "api",
-  "moveIn": null,
-  "models": [],
-  "priceMin": null,
-  "priceMax": null,
-  "tags": [],
-  "targets": [
-   "청년"
-  ],
-  "builder": null,
-  "supplier": "LH",
-  "tel": null,
-  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-  "homepage": null,
-  "files": [
-   {
-    "name": "26년_4차_기숙사형_청년주택_예비입주자_모집공고문(서울지역본부).hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69742188"
-   },
-   {
-    "name": "26년_4차_기숙사형_청년주택_예비입주자_모집공고문(서울지역본부).pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69742189"
-   },
-   {
-    "name": "26년_4차_기숙사형청년주택_QnA(서울지역본부).hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69742190"
-   },
-   {
-    "name": "26년_4차_기숙사형청년주택_공급주택목록(서울지역본부).xlsx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69742191"
-   }
-  ],
-  "firstSeen": "2026-12-03"
- },
- {
-  "id": "lh:2015122300021160",
-  "source": "LH",
-  "sector": "공공",
-  "region": "서울",
-  "cat": "임대",
-  "kind": "매입임대",
-  "name": "26년 4차 청년 매입임대주택 예비입주자 모집공고",
-  "address": null,
-  "gu": null,
-  "units": null,
-  "dates": {
-   "notice": "2026-12-03",
-   "end": "2026-12-16",
-   "start": "2026-12-14",
-   "winner": "2027-04-14"
-  },
-  "dateBasis": "api",
-  "moveIn": null,
-  "models": [],
-  "priceMin": null,
-  "priceMax": null,
-  "tags": [],
-  "targets": [
-   "청년"
-  ],
-  "builder": null,
-  "supplier": "LH",
-  "tel": null,
-  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021160&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-  "homepage": null,
-  "files": [
-   {
-    "name": "(필독)_서울지역본부_청년매입임대_신청시_유의사항.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69762610"
-   },
-   {
-    "name": "26년_4차_청년매입임대_QnA(서울지역본부).hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69762645"
-   },
-   {
-    "name": "26년_4차_청년매입임대_공급주택목록(서울지역본부).xlsx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69762643"
-   },
-   {
-    "name": "26년_4차_청년매입임대_예비입주자_모집공고문(서울지역본부).hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69762606"
-   },
-   {
-    "name": "26년_4차_청년매입임대_예비입주자_모집공고문(서울지역본부).pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69762607"
-   }
-  ],
-  "firstSeen": "2026-12-04"
- },
- {
-  "id": "lh:2015122300021157",
-  "source": "LH",
-  "sector": "공공",
-  "region": "서울",
-  "cat": "임대",
-  "kind": "매입임대",
-  "name": "26년 4차 신혼·신생아매입임대주택Ⅱ(전세형) 예비입주자 모집공고",
-  "address": null,
-  "gu": null,
-  "units": null,
-  "dates": {
-   "notice": "2026-12-03",
-   "end": "2026-12-16",
-   "start": "2026-12-14",
-   "winner": "2027-04-14"
-  },
-  "dateBasis": "api",
-  "moveIn": null,
-  "models": [],
-  "priceMin": null,
-  "priceMax": null,
-  "tags": [],
-  "targets": [
-   "신혼·신생아"
-  ],
-  "builder": null,
-  "supplier": "LH",
-  "tel": null,
-  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021157&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-  "homepage": null,
-  "files": [
-   {
-    "name": "26년4차_신혼·신생아매입임대Ⅱ(전세형)_공급주택목록(서울지역본부).xlsx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69735876"
-   },
-   {
-    "name": "26년4차신혼·신생아매입임대Ⅱ(전세형)입주자모집공고문(서울지역본부).hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69739151"
-   },
-   {
-    "name": "26년4차신혼·신생아매입임대Ⅱ(전세형)입주자모집공고문(서울지역본부).pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69739152"
-   },
-   {
-    "name": "신혼·신생아매입임대Ⅱ(전세형)_QnA.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69718129"
-   }
-  ],
-  "firstSeen": "2026-12-03"
- },
- {
-  "id": "lh:2015122300021156",
-  "source": "LH",
-  "sector": "공공",
-  "region": "서울",
-  "cat": "임대",
-  "kind": "매입임대",
-  "name": "26년 4차 신혼·신생아 매입임대Ⅰ 예비입주자 모집공고",
-  "address": null,
-  "gu": null,
-  "units": null,
-  "dates": {
-   "notice": "2026-12-03",
-   "end": "2026-12-16",
-   "start": "2026-12-14",
-   "winner": "2027-04-14"
-  },
-  "dateBasis": "api",
-  "moveIn": null,
-  "models": [],
-  "priceMin": null,
-  "priceMax": null,
-  "tags": [],
-  "targets": [
-   "신혼·신생아"
-  ],
-  "builder": null,
-  "supplier": "LH",
-  "tel": null,
-  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021156&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
-  "homepage": null,
-  "files": [
-   {
-    "name": "26년4차_신혼·신생아매입임대Ⅰ_공급주택목록(서울지역본부).xlsx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69735832"
-   },
-   {
-    "name": "26년4차신혼·신생아매입임대Ⅰ입주자모집공고문(서울지역본부).hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69740011"
-   },
-   {
-    "name": "26년4차신혼·신생아매입임대Ⅰ입주자모집공고문(서울지역본부).pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69739673"
-   },
-   {
-    "name": "신혼·신생아매입임대Ⅰ_QnA.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69718006"
-   }
-  ],
-  "firstSeen": "2026-12-03"
- },
- {
   "id": "ah:urbty:2026950101:2026950101",
   "source": "청약홈",
   "sector": "민간",
@@ -24560,18 +25552,17 @@
   "moveIn": "2030-01",
   "models": [
    {
-    "type": "84OPA",
-    "excl": 84.95,
-    "units": 2,
-    "price": 139100,
-    "plan": "plans/home-be6bd9021494e1.webp"
-   },
-   {
     "type": "84OPB",
     "excl": 84.93,
     "units": 2,
     "price": 139100,
     "plan": "plans/home-d22de21f2d121e.webp"
+   },
+   {
+    "type": "84OA1",
+    "excl": 84.73,
+    "units": 26,
+    "price": 132200
    },
    {
     "type": "84OB",
@@ -24581,17 +25572,18 @@
     "plan": "plans/home-c096711a16a3e8.webp"
    },
    {
+    "type": "84OPA",
+    "excl": 84.95,
+    "units": 2,
+    "price": 139100,
+    "plan": "plans/home-be6bd9021494e1.webp"
+   },
+   {
     "type": "84OA",
     "excl": 84.73,
     "units": 56,
     "price": 132200,
     "plan": "plans/home-ddfe6a1d7bd1f4.webp"
-   },
-   {
-    "type": "84OA1",
-    "excl": 84.73,
-    "units": 26,
-    "price": 132200
    }
   ],
   "priceMin": 132200,
@@ -24617,13 +25609,6 @@
   },
   "plans": [
    {
-    "url": "plans/home-be6bd9021494e1.webp",
-    "types": [
-     "84OPA"
-    ],
-    "src": "분양 홈페이지"
-   },
-   {
     "url": "plans/home-d22de21f2d121e.webp",
     "types": [
      "84OPB"
@@ -24634,6 +25619,13 @@
     "url": "plans/home-c096711a16a3e8.webp",
     "types": [
      "84OB"
+    ],
+    "src": "분양 홈페이지"
+   },
+   {
+    "url": "plans/home-be6bd9021494e1.webp",
+    "types": [
+     "84OPA"
     ],
     "src": "분양 홈페이지"
    },
@@ -25241,81 +26233,6 @@
    "lng": 126.95706,
    "precision": "구"
   }
- },
- {
-  "id": "ah:opt:2026940266:2026940266",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "임의공급",
-  "name": "금정역 개성로니엘(5차)",
-  "address": "경기도 군포시 금정동 77-4번지 일원",
-  "region": "경기",
-  "gu": "군포시",
-  "units": 52,
-  "dates": {
-   "notice": "2026-11-30",
-   "start": "2026-12-02",
-   "end": "2026-12-04",
-   "winner": "2026-12-09",
-   "contract_start": "2026-12-16",
-   "contract_end": "2026-12-16"
-  },
-  "dateBasis": "api",
-  "moveIn": "2026-12",
-  "models": [
-   {
-    "type": "72",
-    "excl": 72.2757,
-    "units": 25,
-    "price": 71185,
-    "plan": "plans/home-ac9751bae6afdb.webp"
-   },
-   {
-    "type": "81",
-    "excl": 81.0413,
-    "units": 27,
-    "price": 71185,
-    "plan": "plans/home-3c9041ac94e204.webp"
-   }
-  ],
-  "priceMin": 71185,
-  "priceMax": 71185,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "한국자산신탁(주)",
-  "tel": "15440337",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940266&pblancNo=2026940266",
-  "homepage": "http://개성로니엘.kr",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026940266&pblancNo=2026940266&atchmnflSeqNo=2025999&atchmnflSn=3"
-   }
-  ],
-  "firstSeen": "2026-12-01",
-  "geo": {
-   "lat": 37.36535,
-   "lng": 126.93934,
-   "precision": "동"
-  },
-  "plans": [
-   {
-    "url": "plans/home-ac9751bae6afdb.webp",
-    "types": [
-     "72"
-    ],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "plans/home-3c9041ac94e204.webp",
-    "types": [
-     "81"
-    ],
-    "src": "분양 홈페이지"
-   }
-  ]
  },
  {
   "id": "ah:apt:2026000612:2026000612",
@@ -26013,7 +26930,8 @@
     "excl": 59.9906,
     "units": 4,
     "special": 5,
-    "price": 55932
+    "price": 55932,
+    "plan": "plans/home-17e3574211788a.webp"
    },
    {
     "type": "59B",
@@ -26021,7 +26939,8 @@
     "excl": 59.2735,
     "units": 6,
     "special": 6,
-    "price": 54986
+    "price": 54986,
+    "plan": "plans/home-3b035c18157bd2.webp"
    },
    {
     "type": "59C",
@@ -26029,7 +26948,8 @@
     "excl": 59.2599,
     "units": 2,
     "special": 0,
-    "price": 55051
+    "price": 55051,
+    "plan": "plans/home-d9c322ea042fef.webp"
    },
    {
     "type": "59D",
@@ -26037,7 +26957,8 @@
     "excl": 59.1615,
     "units": 1,
     "special": 0,
-    "price": 49355
+    "price": 49355,
+    "plan": "plans/home-9f628359e87968.webp"
    },
    {
     "type": "84A",
@@ -26045,7 +26966,8 @@
     "excl": 84.5869,
     "units": 4,
     "special": 6,
-    "price": 78256
+    "price": 78256,
+    "plan": "plans/home-f221abb5499cb5.webp"
    },
    {
     "type": "84B",
@@ -26053,7 +26975,8 @@
     "excl": 84.6433,
     "units": 4,
     "special": 6,
-    "price": 78307
+    "price": 78307,
+    "plan": "plans/home-7c0c08679c8a79.webp"
    },
    {
     "type": "84C",
@@ -26061,7 +26984,8 @@
     "excl": 84.9848,
     "units": 1,
     "special": 0,
-    "price": 78847
+    "price": 78847,
+    "plan": "plans/home-6c5c0459631d25.webp"
    }
   ],
   "priceMin": 49355,
@@ -26084,7 +27008,107 @@
    "lat": 37.47341,
    "lng": 126.79478,
    "precision": "동"
-  }
+  },
+  "plans": [
+   {
+    "url": "plans/home-17e3574211788a.webp",
+    "types": [
+     "59A"
+    ],
+    "src": "분양 홈페이지"
+   },
+   {
+    "url": "plans/home-2d136f351b4bf0.webp",
+    "types": [
+     "59A"
+    ],
+    "src": "분양 홈페이지"
+   },
+   {
+    "url": "plans/home-3b035c18157bd2.webp",
+    "types": [
+     "59B"
+    ],
+    "src": "분양 홈페이지"
+   },
+   {
+    "url": "plans/home-2694011b90f3a1.webp",
+    "types": [
+     "59B"
+    ],
+    "src": "분양 홈페이지"
+   },
+   {
+    "url": "plans/home-d9c322ea042fef.webp",
+    "types": [
+     "59C"
+    ],
+    "src": "분양 홈페이지"
+   },
+   {
+    "url": "plans/home-9f4c50b5541d0a.webp",
+    "types": [
+     "59C"
+    ],
+    "src": "분양 홈페이지"
+   },
+   {
+    "url": "plans/home-9f628359e87968.webp",
+    "types": [
+     "59D"
+    ],
+    "src": "분양 홈페이지"
+   },
+   {
+    "url": "plans/home-111b3b9a614011.webp",
+    "types": [
+     "59D"
+    ],
+    "src": "분양 홈페이지"
+   },
+   {
+    "url": "plans/home-f221abb5499cb5.webp",
+    "types": [
+     "84A"
+    ],
+    "src": "분양 홈페이지"
+   },
+   {
+    "url": "plans/home-aa8542cfa7a60c.webp",
+    "types": [
+     "84A"
+    ],
+    "src": "분양 홈페이지"
+   },
+   {
+    "url": "plans/home-7c0c08679c8a79.webp",
+    "types": [
+     "84B"
+    ],
+    "src": "분양 홈페이지"
+   },
+   {
+    "url": "plans/home-c31cd71c8f7e41.webp",
+    "types": [
+     "84B"
+    ],
+    "src": "분양 홈페이지"
+   },
+   {
+    "url": "plans/home-6c5c0459631d25.webp",
+    "types": [
+     "84C"
+    ],
+    "src": "분양 홈페이지"
+   },
+   {
+    "url": "plans/home-74b41047b55906.webp",
+    "types": [
+     "84C"
+    ],
+    "src": "분양 홈페이지"
+   }
+  ]
  },
  {
   "id": "sh:rent:313610",
@@ -27527,110 +28551,6 @@
   }
  },
  {
-  "id": "ah:apt:2026000560:2026000560",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "아파트",
-  "name": "해링턴 플레이스 문래",
-  "address": "서울특별시 영등포구 문래동3가 27-1번지 일원",
-  "region": "서울",
-  "gu": "영등포구",
-  "units": 218,
-  "dates": {
-   "notice": "2026-11-13",
-   "start": "2026-11-23",
-   "end": "2026-11-26",
-   "special_start": "2026-11-23",
-   "special_end": "2026-11-23",
-   "rank1_start": "2026-11-24",
-   "rank1_end": "2026-11-24",
-   "rank2_start": "2026-11-26",
-   "rank2_end": "2026-11-26",
-   "winner": "2026-12-02",
-   "contract_start": "2026-12-14",
-   "contract_end": "2026-12-16"
-  },
-  "dateBasis": "api",
-  "moveIn": "2030-03",
-  "models": [
-   {
-    "type": "84A",
-    "area": 109.7007,
-    "excl": 84.9409,
-    "units": 51,
-    "special": 59,
-    "price": 182700,
-    "plan": "plans/home-b5102d3f681559.webp"
-   },
-   {
-    "type": "84B",
-    "area": 110.4326,
-    "excl": 84.9708,
-    "units": 25,
-    "special": 29,
-    "price": 178500,
-    "plan": "plans/home-7f6c1c22d3e869.webp"
-   },
-   {
-    "type": "84C",
-    "area": 108.7429,
-    "excl": 84.9894,
-    "units": 25,
-    "special": 29,
-    "price": 177500,
-    "plan": "plans/home-f08a8d2b1617a4.webp"
-   }
-  ],
-  "priceMin": 177500,
-  "priceMax": 182700,
-  "tags": [
-   "투기과열지구",
-   "조정대상지역"
-  ],
-  "targets": [],
-  "builder": "효성중공업 주식회사",
-  "supplier": "우리자산신탁 주식회사",
-  "tel": "0234637774",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000560&pblancNo=2026000560",
-  "homepage": "https://www.해링턴플레이스문래.com",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000560&pblancNo=2026000560&atchmnflSeqNo=2022113&atchmnflSn=4"
-   }
-  ],
-  "firstSeen": "2026-11-14",
-  "geo": {
-   "lat": 37.5264,
-   "lng": 126.8962,
-   "precision": "구"
-  },
-  "plans": [
-   {
-    "url": "plans/home-b5102d3f681559.webp",
-    "types": [
-     "84A"
-    ],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "plans/home-7f6c1c22d3e869.webp",
-    "types": [
-     "84B"
-    ],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "plans/home-f08a8d2b1617a4.webp",
-    "types": [
-     "84C"
-    ],
-    "src": "분양 홈페이지"
-   }
-  ]
- },
- {
   "id": "ah:apt:2026000505:2026000505",
   "source": "청약홈",
   "sector": "민간",
@@ -28888,154 +29808,6 @@
   }
  },
  {
-  "id": "lh:0000061197",
-  "source": "LH",
-  "sector": "공공",
-  "region": "인천",
-  "cat": "분양",
-  "kind": "신혼희망타운",
-  "name": "인천가정2 A-2블록 신혼희망타운(공공분양) 잔여세대 추가 입주자모집공고",
-  "address": "인천광역시 서해구 가정동 인천가정2지구 A-2블록 일원",
-  "gu": "서해구",
-  "units": 9,
-  "dates": {
-   "notice": "2026-10-30",
-   "end": "2026-11-09",
-   "start": "2026-11-09",
-   "winner": "2026-11-11",
-   "contract_start": "2026-12-17",
-   "contract_end": "2026-12-18"
-  },
-  "dateBasis": "api",
-  "moveIn": null,
-  "models": [
-   {
-    "type": "55O",
-    "area": 80.0167,
-    "excl": 55.95,
-    "units": 9,
-    "price": 37441,
-    "plan": "plans/615a9df76abc-p12.webp",
-    "covers": [
-     "55A",
-     "55AL",
-     "55B",
-     "55C"
-    ]
-   }
-  ],
-  "priceMin": 37441,
-  "priceMax": 37441,
-  "tags": [
-   "지역난방"
-  ],
-  "targets": [
-   "신혼·신생아"
-  ],
-  "builder": null,
-  "supplier": "LH",
-  "tel": null,
-  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061197&ccrCnntSysDsCd=02&uppAisTpCd=39&aisTpCd=39&mi=1027",
-  "homepage": null,
-  "area": "55.95~55.99㎡",
-  "files": [
-   {
-    "name": "(공고문)인천가정2A-2블록신혼희망타운(공공분양)추가입주자모집공고문_게시.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69224264"
-   },
-   {
-    "name": "(공고문)인천가정2A-2블록신혼희망타운(공공분양)추가입주자모집공고문_게시.pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69224266"
-   },
-   {
-    "name": "(동호판)인천가정2A-2블록잔여세대동호판.pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69215088"
-   },
-   {
-    "name": "(토지이용계획도)인천가정2A-2블록토지이용계획도.pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69215096"
-   },
-   {
-    "name": "(팸플렛)인천가정2A2(2401).pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69215079"
-   },
-   {
-    "name": "1.위임장.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69215168"
-   },
-   {
-    "name": "2.개인정보수집이용및제3자제공동의서.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69215169"
-   }
-  ],
-  "images": [
-   {
-    "label": "단지배치도",
-    "name": "인천가정2A-2_단지배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69215172",
-    "thumb": "plans/pic-854c1eb4b0af32s.webp"
-   },
-   {
-    "label": "단지조감도",
-    "name": "인천가정2A-2_단지조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69215173",
-    "thumb": "plans/pic-6fe0574be03755s.webp"
-   },
-   {
-    "label": "지역위치도",
-    "name": "인천가정2A-2_교통망도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69215174",
-    "thumb": "plans/pic-e22339ec51ccf1s.webp"
-   },
-   {
-    "label": "토지이용계획도",
-    "name": "인천가정2A-2_토지이용계획도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69215175",
-    "thumb": "plans/pic-e698fb4a41228bs.webp"
-   }
-  ],
-  "firstSeen": "2026-10-31",
-  "plans": [
-   {
-    "url": "plans/615a9df76abc-p12.webp",
-    "types": [
-     "55O"
-    ],
-    "src": "팸플릿",
-    "page": 12,
-    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69215079",
-    "label": "55A·55AL"
-   },
-   {
-    "url": "plans/615a9df76abc-p14.webp",
-    "types": [
-     "55O"
-    ],
-    "src": "팸플릿",
-    "page": 14,
-    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69215079",
-    "label": "55B"
-   },
-   {
-    "url": "plans/615a9df76abc-p16.webp",
-    "types": [
-     "55O"
-    ],
-    "src": "팸플릿",
-    "page": 16,
-    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69215079",
-    "label": "55C"
-   }
-  ],
-  "unitsAll": 801,
-  "unitsBasis": "모집",
-  "geo": {
-   "lat": 37.52654,
-   "lng": 126.67407,
-   "precision": "동"
-  }
- },
- {
   "id": "ah:apt:2026820013:2026820013",
   "source": "청약홈",
   "sector": "공공",
@@ -29086,8 +29858,7 @@
    "분양가상한제",
    "공공주택지구",
    "대규모택지",
-   "공공주택특별법",
-   "지역난방"
+   "공공주택특별법"
   ],
   "targets": [],
   "builder": "동문건설(주), 남진건설 주식회사, 아라이앤씨 주식회사",
