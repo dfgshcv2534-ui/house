@@ -7508,7 +7508,8 @@
    "lat": 37.26333,
    "lng": 127.02875,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:urbty:2026950104:2026950104",
@@ -7779,7 +7780,7 @@
   "files": [
    {
     "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000652&pblancNo=2026000652&atchmnflSeqNo=2056991&atchmnflSn=5"
+    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000652&pblancNo=2026000652&atchmnflSeqNo=2056991&atchmnflSn=7"
    }
   ],
   "firstSeen": "2026-12-25",
@@ -22690,6 +22691,12 @@
   ],
   "area": "59.974㎡",
   "firstSeen": "2026-12-11",
+  "geo": {
+   "lat": 37.33045,
+   "lng": 126.79591,
+   "precision": "동"
+  },
+  "stale": true,
   "plans": [
    {
     "url": "plans/pic-ade95330edfef5.webp",
@@ -22699,12 +22706,7 @@
     "src": "GH 공고",
     "label": "평면도(59형)"
    }
-  ],
-  "geo": {
-   "lat": 37.33045,
-   "lng": 126.79591,
-   "precision": "동"
-  }
+  ]
  },
  {
   "id": "gh:rent:930",
@@ -22787,6 +22789,12 @@
   ],
   "area": "59.81㎡",
   "firstSeen": "2026-12-11",
+  "geo": {
+   "lat": 37.59627,
+   "lng": 127.14198,
+   "precision": "동"
+  },
+  "stale": true,
   "plans": [
    {
     "url": "plans/pic-988e6a471cb785.webp",
@@ -22796,12 +22804,7 @@
     "src": "GH 공고",
     "label": "평면도(59B)"
    }
-  ],
-  "geo": {
-   "lat": 37.59627,
-   "lng": 127.14198,
-   "precision": "동"
-  }
+  ]
  },
  {
   "id": "gh:rent:929",
@@ -22876,6 +22879,12 @@
   ],
   "area": "39.67㎡",
   "firstSeen": "2026-12-11",
+  "geo": {
+   "lat": 37.73935,
+   "lng": 127.04646,
+   "precision": "동"
+  },
+  "stale": true,
   "plans": [
    {
     "url": "plans/pic-1b24f934c2fef3.webp",
@@ -22885,12 +22894,7 @@
     "src": "GH 공고",
     "label": "평면도 39타입"
    }
-  ],
-  "geo": {
-   "lat": 37.73935,
-   "lng": 127.04646,
-   "precision": "동"
-  }
+  ]
  },
  {
   "id": "gh:rent:928",
@@ -22980,6 +22984,12 @@
   ],
   "area": "34.99㎡",
   "firstSeen": "2026-12-11",
+  "geo": {
+   "lat": 37.62397,
+   "lng": 126.81403,
+   "precision": "동"
+  },
+  "stale": true,
   "plans": [
    {
     "url": "plans/pic-39083c8ba60a8a.webp",
@@ -22997,12 +23007,7 @@
     "src": "GH 공고",
     "label": "평면도_2"
    }
-  ],
-  "geo": {
-   "lat": 37.62397,
-   "lng": 126.81403,
-   "precision": "동"
-  }
+  ]
  },
  {
   "id": "ah:apt:2026000644:2026000644",
@@ -24760,6 +24765,12 @@
   ],
   "area": "59.94㎡",
   "firstSeen": "2026-12-04",
+  "geo": {
+   "lat": 37.61226,
+   "lng": 127.15983,
+   "precision": "동"
+  },
+  "stale": true,
   "plans": [
    {
     "url": "plans/pic-ff007e06a53a0e.webp",
@@ -24769,12 +24780,7 @@
     "src": "GH 공고",
     "label": "평면도"
    }
-  ],
-  "geo": {
-   "lat": 37.61226,
-   "lng": 127.15983,
-   "precision": "동"
-  }
+  ]
  },
  {
   "id": "ah:urbty:2026950102:2026950102",
@@ -24799,6 +24805,20 @@
   "moveIn": "2026-12",
   "models": [
    {
+    "type": "35A",
+    "excl": 35.83,
+    "units": 3,
+    "price": 59520,
+    "plan": "plans/home-7372f4ec200876.webp"
+   },
+   {
+    "type": "32E",
+    "excl": 32.84,
+    "units": 1,
+    "price": 57018,
+    "plan": "plans/home-034781f3b179cf.webp"
+   },
+   {
     "type": "38D",
     "excl": 38.04,
     "units": 4,
@@ -24813,18 +24833,11 @@
     "plan": "plans/home-610dc119043f45.webp"
    },
    {
-    "type": "32E",
-    "excl": 32.84,
-    "units": 1,
-    "price": 57018,
-    "plan": "plans/home-034781f3b179cf.webp"
-   },
-   {
-    "type": "35A",
-    "excl": 35.83,
+    "type": "37B",
+    "excl": 37.05,
     "units": 3,
     "price": 59520,
-    "plan": "plans/home-7372f4ec200876.webp"
+    "plan": "plans/home-0d5e69f94f8df8.webp"
    },
    {
     "type": "36C",
@@ -24832,13 +24845,6 @@
     "units": 5,
     "price": 59312,
     "plan": "plans/home-cff01dd5e6ba12.webp"
-   },
-   {
-    "type": "37B",
-    "excl": 37.05,
-    "units": 3,
-    "price": 59520,
-    "plan": "plans/home-0d5e69f94f8df8.webp"
    }
   ],
   "priceMin": 57018,
@@ -24864,6 +24870,20 @@
   },
   "plans": [
    {
+    "url": "plans/home-7372f4ec200876.webp",
+    "types": [
+     "35A"
+    ],
+    "src": "분양 홈페이지"
+   },
+   {
+    "url": "plans/home-034781f3b179cf.webp",
+    "types": [
+     "32E"
+    ],
+    "src": "분양 홈페이지"
+   },
+   {
     "url": "plans/home-9b8ed2a9636f80.webp",
     "types": [
      "38D"
@@ -24878,16 +24898,9 @@
     "src": "분양 홈페이지"
    },
    {
-    "url": "plans/home-034781f3b179cf.webp",
+    "url": "plans/home-0d5e69f94f8df8.webp",
     "types": [
-     "32E"
-    ],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "plans/home-7372f4ec200876.webp",
-    "types": [
-     "35A"
+     "37B"
     ],
     "src": "분양 홈페이지"
    },
@@ -24897,133 +24910,8 @@
      "36C"
     ],
     "src": "분양 홈페이지"
-   },
-   {
-    "url": "plans/home-0d5e69f94f8df8.webp",
-    "types": [
-     "37B"
-    ],
-    "src": "분양 홈페이지"
    }
   ]
- },
- {
-  "id": "ah:remndr:2026910310:2026910310",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "무순위·잔여세대",
-  "name": "계양신도시 카이브 유보라(AC3BL)",
-  "address": "인천광역시 계양구 동양동 458-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC3블록)",
-  "region": "인천",
-  "gu": "계양구",
-  "units": 190,
-  "dates": {
-   "notice": "2026-12-04",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "winner": "2026-12-14",
-   "contract_start": "2026-12-17",
-   "contract_end": "2026-12-17"
-  },
-  "dateBasis": "api",
-  "moveIn": "2029-08",
-  "models": [
-   {
-    "type": "84A",
-    "excl": 84.3473,
-    "units": 170,
-    "special": 0,
-    "price": 82600
-   },
-   {
-    "type": "84E",
-    "excl": 84.9714,
-    "units": 20,
-    "special": 0,
-    "price": 81850
-   }
-  ],
-  "priceMin": 81850,
-  "priceMax": 82600,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "(주)반도건설",
-  "tel": "18000320",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910310&pblancNo=2026910310",
-  "homepage": "https://www.gy-bando.com",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910310&pblancNo=2026910310&atchmnflSeqNo=2043036&atchmnflSn=3"
-   }
-  ],
-  "firstSeen": "2026-12-05",
-  "geo": {
-   "lat": 37.55679,
-   "lng": 126.75714,
-   "precision": "동"
-  }
- },
- {
-  "id": "ah:remndr:2026910309:2026910309",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "무순위·잔여세대",
-  "name": "계양신도시 카이브 유보라(AC4BL)",
-  "address": "인천광역시 계양구 동양동 420-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC4블록)",
-  "region": "인천",
-  "gu": "계양구",
-  "units": 176,
-  "dates": {
-   "notice": "2026-12-04",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "winner": "2026-12-14",
-   "contract_start": "2026-12-17",
-   "contract_end": "2026-12-17"
-  },
-  "dateBasis": "api",
-  "moveIn": "2029-08",
-  "models": [
-   {
-    "type": "84A",
-    "excl": 84.3473,
-    "units": 157,
-    "special": 0,
-    "price": 82200
-   },
-   {
-    "type": "84E",
-    "excl": 84.9714,
-    "units": 19,
-    "special": 0,
-    "price": 81450
-   }
-  ],
-  "priceMin": 81450,
-  "priceMax": 82200,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "(주)반도건설",
-  "tel": "18000320",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910309&pblancNo=2026910309",
-  "homepage": "https://www.gy-bando.com",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910309&pblancNo=2026910309&atchmnflSeqNo=2043047&atchmnflSn=3"
-   }
-  ],
-  "firstSeen": "2026-12-05",
-  "geo": {
-   "lat": 37.55679,
-   "lng": 126.75714,
-   "precision": "동"
-  }
  },
  {
   "id": "ah:apt:2026000621:2026000621",
@@ -25524,115 +25412,6 @@
     "url": "plans/home-f906c44a1bbbae.webp",
     "types": [
      "84"
-    ],
-    "src": "분양 홈페이지"
-   }
-  ]
- },
- {
-  "id": "ah:urbty:2026950101:2026950101",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "오피스텔",
-  "name": "에르노 플레이스 위례",
-  "address": "경기도 성남시 수정구 복정1 공공주택지구 업무1-2BL(복정동 195, 196, 197번지 일원)",
-  "region": "경기",
-  "gu": "성남시",
-  "units": 142,
-  "dates": {
-   "notice": "2026-12-03",
-   "start": "2026-12-09",
-   "end": "2026-12-10",
-   "winner": "2026-12-15",
-   "contract_start": "2026-12-16",
-   "contract_end": "2026-12-17"
-  },
-  "dateBasis": "api",
-  "moveIn": "2030-01",
-  "models": [
-   {
-    "type": "84OPB",
-    "excl": 84.93,
-    "units": 2,
-    "price": 139100,
-    "plan": "plans/home-d22de21f2d121e.webp"
-   },
-   {
-    "type": "84OA1",
-    "excl": 84.73,
-    "units": 26,
-    "price": 132200
-   },
-   {
-    "type": "84OB",
-    "excl": 84.97,
-    "units": 56,
-    "price": 132500,
-    "plan": "plans/home-c096711a16a3e8.webp"
-   },
-   {
-    "type": "84OPA",
-    "excl": 84.95,
-    "units": 2,
-    "price": 139100,
-    "plan": "plans/home-be6bd9021494e1.webp"
-   },
-   {
-    "type": "84OA",
-    "excl": 84.73,
-    "units": 56,
-    "price": 132200,
-    "plan": "plans/home-ddfe6a1d7bd1f4.webp"
-   }
-  ],
-  "priceMin": 132200,
-  "priceMax": 139100,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "주식회사 리원개발",
-  "tel": "0222223955",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950101&pblancNo=2026950101&houseSecd=02",
-  "homepage": "https://에르노플레이스위례.kr",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026950101&pblancNo=2026950101&atchmnflSeqNo=2042235&atchmnflSn=3"
-   }
-  ],
-  "firstSeen": "2026-12-04",
-  "geo": {
-   "lat": 37.42016,
-   "lng": 127.12621,
-   "precision": "구"
-  },
-  "plans": [
-   {
-    "url": "plans/home-d22de21f2d121e.webp",
-    "types": [
-     "84OPB"
-    ],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "plans/home-c096711a16a3e8.webp",
-    "types": [
-     "84OB"
-    ],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "plans/home-be6bd9021494e1.webp",
-    "types": [
-     "84OPA"
-    ],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "plans/home-ddfe6a1d7bd1f4.webp",
-    "types": [
-     "84OA"
     ],
     "src": "분양 홈페이지"
    }
@@ -26880,6 +26659,12 @@
   ],
   "area": "39.7926㎡",
   "firstSeen": "2026-11-26",
+  "geo": {
+   "lat": 37.39769,
+   "lng": 126.92257,
+   "precision": "동"
+  },
+  "stale": true,
   "plans": [
    {
     "url": "plans/pic-ddbdd74832c90a.webp",
@@ -26889,12 +26674,7 @@
     "src": "GH 공고",
     "label": "세대평면도(39)"
    }
-  ],
-  "geo": {
-   "lat": 37.39769,
-   "lng": 126.92257,
-   "precision": "동"
-  }
+  ]
  },
  {
   "id": "ah:apt:2026000591:2026000591",
@@ -28510,6 +28290,12 @@
   ],
   "area": "32.5579~51.8043㎡",
   "firstSeen": "2026-11-14",
+  "geo": {
+   "lat": 37.61226,
+   "lng": 127.15983,
+   "precision": "동"
+  },
+  "stale": true,
   "plans": [
    {
     "url": "plans/pic-2d346c4aef9052.webp",
@@ -28543,12 +28329,7 @@
     "src": "GH 공고",
     "label": "51A 평면도"
    }
-  ],
-  "geo": {
-   "lat": 37.61226,
-   "lng": 127.15983,
-   "precision": "동"
-  }
+  ]
  },
  {
   "id": "ah:apt:2026000505:2026000505",
@@ -28838,7 +28619,8 @@
    "lat": 36.9915,
    "lng": 127.17214,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "gh:rent:845",
@@ -28949,6 +28731,12 @@
   ],
   "area": "49.93㎡",
   "firstSeen": "2026-11-07",
+  "geo": {
+   "lat": 37.73292,
+   "lng": 127.08331,
+   "precision": "동"
+  },
+  "stale": true,
   "plans": [
    {
     "url": "plans/pic-0ed953eb076639.webp",
@@ -28974,12 +28762,7 @@
     "src": "GH 공고",
     "label": "평면도(참고 이미지 49C)"
    }
-  ],
-  "geo": {
-   "lat": 37.73292,
-   "lng": 127.08331,
-   "precision": "동"
-  }
+  ]
  },
  {
   "id": "ah:apt:2026820015:2026820015",

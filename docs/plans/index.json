@@ -487,13 +487,6 @@
   "pages": [],
   "made": "20261223170800"
  },
- "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000652&pblancNo=2026000652&atchmnflSeqNo=2056991&atchmnflSn=5": {
-  "v": 6,
-  "name": "모집공고문 보기 (PDF)",
-  "checked": "2026-12-28",
-  "pages": [],
-  "made": "20261224153909"
- },
  "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000608&pblancNo=2026000608&atchmnflSeqNo=2057047&atchmnflSn=10": {
   "v": 6,
   "name": "모집공고문 보기 (PDF)",
@@ -5790,33 +5783,12 @@
   "pages": [],
   "made": "20261203143303"
  },
- "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910310&pblancNo=2026910310&atchmnflSeqNo=2043036&atchmnflSn=3": {
-  "v": 6,
-  "name": "모집공고문 보기 (PDF)",
-  "checked": "2026-12-28",
-  "pages": [],
-  "made": "20261201163733"
- },
- "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910309&pblancNo=2026910309&atchmnflSeqNo=2043047&atchmnflSn=3": {
-  "v": 6,
-  "name": "모집공고문 보기 (PDF)",
-  "checked": "2026-12-28",
-  "pages": [],
-  "made": "20261201163819"
- },
  "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000595&pblancNo=2026000595&atchmnflSeqNo=2044045&atchmnflSn=2": {
   "v": 6,
   "name": "모집공고문 보기 (PDF)",
   "checked": "2026-12-28",
   "pages": [],
   "made": "20261203173805"
- },
- "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026950101&pblancNo=2026950101&atchmnflSeqNo=2042235&atchmnflSn=3": {
-  "v": 6,
-  "name": "모집공고문 보기 (PDF)",
-  "checked": "2026-12-28",
-  "pages": [],
-  "made": "20261202111907"
  },
  "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000619&pblancNo=2026000619&atchmnflSeqNo=2037220&atchmnflSn=7": {
   "v": 6,
@@ -11990,5 +11962,12 @@
   "checked": "2026-12-31",
   "pages": [],
   "made": "20261230140340"
+ },
+ "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000652&pblancNo=2026000652&atchmnflSeqNo=2056991&atchmnflSn=7": {
+  "v": 6,
+  "name": "모집공고문 보기 (PDF)",
+  "checked": "2027-01-01",
+  "pages": [],
+  "made": "20261231114923"
  }
 }

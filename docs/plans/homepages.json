@@ -259,11 +259,6 @@
    }
   ]
  },
- "https://www.gy-bando.com": {
-  "v": 3,
-  "checked": "2026-12-28",
-  "plans": []
- },
  "https://www.arkone-prugio.com": {
   "v": 3,
   "checked": "2026-12-28",
@@ -855,61 +850,6 @@
   "v": 3,
   "checked": "2026-12-28",
   "plans": []
- },
- "https://에르노플레이스위례.kr": {
-  "v": 3,
-  "checked": "2026-12-28",
-  "plans": [
-   {
-    "url": "plans/home-ddfe6a1d7bd1f4.webp",
-    "types": [
-     "84OA"
-    ],
-    "kind": "평면",
-    "alt": "84OA·84OA1 타입 평면도 - 침실 3개, 거실, 주방/식당, 욕실 2개, 드레스룸, 발코니 구성 (84OA와 84OA1은 침실1 발코니가 다름)",
-    "file": "unit-84oa.jpg",
-    "near": "84OA 56실 84OA1 26실 전용면적 84.73㎡ 공급면적 120.01㎡ 계약면적 193.39㎡",
-    "score": 6,
-    "from": "https://xn--o80bm8j2e70ccy0adteznctza280g.kr/images/sub/unit/unit-84oa.jpg"
-   },
-   {
-    "url": "plans/home-d22de21f2d121e.webp",
-    "types": [
-     "84OPB"
-    ],
-    "kind": "평면",
-    "alt": "84OPB 타입 평면도 - 침실 3개, 거실, 주방/식당, 욕실 2개, 드레스룸, 다용도실, 넓은 발코니 구성",
-    "file": "unit-84opb.jpg",
-    "near": "84OPB 2실 전용면적 84.93㎡ 공급면적 122.56㎡ 계약면적 196.17㎡",
-    "score": 6,
-    "from": "https://xn--o80bm8j2e70ccy0adteznctza280g.kr/images/sub/unit/unit-84opb.jpg"
-   },
-   {
-    "url": "plans/home-be6bd9021494e1.webp",
-    "types": [
-     "84OPA"
-    ],
-    "kind": "평면",
-    "alt": "84OPA 타입 평면도 - 침실 3개, 거실, 주방/식당, 욕실 2개, 드레스룸, 다용도실, 넓은 발코니 구성",
-    "file": "unit-84opa.jpg",
-    "near": "84OPA 2실 전용면적 84.95㎡ 공급면적 122.58㎡ 계약면적 196.22㎡",
-    "score": 6,
-    "read": true,
-    "from": "https://xn--o80bm8j2e70ccy0adteznctza280g.kr/images/sub/unit/unit-84opa.jpg"
-   },
-   {
-    "url": "plans/home-c096711a16a3e8.webp",
-    "types": [
-     "84OB"
-    ],
-    "kind": "평면",
-    "alt": "84OA 타입 평면도 - 침실 3개, 거실, 주방/식당, 욕실 2개, 파우더룸, 드레스룸, 다용도실, 발코니 구성",
-    "file": "unit-84ob.jpg",
-    "near": "84OB 56실 전용면적 84.97㎡ 공급면적 120.17㎡ 계약면적 193.76㎡",
-    "score": 6,
-    "from": "https://xn--o80bm8j2e70ccy0adteznctza280g.kr/images/sub/unit/unit-84ob.jpg"
-   }
-  ]
  },
  "https://www.lottecastle.co.kr": {
   "v": 3,
