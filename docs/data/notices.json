@@ -1,5 +1,52 @@
 [
  {
+  "id": "gh:buy:863",
+  "source": "GH",
+  "sector": "공공",
+  "region": "경기",
+  "cat": "임대",
+  "kind": "매입임대",
+  "name": "신혼·신생아 매입임대주택Ⅱ(전세형) 예비입주자 모집공고",
+  "address": null,
+  "gu": null,
+  "units": null,
+  "dates": {
+   "notice": "2026-12-31",
+   "end": "2027-01-15",
+   "start": "2027-01-14"
+  },
+  "dateBasis": "본문",
+  "statusHint": "공고중",
+  "moveIn": null,
+  "models": [],
+  "priceMin": null,
+  "priceMax": null,
+  "tags": [],
+  "targets": [
+   "신혼·신생아"
+  ],
+  "builder": null,
+  "supplier": "GH",
+  "tel": null,
+  "url": "https://apply.gh.or.kr/sb/sr/sr7155/selectPbancDetailView.do?pbancNo=863",
+  "homepage": null,
+  "files": [
+   {
+    "name": "26년 신혼·신생아매입임대Ⅱ(전세형)모집공고_공고일_261231.hwp",
+    "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=863&atchFileSn=1814083&atchFileDtlSn=14&mode=1&v=20261231150954"
+   },
+   {
+    "name": "26년 신혼·신생아매입임대Ⅱ(전세형)모집공고_공고일_261231.pdf",
+    "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=863&atchFileSn=1814083&atchFileDtlSn=15&mode=1&v=20261231150954"
+   },
+   {
+    "name": "신혼신생아매입임대 주택목록_72호_공고일_261231.pdf",
+    "url": "https://apply-cdn.gh.or.kr/sr/sr7155/selectFileDown.do?pbancNo=863&atchFileSn=1814083&atchFileDtlSn=16&mode=1&v=20261231150954"
+   }
+  ],
+  "firstSeen": "2027-01-01"
+ },
+ {
   "id": "lh:2015122300021260",
   "source": "LH",
   "sector": "공공",
@@ -7508,8 +7555,7 @@
    "lat": 37.26333,
    "lng": 127.02875,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:urbty:2026950104:2026950104",
@@ -22691,12 +22737,6 @@
   ],
   "area": "59.974㎡",
   "firstSeen": "2026-12-11",
-  "geo": {
-   "lat": 37.33045,
-   "lng": 126.79591,
-   "precision": "동"
-  },
-  "stale": true,
   "plans": [
    {
     "url": "plans/pic-ade95330edfef5.webp",
@@ -22706,7 +22746,12 @@
     "src": "GH 공고",
     "label": "평면도(59형)"
    }
-  ]
+  ],
+  "geo": {
+   "lat": 37.33045,
+   "lng": 126.79591,
+   "precision": "동"
+  }
  },
  {
   "id": "gh:rent:930",
@@ -22789,12 +22834,6 @@
   ],
   "area": "59.81㎡",
   "firstSeen": "2026-12-11",
-  "geo": {
-   "lat": 37.59627,
-   "lng": 127.14198,
-   "precision": "동"
-  },
-  "stale": true,
   "plans": [
    {
     "url": "plans/pic-988e6a471cb785.webp",
@@ -22804,7 +22843,12 @@
     "src": "GH 공고",
     "label": "평면도(59B)"
    }
-  ]
+  ],
+  "geo": {
+   "lat": 37.59627,
+   "lng": 127.14198,
+   "precision": "동"
+  }
  },
  {
   "id": "gh:rent:929",
@@ -22879,12 +22923,6 @@
   ],
   "area": "39.67㎡",
   "firstSeen": "2026-12-11",
-  "geo": {
-   "lat": 37.73935,
-   "lng": 127.04646,
-   "precision": "동"
-  },
-  "stale": true,
   "plans": [
    {
     "url": "plans/pic-1b24f934c2fef3.webp",
@@ -22894,7 +22932,12 @@
     "src": "GH 공고",
     "label": "평면도 39타입"
    }
-  ]
+  ],
+  "geo": {
+   "lat": 37.73935,
+   "lng": 127.04646,
+   "precision": "동"
+  }
  },
  {
   "id": "gh:rent:928",
@@ -22984,12 +23027,6 @@
   ],
   "area": "34.99㎡",
   "firstSeen": "2026-12-11",
-  "geo": {
-   "lat": 37.62397,
-   "lng": 126.81403,
-   "precision": "동"
-  },
-  "stale": true,
   "plans": [
    {
     "url": "plans/pic-39083c8ba60a8a.webp",
@@ -23007,7 +23044,12 @@
     "src": "GH 공고",
     "label": "평면도_2"
    }
-  ]
+  ],
+  "geo": {
+   "lat": 37.62397,
+   "lng": 126.81403,
+   "precision": "동"
+  }
  },
  {
   "id": "ah:apt:2026000644:2026000644",
@@ -24765,12 +24807,6 @@
   ],
   "area": "59.94㎡",
   "firstSeen": "2026-12-04",
-  "geo": {
-   "lat": 37.61226,
-   "lng": 127.15983,
-   "precision": "동"
-  },
-  "stale": true,
   "plans": [
    {
     "url": "plans/pic-ff007e06a53a0e.webp",
@@ -24780,7 +24816,12 @@
     "src": "GH 공고",
     "label": "평면도"
    }
-  ]
+  ],
+  "geo": {
+   "lat": 37.61226,
+   "lng": 127.15983,
+   "precision": "동"
+  }
  },
  {
   "id": "ah:urbty:2026950102:2026950102",
@@ -26659,12 +26700,6 @@
   ],
   "area": "39.7926㎡",
   "firstSeen": "2026-11-26",
-  "geo": {
-   "lat": 37.39769,
-   "lng": 126.92257,
-   "precision": "동"
-  },
-  "stale": true,
   "plans": [
    {
     "url": "plans/pic-ddbdd74832c90a.webp",
@@ -26674,7 +26709,12 @@
     "src": "GH 공고",
     "label": "세대평면도(39)"
    }
-  ]
+  ],
+  "geo": {
+   "lat": 37.39769,
+   "lng": 126.92257,
+   "precision": "동"
+  }
  },
  {
   "id": "ah:apt:2026000591:2026000591",
@@ -28290,12 +28330,6 @@
   ],
   "area": "32.5579~51.8043㎡",
   "firstSeen": "2026-11-14",
-  "geo": {
-   "lat": 37.61226,
-   "lng": 127.15983,
-   "precision": "동"
-  },
-  "stale": true,
   "plans": [
    {
     "url": "plans/pic-2d346c4aef9052.webp",
@@ -28329,7 +28363,12 @@
     "src": "GH 공고",
     "label": "51A 평면도"
    }
-  ]
+  ],
+  "geo": {
+   "lat": 37.61226,
+   "lng": 127.15983,
+   "precision": "동"
+  }
  },
  {
   "id": "ah:apt:2026000505:2026000505",
@@ -28619,8 +28658,7 @@
    "lat": 36.9915,
    "lng": 127.17214,
    "precision": "동"
-  },
-  "stale": true
+  }
  },
  {
   "id": "gh:rent:845",
@@ -28731,12 +28769,6 @@
   ],
   "area": "49.93㎡",
   "firstSeen": "2026-11-07",
-  "geo": {
-   "lat": 37.73292,
-   "lng": 127.08331,
-   "precision": "동"
-  },
-  "stale": true,
   "plans": [
    {
     "url": "plans/pic-0ed953eb076639.webp",
@@ -28762,7 +28794,12 @@
     "src": "GH 공고",
     "label": "평면도(참고 이미지 49C)"
    }
-  ]
+  ],
+  "geo": {
+   "lat": 37.73292,
+   "lng": 127.08331,
+   "precision": "동"
+  }
  },
  {
   "id": "ah:apt:2026820015:2026820015",
