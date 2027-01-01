@@ -24846,20 +24846,6 @@
   "moveIn": "2026-12",
   "models": [
    {
-    "type": "35A",
-    "excl": 35.83,
-    "units": 3,
-    "price": 59520,
-    "plan": "plans/home-7372f4ec200876.webp"
-   },
-   {
-    "type": "32E",
-    "excl": 32.84,
-    "units": 1,
-    "price": 57018,
-    "plan": "plans/home-034781f3b179cf.webp"
-   },
-   {
     "type": "38D",
     "excl": 38.04,
     "units": 4,
@@ -24886,6 +24872,20 @@
     "units": 5,
     "price": 59312,
     "plan": "plans/home-cff01dd5e6ba12.webp"
+   },
+   {
+    "type": "32E",
+    "excl": 32.84,
+    "units": 1,
+    "price": 57018,
+    "plan": "plans/home-034781f3b179cf.webp"
+   },
+   {
+    "type": "35A",
+    "excl": 35.83,
+    "units": 3,
+    "price": 59520,
+    "plan": "plans/home-7372f4ec200876.webp"
    }
   ],
   "priceMin": 57018,
@@ -24911,20 +24911,6 @@
   },
   "plans": [
    {
-    "url": "plans/home-7372f4ec200876.webp",
-    "types": [
-     "35A"
-    ],
-    "src": "분양 홈페이지"
-   },
-   {
-    "url": "plans/home-034781f3b179cf.webp",
-    "types": [
-     "32E"
-    ],
-    "src": "분양 홈페이지"
-   },
-   {
     "url": "plans/home-9b8ed2a9636f80.webp",
     "types": [
      "38D"
@@ -24949,6 +24935,20 @@
     "url": "plans/home-cff01dd5e6ba12.webp",
     "types": [
      "36C"
+    ],
+    "src": "분양 홈페이지"
+   },
+   {
+    "url": "plans/home-034781f3b179cf.webp",
+    "types": [
+     "32E"
+    ],
+    "src": "분양 홈페이지"
+   },
+   {
+    "url": "plans/home-7372f4ec200876.webp",
+    "types": [
+     "35A"
     ],
     "src": "분양 홈페이지"
    }
@@ -28053,160 +28053,6 @@
   }
  },
  {
-  "id": "lh:0000061211",
-  "source": "LH",
-  "sector": "공공",
-  "region": "경기",
-  "cat": "분양",
-  "kind": "분양주택",
-  "name": "의정부우정 A-1블록 공공분양주택 잔여세대 추가입주자모집공고(순번추첨 동호지정)",
-  "address": "경기도 의정부시 녹양동 일원 의정부우정 공공주택지구 A-1블록",
-  "gu": "의정부시",
-  "units": 433,
-  "dates": {
-   "notice": "2026-11-13",
-   "end": "2026-12-10",
-   "start": "2026-12-07",
-   "winner": "2026-12-11",
-   "contract_start": "2026-12-14",
-   "contract_end": "2026-12-18"
-  },
-  "dateBasis": "api",
-  "moveIn": "2028-06",
-  "models": [
-   {
-    "type": "59O",
-    "area": 84.1905,
-    "excl": 59.34,
-    "units": 433,
-    "price": 38678,
-    "plan": "plans/47f08af2995d-p10.webp",
-    "covers": [
-     "59A1",
-     "59A2",
-     "59B1",
-     "59B2"
-    ]
-   }
-  ],
-  "priceMin": 38678,
-  "priceMax": 38678,
-  "tags": [
-   "지역난방"
-  ],
-  "targets": [],
-  "builder": null,
-  "supplier": "LH",
-  "tel": null,
-  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061211&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027",
-  "homepage": null,
-  "area": "59.14~59.98㎡",
-  "files": [
-   {
-    "name": "(261113)의정부우정A-1블록공공분양주택잔여세대동호판.pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69429460"
-   },
-   {
-    "name": "(261113)의정부우정A-1블록잔여세대추가입주자모집공고문.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69429428"
-   },
-   {
-    "name": "(261113)의정부우정A-1블록잔여세대추가입주자모집공고문.pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69429454"
-   },
-   {
-    "name": "(최초공고_250828)의정부우정A-1블록팸플릿.pdf",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69429458"
-   },
-   {
-    "name": "1.위임장.hwpx",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69429462"
-   }
-  ],
-  "images": [
-   {
-    "label": "단지조감도",
-    "name": "의정부우정A-1블록_단지조감도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69418497",
-    "thumb": "plans/pic-cce10ba7f17544s.webp"
-   },
-   {
-    "label": "동호배치도",
-    "name": "의정부우정A-1블록_동호배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69418498",
-    "thumb": "plans/pic-7938993f4f0ac0s.webp"
-   },
-   {
-    "label": "토지이용계획도",
-    "name": "의정부우정A-1블록_토지이용계획도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69418499",
-    "thumb": "plans/pic-bfea51c5b5d83as.webp"
-   },
-   {
-    "label": "지역위치도",
-    "name": "의정부우정A-1블록_지역위치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69418500",
-    "thumb": "plans/pic-9a263b0669cc85s.webp"
-   },
-   {
-    "label": "단지배치도",
-    "name": "의정부우정A-1블록_단지배치도.jpg",
-    "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69418501",
-    "thumb": "plans/pic-98340e3b3b0d66s.webp"
-   }
-  ],
-  "firstSeen": "2026-11-14",
-  "plans": [
-   {
-    "url": "plans/47f08af2995d-p10.webp",
-    "types": [
-     "59O"
-    ],
-    "src": "팸플릿",
-    "page": 10,
-    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69429458",
-    "label": "59A1"
-   },
-   {
-    "url": "plans/47f08af2995d-p11.webp",
-    "types": [
-     "59O"
-    ],
-    "src": "팸플릿",
-    "page": 11,
-    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69429458",
-    "label": "59A2"
-   },
-   {
-    "url": "plans/47f08af2995d-p13.webp",
-    "types": [
-     "59O"
-    ],
-    "src": "팸플릿",
-    "page": 13,
-    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69429458",
-    "label": "59B1"
-   },
-   {
-    "url": "plans/47f08af2995d-p14.webp",
-    "types": [
-     "59O"
-    ],
-    "src": "팸플릿",
-    "page": 14,
-    "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69429458",
-    "label": "59B2"
-   }
-  ],
-  "unitsAll": 538,
-  "unitsBasis": "모집",
-  "geo": {
-   "lat": 37.76328,
-   "lng": 127.03418,
-   "precision": "동"
-  }
- },
- {
   "id": "gh:rent:850",
   "source": "GH",
   "sector": "공공",
@@ -28367,93 +28213,6 @@
   "geo": {
    "lat": 37.61226,
    "lng": 127.15983,
-   "precision": "동"
-  }
- },
- {
-  "id": "ah:apt:2026000505:2026000505",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "아파트",
-  "name": "경희궁 에피트",
-  "address": "서울특별시 종로구 교남동 28번지 일원",
-  "region": "서울",
-  "gu": "종로구",
-  "units": 134,
-  "dates": {
-   "notice": "2026-11-13",
-   "start": "2026-11-25",
-   "end": "2026-11-30",
-   "special_start": "2026-11-25",
-   "special_end": "2026-11-25",
-   "rank1_start": "2026-11-26",
-   "rank1_end": "2026-11-26",
-   "rank2_start": "2026-11-30",
-   "rank2_end": "2026-11-30",
-   "winner": "2026-12-04",
-   "contract_start": "2026-12-16",
-   "contract_end": "2026-12-18"
-  },
-  "dateBasis": "api",
-  "moveIn": "2030-08",
-  "models": [
-   {
-    "type": "39",
-    "area": 54.2361,
-    "excl": 39.9342,
-    "units": 5,
-    "special": 0,
-    "price": 118241
-   },
-   {
-    "type": "59",
-    "area": 78.3717,
-    "excl": 59.9926,
-    "units": 13,
-    "special": 18,
-    "price": 189843
-   },
-   {
-    "type": "84A",
-    "area": 111.357,
-    "excl": 84.9794,
-    "units": 25,
-    "special": 28,
-    "price": 257484
-   },
-   {
-    "type": "84B",
-    "area": 110.9884,
-    "excl": 84.994,
-    "units": 19,
-    "special": 26,
-    "price": 251744
-   }
-  ],
-  "priceMin": 118241,
-  "priceMax": 257484,
-  "tags": [
-   "투기과열지구",
-   "조정대상지역",
-   "정비사업"
-  ],
-  "targets": [],
-  "builder": "에이치엘디앤아이한라 주식회사",
-  "supplier": "한국투자부동산신탁 주식회사",
-  "tel": "023032280",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000505&pblancNo=2026000505",
-  "homepage": "https://brand.hldni.com/gyeonghuigung/",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000505&pblancNo=2026000505&atchmnflSeqNo=2012203&atchmnflSn=4"
-   }
-  ],
-  "firstSeen": "2026-11-14",
-  "geo": {
-   "lat": 37.57167,
-   "lng": 126.96339,
    "precision": "동"
   }
  },
@@ -31566,160 +31325,6 @@
   "rent": {
    "deposit": 367,
    "monthly": 143900
-  }
- },
- {
-  "id": "ah:apt:2026000414:2026000414",
-  "source": "청약홈",
-  "sector": "공공",
-  "cat": "분양",
-  "kind": "아파트",
-  "name": "인천계양지구 A6블록 공공분양주택(본청약)",
-  "address": "인천광역시 계양구 귤현동, 동양동, 박촌동, 병방동, 상야동 및 경기도 부천시 대장동, 서울특별시 강서구 오곡동 일원 인천계양 테크노밸리 공공주택지구 내 A6블록",
-  "region": "인천",
-  "gu": "계양구",
-  "units": 251,
-  "dates": {
-   "notice": "2026-08-31",
-   "start": "2026-09-17",
-   "end": "2026-10-02",
-   "rank1_start": "2026-09-17",
-   "rank1_end": "2026-09-30",
-   "rank2_start": "2026-10-01",
-   "rank2_end": "2026-10-02",
-   "winner": "2026-10-21",
-   "contract_start": "2026-12-15",
-   "contract_end": "2026-12-18"
-  },
-  "dateBasis": "api",
-  "moveIn": "2029-06",
-  "models": [
-   {
-    "type": "59A",
-    "area": 81.6632,
-    "excl": 59.84,
-    "units": 13,
-    "special": 90,
-    "price": 53736
-   },
-   {
-    "type": "59B",
-    "area": 81.6223,
-    "excl": 59.81,
-    "units": 8,
-    "special": 44,
-    "price": 52656
-   },
-   {
-    "type": "59C",
-    "area": 81.6496,
-    "excl": 59.83,
-    "units": 0,
-    "special": 0,
-    "price": 51578
-   },
-   {
-    "type": "59D",
-    "area": 81.4858,
-    "excl": 59.71,
-    "units": 3,
-    "special": 1,
-    "price": 50466
-   },
-   {
-    "type": "59E",
-    "area": 81.4995,
-    "excl": 59.72,
-    "units": 3,
-    "special": 30,
-    "price": 50474
-   },
-   {
-    "type": "59G",
-    "area": 81.8406,
-    "excl": 59.97,
-    "units": 0,
-    "special": 6,
-    "price": 53853
-   },
-   {
-    "type": "59H",
-    "area": 81.6359,
-    "excl": 59.82,
-    "units": 1,
-    "special": 0,
-    "price": 52665
-   },
-   {
-    "type": "69P",
-    "area": 95.2829,
-    "excl": 69.82,
-    "units": 2,
-    "special": 0,
-    "price": 59625
-   },
-   {
-    "type": "74O",
-    "area": 102.2564,
-    "excl": 74.93,
-    "units": 4,
-    "special": 28,
-    "price": 64649
-   },
-   {
-    "type": "77A",
-    "area": 105.6409,
-    "excl": 77.41,
-    "units": 3,
-    "special": 2,
-    "price": 66107
-   },
-   {
-    "type": "77C",
-    "area": 105.6409,
-    "excl": 77.41,
-    "units": 0,
-    "special": 0,
-    "price": 65453
-   },
-   {
-    "type": "84A",
-    "area": 115.6987,
-    "excl": 84.78,
-    "units": 1,
-    "special": 7,
-    "price": 71654
-   },
-   {
-    "type": "84B",
-    "area": 115.9853,
-    "excl": 84.99,
-    "units": 0,
-    "special": 5,
-    "price": 70395
-   }
-  ],
-  "priceMin": 50466,
-  "priceMax": 71654,
-  "tags": [
-   "분양가상한제",
-   "공공주택지구",
-   "대규모택지",
-   "공공주택특별법"
-  ],
-  "targets": [],
-  "builder": "(주)케이알산업, 우암건설(주)",
-  "supplier": "한국토지주택공사 인천지역본부",
-  "tel": "0325624777",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000414&pblancNo=2026000414",
-  "homepage": "https://apply.lh.or.kr",
-  "firstSeen": "2026-10-13",
-  "unitsAll": 663,
-  "unitsBasis": "모집",
-  "geo": {
-   "lat": 37.56683,
-   "lng": 126.74383,
-   "precision": "주소"
   }
  }
 ]

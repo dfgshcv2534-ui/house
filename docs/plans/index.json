@@ -6609,13 +6609,6 @@
   "pages": [],
   "made": "20261119151704"
  },
- "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000505&pblancNo=2026000505&atchmnflSeqNo=2012203&atchmnflSn=4": {
-  "v": 6,
-  "name": "모집공고문 보기 (PDF)",
-  "checked": "2026-12-28",
-  "pages": [],
-  "made": "20261113102730"
- },
  "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000457&pblancNo=2026000457&atchmnflSeqNo=2023090&atchmnflSn=3": {
   "v": 6,
   "name": "모집공고문 보기 (PDF)",
@@ -7370,42 +7363,6 @@
   ],
   "made": "20180919143207"
  },
- "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69429458": {
-  "v": 6,
-  "name": "(최초공고_250828)의정부우정A-1블록팸플릿.pdf",
-  "checked": "2026-12-28",
-  "pages": [
-   {
-    "page": 10,
-    "url": "plans/47f08af2995d-p10.webp",
-    "labels": [
-     "59A1"
-    ]
-   },
-   {
-    "page": 11,
-    "url": "plans/47f08af2995d-p11.webp",
-    "labels": [
-     "59A2"
-    ]
-   },
-   {
-    "page": 13,
-    "url": "plans/47f08af2995d-p13.webp",
-    "labels": [
-     "59B1"
-    ]
-   },
-   {
-    "page": 14,
-    "url": "plans/47f08af2995d-p14.webp",
-    "labels": [
-     "59B2"
-    ]
-   }
-  ],
-  "made": "20251013114315"
- },
  "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69312192": {
   "v": 6,
   "name": "시흥거모아테라팸플릿_최종(안).pdf",
@@ -7792,20 +7749,6 @@
   "checked": "2026-12-28",
   "pages": [],
   "made": "20261113140801"
- },
- "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69429454": {
-  "v": 6,
-  "name": "(261113)의정부우정A-1블록잔여세대추가입주자모집공고문.pdf",
-  "checked": "2026-12-28",
-  "pages": [],
-  "made": "20261113152602"
- },
- "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69429460": {
-  "v": 6,
-  "name": "(261113)의정부우정A-1블록공공분양주택잔여세대동호판.pdf",
-  "checked": "2026-12-28",
-  "pages": [],
-  "made": "20261112201043"
  },
  "https://apply-cdn.gh.or.kr/sr/sr7150/selectFileDown.do?pbancNo=850&atchFileSn=1792540&atchFileDtlSn=6&mode=1&v=20261112091601": {
   "v": 6,
