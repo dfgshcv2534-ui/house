@@ -101,8 +101,7 @@
    "lat": 37.32172,
    "lng": 126.83086,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "lh:2015122300021250",
@@ -159,8 +158,7 @@
    "lat": 37.26333,
    "lng": 127.02875,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "lh:2015122300021249",
@@ -322,14 +320,6 @@
    }
   ],
   "firstSeen": "2026-12-31",
-  "unitsAll": 381,
-  "unitsBasis": "모집",
-  "geo": {
-   "lat": 37.31301,
-   "lng": 126.93941,
-   "precision": "동"
-  },
-  "stale": true,
   "plans": [
    {
     "url": "plans/8bb74d90c37f-p6.webp",
@@ -401,7 +391,14 @@
     "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70215608",
     "label": "46C"
    }
-  ]
+  ],
+  "unitsAll": 381,
+  "unitsBasis": "모집",
+  "geo": {
+   "lat": 37.31301,
+   "lng": 126.93941,
+   "precision": "동"
+  }
  },
  {
   "id": "lh:2015122300021248",
@@ -447,7 +444,6 @@
    }
   ],
   "firstSeen": "2026-12-31",
-  "stale": true,
   "plans": [
    {
     "url": "plans/bf5416611588-p1.webp",
@@ -525,8 +521,7 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70200188"
    }
   ],
-  "firstSeen": "2026-12-31",
-  "stale": true
+  "firstSeen": "2026-12-31"
  },
  {
   "id": "lh:2015122300021246",
@@ -579,8 +574,7 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70222867"
    }
   ],
-  "firstSeen": "2026-12-31",
-  "stale": true
+  "firstSeen": "2026-12-31"
  },
  {
   "id": "lh:2015122300021245",
@@ -633,8 +627,7 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70222491"
    }
   ],
-  "firstSeen": "2026-12-31",
-  "stale": true
+  "firstSeen": "2026-12-31"
  },
  {
   "id": "lh:2015122300021240",
@@ -685,8 +678,7 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70214804"
    }
   ],
-  "firstSeen": "2026-12-31",
-  "stale": true
+  "firstSeen": "2026-12-31"
  },
  {
   "id": "ah:apt:2026820016:2026820016",
@@ -739,7 +731,8 @@
    "분양가상한제",
    "공공주택지구",
    "대규모택지",
-   "공공주택특별법"
+   "공공주택특별법",
+   "지역난방"
   ],
   "targets": [],
   "builder": "지평토건(주), 주식회사 동원개발, 한일이앤씨(주), 티디 주식회사, 토양종합건설 주식회사",
@@ -936,7 +929,8 @@
    "분양가상한제",
    "공공주택지구",
    "대규모택지",
-   "공공주택특별법"
+   "공공주택특별법",
+   "지역난방"
   ],
   "targets": [],
   "builder": "(주)라인건설, (주)동양건설사업, 남해종합건설(주)",
@@ -1383,14 +1377,6 @@
    }
   ],
   "firstSeen": "2026-12-29",
-  "onCall": true,
-  "unitsAll": 567,
-  "geo": {
-   "lat": 37.84001,
-   "lng": 126.74779,
-   "precision": "주소"
-  },
-  "stale": true,
   "plans": [
    {
     "url": "plans/9db95cd0f07c-p19.webp",
@@ -1401,7 +1387,14 @@
     "page": 19,
     "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70188775"
    }
-  ]
+  ],
+  "onCall": true,
+  "unitsAll": 567,
+  "geo": {
+   "lat": 37.84001,
+   "lng": 126.74779,
+   "precision": "주소"
+  }
  },
  {
   "id": "sh:rent:315784",
@@ -7274,13 +7267,6 @@
    }
   ],
   "firstSeen": "2026-12-28",
-  "unitsAll": 2240,
-  "geo": {
-   "lat": 37.32365,
-   "lng": 126.93988,
-   "precision": "동"
-  },
-  "stale": true,
   "plans": [
    {
     "url": "plans/pic-8f67933bcd6840.webp",
@@ -7289,7 +7275,13 @@
     "site": "산본가야2단지 영구임대주택",
     "label": "산본가야2_단지도_평면도_위치001"
    }
-  ]
+  ],
+  "unitsAll": 2240,
+  "geo": {
+   "lat": 37.32365,
+   "lng": 126.93988,
+   "precision": "동"
+  }
  },
  {
   "id": "ah:remndr:2026910322:2026910322",
@@ -7341,7 +7333,8 @@
    "lat": 37.56755,
    "lng": 127.02172,
    "precision": "동"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000636:2026000636",
@@ -7616,6 +7609,7 @@
    "lng": 126.89021,
    "precision": "주소"
   },
+  "stale": true,
   "plans": [
    {
     "url": "plans/home-6fa2c773865b65.webp",
@@ -7689,7 +7683,8 @@
    "lat": 37.49558,
    "lng": 126.91958,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000652:2026000652",
@@ -10282,8 +10277,7 @@
    "lat": 37.44328,
    "lng": 126.88234,
    "precision": "동"
-  },
-  "stale": true
+  }
  },
  {
   "id": "lh:2015122300021238",
@@ -10423,13 +10417,6 @@
    }
   ],
   "firstSeen": "2026-12-24",
-  "unitsAll": 242,
-  "geo": {
-   "lat": 37.29062,
-   "lng": 126.94474,
-   "precision": "동"
-  },
-  "stale": true,
   "plans": [
    {
     "url": "plans/c78ecec3a4a2-p7.webp",
@@ -10482,7 +10469,13 @@
     "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70078116",
     "label": "55D·55DS"
    }
-  ]
+  ],
+  "unitsAll": 242,
+  "geo": {
+   "lat": 37.29062,
+   "lng": 126.94474,
+   "precision": "동"
+  }
  },
  {
   "id": "ah:remndr:2026930052:2026930052",
@@ -10537,7 +10530,8 @@
    "lat": 37.0225,
    "lng": 127.08242,
    "precision": "주소"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:remndr:2026910327:2026910327",
@@ -10607,6 +10601,7 @@
    "lng": 126.8962,
    "precision": "구"
   },
+  "stale": true,
   "plans": [
    {
     "url": "plans/home-b5102d3f681559.webp",
@@ -10832,13 +10827,6 @@
    }
   ],
   "firstSeen": "2026-12-23",
-  "unitsAll": 134,
-  "geo": {
-   "lat": 37.60716,
-   "lng": 127.10965,
-   "precision": "주소"
-  },
-  "stale": true,
   "plans": [
    {
     "url": "plans/ac710ec5f63f-p8a.webp",
@@ -10870,7 +10858,13 @@
     "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=70033891",
     "label": "55AH1S"
    }
-  ]
+  ],
+  "unitsAll": 134,
+  "geo": {
+   "lat": 37.60716,
+   "lng": 127.10965,
+   "precision": "주소"
+  }
  },
  {
   "id": "lh:2015122300021142",
@@ -11100,13 +11094,6 @@
    }
   ],
   "firstSeen": "2026-12-23",
-  "unitsAll": 1024,
-  "geo": {
-   "lat": 37.62876,
-   "lng": 127.07597,
-   "precision": "주소"
-  },
-  "stale": true,
   "plans": [
    {
     "url": "plans/26b25c79e3ac-p10.webp",
@@ -11200,7 +11187,13 @@
     "label": "26B",
     "site": "서울양원 S1BL 행복주택"
    }
-  ]
+  ],
+  "unitsAll": 1024,
+  "geo": {
+   "lat": 37.62876,
+   "lng": 127.07597,
+   "precision": "주소"
+  }
  },
  {
   "id": "sh:rent:315160",
@@ -20970,6 +20963,7 @@
    "lng": 126.84957,
    "precision": "동"
   },
+  "stale": true,
   "plans": [
    {
     "url": "plans/home-5e75da070984f3.webp",
@@ -21324,7 +21318,8 @@
    "lat": 37.19947,
    "lng": 126.83126,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000648:2026000648",
@@ -21386,7 +21381,8 @@
    "분양가상한제",
    "공공주택지구",
    "대규모택지",
-   "공공주택특별법"
+   "공공주택특별법",
+   "지역난방"
   ],
   "targets": [],
   "builder": "주식회사 대광건영, 주식회사 무진종합건설, 주식회사 케이디",
@@ -22323,8 +22319,7 @@
    "lat": 37.50958,
    "lng": 127.16167,
    "precision": "동"
-  },
-  "stale": true
+  }
  },
  {
   "id": "lh:2015122300021178",
@@ -22462,14 +22457,6 @@
    }
   ],
   "firstSeen": "2026-12-16",
-  "unitsAll": 344,
-  "unitsBasis": "모집",
-  "geo": {
-   "lat": 37.45159,
-   "lng": 127.0227,
-   "precision": "동"
-  },
-  "stale": true,
   "plans": [
    {
     "url": "plans/cc965dedffd9-p6.webp",
@@ -22521,7 +22508,14 @@
     "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69948417",
     "label": "55C"
    }
-  ]
+  ],
+  "unitsAll": 344,
+  "unitsBasis": "모집",
+  "geo": {
+   "lat": 37.45159,
+   "lng": 127.0227,
+   "precision": "동"
+  }
  },
  {
   "id": "sh:rent:314905",
@@ -23124,7 +23118,8 @@
    "분양가상한제",
    "공공주택지구",
    "대규모택지",
-   "공공주택특별법"
+   "공공주택특별법",
+   "지역난방"
   ],
   "targets": [],
   "builder": "(주)서희건설, 지평토건(주), (주)삼전건설",
@@ -23899,13 +23894,6 @@
    }
   ],
   "firstSeen": "2026-12-10",
-  "unitsAll": 1090,
-  "geo": {
-   "lat": 37.48882,
-   "lng": 126.74882,
-   "precision": "동"
-  },
-  "stale": true,
   "plans": [
    {
     "url": "plans/pic-4b34651df104e1.webp",
@@ -23936,7 +23924,13 @@
     "site": "부천도당 A1블록 행복주택",
     "label": "16평면"
    }
-  ]
+  ],
+  "unitsAll": 1090,
+  "geo": {
+   "lat": 37.48882,
+   "lng": 126.74882,
+   "precision": "동"
+  }
  },
  {
   "id": "lh:2015122300021154",
@@ -23987,8 +23981,7 @@
     "url": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69849276"
    }
   ],
-  "firstSeen": "2026-12-10",
-  "stale": true
+  "firstSeen": "2026-12-10"
  },
  {
   "id": "lh:2015122300021150",
@@ -24044,8 +24037,7 @@
    "lat": 37.59359,
    "lng": 127.12979,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:remndr:2026910314:2026910314",
@@ -24107,6 +24099,7 @@
    "lng": 126.83755,
    "precision": "주소"
   },
+  "stale": true,
   "plans": [
    {
     "url": "plans/home-07bf2fd340ebca.webp",
@@ -24349,6 +24342,7 @@
    "lng": 127.11703,
    "precision": "동"
   },
+  "stale": true,
   "plans": [
    {
     "url": "plans/home-1e7d562870c403.webp",
@@ -24411,57 +24405,6 @@
     "kind": "입체"
    }
   ]
- },
- {
-  "id": "ah:opt:2026940269:2026940269",
-  "source": "청약홈",
-  "sector": "민간",
-  "cat": "분양",
-  "kind": "임의공급",
-  "name": "풍무역세권 수자인 그라센트 2차(6차)",
-  "address": "경기도 김포시 풍무역세권도시개발사업 B1BL(김포시 사우동 167-1번지)",
-  "region": "경기",
-  "gu": "김포시",
-  "units": 6,
-  "dates": {
-   "notice": "2026-12-09",
-   "start": "2026-12-11",
-   "end": "2026-12-15",
-   "winner": "2026-12-18",
-   "contract_start": "2026-12-19",
-   "contract_end": "2026-12-19"
-  },
-  "dateBasis": "api",
-  "moveIn": "2029-01",
-  "models": [
-   {
-    "type": "105",
-    "excl": 105.2083,
-    "units": 6,
-    "price": 82530
-   }
-  ],
-  "priceMin": 82530,
-  "priceMax": 82530,
-  "tags": [],
-  "targets": [],
-  "builder": null,
-  "supplier": "주식회사 비에스한양, 주식회사 비에스산업",
-  "tel": "15511710",
-  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940269&pblancNo=2026940269",
-  "homepage": "https://www.sujain-pm2.co.kr",
-  "files": [
-   {
-    "name": "모집공고문 보기 (PDF)",
-    "url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026940269&pblancNo=2026940269&atchmnflSeqNo=2039992&atchmnflSn=4"
-   }
-  ],
-  "firstSeen": "2026-12-10",
-  "geo": {
-   "lat": 37.61557,
-   "lng": 126.71578,
-   "precision": "구"
-  }
  },
  {
   "id": "ah:remndr:2026910321:2026910321",
@@ -24547,6 +24490,7 @@
    "lng": 126.6299,
    "precision": "동"
   },
+  "stale": true,
   "plans": [
    {
     "url": "plans/home-9bc21ced78b85f.webp",
@@ -24635,7 +24579,8 @@
    "lat": 36.9925,
    "lng": 127.11272,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "sh:rent:314237",
@@ -24741,8 +24686,7 @@
    }
   ],
   "firstSeen": "2026-12-04",
-  "onCall": true,
-  "stale": true
+  "onCall": true
  },
  {
   "id": "gh:rent:864",
@@ -24925,6 +24869,7 @@
    "lng": 127.03311,
    "precision": "동"
   },
+  "stale": true,
   "plans": [
    {
     "url": "plans/home-9b8ed2a9636f80.webp",
@@ -25038,7 +24983,8 @@
   "tags": [
    "분양가상한제",
    "공공주택지구",
-   "공공주택특별법"
+   "공공주택특별법",
+   "개별난방"
   ],
   "targets": [],
   "builder": "남광토건(주), 경안종합건설(주), (주)창조종합건설",
@@ -25227,7 +25173,8 @@
   "tags": [
    "분양가상한제",
    "공공주택지구",
-   "공공주택특별법"
+   "공공주택특별법",
+   "개별난방"
   ],
   "targets": [],
   "builder": "디엘건설 주식회사, (주) 대림",
@@ -25709,7 +25656,8 @@
    "lat": 37.37989,
    "lng": 126.80323,
    "precision": "구"
-  }
+  },
+  "stale": true
  },
  {
   "id": "ah:apt:2026000618:2026000618",
@@ -26066,8 +26014,7 @@
    "lat": 37.39385,
    "lng": 126.95706,
    "precision": "구"
-  },
-  "stale": true
+  }
  },
  {
   "id": "ah:apt:2026000612:2026000612",
@@ -26415,7 +26362,8 @@
   "priceMax": 69218,
   "tags": [
    "분양가상한제",
-   "공공주택특별법"
+   "공공주택특별법",
+   "지역난방"
   ],
   "targets": [],
   "builder": "(주)태왕이앤씨,우경건설(주), 토브디엔씨(주)",
@@ -27950,12 +27898,6 @@
    }
   ],
   "firstSeen": "2026-11-17",
-  "geo": {
-   "lat": 37.73877,
-   "lng": 126.76547,
-   "precision": "동"
-  },
-  "stale": true,
   "plans": [
    {
     "url": "plans/5b69c79cb55e-p12.webp",
@@ -28005,7 +27947,12 @@
     "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69430296",
     "label": "84C"
    }
-  ]
+  ],
+  "geo": {
+   "lat": 37.73877,
+   "lng": 126.76547,
+   "precision": "동"
+  }
  },
  {
   "id": "lh:0000061210",
@@ -28065,8 +28012,7 @@
    "lat": 37.70494,
    "lng": 126.72284,
    "precision": "주소"
-  },
-  "stale": true
+  }
  },
  {
   "id": "gh:rent:850",
@@ -28645,7 +28591,8 @@
    "분양가상한제",
    "공공주택지구",
    "대규모택지",
-   "공공주택특별법"
+   "공공주택특별법",
+   "지역난방"
   ],
   "targets": [],
   "builder": "금호건설 주식회사",
@@ -28880,14 +28827,6 @@
    }
   ],
   "firstSeen": "2026-11-04",
-  "unitsAll": 612,
-  "unitsBasis": "모집",
-  "geo": {
-   "lat": 37.6545,
-   "lng": 126.92421,
-   "precision": "동"
-  },
-  "stale": true,
   "plans": [
    {
     "url": "plans/e266b980a9f4-p14.webp",
@@ -28909,7 +28848,14 @@
     "from": "https://apply.lh.or.kr/lhapply/lhFile.do?fileid=69272993",
     "label": "84A"
    }
-  ]
+  ],
+  "unitsAll": 612,
+  "unitsBasis": "모집",
+  "geo": {
+   "lat": 37.6545,
+   "lng": 126.92421,
+   "precision": "동"
+  }
  },
  {
   "id": "lh:0000061199",
@@ -29129,14 +29075,6 @@
    }
   ],
   "firstSeen": "2026-11-04",
-  "unitsAll": 1566,
-  "unitsBasis": "모집",
-  "geo": {
-   "lat": 37.6495,
-   "lng": 126.76539,
-   "precision": "동"
-  },
-  "stale": true,
   "plans": [
    {
     "url": "plans/5bdb91a1ddbd-p11.webp",
@@ -29193,7 +29131,14 @@
     "label": "55B",
     "site": "고양장항 A-2"
    }
-  ]
+  ],
+  "unitsAll": 1566,
+  "unitsBasis": "모집",
+  "geo": {
+   "lat": 37.6495,
+   "lng": 126.76539,
+   "precision": "동"
+  }
  },
  {
   "id": "ah:apt:2026820014:2026820014",
@@ -29259,7 +29204,8 @@
    "분양가상한제",
    "공공주택지구",
    "대규모택지",
-   "공공주택특별법"
+   "공공주택특별법",
+   "지역난방"
   ],
   "targets": [],
   "builder": "계룡건설산업(주), 미래이앤시(주), (주)오스코",
@@ -29667,7 +29613,8 @@
    "분양가상한제",
    "공공주택지구",
    "대규모택지",
-   "공공주택특별법"
+   "공공주택특별법",
+   "지역난방"
   ],
   "targets": [],
   "builder": "동부건설(주),㈜발해,㈜만훈,㈜동서",
