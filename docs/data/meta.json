@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T02:08+09:00",
+ "updatedAt": "2027-01-02T10:59+09:00",
  "baseDate": "2027-01-02",
  "sources": {
   "청약홈": {
@@ -20,22 +20,22 @@
   "iH": {
    "ok": false,
    "count": 0,
-   "message": "RuntimeError: https://apis.data.go.kr/B552831/ih/slls-posts 요청 실패: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=30)"
+   "message": "RuntimeError: https://apis.data.go.kr/B552831/ih/slls-posts 요청 실패: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552831/ih/slls-posts?serviceKey=***&pageNo=1&numOfRows=50&type=json (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f0403b9e120>, 'Connection to apis.data.go.kr timed out. (connect timeout=30)'))"
   },
   "LH": {
-   "ok": true,
-   "count": 35,
-   "failedParts": []
+   "ok": false,
+   "count": 0,
+   "message": "LH 공고문를 하나도 읽지 못했습니다"
   },
   "LH 사전청약": {
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "failedParts": []
+   "message": "RuntimeError: https://apis.data.go.kr/B552555/lhLeaseNoticeBfhInfo1/lhLeaseNoticeBfhInfo1 요청 실패: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552555/lhLeaseNoticeBfhInfo1/lhLeaseNoticeBfhInfo1?serviceKey=***&PG_SZ=100&PAN_ST_DT=20260706&PAN_ED_DT=20270102&PAGE=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f0403b9d610>, 'Connection to apis.data.go.kr timed out. (connect timeout=10)'))"
   },
   "마이홈": {
-   "ok": true,
-   "count": 2,
-   "failedParts": []
+   "ok": false,
+   "count": 0,
+   "message": "마이홈 API를 하나도 읽지 못했습니다"
   }
  },
  "total": 122,
